@@ -1738,6 +1738,66 @@
       "url": "https://www.mon.bg/nfs/2026/08/dzi_bel_21.08.2026otgovori.pdf",
       "date": "2026-12-30",
       "sha256": "4ac060a4557f43d4e54a60baa49b65103a1fd2114a1eb002851bff2783fa36a3"
+    },
+    {
+      "series": "DZI",
+      "url": "https://www.mon.bg/nfs/2018/01/09_05_dzi_bel.zip",
+      "date": "2026-12-30",
+      "sha256": "10d79b9ec17efc3dc682b27b73cb2b86e344f51815706b3aae392c23cac670ca"
+    },
+    {
+      "series": "DZI",
+      "url": "https://www.mon.bg/nfs/2018/01/09_05_dzi_bel.zip",
+      "date": "2026-12-30",
+      "sha256": "ae5c27afa789209c416a1faeeeca64fb2eccda4efab9a6b6cea5e5f68ff947f3"
+    },
+    {
+      "series": "DZI",
+      "url": "https://www.mon.bg/nfs/2018/01/bel_2008.zip",
+      "date": "2026-12-30",
+      "sha256": "9aabf16f0af65de0d58d9b3dbb30551537b6a340473df845f2d09f60e2fb63e7"
+    },
+    {
+      "series": "DZI",
+      "url": "https://www.mon.bg/nfs/2018/01/bel_2008.zip",
+      "date": "2026-12-30",
+      "sha256": "cfdbd386d20bd0cc888661161d1a9ee1bd475977bc71bbefaa64a25f448cbd79"
+    },
+    {
+      "series": "DZI",
+      "url": "https://www.mon.bg/nfs/2018/01/bel_2008.zip",
+      "date": "2026-12-30",
+      "sha256": "4a5de239e98da4fcc512237ff6dc41267c6c2094a5d0065c67b9d6af5ac20105"
+    },
+    {
+      "series": "DZI",
+      "url": "https://www.mon.bg/nfs/2018/01/bel_2008.zip",
+      "date": "2026-12-30",
+      "sha256": "3942e464660fac3c858239931baae69556ef74612820d15bf6998b9fb45c1a2d"
+    },
+    {
+      "series": "DZI",
+      "url": "https://www.mon.bg/nfs/2018/01/bel_sept_2008.zip",
+      "date": "2026-12-30",
+      "sha256": "2065d5d969850aec11a7779c7c81e83f3190eec4db43f47b7bbccf3353904e82"
+    },
+    {
+      "series": "DZI",
+      "url": "https://www.mon.bg/nfs/2018/01/bel_sept_2008.zip",
+      "date": "2026-12-30",
+      "sha256": "dfa16396e4ac2b5fa992534465142d6a112502c7eb942f95181a8a94af3f85cb"
+    },
+    {
+      "series": "DZI",
+      "url": "https://www.mon.bg/nfs/2018/01/bel_dzi_2007.zip",
+      "date": "2026-12-30",
+      "sha256": "cdb0b20ec3e6e8e48a4882151054fe11f87e0229344ec0c6ccf26392386e9d14"
+    },
+    {
+      "series": "DZI",
+      "url": "https://www.mon.bg/nfs/2018/01/bel_dzi_2007.zip",
+      "date": "2026-12-30",
+      "sha256": "e05ed72a472eed64f6c5d0dc3e9b64b5e07865671d51f1493e3690d62e1acdc0"
     }
   ]
 }

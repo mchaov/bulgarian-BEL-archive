@@ -30,14 +30,15 @@ function fixture() {
   const positions = ['1','2'].map(position => ({ position, status:'published', problemId:'BEL-2026-3-' + position }));
   const edition = {
     $schema:'../../schemas/edition.schema.json', version:1, language:'bg', competitionId:'BEL', year:2026,
-    materials:[{ id:'text', text:'Мила чете книга.', images:[image.id], documentId, pages:[1] }],
+    materials:[{ id:'text', text:'Мила чете книга.', images:[image.id], documentId, pages:[1],
+      print:{images:[image.id],role:'passage',audience:'student'} }],
     problems:positions.map(({problemId},i) => ({
       id:problemId, title:['Читателят','Предметът'][i], statement:['Кой чете?', 'Какво чете този герой?'][i],
-      materialIds:['text'], skills:['reading'], responseType:'short',
+      materialIds:['text'], skills:['reading'], responseType:'short', print:{images:[]},
     })),
     appearances:positions.map(({position,problemId},i) => ({
       paperId, problemId, position, number:position, primary:true, ...(i === 1 && { dependsOn:['1'] }),
-      assessment:{basis:'official-key', mode:'direct', answer:['Мила','книга'][i], maxPoints:2},
+      assessment:{basis:'official-key', mode:'direct', answer:['Мила','книга'][i], maxPoints:2, print:{images:[]}},
       citations:[
         {label:'Текст', roles:['question'], documentId, pages:[1], url:url + '#page=1'},
         {label:'Ключ', roles:['key'], documentId, pages:[2], url:url + '#page=2'},
@@ -66,6 +67,65 @@ function fixture() {
   };
   return { fs, entries, edition, document, image };
 }
+
+test('print decisions, public conflict notes and pictured choices are mandatory', () => {
+  for (const edit of [
+    e => delete e.problems[0].print,
+    e => delete e.materials[0].print,
+    e => e.materials[0].print.audience = 'everyone',
+    e => e.materials[0].print.role = 'header',
+    e => delete e.appearances[0].assessment.print.images,
+    e => Object.assign(e.appearances[0].assessment,{conflict:'Other key',mode:'human-assessment'}),
+    e => e.appearances[0].assessment.print.note = 'Check the source',
+    e => e.problems[0].choices = [{label:'А',image:'dot.png'},{label:'Б',text:'не'}],
+    e => e.problems[0].choices = [{label:'А',image:'dot.png',print:{images:[]}},{label:'Б',text:'не'}],
+  ]) {
+    const {edition} = fixture();
+    edit(edition);
+    assert.throws(() => validate('edition',edition,compiled), /BEL-2026-MAIN-3\/1 BEL-2026-3-1/);
+  }
+});
+
+test('printable pictures belong to this use and its cited pages, with no silent fallback', () => {
+  const {fs,edition,image} = fixture();
+  const check = () => verify(fs,{checkFiles:false});
+  const q = edition.problems[0], a = edition.appearances[0];
+  q.print.images = [image.id];
+  assert.throws(check,/problem.print.images.*unrelated/);
+  image.source = {documentId,pages:[2],description:'Точка от ключа.'};
+  assert.throws(check,/outside cited evidence/);
+  image.source.pages = [1];
+  check();
+  image.relatedIds = [edition.problems[1].id];
+  assert.throws(check,/wrong question/);
+  delete image.relatedIds;
+  delete a.assessment.answer;
+  a.assessment.images = [image.id];
+  assert.throws(check,/missing image-only answer/);
+  a.assessment.print.images = [image.id];
+  delete image.source;
+  q.print.images = [];
+  assert.throws(check,/shared between student and adult/);
+  edition.materials[0].print.images = [];
+  check();
+});
+
+test('standalone text, same-paper prerequisites and publication order are checked', () => {
+  const {fs,edition} = fixture();
+  const check = () => verify(fs,{checkFiles:false});
+  const q = edition.problems[0];
+  for (const s of ['<img src=x>', '**<u>дума**</u>', '<u>незатворено', '**дума']) {
+    q.print.text = s;
+    assert.throws(check,/problem.print.text/);
+  }
+  q.print.text = '**<u>Кой</u> чете?**';
+  check();
+  edition.appearances[0].dependsOn = ['2'];
+  assert.throws(check,/dependsOn/);
+  delete edition.appearances[0].dependsOn;
+  edition.appearances.reverse();
+  assert.throws(check,/outside register order/);
+});
 
 test('index citations require the exact original, filename and pages on a monitored index', () => {
   const {fs,entries,edition,document} = fixture();
@@ -221,8 +281,8 @@ test('a later edition can repeat a question with its own local text and assessme
   entries[register].papers.push({...original, id:later, year:2027, date:'2027-03-07', positions:[position]});
   const repeat = {
     ...edition.appearances[0], primary:false, paperId:later,
-    presentation:{statement:'Кой е читателят?', responseType:'short', materialIds:['second-text']},
-    assessment:{basis:'official-key', mode:'direct', answer:'Мила', maxPoints:3},
+    presentation:{statement:'Кой е читателят?', responseType:'short', materialIds:['second-text'], print:{images:[]}},
+    assessment:{basis:'official-key', mode:'direct', answer:'Мила', maxPoints:3, print:{images:[]}},
   };
   entries['compiled/BEL/2027.json'] = {
     ...edition, year:2027, materials:[{...edition.materials[0], id:'second-text'}], problems:[], appearances:[repeat],

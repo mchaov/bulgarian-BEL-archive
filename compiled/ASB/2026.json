@@ -15,7 +15,13 @@
       "credit": "По „Двете кралства. Разкази за гласовете на щастието“ от Катя Антонова.",
       "images": [
         "asb-story.png"
-      ]
+      ],
+      "print": {
+        "images": [],
+        "role": "passage",
+        "audience": "student",
+        "text": "**Графиня Ревност и принц Доверие**\n\nАлекс си живееше доста добре, преди да се появи неговото малко сладко братче. Откакто се роди бебето, Алекс все по-често се чувстваше пренебрегнат, незначителен и дори невидим. Майка му все беше твърде изморена, за да играе с големия си син, или пък твърде заета, или изнервена, или всичко накуп. А за малкото сладко братче винаги беше на разположение – търпелива и грижовна.\n\nВ действителност това не беше съвсем вярно. Просто на Алекс така му се струваше, защото беше попаднал в капана на графиня Ревност. А тя умее да причинява големи беди на хората. Всеки ден пръска съмнения навсякъде. Няколко от тях достигнаха и до Алекс, намърдаха се в мислите му и го тормозеха.\n\nПървоначално той реши да покаже на майка си, че е по-добър от малкото си братче, и се опита да я впечатли с умения. Започна да рисува, да майстори, да лепи и сглобява всякакви подаръци за майка си. После заряза подаръците и започна да се прави на бебе. Може би, ако се държеше като бебе, майка му щеше да го харесва повече. Това само ядоса мама, която всъщност беше доволна, че Алекс е голям и може да прави много неща сам.\n\nГрафиня Ревност беше доволна – изглеждаше, като да е победила. Но ето, че за да спаси Алекс, беше дошъл принц Доверие. В любимата си вещ – чуден калейдоскоп, той можеше да пъхне всяко съмнение. И когато човек погледне в калейдоскопа, може да види стотици доказателства, че съмнението е безсмислено.\n\nПринц Доверие взе <u>съмнението</u> на Алекс в любовта на мама и го сложи в калейдоскопа. От там изскочиха различни спомени: как мама се грижи за Алекс, как го прегръща и целува, как му приготвя любимата храна, как му чете приспивна приказка, как го успокоява, когато е болен, как скандира името му на състезанието по карате, и още, и още...\n\n–  Алекс, – каза принц Доверие – майка ти прекарва повече време с братчето ти, защото то се нуждае от повече грижи. Това, че имаш брат, означава, че печелиш още един човек на този свят, който ще те обича. Имай доверие!\n\nГрафиня Ревност се тресеше от яд, тъй като Алекс спря да ѝ обръща внимание. Тя беше победена!\n\nАлекс се успокои, поговори с майка си и реши да ѝ помага в грижите за дома. Така на мама ѝ оставаше повече време, тя не се преуморяваше толкова и можеше да отдели някой и друг час да поиграе с Алекс.\n\nА само след година братчето порасна и стана доста забавно да се играе и с него!\n\nПо „Двете кралства. Разкази за гласовете на щастието“ от Катя Антонова.\n\n**Калейдоскоп** – уред, състоящ се от зрителна тръба, в която са поставени няколко огледалца под ъгъл и цветни дребни предмети между тях, образуващи симетрични красиви фигури  при движението на тръбата."
+      }
     },
     {
       "id": "ASB-2026-MAIN-3-asb-open",
@@ -23,7 +29,13 @@
         2
       ],
       "text": "Прочети въпросите от 6. до 11. и в бланката напиши техните отговори.",
-      "documentId": "c21c865ed459831dad1f6006402f56a7e8dbde86eecc910b25a3f602549561f4"
+      "documentId": "c21c865ed459831dad1f6006402f56a7e8dbde86eecc910b25a3f602549561f4",
+      "print": {
+        "images": [],
+        "role": "instruction",
+        "audience": "student",
+        "text": "Прочети въпроса и в бланката напиши отговора си."
+      }
     },
     {
       "id": "ASB-2026-MAIN-3-asb-language",
@@ -31,7 +43,13 @@
         2
       ],
       "text": "Прочети въпросите от 12. до 23. и в бланката напиши техните отговори.",
-      "documentId": "c21c865ed459831dad1f6006402f56a7e8dbde86eecc910b25a3f602549561f4"
+      "documentId": "c21c865ed459831dad1f6006402f56a7e8dbde86eecc910b25a3f602549561f4",
+      "print": {
+        "images": [],
+        "role": "instruction",
+        "audience": "student",
+        "text": "Прочети въпроса и в бланката напиши отговора си."
+      }
     },
     {
       "id": "ASB-2026-MAIN-4-asb-story",
@@ -42,7 +60,13 @@
       "documentId": "666f18274e05a18fe1946fb4909cd1d98cbc58aa677859071aa589a8c60f9640",
       "images": [
         "asb-2026-g4-story.png"
-      ]
+      ],
+      "print": {
+        "images": [],
+        "role": "passage",
+        "audience": "student",
+        "text": "**Седемте рилски езера**\n\nСпоред легендата преди много, много хиляди години по тези места на Рила живеели мъж и жена великани. Те се обичали страшно много и боготворили красотата на своя дом. Украсявали го с дребни тревички и цветя, почиствали до блясък заострените скали и се радвали на живота си. Домът им бил толкова привлекателен, слънчев и уютен, че очаровал всяко живо същество, а на любовта им се радвали всички стихии и целият свят.\n\nЕдин ден зли сили преминали покрай дома им. Ядосали се, че съществува такова красиво място, завидели на семейното им щастие и решили да унищожат всичко, и да заличат любовта им. Започнали да пращат черни облаци и опустошителни ветрове. Страшни земетресения разтресли земята.\n\nМъжът великан бил готов на всичко, за да опази и отбранява земята си и своята съпруга. Защитавал яростно всяка тревичка, поточе или цвете, бранел своята любима и отбивал атаките на злите сили. Но за жалост тяхната злоба и жестокост нараствали със страшна сила. Решени били да свършат делото си докрай. В една тежка битка, младият великан паднал убит. Доволни от постижението си злите стихии си тръгнали, оставяйки след себе си много руини **/развалини/** и съсипана от скръб жена. Мъката на младата вдовица била толкова голяма, че сълзите й бликали безспирно и се стичали по хребетите право в долчините.\n\nОбразували се бистри езера, чистотата, на които поразявала всеки. Към мъката на младата жена били съпричастни всички живи твари, както и Слънцето, и Земята. Затова до ден днешен там слънцето грее ярко, а планината не спира да плаче. Затова от земята на Рила постоянно извират потоци…\n\nСкърбящата жена не се знае къде е, но казват, че и днес броди тъжна по тези места, неспособна да се радва на нищо. Тя доста често помрачава слънцето с гъсти мъгли. От време на време покрива тялото на обичния си съпруг с бяло покривало, което положила на място огряно от слънцето, така че всеки да може да го види. До ден днешен то е там и може да се забележи от много места в планината. Кръстили са го „спящият великан“, защото се вярва, че един ден той ще се събуди отново.\n\nЛегендата разказва, че ако погледнем от много високо, можем да видим жената, полегнала на една страна с отворени очи, едното от които е езерото „Окото“."
+      }
     },
     {
       "id": "ASB-2026-MAIN-4-asb-open",
@@ -50,7 +74,13 @@
         2
       ],
       "text": "Прочети въпросите от 6. до 11. и в бланката напиши техните отговори.",
-      "documentId": "666f18274e05a18fe1946fb4909cd1d98cbc58aa677859071aa589a8c60f9640"
+      "documentId": "666f18274e05a18fe1946fb4909cd1d98cbc58aa677859071aa589a8c60f9640",
+      "print": {
+        "images": [],
+        "role": "instruction",
+        "audience": "student",
+        "text": "Прочети въпроса и в бланката напиши отговора си."
+      }
     },
     {
       "id": "ASB-2026-MAIN-4-asb-language",
@@ -58,7 +88,39 @@
         2
       ],
       "text": "Прочети въпросите от 12. до 23. и в бланката напиши техните отговори.",
-      "documentId": "666f18274e05a18fe1946fb4909cd1d98cbc58aa677859071aa589a8c60f9640"
+      "documentId": "666f18274e05a18fe1946fb4909cd1d98cbc58aa677859071aa589a8c60f9640",
+      "print": {
+        "images": [],
+        "role": "instruction",
+        "audience": "student",
+        "text": "Прочети въпроса и в бланката напиши отговора си."
+      }
+    },
+    {
+      "id": "ASB-2026-MAIN-3-asb-story-read",
+      "text": "Прочети внимателно текста и задачите към него.",
+      "documentId": "c21c865ed459831dad1f6006402f56a7e8dbde86eecc910b25a3f602549561f4",
+      "pages": [
+        1
+      ],
+      "print": {
+        "images": [],
+        "role": "instruction",
+        "audience": "student"
+      }
+    },
+    {
+      "id": "ASB-2026-MAIN-4-asb-story-read",
+      "text": "Прочети внимателно текста и задачите към него.",
+      "documentId": "666f18274e05a18fe1946fb4909cd1d98cbc58aa677859071aa589a8c60f9640",
+      "pages": [
+        1
+      ],
+      "print": {
+        "images": [],
+        "role": "instruction",
+        "audience": "student"
+      }
     }
   ],
   "problems": [
@@ -72,6 +134,7 @@
       ],
       "responseType": "choice",
       "materialIds": [
+        "ASB-2026-MAIN-3-asb-story-read",
         "ASB-2026-MAIN-3-asb-story"
       ],
       "choices": [
@@ -87,7 +150,10 @@
           "label": "В",
           "text": "графиня Ревност"
         }
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "ASB-2026-3-02",
@@ -99,6 +165,7 @@
       ],
       "responseType": "choice",
       "materialIds": [
+        "ASB-2026-MAIN-3-asb-story-read",
         "ASB-2026-MAIN-3-asb-story"
       ],
       "choices": [
@@ -114,7 +181,10 @@
           "label": "В",
           "text": "книжка с приказки"
         }
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "ASB-2026-3-03",
@@ -126,6 +196,7 @@
       ],
       "responseType": "choice",
       "materialIds": [
+        "ASB-2026-MAIN-3-asb-story-read",
         "ASB-2026-MAIN-3-asb-story"
       ],
       "choices": [
@@ -141,7 +212,10 @@
           "label": "В",
           "text": "доверието"
         }
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "ASB-2026-3-04",
@@ -153,6 +227,7 @@
       ],
       "responseType": "choice",
       "materialIds": [
+        "ASB-2026-MAIN-3-asb-story-read",
         "ASB-2026-MAIN-3-asb-story"
       ],
       "choices": [
@@ -168,7 +243,10 @@
           "label": "В",
           "text": "разсейва неоснователни съмнения"
         }
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "ASB-2026-3-05",
@@ -180,6 +258,7 @@
       ],
       "responseType": "choice",
       "materialIds": [
+        "ASB-2026-MAIN-3-asb-story-read",
         "ASB-2026-MAIN-3-asb-story"
       ],
       "choices": [
@@ -195,7 +274,10 @@
           "label": "В",
           "text": "откакто попада в капана на графиня Ревност"
         }
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "ASB-2026-3-06",
@@ -208,9 +290,13 @@
       ],
       "responseType": "short",
       "materialIds": [
+        "ASB-2026-MAIN-3-asb-story-read",
         "ASB-2026-MAIN-3-asb-story",
         "ASB-2026-MAIN-3-asb-open"
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "ASB-2026-3-07",
@@ -222,9 +308,13 @@
       ],
       "responseType": "short",
       "materialIds": [
+        "ASB-2026-MAIN-3-asb-story-read",
         "ASB-2026-MAIN-3-asb-story",
         "ASB-2026-MAIN-3-asb-open"
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "ASB-2026-3-08",
@@ -236,9 +326,13 @@
       ],
       "responseType": "short",
       "materialIds": [
+        "ASB-2026-MAIN-3-asb-story-read",
         "ASB-2026-MAIN-3-asb-story",
         "ASB-2026-MAIN-3-asb-open"
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "ASB-2026-3-09",
@@ -250,9 +344,13 @@
       ],
       "responseType": "short",
       "materialIds": [
+        "ASB-2026-MAIN-3-asb-story-read",
         "ASB-2026-MAIN-3-asb-story",
         "ASB-2026-MAIN-3-asb-open"
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "ASB-2026-3-10",
@@ -264,9 +362,13 @@
       ],
       "responseType": "short",
       "materialIds": [
+        "ASB-2026-MAIN-3-asb-story-read",
         "ASB-2026-MAIN-3-asb-story",
         "ASB-2026-MAIN-3-asb-open"
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "ASB-2026-3-11",
@@ -278,9 +380,13 @@
       ],
       "responseType": "short",
       "materialIds": [
+        "ASB-2026-MAIN-3-asb-story-read",
         "ASB-2026-MAIN-3-asb-story",
         "ASB-2026-MAIN-3-asb-open"
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "ASB-2026-3-12",
@@ -306,7 +412,10 @@
           "label": "В",
           "text": "изпочупи"
         }
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "ASB-2026-3-13",
@@ -333,7 +442,10 @@
           "label": "В",
           "text": "върза"
         }
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "ASB-2026-3-14",
@@ -362,7 +474,10 @@
       ],
       "images": [
         "asb-q14.png"
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "ASB-2026-3-15",
@@ -391,7 +506,10 @@
       ],
       "images": [
         "asb-q15.png"
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "ASB-2026-3-16",
@@ -417,7 +535,10 @@
           "label": "В",
           "text": "чета, умувам, разсъждавам"
         }
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "ASB-2026-3-17",
@@ -446,7 +567,10 @@
       ],
       "images": [
         "asb-q17.png"
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "ASB-2026-3-18",
@@ -475,7 +599,10 @@
       ],
       "images": [
         "asb-q18.png"
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "ASB-2026-3-19",
@@ -501,7 +628,10 @@
           "label": "В",
           "text": "глагол"
         }
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "ASB-2026-3-20",
@@ -527,7 +657,10 @@
           "label": "В",
           "text": "зъбен, ножица храсталак"
         }
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "ASB-2026-3-21",
@@ -553,7 +686,10 @@
           "label": "В",
           "text": "Какъв силен дъжд вали!"
         }
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "ASB-2026-3-22",
@@ -579,7 +715,10 @@
           "label": "В",
           "text": "студен"
         }
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "ASB-2026-3-23",
@@ -605,7 +744,10 @@
           "label": "В",
           "text": "играчки"
         }
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "ASB-2026-3-24",
@@ -615,7 +757,10 @@
         "editing",
         "spelling"
       ],
-      "responseType": "correction"
+      "responseType": "correction",
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "ASB-2026-3-25",
@@ -630,7 +775,13 @@
       "images": [
         "asb-pictures.png",
         "asb-support.png"
-      ]
+      ],
+      "print": {
+        "images": [
+          "asb-pictures-print.png",
+          "asb-pictures-print2.png"
+        ]
+      }
     },
     {
       "id": "ASB-2026-4-01",
@@ -642,6 +793,7 @@
       ],
       "responseType": "choice",
       "materialIds": [
+        "ASB-2026-MAIN-4-asb-story-read",
         "ASB-2026-MAIN-4-asb-story"
       ],
       "choices": [
@@ -657,7 +809,10 @@
           "label": "В",
           "text": "легенда."
         }
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "ASB-2026-4-02",
@@ -669,6 +824,7 @@
       ],
       "responseType": "choice",
       "materialIds": [
+        "ASB-2026-MAIN-4-asb-story-read",
         "ASB-2026-MAIN-4-asb-story"
       ],
       "choices": [
@@ -684,7 +840,10 @@
           "label": "В",
           "text": "мъж и жена тролове."
         }
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "ASB-2026-4-03",
@@ -695,6 +854,7 @@
       ],
       "responseType": "choice",
       "materialIds": [
+        "ASB-2026-MAIN-4-asb-story-read",
         "ASB-2026-MAIN-4-asb-story"
       ],
       "choices": [
@@ -710,7 +870,10 @@
           "label": "В",
           "text": "всички насекоми и твари."
         }
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "ASB-2026-4-04",
@@ -722,6 +885,7 @@
       ],
       "responseType": "choice",
       "materialIds": [
+        "ASB-2026-MAIN-4-asb-story-read",
         "ASB-2026-MAIN-4-asb-story"
       ],
       "choices": [
@@ -737,7 +901,10 @@
           "label": "В",
           "text": "Мъжът великан бил готов на всичко, за да опази и отбранява земята си и своята съпруга."
         }
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "ASB-2026-4-05",
@@ -748,6 +915,7 @@
       ],
       "responseType": "choice",
       "materialIds": [
+        "ASB-2026-MAIN-4-asb-story-read",
         "ASB-2026-MAIN-4-asb-story"
       ],
       "choices": [
@@ -763,7 +931,10 @@
           "label": "В",
           "text": "много руини и спокойна жена"
         }
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "ASB-2026-4-06",
@@ -774,9 +945,13 @@
       ],
       "responseType": "short",
       "materialIds": [
+        "ASB-2026-MAIN-4-asb-story-read",
         "ASB-2026-MAIN-4-asb-story",
         "ASB-2026-MAIN-4-asb-open"
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "ASB-2026-4-07",
@@ -788,9 +963,13 @@
       ],
       "responseType": "short",
       "materialIds": [
+        "ASB-2026-MAIN-4-asb-story-read",
         "ASB-2026-MAIN-4-asb-story",
         "ASB-2026-MAIN-4-asb-open"
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "ASB-2026-4-08",
@@ -801,9 +980,13 @@
       ],
       "responseType": "short",
       "materialIds": [
+        "ASB-2026-MAIN-4-asb-story-read",
         "ASB-2026-MAIN-4-asb-story",
         "ASB-2026-MAIN-4-asb-open"
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "ASB-2026-4-09",
@@ -814,9 +997,13 @@
       ],
       "responseType": "short",
       "materialIds": [
+        "ASB-2026-MAIN-4-asb-story-read",
         "ASB-2026-MAIN-4-asb-story",
         "ASB-2026-MAIN-4-asb-open"
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "ASB-2026-4-10",
@@ -827,9 +1014,13 @@
       ],
       "responseType": "short",
       "materialIds": [
+        "ASB-2026-MAIN-4-asb-story-read",
         "ASB-2026-MAIN-4-asb-story",
         "ASB-2026-MAIN-4-asb-open"
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "ASB-2026-4-11",
@@ -842,9 +1033,13 @@
       ],
       "responseType": "short",
       "materialIds": [
+        "ASB-2026-MAIN-4-asb-story-read",
         "ASB-2026-MAIN-4-asb-story",
         "ASB-2026-MAIN-4-asb-open"
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "ASB-2026-4-12",
@@ -873,7 +1068,10 @@
           "label": "В",
           "text": "въпросително"
         }
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "ASB-2026-4-13",
@@ -899,7 +1097,10 @@
           "label": "В",
           "text": "сложно без подлог"
         }
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "ASB-2026-4-14",
@@ -925,7 +1126,10 @@
           "label": "В",
           "text": "Тя тичаше към спирката на автобуса."
         }
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "ASB-2026-4-15",
@@ -952,7 +1156,10 @@
           "label": "В",
           "text": "Всяка сутрин пия чай с захар."
         }
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "ASB-2026-4-16",
@@ -981,7 +1188,10 @@
           "label": "В",
           "text": "наперен, неуверен"
         }
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "ASB-2026-4-17",
@@ -1007,7 +1217,10 @@
           "label": "В",
           "text": "грях, плява, кана"
         }
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "ASB-2026-4-18",
@@ -1033,7 +1246,10 @@
           "label": "В",
           "text": "въоражен, омърлушен, сапричастни"
         }
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "ASB-2026-4-19",
@@ -1059,7 +1275,10 @@
           "label": "В",
           "text": "съпричастност"
         }
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "ASB-2026-4-20",
@@ -1086,7 +1305,10 @@
           "label": "В",
           "text": "На шкафа е компютърът."
         }
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "ASB-2026-4-21",
@@ -1113,7 +1335,10 @@
           "label": "В",
           "text": "Стигнах до парка по-дървения мост."
         }
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "ASB-2026-4-22",
@@ -1140,7 +1365,10 @@
           "label": "В",
           "text": "искренно, пустинна, законни"
         }
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "ASB-2026-4-23",
@@ -1167,7 +1395,10 @@
           "label": "В",
           "text": "синьо-зелен, Триград, заместник-директор"
         }
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "ASB-2026-4-24",
@@ -1180,7 +1411,10 @@
       "responseType": "correction",
       "images": [
         "asb-2026-g4-q24.png"
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "ASB-2026-4-25",
@@ -1195,7 +1429,12 @@
       "images": [
         "asb-2026-g4-pictures.png",
         "asb-2026-g4-support.png"
-      ]
+      ],
+      "print": {
+        "images": [
+          "asb-2026-g4-pictures.png"
+        ]
+      }
     }
   ],
   "appearances": [
@@ -1234,7 +1473,10 @@
         "mode": "direct",
         "answer": "В",
         "correctChoice": "В",
-        "maxPoints": 2
+        "maxPoints": 2,
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -1272,7 +1514,10 @@
         "mode": "direct",
         "answer": "А",
         "correctChoice": "А",
-        "maxPoints": 2
+        "maxPoints": 2,
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -1310,7 +1555,10 @@
         "mode": "direct",
         "answer": "Б",
         "correctChoice": "Б",
-        "maxPoints": 2
+        "maxPoints": 2,
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -1348,7 +1596,10 @@
         "mode": "direct",
         "answer": "В",
         "correctChoice": "В",
-        "maxPoints": 2
+        "maxPoints": 2,
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -1386,7 +1637,10 @@
         "mode": "direct",
         "answer": "Б",
         "correctChoice": "Б",
-        "maxPoints": 2
+        "maxPoints": 2,
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -1436,7 +1690,10 @@
         ],
         "images": [
           "asb-key6.png"
-        ]
+        ],
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -1491,7 +1748,10 @@
         ],
         "images": [
           "asb-key7.png"
-        ]
+        ],
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -1536,7 +1796,10 @@
         "requiredCount": 1,
         "images": [
           "asb-key8.png"
-        ]
+        ],
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -1592,7 +1855,10 @@
         "images": [
           "asb-key9a.png",
           "asb-key9b.png"
-        ]
+        ],
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -1643,7 +1909,10 @@
         ],
         "images": [
           "asb-key10.png"
-        ]
+        ],
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -1689,7 +1958,10 @@
         ],
         "images": [
           "asb-key11.png"
-        ]
+        ],
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -1727,7 +1999,10 @@
         "mode": "direct",
         "answer": "В",
         "correctChoice": "В",
-        "maxPoints": 2
+        "maxPoints": 2,
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -1765,7 +2040,10 @@
         "mode": "direct",
         "answer": "В",
         "correctChoice": "В",
-        "maxPoints": 2
+        "maxPoints": 2,
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -1803,7 +2081,10 @@
         "mode": "direct",
         "answer": "Б",
         "correctChoice": "Б",
-        "maxPoints": 2
+        "maxPoints": 2,
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -1841,7 +2122,10 @@
         "mode": "direct",
         "answer": "Б",
         "correctChoice": "Б",
-        "maxPoints": 2
+        "maxPoints": 2,
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -1879,7 +2163,10 @@
         "mode": "direct",
         "answer": "В",
         "correctChoice": "В",
-        "maxPoints": 2
+        "maxPoints": 2,
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -1917,7 +2204,10 @@
         "mode": "direct",
         "answer": "В",
         "correctChoice": "В",
-        "maxPoints": 2
+        "maxPoints": 2,
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -1955,7 +2245,10 @@
         "mode": "direct",
         "answer": "Б",
         "correctChoice": "Б",
-        "maxPoints": 2
+        "maxPoints": 2,
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -1993,7 +2286,10 @@
         "mode": "direct",
         "answer": "Б",
         "correctChoice": "Б",
-        "maxPoints": 2
+        "maxPoints": 2,
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -2032,7 +2328,10 @@
         "answer": "А",
         "correctChoice": "А",
         "maxPoints": 2,
-        "note": "Option В prints „ножица храсталак“ without a comma between the words."
+        "note": "Option В prints „ножица храсталак“ without a comma between the words.",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -2070,7 +2369,10 @@
         "mode": "direct",
         "answer": "А",
         "correctChoice": "А",
-        "maxPoints": 2
+        "maxPoints": 2,
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -2108,7 +2410,10 @@
         "mode": "direct",
         "answer": "В",
         "correctChoice": "В",
-        "maxPoints": 2
+        "maxPoints": 2,
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -2146,7 +2451,10 @@
         "mode": "direct",
         "answer": "Б",
         "correctChoice": "Б",
-        "maxPoints": 2
+        "maxPoints": 2,
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -2188,7 +2496,10 @@
         "note": "The key marks the corrected letters in capitals. It prints „сВетнаха“, „напоИха“ and „прИтихнаха“ with lowercase initials although the corresponding words begin sentences.",
         "images": [
           "asb-key24.png"
-        ]
+        ],
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -2266,7 +2577,10 @@
         ],
         "images": [
           "asb-key25.png"
-        ]
+        ],
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -2304,7 +2618,10 @@
         "mode": "direct",
         "answer": "В",
         "correctChoice": "В",
-        "maxPoints": 2
+        "maxPoints": 2,
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -2342,7 +2659,10 @@
         "mode": "direct",
         "answer": "Б",
         "correctChoice": "Б",
-        "maxPoints": 2
+        "maxPoints": 2,
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -2380,7 +2700,10 @@
         "mode": "direct",
         "answer": "А",
         "correctChoice": "А",
-        "maxPoints": 2
+        "maxPoints": 2,
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -2418,7 +2741,10 @@
         "mode": "direct",
         "answer": "В",
         "correctChoice": "В",
-        "maxPoints": 2
+        "maxPoints": 2,
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -2456,7 +2782,10 @@
         "mode": "direct",
         "answer": "Б",
         "correctChoice": "Б",
-        "maxPoints": 2
+        "maxPoints": 2,
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -2507,7 +2836,10 @@
           {
             "text": "Два от изброените варианта/"
           }
-        ]
+        ],
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -2552,7 +2884,10 @@
           "Че съществува такова място;",
           "Завидели на семейното им щастие;"
         ],
-        "requiredCount": 2
+        "requiredCount": 2,
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -2592,7 +2927,10 @@
         "maxPoints": 4,
         "images": [
           "asb-2026-g4-key8.png"
-        ]
+        ],
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -2637,7 +2975,10 @@
           "често помрачава слънцето с гъсти мъгли;",
           "от време на време покрива тялото на обичния си съпруг с бяло покривало,"
         ],
-        "requiredCount": 2
+        "requiredCount": 2,
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -2677,7 +3018,10 @@
         "maxPoints": 6,
         "images": [
           "asb-2026-g4-key10.png"
-        ]
+        ],
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -2723,7 +3067,10 @@
           {
             "text": "/Изразяване на лично мнение чрез отговор структуриран с думи в този контекст/"
           }
-        ]
+        ],
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -2762,7 +3109,11 @@
         "answer": "А",
         "correctChoice": "А",
         "maxPoints": 2,
-        "conflict": "The key selects А. The corresponding answer on page 2 is printed as „подпудително“. Confirm the intended wording before scoring."
+        "conflict": "The key selects А. The corresponding answer on page 2 is printed as „подпудително“. Confirm the intended wording before scoring.",
+        "print": {
+          "images": [],
+          "note": "Посоченият в ключа отговор А е отпечатан в задачата като „подпудително“."
+        }
       }
     },
     {
@@ -2800,7 +3151,10 @@
         "mode": "direct",
         "answer": "В",
         "correctChoice": "В",
-        "maxPoints": 2
+        "maxPoints": 2,
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -2838,7 +3192,10 @@
         "mode": "direct",
         "answer": "Б",
         "correctChoice": "Б",
-        "maxPoints": 2
+        "maxPoints": 2,
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -2876,7 +3233,10 @@
         "mode": "direct",
         "answer": "В",
         "correctChoice": "В",
-        "maxPoints": 2
+        "maxPoints": 2,
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -2914,7 +3274,10 @@
         "mode": "direct",
         "answer": "А",
         "correctChoice": "А",
-        "maxPoints": 2
+        "maxPoints": 2,
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -2952,7 +3315,10 @@
         "mode": "direct",
         "answer": "Б",
         "correctChoice": "Б",
-        "maxPoints": 2
+        "maxPoints": 2,
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -2990,7 +3356,10 @@
         "mode": "direct",
         "answer": "Б",
         "correctChoice": "Б",
-        "maxPoints": 2
+        "maxPoints": 2,
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -3028,7 +3397,10 @@
         "mode": "direct",
         "answer": "Б",
         "correctChoice": "Б",
-        "maxPoints": 2
+        "maxPoints": 2,
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -3066,7 +3438,10 @@
         "mode": "direct",
         "answer": "В",
         "correctChoice": "В",
-        "maxPoints": 2
+        "maxPoints": 2,
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -3104,7 +3479,10 @@
         "mode": "direct",
         "answer": "Б",
         "correctChoice": "Б",
-        "maxPoints": 2
+        "maxPoints": 2,
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -3142,7 +3520,10 @@
         "mode": "direct",
         "answer": "А",
         "correctChoice": "А",
-        "maxPoints": 2
+        "maxPoints": 2,
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -3180,7 +3561,10 @@
         "mode": "direct",
         "answer": "В",
         "correctChoice": "В",
-        "maxPoints": 2
+        "maxPoints": 2,
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -3223,7 +3607,11 @@
         "note": "The key strikes through „със“ and supplies „с“. It gives a maximum of 12 points without a deduction rule.",
         "images": [
           "asb-2026-g4-key24.png"
-        ]
+        ],
+        "print": {
+          "images": [],
+          "note": "В условието пише „краи“. В четвъртата поправка в ключа буквите са разменени и е написано „карЙ“."
+        }
       }
     },
     {
@@ -3301,7 +3689,10 @@
         ],
         "images": [
           "asb-2026-g4-key25.png"
-        ]
+        ],
+        "print": {
+          "images": []
+        }
       }
     }
   ]

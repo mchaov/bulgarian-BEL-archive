@@ -14,7 +14,10 @@
         "interpretation",
         "writing"
       ],
-      "responseType": "extended"
+      "responseType": "extended",
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "SN-2020-SECOND-8-composition",
@@ -25,7 +28,10 @@
         "interpretation",
         "writing"
       ],
-      "responseType": "extended"
+      "responseType": "extended",
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "SN-2020-SECOND-9-composition",
@@ -36,7 +42,10 @@
         "interpretation",
         "writing"
       ],
-      "responseType": "extended"
+      "responseType": "extended",
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "SN-2020-SECOND-10-composition",
@@ -47,7 +56,10 @@
         "interpretation",
         "writing"
       ],
-      "responseType": "extended"
+      "responseType": "extended",
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "SN-2020-SECOND-11-composition",
@@ -58,7 +70,10 @@
         "interpretation",
         "writing"
       ],
-      "responseType": "extended"
+      "responseType": "extended",
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "SN-2020-SECOND-12-composition",
@@ -69,7 +84,10 @@
         "interpretation",
         "writing"
       ],
-      "responseType": "extended"
+      "responseType": "extended",
+      "print": {
+        "images": []
+      }
     }
   ],
   "appearances": [
@@ -100,7 +118,10 @@
           "https://www.edu.10knigi.org/testove-i-temi-2019-2010/%D0%A2%D0%B5%D0%BC%D0%B0%206%20%D0%BA%D0%BB%D0%B0%D1%81.docx",
           "https://www.edu.10knigi.org/bel/testove-i-temi-bel"
         ],
-        "missingEvidence": "Official writing criteria for this grade and round."
+        "missingEvidence": "Official writing criteria for this grade and round.",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -130,7 +151,10 @@
           "https://www.edu.10knigi.org/testove-i-temi-2019-2010/%D0%A2%D0%B5%D0%BC%D0%B0%208%20%D0%BA%D0%BB%D0%B0%D1%81.docx",
           "https://www.edu.10knigi.org/bel/testove-i-temi-bel"
         ],
-        "missingEvidence": "Official writing criteria for this grade and round."
+        "missingEvidence": "Official writing criteria for this grade and round.",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -160,7 +184,10 @@
           "https://www.edu.10knigi.org/testove-i-temi-2019-2010/%D0%A2%D0%B5%D0%BC%D0%B0%209%20%D0%BA%D0%BB%D0%B0%D1%81.docx",
           "https://www.edu.10knigi.org/bel/testove-i-temi-bel"
         ],
-        "missingEvidence": "Official writing criteria for this grade and round."
+        "missingEvidence": "Official writing criteria for this grade and round.",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -190,7 +217,10 @@
           "https://www.edu.10knigi.org/testove-i-temi-2019-2010/%D0%A2%D0%B5%D0%BC%D0%B0%2010%20%D0%BA%D0%BB%D0%B0%D1%81.docx",
           "https://www.edu.10knigi.org/bel/testove-i-temi-bel"
         ],
-        "missingEvidence": "Official writing criteria for this grade and round."
+        "missingEvidence": "Official writing criteria for this grade and round.",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -220,7 +250,10 @@
           "https://www.edu.10knigi.org/testove-i-temi-2019-2010/%D0%A2%D0%B5%D0%BC%D0%B0%2011%20%D0%BA%D0%BB%D0%B0%D1%81.docx",
           "https://www.edu.10knigi.org/bel/testove-i-temi-bel"
         ],
-        "missingEvidence": "Official writing criteria for this grade and round."
+        "missingEvidence": "Official writing criteria for this grade and round.",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -250,7 +283,10 @@
           "https://www.edu.10knigi.org/testove-i-temi-2019-2010/%D0%A2%D0%B5%D0%BC%D0%B0%2012%20%D0%BA%D0%BB%D0%B0%D1%81.docx",
           "https://www.edu.10knigi.org/bel/testove-i-temi-bel"
         ],
-        "missingEvidence": "Official writing criteria for this grade and round."
+        "missingEvidence": "Official writing criteria for this grade and round.",
+        "print": {
+          "images": []
+        }
       }
     }
   ]

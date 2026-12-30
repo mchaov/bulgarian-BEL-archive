@@ -78,13 +78,17 @@
             },
             "minItems": 1,
             "uniqueItems": true
+          },
+          "print": {
+            "$ref": "print.schema.json#/$defs/material"
           }
         },
         "required": [
           "id",
           "text",
           "documentId",
-          "pages"
+          "pages",
+          "print"
         ],
         "additionalProperties": false
       },

@@ -33,6 +33,9 @@
               },
               "image": {
                 "$ref": "common.schema.json#/$defs/assetId"
+              },
+              "print": {
+                "$ref": "print.schema.json#/$defs/presentation"
               }
             },
             "required": [
@@ -50,7 +53,26 @@
                   "image"
                 ]
               }
-            ]
+            ],
+            "if": {
+              "required": [
+                "image"
+              ]
+            },
+            "then": {
+              "required": [
+                "print"
+              ],
+              "properties": {
+                "print": {
+                  "properties": {
+                    "images": {
+                      "minItems": 1
+                    }
+                  }
+                }
+              }
+            }
           },
           "minItems": 2,
           "uniqueItems": true
@@ -72,11 +94,15 @@
           },
           "minItems": 1,
           "uniqueItems": true
+        },
+        "print": {
+          "$ref": "print.schema.json#/$defs/presentation"
         }
       },
       "required": [
         "statement",
-        "responseType"
+        "responseType",
+        "print"
       ],
       "additionalProperties": false
     }
@@ -130,6 +156,9 @@
           },
           "image": {
             "$ref": "common.schema.json#/$defs/assetId"
+          },
+          "print": {
+            "$ref": "print.schema.json#/$defs/presentation"
           }
         },
         "required": [
@@ -147,7 +176,26 @@
               "image"
             ]
           }
-        ]
+        ],
+        "if": {
+          "required": [
+            "image"
+          ]
+        },
+        "then": {
+          "required": [
+            "print"
+          ],
+          "properties": {
+            "print": {
+              "properties": {
+                "images": {
+                  "minItems": 1
+                }
+              }
+            }
+          }
+        }
       },
       "minItems": 2,
       "uniqueItems": true
@@ -169,6 +217,9 @@
       },
       "minItems": 1,
       "uniqueItems": true
+    },
+    "print": {
+      "$ref": "print.schema.json#/$defs/presentation"
     }
   },
   "required": [
@@ -176,7 +227,8 @@
     "title",
     "skills",
     "statement",
-    "responseType"
+    "responseType",
+    "print"
   ],
   "additionalProperties": false
 }

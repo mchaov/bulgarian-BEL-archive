@@ -14,7 +14,13 @@
       ],
       "images": [
         "ntbel-2008-main-7-paper-p1.png"
-      ]
+      ],
+      "print": {
+        "images": [],
+        "role": "passage",
+        "audience": "student",
+        "text": "През 1935 г. американецът Джими Ейнджъл, който търсел злато, летял със самолет над Венецуела. Прелитайки над Дяволската планина, той забелязал няколко водопада. Две години по-късно се върнал, за да огледа местността по-подробно, но самолетът му катастрофирал и той и спътниците му се озовали в капана на непреодолимо блато. Единадесет дни се промъквали през гъстата джунгла, за да стигнат до водопадите. Джими Ейнджъл не намерил злато, но открил най-високия водопад в света, който бил кръстен на негово име.\nВодопадът Ейнджъл е много по-висок от Ниагарския. Водата му пада от цели 1054 м надолу по тревистото заравнено било на Дяволската планина. От ръба на билото водата се спуска върху скала, която се намира 807 м по-надолу, след това прави зашеметяващ скок от 172 м и след тази каскада се хвърля в подножието на планината във вир, широк 152 м.\nДжунглата в този район е толкова гъста, че и днес трудно се стига до водопада. Лодката (и то само по време на пълноводието на реките през дъждовния период) е единственото средство, с което можеш да се добереш до <u>това чудо на природата</u>. Сякаш ревниво пазен от човешкото око, през останалата част от годината водопадът може да се види само от въздуха."
+      }
     }
   ],
   "problems": [
@@ -49,7 +55,10 @@
       ],
       "images": [
         "ntbel-2008-main-7-paper-p1.png"
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "NTBEL-2008-MAIN-7-02",
@@ -82,7 +91,10 @@
       ],
       "images": [
         "ntbel-2008-main-7-paper-p1.png"
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "NTBEL-2008-MAIN-7-03",
@@ -115,7 +127,10 @@
       ],
       "images": [
         "ntbel-2008-main-7-paper-p1.png"
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "NTBEL-2008-MAIN-7-04",
@@ -148,7 +163,10 @@
       ],
       "images": [
         "ntbel-2008-main-7-paper-p1.png"
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "NTBEL-2008-MAIN-7-05",
@@ -183,7 +201,10 @@
       "images": [
         "ntbel-2008-main-7-paper-p1.png",
         "ntbel-2008-main-7-paper-p2.png"
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "NTBEL-2008-MAIN-7-06",
@@ -217,7 +238,10 @@
       ],
       "images": [
         "ntbel-2008-main-7-paper-p2.png"
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "NTBEL-2008-MAIN-7-07",
@@ -251,7 +275,10 @@
       ],
       "images": [
         "ntbel-2008-main-7-paper-p2.png"
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "NTBEL-2008-MAIN-7-08",
@@ -263,7 +290,11 @@
       "statement": "В изречението Лъжата е болест, истината – лекарство какви са подчертаните думи от лексикална гледна точка?\n(Запишете отговора.)",
       "images": [
         "ntbel-2008-main-7-paper-p2.png"
-      ]
+      ],
+      "print": {
+        "images": [],
+        "text": "В изречението <u>Лъжата</u> е болест, <u>истината</u> – лекарство какви са подчертаните думи от лексикална гледна точка?\n(Запишете отговора.)"
+      }
     },
     {
       "id": "NTBEL-2008-MAIN-7-09",
@@ -293,7 +324,10 @@
       ],
       "images": [
         "ntbel-2008-main-7-paper-p2.png"
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "NTBEL-2008-MAIN-7-10",
@@ -323,7 +357,10 @@
       ],
       "images": [
         "ntbel-2008-main-7-paper-p2.png"
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "NTBEL-2008-MAIN-7-11",
@@ -335,7 +372,11 @@
       "statement": "В изречението На международния фолклорен фестивал първото нещо, което правеше впечатление, бе пъстротата на костюмите на китайци, индийци, бразилци и индианци от Канада какви са подчертаните думи от лексикална гледна точка?\n(Запишете отговора.)",
       "images": [
         "ntbel-2008-main-7-paper-p2.png"
-      ]
+      ],
+      "print": {
+        "images": [],
+        "text": "В изречението На международния фолклорен фестивал първото нещо, което правеше впечатление, бе пъстротата на костюмите на китайци, <u>индийци</u>, бразилци и <u>индианци</u> от Канада какви са подчертаните думи от лексикална гледна точка?\n(Запишете отговора.)"
+      }
     },
     {
       "id": "NTBEL-2008-MAIN-7-12",
@@ -365,7 +406,11 @@
       ],
       "images": [
         "ntbel-2008-main-7-paper-p2.png"
-      ]
+      ],
+      "print": {
+        "images": [],
+        "text": "С кой от посочените изрази може да се замени подчертаният израз в изречението, без да се промени смисълът?\n<u>Усмихвайки се</u>, човекът приседна на пейката."
+      }
     },
     {
       "id": "NTBEL-2008-MAIN-7-13",
@@ -395,7 +440,10 @@
       ],
       "images": [
         "ntbel-2008-main-7-paper-p3.png"
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "NTBEL-2008-MAIN-7-14",
@@ -425,7 +473,10 @@
       ],
       "images": [
         "ntbel-2008-main-7-paper-p3.png"
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "NTBEL-2008-MAIN-7-15",
@@ -456,7 +507,11 @@
       ],
       "images": [
         "ntbel-2008-main-7-paper-p3.png"
-      ]
+      ],
+      "print": {
+        "images": [],
+        "text": "В коя от подчертаните думи НЕ е допусната грешка?\nДвамата <u>конника</u> (А) слизаха <u>на долу</u> (Б), <u>неизпускайки</u> (В) <u>юздите</u> (Г) на конете си."
+      }
     },
     {
       "id": "NTBEL-2008-MAIN-7-16",
@@ -486,7 +541,11 @@
       ],
       "images": [
         "ntbel-2008-main-7-paper-p3.png"
-      ]
+      ],
+      "print": {
+        "images": [],
+        "text": "В коя от подчертаните думи е допусната грешка?\n<u>Състрадателен</u> (А) и <u>усложлив</u> (Б), <u>спътникът</u> (В) му го покани в <u>новопостроената</u> (Г) си къща."
+      }
     },
     {
       "id": "NTBEL-2008-MAIN-7-17",
@@ -516,7 +575,11 @@
       ],
       "images": [
         "ntbel-2008-main-7-paper-p3.png"
-      ]
+      ],
+      "print": {
+        "images": [],
+        "text": "В коя от подчертаните думи е допусната грешка?\n<u>Дали</u> (А) да чакате, решавате <u>беспорно</u> (Б) вие, но без <u>помощта</u> (В) ни <u>проблемът</u> (Г) няма да се разреши."
+      }
     },
     {
       "id": "NTBEL-2008-MAIN-7-18",
@@ -546,7 +609,10 @@
       ],
       "images": [
         "ntbel-2008-main-7-paper-p3.png"
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "NTBEL-2008-MAIN-7-19",
@@ -578,7 +644,10 @@
       ],
       "images": [
         "ntbel-2008-main-7-paper-p3.png"
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "NTBEL-2008-MAIN-7-20",
@@ -608,7 +677,11 @@
       ],
       "images": [
         "ntbel-2008-main-7-paper-p4.png"
-      ]
+      ],
+      "print": {
+        "images": [],
+        "text": "В коя от подчертаните думи НЕ е допусната грешка?\n<u>Моканина</u> (А) <u>ислушва</u> (Б) със <u>съчуствие</u> (В) <u>изповетта</u> (Г) на Гунчо."
+      }
     },
     {
       "id": "NTBEL-2008-MAIN-7-21",
@@ -638,7 +711,11 @@
       ],
       "images": [
         "ntbel-2008-main-7-paper-p4.png"
-      ]
+      ],
+      "print": {
+        "images": [],
+        "text": "В коя от подчертаните думи е допусната грешка?\n<u>Откакто</u> (А) хората започнаха да изгарят изкопаемите горива, във <u>въздуха</u> (Б) се отделят допълнителни количества въглероден <u>диоксид</u> (В), а при натрупването му <u>парниковия</u> (Г) ефект се увеличава."
+      }
     },
     {
       "id": "NTBEL-2008-MAIN-7-22",
@@ -668,7 +745,11 @@
       ],
       "images": [
         "ntbel-2008-main-7-paper-p4.png"
-      ]
+      ],
+      "print": {
+        "images": [],
+        "text": "В коя от подчертаните думи е допусната грешка?\nПоканата, която получи, <u>ненапразно</u> (А) беше адресирана до него, но когато влезе в <u>полуосветения</u> (Б) салон, с неприятна изненада <u>установи</u> (В), че не познава <u>никой</u> (Г)."
+      }
     },
     {
       "id": "NTBEL-2008-MAIN-7-23",
@@ -698,7 +779,11 @@
       ],
       "images": [
         "ntbel-2008-main-7-paper-p4.png"
-      ]
+      ],
+      "print": {
+        "images": [],
+        "text": "В коя от подчертаните думи е допусната грешка?\nСред скучните и еднообразни блокове на <u>големия</u> (А) град <u>постепенно</u> (Б) се появяваха ярките багри на графитите, <u>чийто</u> (В) цветни проблясъци оживяваха <u>монотонния</u> (Г) изглед."
+      }
     },
     {
       "id": "NTBEL-2008-MAIN-7-24",
@@ -728,7 +813,11 @@
       ],
       "images": [
         "ntbel-2008-main-7-paper-p4.png"
-      ]
+      ],
+      "print": {
+        "images": [],
+        "text": "В коя от подчертаните думи е допусната грешка?\nСтарата жена полека отвори износената чанта и извади <u>окъсан</u> (А) <u>портфейл</u> (Б), малко <u>тевтерче</u> (В) и пакетче, опаковано в сребристо <u>фолио</u> (Г)."
+      }
     },
     {
       "id": "NTBEL-2008-MAIN-7-25",
@@ -758,7 +847,11 @@
       ],
       "images": [
         "ntbel-2008-main-7-paper-p4.png"
-      ]
+      ],
+      "print": {
+        "images": [],
+        "text": "В коя от подчертаните думи е допусната грешка?\nТези три <u>комплекти</u> (А) за козметика са <u>най-подходящият</u> (Б) подарък за <u>празника</u> (В) на <u>приятеля</u> (Г) ми."
+      }
     },
     {
       "id": "NTBEL-2008-MAIN-7-26",
@@ -788,7 +881,11 @@
       ],
       "images": [
         "ntbel-2008-main-7-paper-p4.png"
-      ]
+      ],
+      "print": {
+        "images": [],
+        "text": "В коя от подчертаните думи е допусната грешка?\n<u>Успях</u> (А) да <u>убедя</u> (Б) няколко <u>съученика</u> (В), че <u>концертът</u> (Г) си струва да бъде посетен."
+      }
     },
     {
       "id": "NTBEL-2008-MAIN-7-27",
@@ -818,7 +915,10 @@
       ],
       "images": [
         "ntbel-2008-main-7-paper-p4.png"
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "NTBEL-2008-MAIN-7-28",
@@ -849,7 +949,10 @@
       "images": [
         "ntbel-2008-main-7-paper-p4.png",
         "ntbel-2008-main-7-paper-p5.png"
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "NTBEL-2008-MAIN-7-29",
@@ -861,7 +964,10 @@
       "statement": "Колко запетаи са пропуснати в изречението?\n(Запишете отговора с цифра.) Магията на парфюма е и в това че всеки път когато го усетим той се превръща за нас в приятно преживяване „заключено” в изящен флакон и ние изпитваме истинско удоволствие.",
       "images": [
         "ntbel-2008-main-7-paper-p5.png"
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "NTBEL-2008-MAIN-7-30",
@@ -891,7 +997,10 @@
       ],
       "images": [
         "ntbel-2008-main-7-paper-p5.png"
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "NTBEL-2008-MAIN-7-31",
@@ -921,7 +1030,10 @@
       ],
       "images": [
         "ntbel-2008-main-7-paper-p5.png"
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "NTBEL-2008-MAIN-7-32",
@@ -933,7 +1045,10 @@
       "statement": "Колко запетаи трябва да се поставят в изречението?\n(Запишете отговора с цифра.) Слизаше в дълбоките долове вървеше под клоните на старите дъбове и в нападалата шума виждаше или черните зърна на отровно биле или червените шапки на чудновати гъби.",
       "images": [
         "ntbel-2008-main-7-paper-p5.png"
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "NTBEL-2008-MAIN-7-33",
@@ -963,7 +1078,10 @@
       ],
       "images": [
         "ntbel-2008-main-7-paper-p5.png"
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "NTBEL-2008-MAIN-7-34",
@@ -993,7 +1111,10 @@
       ],
       "images": [
         "ntbel-2008-main-7-paper-p5.png"
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "NTBEL-2008-MAIN-7-35",
@@ -1024,7 +1145,10 @@
       "images": [
         "ntbel-2008-main-7-paper-p5.png",
         "ntbel-2008-main-7-paper-p6.png"
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "NTBEL-2008-MAIN-7-36",
@@ -1054,7 +1178,10 @@
       ],
       "images": [
         "ntbel-2008-main-7-paper-p6.png"
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "NTBEL-2008-MAIN-7-37",
@@ -1086,7 +1213,10 @@
       ],
       "images": [
         "ntbel-2008-main-7-paper-p6.png"
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "NTBEL-2008-MAIN-7-38",
@@ -1117,7 +1247,10 @@
       ],
       "images": [
         "ntbel-2008-main-7-paper-p6.png"
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "NTBEL-2008-MAIN-7-39",
@@ -1147,7 +1280,11 @@
       ],
       "images": [
         "ntbel-2008-main-7-paper-p6.png"
-      ]
+      ],
+      "print": {
+        "images": [],
+        "text": "По какво се различават подчертаните глаголни форми в изречението?\nНай-напред <u>ще напиша</u> домашната работа, а после <u>ще играя</u> волейбол."
+      }
     },
     {
       "id": "NTBEL-2008-MAIN-7-40",
@@ -1159,7 +1296,10 @@
       "statement": "Колко определения има в изречението?\n(Запишете отговора с цифра.) На стъклената елегантна витрина на бижутерския магазин се открояваше филигранен пръстен от бяло злато.",
       "images": [
         "ntbel-2008-main-7-paper-p6.png"
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "NTBEL-2008-MAIN-7-41",
@@ -1189,7 +1329,10 @@
       ],
       "images": [
         "ntbel-2008-main-7-paper-p7.png"
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "NTBEL-2008-MAIN-7-42",
@@ -1219,7 +1362,10 @@
       ],
       "images": [
         "ntbel-2008-main-7-paper-p7.png"
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "NTBEL-2008-MAIN-7-43",
@@ -1249,7 +1395,10 @@
       ],
       "images": [
         "ntbel-2008-main-7-paper-p7.png"
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "NTBEL-2008-MAIN-7-44",
@@ -1279,7 +1428,10 @@
       ],
       "images": [
         "ntbel-2008-main-7-paper-p7.png"
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "NTBEL-2008-MAIN-7-45",
@@ -1310,7 +1462,10 @@
       ],
       "images": [
         "ntbel-2008-main-7-paper-p7.png"
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "NTBEL-2008-MAIN-7-46",
@@ -1343,7 +1498,10 @@
       "images": [
         "ntbel-2008-main-7-paper-p7.png",
         "ntbel-2008-main-7-paper-p8.png"
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "NTBEL-2008-MAIN-7-47",
@@ -1374,7 +1532,11 @@
       ],
       "images": [
         "ntbel-2008-main-7-paper-p8.png"
-      ]
+      ],
+      "print": {
+        "images": [],
+        "text": "Какви изразни средства откривате в подчертания израз от стихотворението „На прощаване”?\nТъжно щеш, майко, да гледаш\nти на туй <u>хоро весело</u>..."
+      }
     },
     {
       "id": "NTBEL-2008-MAIN-7-48",
@@ -1405,7 +1567,11 @@
       ],
       "images": [
         "ntbel-2008-main-7-paper-p8.png"
-      ]
+      ],
+      "print": {
+        "images": [],
+        "text": "Какви изразни средства откривате в подчертания израз от одата „Опълченците на Шипка”?\n<u>... идат като тигри, бягат като овци</u>\nи пак се завръщат; българи, орловци..."
+      }
     },
     {
       "id": "NTBEL-2008-MAIN-7-49",
@@ -1435,7 +1601,10 @@
       ],
       "images": [
         "ntbel-2008-main-7-paper-p8.png"
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "NTBEL-2008-MAIN-7-50",
@@ -1467,7 +1636,10 @@
       ],
       "images": [
         "ntbel-2008-main-7-paper-p8.png"
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "NTBEL-2008-MAIN-7-51",
@@ -1499,7 +1671,10 @@
       "images": [
         "ntbel-2008-main-7-paper-p8.png",
         "ntbel-2008-main-7-paper-p9.png"
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "NTBEL-2008-MAIN-7-52",
@@ -1531,7 +1706,10 @@
       ],
       "images": [
         "ntbel-2008-main-7-paper-p9.png"
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "NTBEL-2008-MAIN-7-53",
@@ -1562,7 +1740,10 @@
       ],
       "images": [
         "ntbel-2008-main-7-paper-p9.png"
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "NTBEL-2008-MAIN-7-54",
@@ -1593,7 +1774,10 @@
       ],
       "images": [
         "ntbel-2008-main-7-paper-p9.png"
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "NTBEL-2008-MAIN-7-55",
@@ -1625,7 +1809,10 @@
       ],
       "images": [
         "ntbel-2008-main-7-paper-p9.png"
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "NTBEL-2008-MAIN-7-56",
@@ -1657,7 +1844,10 @@
       ],
       "images": [
         "ntbel-2008-main-7-paper-p9.png"
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "NTBEL-2008-MAIN-7-57",
@@ -1687,7 +1877,10 @@
       ],
       "images": [
         "ntbel-2008-main-7-paper-p9.png"
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "NTBEL-2008-MAIN-7-58",
@@ -1699,7 +1892,10 @@
       "statement": "Посочете изучена в VII клас художествена творба, която е написана преди Освобождението?\n(Запишете отговора.)",
       "images": [
         "ntbel-2008-main-7-paper-p10.png"
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "NTBEL-2008-MAIN-7-59",
@@ -1711,7 +1907,10 @@
       "statement": "Как се нарича изразното средство, при което има разместване на обичайния словоред, за да се подчертае значението на определена дума или израз?\n(Запишете отговора.)",
       "images": [
         "ntbel-2008-main-7-paper-p10.png"
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "NTBEL-2008-MAIN-7-60",
@@ -1742,7 +1941,10 @@
       ],
       "images": [
         "ntbel-2008-main-7-paper-p10.png"
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     }
   ],
   "appearances": [
@@ -1784,7 +1986,10 @@
           "ntbel-2008-main-7-key-p11.png"
         ],
         "maxPoints": 2,
-        "correctChoice": "Б"
+        "correctChoice": "Б",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -1825,7 +2030,10 @@
           "ntbel-2008-main-7-key-p11.png"
         ],
         "maxPoints": 1,
-        "correctChoice": "Г"
+        "correctChoice": "Г",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -1866,7 +2074,10 @@
           "ntbel-2008-main-7-key-p11.png"
         ],
         "maxPoints": 1,
-        "correctChoice": "В"
+        "correctChoice": "В",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -1907,7 +2118,10 @@
           "ntbel-2008-main-7-key-p11.png"
         ],
         "maxPoints": 1,
-        "correctChoice": "В"
+        "correctChoice": "В",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -1949,7 +2163,10 @@
           "ntbel-2008-main-7-key-p11.png"
         ],
         "maxPoints": 1,
-        "correctChoice": "Г"
+        "correctChoice": "Г",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -1990,7 +2207,10 @@
           "ntbel-2008-main-7-key-p11.png"
         ],
         "maxPoints": 1,
-        "correctChoice": "Б"
+        "correctChoice": "Б",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -2031,7 +2251,10 @@
           "ntbel-2008-main-7-key-p11.png"
         ],
         "maxPoints": 1,
-        "correctChoice": "Г"
+        "correctChoice": "Г",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -2071,7 +2294,10 @@
         "images": [
           "ntbel-2008-main-7-key-p11.png"
         ],
-        "maxPoints": 1
+        "maxPoints": 1,
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -2112,7 +2338,10 @@
           "ntbel-2008-main-7-key-p11.png"
         ],
         "maxPoints": 1,
-        "correctChoice": "Б"
+        "correctChoice": "Б",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -2153,7 +2382,10 @@
           "ntbel-2008-main-7-key-p11.png"
         ],
         "maxPoints": 2,
-        "correctChoice": "А"
+        "correctChoice": "А",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -2193,7 +2425,10 @@
         "images": [
           "ntbel-2008-main-7-key-p11.png"
         ],
-        "maxPoints": 1
+        "maxPoints": 1,
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -2234,7 +2469,10 @@
           "ntbel-2008-main-7-key-p11.png"
         ],
         "maxPoints": 1,
-        "correctChoice": "Б"
+        "correctChoice": "Б",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -2275,7 +2513,10 @@
           "ntbel-2008-main-7-key-p11.png"
         ],
         "maxPoints": 2,
-        "correctChoice": "Г"
+        "correctChoice": "Г",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -2316,7 +2557,10 @@
           "ntbel-2008-main-7-key-p11.png"
         ],
         "maxPoints": 2,
-        "correctChoice": "Б"
+        "correctChoice": "Б",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -2357,7 +2601,10 @@
           "ntbel-2008-main-7-key-p11.png"
         ],
         "maxPoints": 1,
-        "correctChoice": "Г"
+        "correctChoice": "Г",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -2398,7 +2645,10 @@
           "ntbel-2008-main-7-key-p11.png"
         ],
         "maxPoints": 2,
-        "correctChoice": "Б"
+        "correctChoice": "Б",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -2439,7 +2689,10 @@
           "ntbel-2008-main-7-key-p11.png"
         ],
         "maxPoints": 1,
-        "correctChoice": "Б"
+        "correctChoice": "Б",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -2480,7 +2733,10 @@
           "ntbel-2008-main-7-key-p11.png"
         ],
         "maxPoints": 2,
-        "correctChoice": "Б"
+        "correctChoice": "Б",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -2521,7 +2777,10 @@
           "ntbel-2008-main-7-key-p11.png"
         ],
         "maxPoints": 2,
-        "correctChoice": "А"
+        "correctChoice": "А",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -2562,7 +2821,10 @@
           "ntbel-2008-main-7-key-p11.png"
         ],
         "maxPoints": 1,
-        "correctChoice": "А"
+        "correctChoice": "А",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -2603,7 +2865,10 @@
           "ntbel-2008-main-7-key-p11.png"
         ],
         "maxPoints": 2,
-        "correctChoice": "Г"
+        "correctChoice": "Г",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -2644,7 +2909,10 @@
           "ntbel-2008-main-7-key-p11.png"
         ],
         "maxPoints": 2,
-        "correctChoice": "Г"
+        "correctChoice": "Г",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -2685,7 +2953,10 @@
           "ntbel-2008-main-7-key-p11.png"
         ],
         "maxPoints": 2,
-        "correctChoice": "В"
+        "correctChoice": "В",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -2726,7 +2997,10 @@
           "ntbel-2008-main-7-key-p11.png"
         ],
         "maxPoints": 1,
-        "correctChoice": "В"
+        "correctChoice": "В",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -2767,7 +3041,10 @@
           "ntbel-2008-main-7-key-p11.png"
         ],
         "maxPoints": 2,
-        "correctChoice": "А"
+        "correctChoice": "А",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -2808,7 +3085,10 @@
           "ntbel-2008-main-7-key-p11.png"
         ],
         "maxPoints": 2,
-        "correctChoice": "В"
+        "correctChoice": "В",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -2849,7 +3129,10 @@
           "ntbel-2008-main-7-key-p11.png"
         ],
         "maxPoints": 2,
-        "correctChoice": "Г"
+        "correctChoice": "Г",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -2891,7 +3174,10 @@
           "ntbel-2008-main-7-key-p11.png"
         ],
         "maxPoints": 2,
-        "correctChoice": "Б"
+        "correctChoice": "Б",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -2931,7 +3217,10 @@
         "images": [
           "ntbel-2008-main-7-key-p11.png"
         ],
-        "maxPoints": 2
+        "maxPoints": 2,
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -2972,7 +3261,10 @@
           "ntbel-2008-main-7-key-p11.png"
         ],
         "maxPoints": 2,
-        "correctChoice": "А"
+        "correctChoice": "А",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -3013,7 +3305,10 @@
           "ntbel-2008-main-7-key-p11.png"
         ],
         "maxPoints": 2,
-        "correctChoice": "Б"
+        "correctChoice": "Б",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -3053,7 +3348,10 @@
         "images": [
           "ntbel-2008-main-7-key-p11.png"
         ],
-        "maxPoints": 2
+        "maxPoints": 2,
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -3094,7 +3392,10 @@
           "ntbel-2008-main-7-key-p11.png"
         ],
         "maxPoints": 2,
-        "correctChoice": "В"
+        "correctChoice": "В",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -3135,7 +3436,10 @@
           "ntbel-2008-main-7-key-p11.png"
         ],
         "maxPoints": 2,
-        "correctChoice": "А"
+        "correctChoice": "А",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -3177,7 +3481,10 @@
           "ntbel-2008-main-7-key-p11.png"
         ],
         "maxPoints": 2,
-        "correctChoice": "Б"
+        "correctChoice": "Б",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -3218,7 +3525,10 @@
           "ntbel-2008-main-7-key-p11.png"
         ],
         "maxPoints": 2,
-        "correctChoice": "В"
+        "correctChoice": "В",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -3259,7 +3569,10 @@
           "ntbel-2008-main-7-key-p11.png"
         ],
         "maxPoints": 1,
-        "correctChoice": "В"
+        "correctChoice": "В",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -3300,7 +3613,10 @@
           "ntbel-2008-main-7-key-p11.png"
         ],
         "maxPoints": 1,
-        "correctChoice": "Г"
+        "correctChoice": "Г",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -3341,7 +3657,10 @@
           "ntbel-2008-main-7-key-p11.png"
         ],
         "maxPoints": 2,
-        "correctChoice": "Б"
+        "correctChoice": "Б",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -3381,7 +3700,10 @@
         "images": [
           "ntbel-2008-main-7-key-p11.png"
         ],
-        "maxPoints": 2
+        "maxPoints": 2,
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -3422,7 +3744,10 @@
           "ntbel-2008-main-7-key-p11.png"
         ],
         "maxPoints": 2,
-        "correctChoice": "А"
+        "correctChoice": "А",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -3463,7 +3788,10 @@
           "ntbel-2008-main-7-key-p11.png"
         ],
         "maxPoints": 2,
-        "correctChoice": "Г"
+        "correctChoice": "Г",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -3504,7 +3832,10 @@
           "ntbel-2008-main-7-key-p11.png"
         ],
         "maxPoints": 2,
-        "correctChoice": "В"
+        "correctChoice": "В",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -3545,7 +3876,10 @@
           "ntbel-2008-main-7-key-p11.png"
         ],
         "maxPoints": 2,
-        "correctChoice": "Б"
+        "correctChoice": "Б",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -3586,7 +3920,10 @@
           "ntbel-2008-main-7-key-p11.png"
         ],
         "maxPoints": 2,
-        "correctChoice": "Г"
+        "correctChoice": "Г",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -3628,7 +3965,10 @@
           "ntbel-2008-main-7-key-p11.png"
         ],
         "maxPoints": 1,
-        "correctChoice": "Г"
+        "correctChoice": "Г",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -3669,7 +4009,10 @@
           "ntbel-2008-main-7-key-p12.png"
         ],
         "maxPoints": 2,
-        "correctChoice": "В"
+        "correctChoice": "В",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -3710,7 +4053,10 @@
           "ntbel-2008-main-7-key-p12.png"
         ],
         "maxPoints": 2,
-        "correctChoice": "А"
+        "correctChoice": "А",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -3751,7 +4097,10 @@
           "ntbel-2008-main-7-key-p12.png"
         ],
         "maxPoints": 2,
-        "correctChoice": "Г"
+        "correctChoice": "Г",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -3792,7 +4141,10 @@
           "ntbel-2008-main-7-key-p12.png"
         ],
         "maxPoints": 2,
-        "correctChoice": "В"
+        "correctChoice": "В",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -3834,7 +4186,10 @@
           "ntbel-2008-main-7-key-p12.png"
         ],
         "maxPoints": 1,
-        "correctChoice": "Б"
+        "correctChoice": "Б",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -3875,7 +4230,10 @@
           "ntbel-2008-main-7-key-p12.png"
         ],
         "maxPoints": 1,
-        "correctChoice": "Г"
+        "correctChoice": "Г",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -3916,7 +4274,10 @@
           "ntbel-2008-main-7-key-p12.png"
         ],
         "maxPoints": 1,
-        "correctChoice": "Г"
+        "correctChoice": "Г",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -3957,7 +4318,10 @@
           "ntbel-2008-main-7-key-p12.png"
         ],
         "maxPoints": 2,
-        "correctChoice": "В"
+        "correctChoice": "В",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -3998,7 +4362,10 @@
           "ntbel-2008-main-7-key-p12.png"
         ],
         "maxPoints": 2,
-        "correctChoice": "А"
+        "correctChoice": "А",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -4039,7 +4406,10 @@
           "ntbel-2008-main-7-key-p12.png"
         ],
         "maxPoints": 2,
-        "correctChoice": "Б"
+        "correctChoice": "Б",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -4080,7 +4450,10 @@
           "ntbel-2008-main-7-key-p12.png"
         ],
         "maxPoints": 2,
-        "correctChoice": "Б"
+        "correctChoice": "Б",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -4125,7 +4498,10 @@
           "„МАМИНОТО ДЕТЕНЦЕ”",
           "„НА ПРОЩАВАНЕ”"
         ],
-        "requiredCount": 1
+        "requiredCount": 1,
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -4165,7 +4541,10 @@
         "images": [
           "ntbel-2008-main-7-key-p12.png"
         ],
-        "maxPoints": 2
+        "maxPoints": 2,
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -4206,7 +4585,10 @@
           "ntbel-2008-main-7-key-p12.png"
         ],
         "maxPoints": 2,
-        "correctChoice": "В"
+        "correctChoice": "В",
+        "print": {
+          "images": []
+        }
       }
     }
   ]

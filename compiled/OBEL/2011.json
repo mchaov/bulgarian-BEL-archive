@@ -15,7 +15,12 @@
       "images": [
         "obel-2011-reg-5-passage-p1.png"
       ],
-      "credit": "Оскар Уайлд, „Рибарят и неговата душа“"
+      "credit": "Оскар Уайлд, „Рибарят и неговата душа“",
+      "print": {
+        "images": [],
+        "role": "passage",
+        "audience": "student"
+      }
     },
     {
       "id": "OBEL-2011-REG-6-passage",
@@ -27,7 +32,12 @@
       "images": [
         "obel-2011-reg-6-passage-p1.png"
       ],
-      "credit": "Едмондо де Амичис, „Снежната топка“ из романа „Сърце“"
+      "credit": "Едмондо де Амичис, „Снежната топка“ из романа „Сърце“",
+      "print": {
+        "images": [],
+        "role": "passage",
+        "audience": "student"
+      }
     }
   ],
   "problems": [
@@ -47,7 +57,10 @@
       ],
       "materialIds": [
         "OBEL-2011-REG-5-passage"
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "OBEL-2011-REG-6-retelling",
@@ -65,7 +78,10 @@
       ],
       "materialIds": [
         "OBEL-2011-REG-6-passage"
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "OBEL-2011-REG-7-composition",
@@ -79,7 +95,10 @@
       "responseType": "extended",
       "images": [
         "obel-2011-reg-7-topic-p1.png"
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "OBEL-2011-REG-8-interpretation",
@@ -93,7 +112,10 @@
       "responseType": "extended",
       "images": [
         "obel-2011-reg-8-topic-p1.png"
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "OBEL-2011-REG-8-essay",
@@ -107,7 +129,10 @@
       "responseType": "extended",
       "images": [
         "obel-2011-reg-8-topic-p1.png"
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "OBEL-2011-REG-9-interpretation",
@@ -121,7 +146,10 @@
       "responseType": "extended",
       "images": [
         "obel-2011-reg-9-topic-p1.png"
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "OBEL-2011-REG-9-essay",
@@ -135,7 +163,10 @@
       "responseType": "extended",
       "images": [
         "obel-2011-reg-9-topic-p1.png"
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "OBEL-2011-REG-10-interpretation",
@@ -149,7 +180,10 @@
       "responseType": "extended",
       "images": [
         "obel-2011-reg-10-topic-p1.png"
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "OBEL-2011-REG-10-essay",
@@ -163,7 +197,10 @@
       "responseType": "extended",
       "images": [
         "obel-2011-reg-10-topic-p1.png"
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "OBEL-2011-REG-11-interpretation",
@@ -177,7 +214,10 @@
       "responseType": "extended",
       "images": [
         "obel-2011-reg-11-topic-p1.png"
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "OBEL-2011-REG-11-essay",
@@ -191,7 +231,10 @@
       "responseType": "extended",
       "images": [
         "obel-2011-reg-11-topic-p1.png"
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "OBEL-2011-REG-12-interpretation",
@@ -205,7 +248,10 @@
       "responseType": "extended",
       "images": [
         "obel-2011-reg-12-topic-p1.png"
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "OBEL-2011-REG-12-essay",
@@ -219,7 +265,10 @@
       "responseType": "extended",
       "images": [
         "obel-2011-reg-12-topic-p1.png"
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     }
   ],
   "appearances": [
@@ -259,7 +308,10 @@
         "note": "No official example, key or scoring criteria for this retelling accompany the supplied text.",
         "checkedUrls": [
           "https://www.mon.bg/dyasno-menyu/olimpiadi-i-sastezaniya/izpitni-materiali-i-resheniya/arhiv-izpitni-materiali-i-resheniya-po-predmeti-za-olimpiadi-i-natsionalni-sastezaniya/balgarski-ezik-i-literatura/"
-        ]
+        ],
+        "print": {
+          "images": []
+        }
       },
       "credit": "Оскар Уайлд, „Рибарят и неговата душа“"
     },
@@ -299,7 +351,10 @@
         "note": "No official example, key or scoring criteria for this retelling accompany the supplied text.",
         "checkedUrls": [
           "https://www.mon.bg/dyasno-menyu/olimpiadi-i-sastezaniya/izpitni-materiali-i-resheniya/arhiv-izpitni-materiali-i-resheniya-po-predmeti-za-olimpiadi-i-natsionalni-sastezaniya/balgarski-ezik-i-literatura/"
-        ]
+        ],
+        "print": {
+          "images": []
+        }
       },
       "credit": "Едмондо де Амичис, „Снежната топка“ из романа „Сърце“"
     },
@@ -328,7 +383,10 @@
         "note": "The topic sheet supplies no model response or scoring criteria for this writing task.",
         "checkedUrls": [
           "https://www.mon.bg/dyasno-menyu/olimpiadi-i-sastezaniya/izpitni-materiali-i-resheniya/arhiv-izpitni-materiali-i-resheniya-po-predmeti-za-olimpiadi-i-natsionalni-sastezaniya/balgarski-ezik-i-literatura/"
-        ]
+        ],
+        "print": {
+          "images": []
+        }
       },
       "credit": "Вазов, „Немили-недраги“"
     },
@@ -357,7 +415,10 @@
         "note": "The topic sheet supplies no model response or scoring criteria for this writing task.",
         "checkedUrls": [
           "https://www.mon.bg/dyasno-menyu/olimpiadi-i-sastezaniya/izpitni-materiali-i-resheniya/arhiv-izpitni-materiali-i-resheniya-po-predmeti-za-olimpiadi-i-natsionalni-sastezaniya/balgarski-ezik-i-literatura/"
-        ]
+        ],
+        "print": {
+          "images": []
+        }
       },
       "credit": "Елисавета Багряна, „Потомка“"
     },
@@ -386,7 +447,10 @@
         "note": "The topic sheet supplies no model response or scoring criteria for this writing task.",
         "checkedUrls": [
           "https://www.mon.bg/dyasno-menyu/olimpiadi-i-sastezaniya/izpitni-materiali-i-resheniya/arhiv-izpitni-materiali-i-resheniya-po-predmeti-za-olimpiadi-i-natsionalni-sastezaniya/balgarski-ezik-i-literatura/"
-        ]
+        ],
+        "print": {
+          "images": []
+        }
       },
       "credit": "Елисавета Багряна, „Потомка“"
     },
@@ -415,7 +479,10 @@
         "note": "The topic sheet supplies no model response or scoring criteria for this writing task.",
         "checkedUrls": [
           "https://www.mon.bg/dyasno-menyu/olimpiadi-i-sastezaniya/izpitni-materiali-i-resheniya/arhiv-izpitni-materiali-i-resheniya-po-predmeti-za-olimpiadi-i-natsionalni-sastezaniya/balgarski-ezik-i-literatura/"
-        ]
+        ],
+        "print": {
+          "images": []
+        }
       },
       "credit": "Еврипид, „Електра“"
     },
@@ -444,7 +511,10 @@
         "note": "The topic sheet supplies no model response or scoring criteria for this writing task.",
         "checkedUrls": [
           "https://www.mon.bg/dyasno-menyu/olimpiadi-i-sastezaniya/izpitni-materiali-i-resheniya/arhiv-izpitni-materiali-i-resheniya-po-predmeti-za-olimpiadi-i-natsionalni-sastezaniya/balgarski-ezik-i-literatura/"
-        ]
+        ],
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -472,7 +542,10 @@
         "note": "The topic sheet supplies no model response or scoring criteria for this writing task.",
         "checkedUrls": [
           "https://www.mon.bg/dyasno-menyu/olimpiadi-i-sastezaniya/izpitni-materiali-i-resheniya/arhiv-izpitni-materiali-i-resheniya-po-predmeti-za-olimpiadi-i-natsionalni-sastezaniya/balgarski-ezik-i-literatura/"
-        ]
+        ],
+        "print": {
+          "images": []
+        }
       },
       "credit": "Шекспир, „Хамлет“"
     },
@@ -501,7 +574,10 @@
         "note": "The topic sheet supplies no model response or scoring criteria for this writing task.",
         "checkedUrls": [
           "https://www.mon.bg/dyasno-menyu/olimpiadi-i-sastezaniya/izpitni-materiali-i-resheniya/arhiv-izpitni-materiali-i-resheniya-po-predmeti-za-olimpiadi-i-natsionalni-sastezaniya/balgarski-ezik-i-literatura/"
-        ]
+        ],
+        "print": {
+          "images": []
+        }
       },
       "credit": "Молиер, „Тартюф“"
     },
@@ -530,7 +606,10 @@
         "note": "The topic sheet supplies no model response or scoring criteria for this writing task.",
         "checkedUrls": [
           "https://www.mon.bg/dyasno-menyu/olimpiadi-i-sastezaniya/izpitni-materiali-i-resheniya/arhiv-izpitni-materiali-i-resheniya-po-predmeti-za-olimpiadi-i-natsionalni-sastezaniya/balgarski-ezik-i-literatura/"
-        ]
+        ],
+        "print": {
+          "images": []
+        }
       },
       "credit": "„Под игото“"
     },
@@ -559,7 +638,10 @@
         "note": "The topic sheet supplies no model response or scoring criteria for this writing task.",
         "checkedUrls": [
           "https://www.mon.bg/dyasno-menyu/olimpiadi-i-sastezaniya/izpitni-materiali-i-resheniya/arhiv-izpitni-materiali-i-resheniya-po-predmeti-za-olimpiadi-i-natsionalni-sastezaniya/balgarski-ezik-i-literatura/"
-        ]
+        ],
+        "print": {
+          "images": []
+        }
       },
       "credit": "Алеко Константинов"
     },
@@ -588,7 +670,10 @@
         "note": "The topic sheet supplies no model response or scoring criteria for this writing task.",
         "checkedUrls": [
           "https://www.mon.bg/dyasno-menyu/olimpiadi-i-sastezaniya/izpitni-materiali-i-resheniya/arhiv-izpitni-materiali-i-resheniya-po-predmeti-za-olimpiadi-i-natsionalni-sastezaniya/balgarski-ezik-i-literatura/"
-        ]
+        ],
+        "print": {
+          "images": []
+        }
       },
       "credit": "Гео Милев, „Септември“"
     },
@@ -617,7 +702,10 @@
         "note": "The topic sheet supplies no model response or scoring criteria for this writing task.",
         "checkedUrls": [
           "https://www.mon.bg/dyasno-menyu/olimpiadi-i-sastezaniya/izpitni-materiali-i-resheniya/arhiv-izpitni-materiali-i-resheniya-po-predmeti-za-olimpiadi-i-natsionalni-sastezaniya/balgarski-ezik-i-literatura/"
-        ]
+        ],
+        "print": {
+          "images": []
+        }
       },
       "credit": "Атанас Далчев"
     }

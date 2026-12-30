@@ -3798,8 +3798,8 @@
       "decision": "document",
       "queuedOn": "2026-12-30",
       "catalogueFingerprint": "13b4370434e50273d34dbeee833fd5f2901aaaa2699c91eea78aea3dd516da9c",
-      "evidence": "Catalogue and tests API agree on the grade 12 BEL exam 2009 may, 304922 bytes. The contributor approved the catalogue and its linked originals. The direct archive link returned HTTP 403 during capture. No original was recovered.",
-      "next": "Obtain the original ZIP at this link, compare its size with the catalogue and inventory the members before transcribing."
+      "evidence": "Catalogue and tests API agree on the grade 12 BEL exam 2009 may, 304922 bytes. The contributor approved the catalogue and its linked originals. The direct archive link returned HTTP 403 during capture. The contributor supplied the extracted PDFs (09_BEL_var1-otgovori.pdf, 09_BEL_var1_17_maj.pdf).",
+      "next": "Keep each PDF with its member name and parent link. Check replacements against the member checksums."
     },
     {
       "series": "DZI",
@@ -3828,8 +3828,8 @@
       "decision": "document",
       "queuedOn": "2026-12-30",
       "catalogueFingerprint": "fd9692a559fbfb901ec64d8189803ff508eae8208f92bc3258f617fb0c04cd2a",
-      "evidence": "Catalogue and tests API agree on the grade 12 BEL exam 2008 may, 434328 bytes. The contributor approved the catalogue and its linked originals. The direct archive link returned HTTP 403 during capture. No original was recovered.",
-      "next": "Obtain the original ZIP at this link, compare its size with the catalogue and inventory the members before transcribing."
+      "evidence": "Catalogue and tests API agree on the grade 12 BEL exam 2008 may, 434328 bytes. The contributor approved the catalogue and its linked originals. The direct archive link returned HTTP 403 during capture. The contributor supplied the extracted PDFs (kriterii_ese.pdf, kriterii_interpr.pdf, otgovori.pdf, var2_site.pdf).",
+      "next": "Keep each PDF with its member name and parent link. Check replacements against the member checksums."
     },
     {
       "series": "DZI",
@@ -3843,8 +3843,8 @@
       "decision": "document",
       "queuedOn": "2026-12-30",
       "catalogueFingerprint": "6f41bfaf80ef57338171fd383758da7611f79bcc69b11d958ea83eaad07d0bc6",
-      "evidence": "Catalogue and tests API agree on the grade 12 BEL exam 2008 august, 311104 bytes. The contributor approved the catalogue and its linked originals. The direct archive link returned HTTP 403 during capture. No original was recovered.",
-      "next": "Obtain the original ZIP at this link, compare its size with the catalogue and inventory the members before transcribing."
+      "evidence": "Catalogue and tests API agree on the grade 12 BEL exam 2008 august, 311104 bytes. The contributor approved the catalogue and its linked originals. The direct archive link returned HTTP 403 during capture. The contributor supplied the extracted PDFs (dzi_bel_test2_09.08.pdf, dzi_otg_sept_08-bel.pdf).",
+      "next": "Keep each PDF with its member name and parent link. Check replacements against the member checksums."
     },
     {
       "series": "DZI",
@@ -3858,8 +3858,8 @@
       "decision": "document",
       "queuedOn": "2026-12-30",
       "catalogueFingerprint": "e1e985802f43f0f10e1f9ca398a397bc2289b45660c5f126036ddac9f3394715",
-      "evidence": "Catalogue and tests API agree on the grade 12 BEL trial 2007, 413348 bytes. The contributor approved the catalogue and its linked originals. The direct archive link returned HTTP 403 during capture. No original was recovered.",
-      "next": "Obtain the original ZIP at this link, compare its size with the catalogue and inventory the members before transcribing."
+      "evidence": "Catalogue and tests API agree on the grade 12 BEL trial 2007, 413348 bytes. The contributor approved the catalogue and its linked originals. The direct archive link returned HTTP 403 during capture. The contributor supplied the extracted PDFs (BEL_answers_dzi-2007.pdf, BEL_proben_dzi-2007.pdf).",
+      "next": "Keep each PDF with its member name and parent link. Check replacements against the member checksums."
     },
     {
       "series": "DZI",

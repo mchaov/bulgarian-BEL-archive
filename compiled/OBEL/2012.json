@@ -15,7 +15,12 @@
       "images": [
         "obel-2012-reg-5-passage-p2.png"
       ],
-      "credit": "Петя Дубарова, „Болният лебед“"
+      "credit": "Петя Дубарова, „Болният лебед“",
+      "print": {
+        "images": [],
+        "role": "passage",
+        "audience": "adult"
+      }
     },
     {
       "id": "OBEL-2012-REG-7-instructions",
@@ -26,7 +31,12 @@
       "text": "УВАЖАЕМИ УЧЕНИЦИ,\nТестът съдържа 30 тестови задачи по български език и литература и отговор на литературен въпрос.\nТестовите задачи са два вида:\n• задачи с четири възможности за отговор, от които само един е верен;\n• задачи с кратък свободен отговор.\nОтговорите отбелязвайте със син/черен цвят на химикалката ВЪРХУ теста. Отбелязвания с молив НЕ се приемат за действителни.\nЗа да отбележите своя отговор, срещу номера на съответната задача зачертайте със знака Х буквата на избрания от Вас отговор. Ако след това прецените, че първоначалният Ви отговор не е верен, запълнете с кръг буквата на грешния отговор и зачертайте със знака Х буквата на друг отговор, който приемате за верен.\nЗапомнете! Като действителен отговор на съответната задача се приема само този, чиято буква е зачертана с Х. За всяка задача трябва ясно да е отбелязан не повече от един действителен отговор.\nЗа задачите със свободен отговор са оставени празни редове. На това място запишете своя отговор. Ако след това прецените, че записаният от Вас свободен отговор не е верен, задраскайте го с хоризонтална черта и запишете над него отговора, който според Вас е правилен.\nОтговорът на литературния въпрос пишете върху допълнителните листове извън тестовата част. Вашият текст не трябва да надвишава три страници.\nПОЖЕЛАВАМЕ ВИ УСПЕШНА РАБОТА!",
       "images": [
         "obel-2012-reg-7-test-p3.png"
-      ]
+      ],
+      "print": {
+        "images": [],
+        "role": "paper-instruction",
+        "audience": "student"
+      }
     },
     {
       "id": "OBEL-2012-REG-7-water",
@@ -37,7 +47,13 @@
       "text": "Прочетете текста, разгледайте таблицата и изпълнете задачи от 1. до 9. включително:\nОт 1993 година 22 март е определен за Световен ден на водата. Във връзка с това една от агенциите на Организацията на обединените нации поема инициативата да координира определени международни дейности за отбелязването на този ден.\nВодата има важно значение, за да се поддържа животът на Земята. Водата, която е годна за пиене, е по-малко от 1% от цялото водно количество на Земята, а само 2,5% е прясна. В последните десетилетия поради всеобщото замърсяване нарастват призивите за опазване на чистотата на водата. Над 1,5 млрд. души нямат достъп до чиста питейна вода. А близо 4 млн. умират всяка година от болести, причинени от замърсена вода. Въпреки улесняването на достъпа до чиста питейна вода някои учени предполагат, че до 2025 година повече от половината население в света ще бъде предразположено към заболявания поради недостига на вода – недостиг, станал известен като „водна криза”.\nВодата играе важна роля и в световната икономика благодарение на способността си да разтваря множество химични съединения, на възможността да се използва като охладител в промишлеността и на удобствата, които предоставя като среда за транспорт. Освен това прясната вода, която намира приложение в земеделието, е около 70%.",
       "images": [
         "obel-2012-reg-7-test-p4.png"
-      ]
+      ],
+      "print": {
+        "images": [],
+        "role": "passage",
+        "audience": "student",
+        "text": "От 1993 година 22 март е определен за Световен ден на водата. Във връзка с това една от агенциите на Организацията на обединените нации поема инициативата да координира определени международни дейности за отбелязването на този ден.\nВодата има важно значение, за да се поддържа животът на Земята. Водата, която е годна за пиене, е по-малко от 1% от цялото водно количество на Земята, а само 2,5% е прясна. В последните десетилетия поради всеобщото замърсяване нарастват призивите за опазване на чистотата на водата. Над 1,5 млрд. души нямат достъп до чиста питейна вода. А близо 4 млн. умират всяка година от болести, причинени от замърсена вода. Въпреки улесняването на достъпа до чиста питейна вода някои учени предполагат, че до 2025 година повече от половината население в света ще бъде предразположено към заболявания поради недостига на вода – недостиг, станал известен като „водна криза”.\nВодата играе важна роля и в световната икономика благодарение на способността си да разтваря множество химични съединения, на възможността да се използва като охладител в промишлеността и на удобствата, които предоставя като среда за транспорт. Освен това прясната вода, която намира приложение в земеделието, е около 70%."
+      }
     },
     {
       "id": "OBEL-2012-REG-7-water-table",
@@ -48,7 +64,15 @@
       "text": "Особености на веществото вода | Видове агрегатни състояния на водата | Пространство, което заема водата на Земята | Среден престой на водата в различните й агрегатни състояния\nХимично съединение на водорода и кислорода. | Твърдо – лед | 25 000 000 км³ (1,8%) – вода в ледници и в айсберги. | Сезонни снежни покривки – от 2 до 6 месеца. Ледници – от 20 до 100 години.\nПри стайна температура представлява прозрачна течност без мирис и цвят. | Течно – вода | 1 320 000 000 км³ (97,2%) е вода в океаните. 250 000 км³ (0,02%) – прясна вода в езера, в реки и в язовири. | Океани – 3 200 години. Влага в почвата – от 1 до 2 месеца. Езера – от 50 до 100 години. Реки – от 2 до 6 месеца.\nТочка на кипене при морското равнище – 100 °C. На връх Еверест водата кипи при 68 °C. | Газообразно – водни пари | 13 000 км³ (0,001%) – водни пари в атмосферата. | Атмосфера – 9 дни.",
       "images": [
         "obel-2012-reg-7-test-p4.png"
-      ]
+      ],
+      "print": {
+        "images": [
+          "obel-2012-reg-7-test-p4-print.png"
+        ],
+        "role": "passage",
+        "audience": "student",
+        "text": "Таблица"
+      }
     },
     {
       "id": "OBEL-2012-REG-7-literary-direction",
@@ -59,7 +83,39 @@
       "text": "Тест\nОтговор на литературен въпрос\nвърху епилога на повестта „Немили-недраги“ на Иван Вазов",
       "images": [
         "obel-2012-reg-7-topic-p1.png"
-      ]
+      ],
+      "print": {
+        "images": [],
+        "role": "paper-instruction",
+        "audience": "student"
+      }
+    },
+    {
+      "id": "OBEL-2012-REG-7-water-read",
+      "text": "Прочетете текста, разгледайте таблицата и изпълнете задачи от 1. до 9. включително:",
+      "documentId": "b5214cfdf5fe69469b5d2f4894422b0e1d05b0c4412c9c9b356170d50d1438a4",
+      "pages": [
+        4
+      ],
+      "print": {
+        "images": [],
+        "role": "instruction",
+        "audience": "student",
+        "text": "Прочетете текста и разгледайте таблицата."
+      }
+    },
+    {
+      "id": "OBEL-2012-REG-5-reading-directions",
+      "text": "Прочетете на учениците текста „Болният лебед“ от Петя Дубарова.",
+      "documentId": "b5214cfdf5fe69469b5d2f4894422b0e1d05b0c4412c9c9b356170d50d1438a4",
+      "pages": [
+        2
+      ],
+      "print": {
+        "images": [],
+        "role": "instruction",
+        "audience": "adult"
+      }
     }
   ],
   "problems": [
@@ -78,8 +134,12 @@
         "obel-2012-reg-5-topic-p1.png"
       ],
       "materialIds": [
+        "OBEL-2012-REG-5-reading-directions",
         "OBEL-2012-REG-5-passage"
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "OBEL-2012-REG-7-01",
@@ -95,6 +155,7 @@
       ],
       "materialIds": [
         "OBEL-2012-REG-7-instructions",
+        "OBEL-2012-REG-7-water-read",
         "OBEL-2012-REG-7-water",
         "OBEL-2012-REG-7-water-table"
       ],
@@ -115,7 +176,10 @@
           "label": "Г",
           "text": "в учебник по география"
         }
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "OBEL-2012-REG-7-02",
@@ -130,6 +194,7 @@
       ],
       "materialIds": [
         "OBEL-2012-REG-7-instructions",
+        "OBEL-2012-REG-7-water-read",
         "OBEL-2012-REG-7-water",
         "OBEL-2012-REG-7-water-table"
       ],
@@ -150,7 +215,10 @@
           "label": "Г",
           "text": "Таблицата представя данни за ролята на водата в световната икономика."
         }
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "OBEL-2012-REG-7-03",
@@ -165,9 +233,13 @@
       ],
       "materialIds": [
         "OBEL-2012-REG-7-instructions",
+        "OBEL-2012-REG-7-water-read",
         "OBEL-2012-REG-7-water",
         "OBEL-2012-REG-7-water-table"
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "OBEL-2012-REG-7-04",
@@ -182,6 +254,7 @@
       ],
       "materialIds": [
         "OBEL-2012-REG-7-instructions",
+        "OBEL-2012-REG-7-water-read",
         "OBEL-2012-REG-7-water",
         "OBEL-2012-REG-7-water-table"
       ],
@@ -202,7 +275,10 @@
           "label": "Г",
           "text": "Годната за пиене вода е под 1% от цялото водно количество на Земята ."
         }
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "OBEL-2012-REG-7-05",
@@ -217,6 +293,7 @@
       ],
       "materialIds": [
         "OBEL-2012-REG-7-instructions",
+        "OBEL-2012-REG-7-water-read",
         "OBEL-2012-REG-7-water",
         "OBEL-2012-REG-7-water-table"
       ],
@@ -237,7 +314,10 @@
           "label": "Г",
           "text": "Около 1% е прясната вода в езерата, в реките и в язовирите."
         }
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "OBEL-2012-REG-7-06",
@@ -253,6 +333,7 @@
       ],
       "materialIds": [
         "OBEL-2012-REG-7-instructions",
+        "OBEL-2012-REG-7-water-read",
         "OBEL-2012-REG-7-water",
         "OBEL-2012-REG-7-water-table"
       ],
@@ -273,7 +354,10 @@
           "label": "Г",
           "text": "съгласува"
         }
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "OBEL-2012-REG-7-07",
@@ -289,6 +373,7 @@
       ],
       "materialIds": [
         "OBEL-2012-REG-7-instructions",
+        "OBEL-2012-REG-7-water-read",
         "OBEL-2012-REG-7-water",
         "OBEL-2012-REG-7-water-table"
       ],
@@ -309,7 +394,10 @@
           "label": "Г",
           "text": "спиране на водата от чешмите"
         }
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "OBEL-2012-REG-7-08",
@@ -324,6 +412,7 @@
       ],
       "materialIds": [
         "OBEL-2012-REG-7-instructions",
+        "OBEL-2012-REG-7-water-read",
         "OBEL-2012-REG-7-water",
         "OBEL-2012-REG-7-water-table"
       ],
@@ -344,7 +433,10 @@
           "label": "Г",
           "text": "Водата като удобна среда за транспорт"
         }
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "OBEL-2012-REG-7-09",
@@ -360,9 +452,13 @@
       ],
       "materialIds": [
         "OBEL-2012-REG-7-instructions",
+        "OBEL-2012-REG-7-water-read",
         "OBEL-2012-REG-7-water",
         "OBEL-2012-REG-7-water-table"
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "OBEL-2012-REG-7-10",
@@ -395,7 +491,10 @@
           "label": "Г",
           "text": "Той дълго мисли дали не е попаднал в уловка, направена специално за него."
         }
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "OBEL-2012-REG-7-11",
@@ -410,7 +509,10 @@
       ],
       "materialIds": [
         "OBEL-2012-REG-7-instructions"
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "OBEL-2012-REG-7-12",
@@ -443,7 +545,10 @@
           "label": "Г",
           "text": "Близките ми ще дойдат у нас, за да донесат всичко, и ще останат да нощуват."
         }
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "OBEL-2012-REG-7-13",
@@ -477,7 +582,10 @@
           "label": "Г",
           "text": "Според българските народни вярвания, местата, на които щъркелите вият своите гнезда, са считани за защитени от магии и нещастия."
         }
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "OBEL-2012-REG-7-14",
@@ -511,7 +619,10 @@
           "label": "Г",
           "text": "Разбира се, въпрос на чест е играчите, мобилизирани и единни, да извоюват мечтаната победа в турнира."
         }
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "OBEL-2012-REG-7-15",
@@ -527,7 +638,10 @@
       ],
       "materialIds": [
         "OBEL-2012-REG-7-instructions"
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "OBEL-2012-REG-7-16",
@@ -560,7 +674,11 @@
           "label": "Г",
           "text": "подходяща"
         }
-      ]
+      ],
+      "print": {
+        "images": [],
+        "text": "С коя от думите може да се замени подчертаната дума, без да се промени смисълът на изречението?\nВодата, която <u>е годна</u> за пиене, е по-малко от 1% от цялото водно количество на Земята."
+      }
     },
     {
       "id": "OBEL-2012-REG-7-17",
@@ -593,7 +711,10 @@
           "label": "Г",
           "text": "с широки пръсти – цепи косъма на две"
         }
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "OBEL-2012-REG-7-18",
@@ -610,7 +731,10 @@
       ],
       "materialIds": [
         "OBEL-2012-REG-7-instructions"
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "OBEL-2012-REG-7-19",
@@ -625,7 +749,10 @@
       ],
       "materialIds": [
         "OBEL-2012-REG-7-instructions"
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "OBEL-2012-REG-7-20",
@@ -644,7 +771,10 @@
       ],
       "materialIds": [
         "OBEL-2012-REG-7-instructions"
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "OBEL-2012-REG-7-21",
@@ -660,7 +790,13 @@
       ],
       "materialIds": [
         "OBEL-2012-REG-7-instructions"
-      ]
+      ],
+      "print": {
+        "images": [
+          "obel-2012-reg-7-test-p7-21-print.png"
+        ],
+        "text": "Попълнете таблицата, като посочите автора и жанра на всяка творба."
+      }
     },
     {
       "id": "OBEL-2012-REG-7-22",
@@ -676,7 +812,10 @@
       ],
       "materialIds": [
         "OBEL-2012-REG-7-instructions"
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "OBEL-2012-REG-7-23",
@@ -710,7 +849,10 @@
           "label": "Г",
           "text": "„Една българка“ и „Немили-недраги“"
         }
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "OBEL-2012-REG-7-24",
@@ -744,7 +886,10 @@
           "label": "Г",
           "text": "„дълголик, сух, жълт“"
         }
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "OBEL-2012-REG-7-25",
@@ -778,7 +923,10 @@
           "label": "Г",
           "text": "Лирическият говорител приема с примирение хулите на свои и чужди ругатели на родното слово."
         }
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "OBEL-2012-REG-7-26",
@@ -813,7 +961,10 @@
           "label": "Г",
           "text": "Образът на Бай Ганьо представя българските нрави и родната култура в изопачен, карикатурен вид."
         }
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "OBEL-2012-REG-7-27",
@@ -829,7 +980,11 @@
       ],
       "materialIds": [
         "OBEL-2012-REG-7-instructions"
-      ]
+      ],
+      "print": {
+        "images": [],
+        "text": "Запишете какво художествено средство е всеки от подчертаните изрази.\nА) … да гледам турчин, че бесней\nнад <u>бащино ми огнище</u>… …………………\nБ) <u>Върхът</u> отговори с други вик … …………………\nВ) …над <u>златното поле</u> ехтят песни… …………………"
+      }
     },
     {
       "id": "OBEL-2012-REG-7-28",
@@ -845,7 +1000,10 @@
       ],
       "materialIds": [
         "OBEL-2012-REG-7-instructions"
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "OBEL-2012-REG-7-29",
@@ -879,7 +1037,10 @@
           "label": "Г",
           "text": "националния език"
         }
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "OBEL-2012-REG-7-30",
@@ -894,7 +1055,10 @@
       ],
       "materialIds": [
         "OBEL-2012-REG-7-instructions"
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "OBEL-2012-REG-7-literary",
@@ -913,7 +1077,10 @@
       "materialIds": [
         "OBEL-2012-REG-7-instructions",
         "OBEL-2012-REG-7-literary-direction"
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "OBEL-2012-REG-8-composition",
@@ -927,7 +1094,10 @@
       "responseType": "extended",
       "images": [
         "obel-2012-reg-8-topic-p1.png"
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "OBEL-2012-REG-9-composition",
@@ -941,7 +1111,10 @@
       "responseType": "extended",
       "images": [
         "obel-2012-reg-9-topic-p1.png"
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "OBEL-2012-REG-10-composition",
@@ -955,7 +1128,10 @@
       "responseType": "extended",
       "images": [
         "obel-2012-reg-10-topic-p1.png"
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "OBEL-2012-REG-11-composition",
@@ -969,7 +1145,10 @@
       "responseType": "extended",
       "images": [
         "obel-2012-reg-11-topic-p1.png"
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "OBEL-2012-REG-12-composition",
@@ -983,7 +1162,10 @@
       "responseType": "extended",
       "images": [
         "obel-2012-reg-12-topic-p1.png"
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     }
   ],
   "appearances": [
@@ -1023,7 +1205,10 @@
         "note": "No official example, key or scoring criteria for this retelling accompany the supplied text.",
         "checkedUrls": [
           "https://www.mon.bg/nfs/2018/01/2012bel_oblasten.pdf"
-        ]
+        ],
+        "print": {
+          "images": []
+        }
       },
       "credit": "Петя Дубарова, „Болният лебед“"
     },
@@ -1066,7 +1251,10 @@
         "images": [
           "obel-2012-reg-7-key-p10.png"
         ],
-        "correctChoice": "Б"
+        "correctChoice": "Б",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -1107,7 +1295,10 @@
         "images": [
           "obel-2012-reg-7-key-p10.png"
         ],
-        "correctChoice": "Б"
+        "correctChoice": "Б",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -1147,7 +1338,10 @@
         "maxPoints": 1,
         "images": [
           "obel-2012-reg-7-key-p10.png"
-        ]
+        ],
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -1188,7 +1382,10 @@
         "images": [
           "obel-2012-reg-7-key-p10.png"
         ],
-        "correctChoice": "В"
+        "correctChoice": "В",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -1229,7 +1426,10 @@
         "images": [
           "obel-2012-reg-7-key-p10.png"
         ],
-        "correctChoice": "Г"
+        "correctChoice": "Г",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -1270,7 +1470,10 @@
         "images": [
           "obel-2012-reg-7-key-p10.png"
         ],
-        "correctChoice": "Г"
+        "correctChoice": "Г",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -1311,7 +1514,10 @@
         "images": [
           "obel-2012-reg-7-key-p10.png"
         ],
-        "correctChoice": "В"
+        "correctChoice": "В",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -1352,7 +1558,10 @@
         "images": [
           "obel-2012-reg-7-key-p10.png"
         ],
-        "correctChoice": "А"
+        "correctChoice": "А",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -1398,7 +1607,10 @@
           "ръководство",
           "начинание"
         ],
-        "requiredCount": 1
+        "requiredCount": 1,
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -1439,7 +1651,10 @@
         "images": [
           "obel-2012-reg-7-key-p10.png"
         ],
-        "correctChoice": "В"
+        "correctChoice": "В",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -1484,7 +1699,10 @@
           "подчинено определително изречение",
           "определително"
         ],
-        "requiredCount": 1
+        "requiredCount": 1,
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -1525,7 +1743,10 @@
         "images": [
           "obel-2012-reg-7-key-p10.png"
         ],
-        "correctChoice": "В"
+        "correctChoice": "В",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -1566,7 +1787,10 @@
         "images": [
           "obel-2012-reg-7-key-p10.png"
         ],
-        "correctChoice": "В"
+        "correctChoice": "В",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -1607,7 +1831,10 @@
         "images": [
           "obel-2012-reg-7-key-p10.png"
         ],
-        "correctChoice": "Б"
+        "correctChoice": "Б",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -1647,7 +1874,10 @@
         "maxPoints": 3,
         "images": [
           "obel-2012-reg-7-key-p10.png"
-        ]
+        ],
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -1688,7 +1918,10 @@
         "images": [
           "obel-2012-reg-7-key-p10.png"
         ],
-        "correctChoice": "Г"
+        "correctChoice": "Г",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -1729,7 +1962,10 @@
         "images": [
           "obel-2012-reg-7-key-p10.png"
         ],
-        "correctChoice": "Г"
+        "correctChoice": "Г",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -1769,7 +2005,10 @@
         "maxPoints": 3,
         "images": [
           "obel-2012-reg-7-key-p10.png"
-        ]
+        ],
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -1809,7 +2048,10 @@
         "maxPoints": 2,
         "images": [
           "obel-2012-reg-7-key-p10.png"
-        ]
+        ],
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -1850,7 +2092,10 @@
         "images": [
           "obel-2012-reg-7-key-p10.png"
         ],
-        "note": "Red print in the key image indicates the corrections. The key supplies only the overall weight for this task."
+        "note": "Red print in the key image indicates the corrections. The key supplies only the overall weight for this task.",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -1904,7 +2149,10 @@
             "label": "3",
             "answer": "Иван Вазов – ода/стихотворение"
           }
-        ]
+        ],
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -1963,7 +2211,10 @@
             "label": "Г",
             "answer": "2"
           }
-        ]
+        ],
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -2004,7 +2255,10 @@
         "images": [
           "obel-2012-reg-7-key-p11.png"
         ],
-        "correctChoice": "В"
+        "correctChoice": "В",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -2045,7 +2299,10 @@
         "images": [
           "obel-2012-reg-7-key-p11.png"
         ],
-        "correctChoice": "В"
+        "correctChoice": "В",
+        "print": {
+          "images": []
+        }
       },
       "credit": "„Немили-недраги“"
     },
@@ -2087,7 +2344,10 @@
         "images": [
           "obel-2012-reg-7-key-p11.png"
         ],
-        "correctChoice": "Г"
+        "correctChoice": "Г",
+        "print": {
+          "images": []
+        }
       },
       "credit": "„Българският език“"
     },
@@ -2129,7 +2389,10 @@
         "images": [
           "obel-2012-reg-7-key-p11.png"
         ],
-        "correctChoice": "Г"
+        "correctChoice": "Г",
+        "print": {
+          "images": []
+        }
       },
       "credit": "„Бай Ганьо у Иречека“"
     },
@@ -2184,7 +2447,10 @@
             "label": "В",
             "answer": "метафора"
           }
-        ]
+        ],
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -2224,7 +2490,10 @@
         "maxPoints": 2,
         "images": [
           "obel-2012-reg-7-key-p11.png"
-        ]
+        ],
+        "print": {
+          "images": []
+        }
       },
       "credit": "„Бай Ганьо у Иречека“"
     },
@@ -2266,7 +2535,10 @@
         "images": [
           "obel-2012-reg-7-key-p11.png"
         ],
-        "correctChoice": "Б"
+        "correctChoice": "Б",
+        "print": {
+          "images": []
+        }
       },
       "credit": "„Опълченците на Шипка“"
     },
@@ -2307,7 +2579,10 @@
         "maxPoints": 2,
         "images": [
           "obel-2012-reg-7-key-p11.png"
-        ]
+        ],
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -2346,7 +2621,10 @@
         "note": "The numbered key ends at 30 and gives no assessment for the separate literary response.",
         "checkedUrls": [
           "https://www.mon.bg/nfs/2018/01/2012bel_oblasten.pdf"
-        ]
+        ],
+        "print": {
+          "images": []
+        }
       },
       "credit": "Иван Вазов, „Немили-недраги”"
     },
@@ -2375,7 +2653,10 @@
         "note": "The topic sheet supplies no model response or scoring criteria for this writing task.",
         "checkedUrls": [
           "https://www.mon.bg/nfs/2018/01/2012bel_oblasten.pdf"
-        ]
+        ],
+        "print": {
+          "images": []
+        }
       },
       "credit": "Светослав Минков, „Дамата с рентгеновите очи“"
     },
@@ -2404,7 +2685,10 @@
         "note": "The topic sheet supplies no model response or scoring criteria for this writing task.",
         "checkedUrls": [
           "https://www.mon.bg/nfs/2018/01/2012bel_oblasten.pdf"
-        ]
+        ],
+        "print": {
+          "images": []
+        }
       },
       "credit": "Софокъл, „Едип цар“"
     },
@@ -2433,7 +2717,10 @@
         "note": "The topic sheet supplies no model response or scoring criteria for this writing task.",
         "checkedUrls": [
           "https://www.mon.bg/nfs/2018/01/2012bel_oblasten.pdf"
-        ]
+        ],
+        "print": {
+          "images": []
+        }
       },
       "credit": "Даниел Дефо, „Робинзон Крузо“"
     },
@@ -2462,7 +2749,10 @@
         "note": "The topic sheet supplies no model response or scoring criteria for this writing task.",
         "checkedUrls": [
           "https://www.mon.bg/nfs/2018/01/2012bel_oblasten.pdf"
-        ]
+        ],
+        "print": {
+          "images": []
+        }
       },
       "credit": "Иван Вазов, „При Рилския манастир“"
     },
@@ -2491,7 +2781,10 @@
         "note": "The topic sheet supplies no model response or scoring criteria for this writing task.",
         "checkedUrls": [
           "https://www.mon.bg/nfs/2018/01/2012bel_oblasten.pdf"
-        ]
+        ],
+        "print": {
+          "images": []
+        }
       },
       "credit": "Гео Милев, „Септември“"
     }

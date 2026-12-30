@@ -14,7 +14,12 @@
       ],
       "images": [
         "nvo-2009-main-4-page-p3.png"
-      ]
+      ],
+      "print": {
+        "images": [],
+        "role": "passage",
+        "audience": "adult"
+      }
     },
     {
       "id": "NVO-2009-MAIN-4-instructions",
@@ -22,7 +27,12 @@
       "documentId": "513934521e8fdbc71f14b6c586d7c6e14a35fb5dadacd7ae5dd369374a94a4fc",
       "pages": [
         1
-      ]
+      ],
+      "print": {
+        "images": [],
+        "role": "paper-instruction",
+        "audience": "student"
+      }
     }
   ],
   "problems": [
@@ -40,7 +50,10 @@
       ],
       "materialIds": [
         "NVO-2009-MAIN-4-dictation"
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "NVO-2009-MAIN-4-01",
@@ -71,7 +84,10 @@
           "label": "в",
           "text": "художествен"
         }
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "NVO-2009-MAIN-4-02",
@@ -102,7 +118,10 @@
           "label": "в",
           "text": "планинска пътека"
         }
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "NVO-2009-MAIN-4-03",
@@ -133,7 +152,10 @@
           "label": "в",
           "text": "безуспешно"
         }
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "NVO-2009-MAIN-4-04",
@@ -163,7 +185,10 @@
           "label": "в",
           "text": "Лисицата не успя да хване зайчето."
         }
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "NVO-2009-MAIN-4-05",
@@ -192,7 +217,10 @@
           "label": "в",
           "text": "красота, прелест"
         }
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "NVO-2009-MAIN-4-06",
@@ -221,7 +249,10 @@
           "label": "в",
           "text": "писмо, писалка, писалище"
         }
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "NVO-2009-MAIN-4-07",
@@ -250,7 +281,10 @@
           "label": "в",
           "text": "синоними"
         }
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "NVO-2009-MAIN-4-08",
@@ -279,7 +313,10 @@
           "label": "в",
           "text": "Вятърът лудува из гората."
         }
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "NVO-2009-MAIN-4-09",
@@ -308,7 +345,10 @@
           "label": "в",
           "text": "спорт, спортист"
         }
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "NVO-2009-MAIN-4-10",
@@ -337,7 +377,10 @@
           "label": "в",
           "text": "водопад, планински"
         }
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "NVO-2009-MAIN-4-11",
@@ -366,7 +409,10 @@
           "label": "в",
           "text": "Роса блести по листата на цветята."
         }
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "NVO-2009-MAIN-4-12",
@@ -395,7 +441,10 @@
           "label": "в",
           "text": "Ти ще пишеш, а аз ще чета."
         }
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "NVO-2009-MAIN-4-13",
@@ -424,7 +473,10 @@
           "label": "в",
           "text": "с удивителен знак"
         }
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "NVO-2009-MAIN-4-14",
@@ -453,7 +505,10 @@
           "label": "в",
           "text": "олицетворение"
         }
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "NVO-2009-MAIN-4-15",
@@ -482,7 +537,10 @@
           "label": "в",
           "text": "Елин Пелин"
         }
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     }
   ],
   "appearances": [
@@ -523,7 +581,10 @@
         "missingEvidence": "The script is on p. 3. The key on p. 4 covers only the numbered questions and gives no dictation criteria or weight.",
         "checkedUrls": [
           "https://www.mon.bg/nfs/2018/01/09_05_11_bel_test_4kl.pdf"
-        ]
+        ],
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -572,7 +633,10 @@
         "mode": "direct",
         "answer": "в",
         "maxPoints": 1,
-        "correctChoice": "в"
+        "correctChoice": "в",
+        "print": {
+          "images": []
+        }
       },
       "dependsOn": [
         "dictation"
@@ -624,7 +688,10 @@
         "mode": "direct",
         "answer": "б",
         "maxPoints": 1,
-        "correctChoice": "б"
+        "correctChoice": "б",
+        "print": {
+          "images": []
+        }
       },
       "dependsOn": [
         "dictation"
@@ -676,7 +743,10 @@
         "mode": "direct",
         "answer": "б",
         "maxPoints": 1,
-        "correctChoice": "б"
+        "correctChoice": "б",
+        "print": {
+          "images": []
+        }
       },
       "dependsOn": [
         "dictation"
@@ -728,7 +798,10 @@
         "mode": "direct",
         "answer": "в",
         "maxPoints": 1,
-        "correctChoice": "в"
+        "correctChoice": "в",
+        "print": {
+          "images": []
+        }
       },
       "dependsOn": [
         "dictation"
@@ -769,7 +842,10 @@
         "mode": "direct",
         "answer": "в",
         "maxPoints": 1,
-        "correctChoice": "в"
+        "correctChoice": "в",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -807,7 +883,10 @@
         "mode": "direct",
         "answer": "в",
         "maxPoints": 1,
-        "correctChoice": "в"
+        "correctChoice": "в",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -856,7 +935,10 @@
         "mode": "direct",
         "answer": "б",
         "maxPoints": 1,
-        "correctChoice": "б"
+        "correctChoice": "б",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -905,7 +987,10 @@
         "mode": "direct",
         "answer": "в",
         "maxPoints": 1,
-        "correctChoice": "в"
+        "correctChoice": "в",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -954,7 +1039,10 @@
         "mode": "direct",
         "answer": "а",
         "maxPoints": 1,
-        "correctChoice": "а"
+        "correctChoice": "а",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -1003,7 +1091,10 @@
         "mode": "direct",
         "answer": "б",
         "maxPoints": 1,
-        "correctChoice": "б"
+        "correctChoice": "б",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -1052,7 +1143,10 @@
         "mode": "direct",
         "answer": "а",
         "maxPoints": 1,
-        "correctChoice": "а"
+        "correctChoice": "а",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -1101,7 +1195,10 @@
         "mode": "direct",
         "answer": "б",
         "maxPoints": 1,
-        "correctChoice": "б"
+        "correctChoice": "б",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -1150,7 +1247,10 @@
         "mode": "direct",
         "answer": "б",
         "maxPoints": 1,
-        "correctChoice": "б"
+        "correctChoice": "б",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -1199,7 +1299,10 @@
         "mode": "direct",
         "answer": "а",
         "maxPoints": 1,
-        "correctChoice": "а"
+        "correctChoice": "а",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -1248,7 +1351,10 @@
         "mode": "direct",
         "answer": "в",
         "maxPoints": 1,
-        "correctChoice": "в"
+        "correctChoice": "в",
+        "print": {
+          "images": []
+        }
       }
     }
   ]

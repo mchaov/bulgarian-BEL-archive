@@ -14,7 +14,12 @@
       ],
       "images": [
         "nvo-2007-main-4-page-p3.png"
-      ]
+      ],
+      "print": {
+        "images": [],
+        "role": "passage",
+        "audience": "adult"
+      }
     },
     {
       "id": "NVO-2007-MAIN-4-instructions",
@@ -22,7 +27,13 @@
       "documentId": "5f542b2254563212123906afc17c3949c32a95545c5f13d598b5efb2b967bde3",
       "pages": [
         2
-      ]
+      ],
+      "print": {
+        "images": [],
+        "role": "paper-instruction",
+        "audience": "student",
+        "text": "Прочети внимателно въпроса и огради с кръгче само верния отговор."
+      }
     }
   ],
   "problems": [
@@ -40,7 +51,10 @@
       ],
       "materialIds": [
         "NVO-2007-MAIN-4-dictation"
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "NVO-2007-MAIN-4-01",
@@ -70,7 +84,10 @@
           "label": "в",
           "text": "Пипи попада в схватка"
         }
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "NVO-2007-MAIN-4-02",
@@ -101,7 +118,10 @@
           "label": "в",
           "text": "повествование"
         }
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "NVO-2007-MAIN-4-03",
@@ -130,7 +150,10 @@
           "label": "в",
           "text": "Ако обичаш, вземи тетрадката."
         }
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "NVO-2007-MAIN-4-04",
@@ -159,7 +182,10 @@
           "label": "в",
           "text": "студен, хладен, мразовит"
         }
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "NVO-2007-MAIN-4-05",
@@ -188,7 +214,10 @@
           "label": "в",
           "text": "странен"
         }
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "NVO-2007-MAIN-4-06",
@@ -217,7 +246,10 @@
           "label": "в",
           "text": "къща"
         }
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "NVO-2007-MAIN-4-07",
@@ -246,7 +278,10 @@
           "label": "в",
           "text": "Палавото коте избяга на двора."
         }
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "NVO-2007-MAIN-4-08",
@@ -275,7 +310,10 @@
           "label": "в",
           "text": "Дай ми да прочета тази книга!"
         }
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "NVO-2007-MAIN-4-09",
@@ -304,7 +342,10 @@
           "label": "в",
           "text": "Есента нашари листата на дърветата с пъстри цветове."
         }
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "NVO-2007-MAIN-4-10",
@@ -333,7 +374,10 @@
           "label": "в",
           "text": "приказка"
         }
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "NVO-2007-MAIN-4-11",
@@ -362,7 +406,10 @@
           "label": "в",
           "text": "цвете, стол, чаша"
         }
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "NVO-2007-MAIN-4-12",
@@ -391,7 +438,10 @@
           "label": "в",
           "text": "говоря, мълча, пиша"
         }
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "NVO-2007-MAIN-4-13",
@@ -420,7 +470,10 @@
           "label": "в",
           "text": "минало свършено време"
         }
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "NVO-2007-MAIN-4-14",
@@ -449,7 +502,10 @@
           "label": "в",
           "text": "гараж, патека, гъпка"
         }
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "NVO-2007-MAIN-4-15",
@@ -478,7 +534,10 @@
           "label": "в",
           "text": "Дърветата цъфтят през пролетта."
         }
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     }
   ],
   "appearances": [
@@ -575,7 +634,10 @@
         ],
         "images": [
           "nvo-2007-main-4-criteria-p4.png"
-        ]
+        ],
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -624,7 +686,10 @@
         "mode": "direct",
         "answer": "а",
         "maxPoints": 1,
-        "correctChoice": "а"
+        "correctChoice": "а",
+        "print": {
+          "images": []
+        }
       },
       "dependsOn": [
         "dictation"
@@ -676,7 +741,10 @@
         "mode": "direct",
         "answer": "в",
         "maxPoints": 1,
-        "correctChoice": "в"
+        "correctChoice": "в",
+        "print": {
+          "images": []
+        }
       },
       "dependsOn": [
         "dictation"
@@ -717,7 +785,10 @@
         "mode": "direct",
         "answer": "а",
         "maxPoints": 1,
-        "correctChoice": "а"
+        "correctChoice": "а",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -755,7 +826,10 @@
         "mode": "direct",
         "answer": "в",
         "maxPoints": 1,
-        "correctChoice": "в"
+        "correctChoice": "в",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -793,7 +867,10 @@
         "mode": "direct",
         "answer": "а",
         "maxPoints": 1,
-        "correctChoice": "а"
+        "correctChoice": "а",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -831,7 +908,10 @@
         "mode": "direct",
         "answer": "б",
         "maxPoints": 1,
-        "correctChoice": "б"
+        "correctChoice": "б",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -869,7 +949,10 @@
         "mode": "direct",
         "answer": "а",
         "maxPoints": 1,
-        "correctChoice": "а"
+        "correctChoice": "а",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -907,7 +990,10 @@
         "mode": "direct",
         "answer": "б",
         "maxPoints": 1,
-        "correctChoice": "б"
+        "correctChoice": "б",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -945,7 +1031,10 @@
         "mode": "direct",
         "answer": "в",
         "maxPoints": 1,
-        "correctChoice": "в"
+        "correctChoice": "в",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -983,7 +1072,10 @@
         "mode": "direct",
         "answer": "б",
         "maxPoints": 1,
-        "correctChoice": "б"
+        "correctChoice": "б",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -1021,7 +1113,10 @@
         "mode": "direct",
         "answer": "а",
         "maxPoints": 1,
-        "correctChoice": "а"
+        "correctChoice": "а",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -1059,7 +1154,10 @@
         "mode": "direct",
         "answer": "а",
         "maxPoints": 1,
-        "correctChoice": "а"
+        "correctChoice": "а",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -1097,7 +1195,10 @@
         "mode": "direct",
         "answer": "в",
         "maxPoints": 1,
-        "correctChoice": "в"
+        "correctChoice": "в",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -1135,7 +1236,10 @@
         "mode": "direct",
         "answer": "б",
         "maxPoints": 1,
-        "correctChoice": "б"
+        "correctChoice": "б",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -1173,7 +1277,10 @@
         "mode": "direct",
         "answer": "б",
         "maxPoints": 1,
-        "correctChoice": "б"
+        "correctChoice": "б",
+        "print": {
+          "images": []
+        }
       }
     }
   ]

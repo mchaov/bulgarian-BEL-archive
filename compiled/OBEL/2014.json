@@ -15,7 +15,12 @@
       "images": [
         "obel-2014-reg-5-passage-p1.png"
       ],
-      "credit": "Йордан Радичков, „Ако цветовете бяха сиви“"
+      "credit": "Йордан Радичков, „Ако цветовете бяха сиви“",
+      "print": {
+        "images": [],
+        "role": "passage",
+        "audience": "student"
+      }
     },
     {
       "id": "OBEL-2014-REG-7-instructions",
@@ -26,7 +31,12 @@
       "text": "УВАЖАЕМИ УЧЕНИЦИ,\nТестът съдържа 30 тестови задачи по български език и литература и отговор на литературен въпрос.\nТестовите задачи са два вида:\n• задачи с четири възможности за отговор, от които само един е верен;\n• задачи с кратък свободен отговор.\nОтговорите отбелязвайте със син/черен цвят на химикалката ВЪРХУ теста. Отбелязвания с молив НЕ се приемат за действителни.\nЗа да отбележите своя отговор, зачертайте със знака Х буквата на избрания от Вас отговор. Ако след това прецените, че първоначалният Ви отговор не е верен, запълнете с кръг буквата на грешния отговор и зачертайте със знака Х буквата на друг отговор, който приемате за верен.\nЗапомнете! Като действителен отговор на съответната задача се приема само този, чиято буква е зачертана с Х. За всяка задача трябва ясно да е отбелязан не повече от един действителен отговор.\nЗа задачите със свободен отговор са оставени празни редове. На това място запишете своя отговор. Ако след това прецените, че записаният от Вас свободен отговор не е верен, задраскайте го с хоризонтална черта и запишете над него отговора, който според Вас е правилен.\nОтговорът на литературния въпрос пишете върху допълнителните листове извън тестовата част. Вашият текст не трябва да надвишава три страници.\nПОЖЕЛАВАМЕ ВИ УСПЕШНА РАБОТА!",
       "images": [
         "obel-2014-reg-7-test-p1.png"
-      ]
+      ],
+      "print": {
+        "images": [],
+        "role": "paper-instruction",
+        "audience": "student"
+      }
     },
     {
       "id": "OBEL-2014-REG-7-choice-section",
@@ -37,7 +47,12 @@
       "text": "Въпроси с избираем отговор",
       "images": [
         "obel-2014-reg-7-test-p2.png"
-      ]
+      ],
+      "print": {
+        "images": [],
+        "role": "paper-instruction",
+        "audience": "student"
+      }
     },
     {
       "id": "OBEL-2014-REG-7-short-section",
@@ -48,7 +63,12 @@
       "text": "Въпроси с кратък свободен отговор",
       "images": [
         "obel-2014-reg-7-test-p5.png"
-      ]
+      ],
+      "print": {
+        "images": [],
+        "role": "paper-instruction",
+        "audience": "student"
+      }
     },
     {
       "id": "OBEL-2014-REG-7-antarctica",
@@ -61,7 +81,13 @@
       "images": [
         "obel-2014-reg-7-test-p3.png",
         "obel-2014-reg-7-test-p4.png"
-      ]
+      ],
+      "print": {
+        "images": [],
+        "role": "passage",
+        "audience": "student",
+        "text": "ТЕКСТ 1\nАнтарктида е континент, обграждащ Южния полюс на Земята. Заема централната част на географския регион Антарктика в Южното полукълбо и е опасан във всички посоки от Южния океан. С площ от приблизително 14 000 000 km² континентът е …………….. по големина в света след Азия, Африка, Северна и Южна Америка, и пред Европа и Австралия.\nОколо 98% от територията на Антарктида е покрита с лед със средна дебелина 1,6 км. Това е континентът с най-ниски средни температури, най-ниски валежи, най-силни ветрове и с най-голяма средна надморска височина. Цялата му територия представлява ледена пустиня, а минималните температури могат да достигнат -91°C. На континента оцеляват само приспособени към студа растения и животни като пингвини, перконоги, кръгли червеи, бавноходки, акари, много водорасли и други микроорганизми, както и някои представители на тундровата растителност.\nМакар че митове за неизвестна Южна земя съществуват още в древността, континентът Антарктида е видян за пръв път през 1820 година от руска експедиция. Въпреки това континентът остава почти непознат през целия XIX век заради своята враждебна природа, липсата на ценни ресурси и отдалечеността от населените части на света.\nПрез 1959 година 12 държави подписват Антарктическия договор, към който по-късно се присъединяват още 35 държави. Договорът забранява военната дейност, добиването на полезни изкопаеми, ядрените опити и използването на ядрена енергия, като предвижда мерки за защита на околната среда на Антарктида. Макар континентът да няма постоянни жители, по всяко време там пребивават от 1000 до 5000 души от много държави, живеещи в разпръснати из целия континент станции, в които се извършват изследвания в различни области на науката."
+      }
     },
     {
       "id": "OBEL-2014-REG-7-expedition",
@@ -72,7 +98,12 @@
       "text": "ТЕКСТ 2\nЗа Антарктида заминава двадесет и втората поредна българска експедиция, която се състои от 22 души и ще пребивава на остров Ливингстън.\nНа специална церемония бе връчено българското знаме на ръководителя на експедицията професор Пимпирев, който припомни: „Преди 20 години тръгнахме към Антарктида без никакви средства. Първата ни експедиция бе много тежка, но завърши успешно и всяка година нашата база се разраства – започнала от две къщички, сега тя е селище с всичко необходимо – православен храм, пощенски клон и условия за работа на около 20 учени от цял свят“.\nТой отбеляза, че финансирането на експедицията все още е крайно недостатъчно и тази година антарктиците няма да работят по нито един напълно български проект, а ще обединят усилията си с учени от Испания, Португалия и Монголия. Все пак професор Пимпирев се надява българската експедиция да получи дофинансиране в периода 2014 – 2020 г. по европейска програма, подпомагаща полярните изследвания.",
       "images": [
         "obel-2014-reg-7-test-p4.png"
-      ]
+      ],
+      "print": {
+        "images": [],
+        "role": "passage",
+        "audience": "student"
+      }
     },
     {
       "id": "OBEL-2014-REG-7-directions",
@@ -83,7 +114,13 @@
       "text": "Като имате предвид информацията от двата текста, изпълнете задачи 20. и 21. включително.",
       "images": [
         "obel-2014-reg-7-test-p5.png"
-      ]
+      ],
+      "print": {
+        "images": [],
+        "role": "instruction",
+        "audience": "student",
+        "text": "Използвайте информацията от двата текста."
+      }
     },
     {
       "id": "OBEL-2014-REG-7-literary-direction",
@@ -94,7 +131,27 @@
       "text": "Тест; отговор на литературен въпрос\nвърху „Немили-недраги“ на Иван Вазов",
       "images": [
         "obel-2014-reg-7-topic-p1.png"
-      ]
+      ],
+      "print": {
+        "images": [],
+        "role": "paper-instruction",
+        "audience": "student"
+      }
+    },
+    {
+      "id": "OBEL-2014-REG-7-antarctica-read",
+      "text": "Прочетете двата текста и изпълнете задачи от 12. до 22. включително.",
+      "documentId": "2ac4997121bf2644e8a389ab7296d19e840d6e0dce2a49d410ba15fad3c605ed",
+      "pages": [
+        3,
+        4
+      ],
+      "print": {
+        "images": [],
+        "role": "instruction",
+        "audience": "student",
+        "text": "Прочетете двата текста."
+      }
     }
   ],
   "problems": [
@@ -114,7 +171,10 @@
       ],
       "materialIds": [
         "OBEL-2014-REG-5-passage"
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "OBEL-2014-REG-7-01",
@@ -148,7 +208,10 @@
           "label": "Г",
           "text": "След конфликта двете момчета се зарекоха никога вече да не стъпват в този клуб."
         }
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "OBEL-2014-REG-7-02",
@@ -182,7 +245,10 @@
           "label": "Г",
           "text": "Без да се бавят и минута повече, децата забързано продължиха пътя си."
         }
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "OBEL-2014-REG-7-03",
@@ -216,7 +282,10 @@
           "label": "Г",
           "text": "Стотици прелетни птици търсеха спокоен кът, за да си отпочинат, да се нахранят и след това да продължат дългия път, който ги очакваше."
         }
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "OBEL-2014-REG-7-04",
@@ -251,7 +320,10 @@
           "label": "Г",
           "text": "Човек обмисля внимателно проблемите само ако е спокоен."
         }
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "OBEL-2014-REG-7-05",
@@ -286,7 +358,10 @@
           "label": "Г",
           "text": "Очевидно беше, че децата наблюдаваха птичката, която подскачаше около тях, търсейки трошици и искрено се забавляваха."
         }
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "OBEL-2014-REG-7-06",
@@ -320,7 +395,10 @@
           "label": "Г",
           "text": "закономерностите"
         }
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "OBEL-2014-REG-7-07",
@@ -354,7 +432,10 @@
           "label": "Г",
           "text": "Бащите им ги насърчават към творческа дейност."
         }
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "OBEL-2014-REG-7-08",
@@ -389,7 +470,10 @@
           "label": "Г",
           "text": "дълга и саможертвата"
         }
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "OBEL-2014-REG-7-09",
@@ -424,7 +508,10 @@
           "label": "Г",
           "text": "„Една българка“ – разказ"
         }
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "OBEL-2014-REG-7-10",
@@ -458,7 +545,10 @@
           "label": "Г",
           "text": "„...сега придошъл голям от дъждовете и къдравосребърен от вечерните лучи на слънцето...”"
         }
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "OBEL-2014-REG-7-11",
@@ -493,7 +583,10 @@
           "label": "Г",
           "text": "градация"
         }
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "OBEL-2014-REG-7-12",
@@ -509,6 +602,7 @@
       "materialIds": [
         "OBEL-2014-REG-7-instructions",
         "OBEL-2014-REG-7-choice-section",
+        "OBEL-2014-REG-7-antarctica-read",
         "OBEL-2014-REG-7-antarctica",
         "OBEL-2014-REG-7-expedition"
       ],
@@ -529,7 +623,10 @@
           "label": "Г",
           "text": "за Антарктическия договор"
         }
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "OBEL-2014-REG-7-13",
@@ -545,6 +642,7 @@
       "materialIds": [
         "OBEL-2014-REG-7-instructions",
         "OBEL-2014-REG-7-choice-section",
+        "OBEL-2014-REG-7-antarctica-read",
         "OBEL-2014-REG-7-antarctica",
         "OBEL-2014-REG-7-expedition"
       ],
@@ -565,7 +663,10 @@
           "label": "Г",
           "text": "Текст 1 и текст 2 представят информация за едно и също събитие."
         }
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "OBEL-2014-REG-7-14",
@@ -581,6 +682,7 @@
       "materialIds": [
         "OBEL-2014-REG-7-instructions",
         "OBEL-2014-REG-7-choice-section",
+        "OBEL-2014-REG-7-antarctica-read",
         "OBEL-2014-REG-7-antarctica",
         "OBEL-2014-REG-7-expedition"
       ],
@@ -601,7 +703,10 @@
           "label": "Г",
           "text": "Антарктическият договор е подписан от общо 47 държави."
         }
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "OBEL-2014-REG-7-15",
@@ -617,6 +722,7 @@
       "materialIds": [
         "OBEL-2014-REG-7-instructions",
         "OBEL-2014-REG-7-choice-section",
+        "OBEL-2014-REG-7-antarctica-read",
         "OBEL-2014-REG-7-antarctica",
         "OBEL-2014-REG-7-expedition"
       ],
@@ -637,7 +743,10 @@
           "label": "Г",
           "text": "През тази година в българската база ще бъде открит и пощенски клон."
         }
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "OBEL-2014-REG-7-16",
@@ -654,6 +763,7 @@
       "materialIds": [
         "OBEL-2014-REG-7-instructions",
         "OBEL-2014-REG-7-choice-section",
+        "OBEL-2014-REG-7-antarctica-read",
         "OBEL-2014-REG-7-antarctica",
         "OBEL-2014-REG-7-expedition"
       ],
@@ -674,7 +784,10 @@
           "label": "Г",
           "text": "обширно място, покрито с лед"
         }
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "OBEL-2014-REG-7-17",
@@ -691,6 +804,7 @@
       "materialIds": [
         "OBEL-2014-REG-7-instructions",
         "OBEL-2014-REG-7-choice-section",
+        "OBEL-2014-REG-7-antarctica-read",
         "OBEL-2014-REG-7-antarctica",
         "OBEL-2014-REG-7-expedition"
       ],
@@ -711,7 +825,10 @@
           "label": "Г",
           "text": "съчинително"
         }
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "OBEL-2014-REG-7-18",
@@ -727,6 +844,7 @@
       "materialIds": [
         "OBEL-2014-REG-7-instructions",
         "OBEL-2014-REG-7-choice-section",
+        "OBEL-2014-REG-7-antarctica-read",
         "OBEL-2014-REG-7-antarctica",
         "OBEL-2014-REG-7-expedition"
       ],
@@ -747,7 +865,10 @@
           "label": "Г",
           "text": "добиват полезни изкопаеми"
         }
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "OBEL-2014-REG-7-19",
@@ -764,9 +885,13 @@
       "materialIds": [
         "OBEL-2014-REG-7-instructions",
         "OBEL-2014-REG-7-short-section",
+        "OBEL-2014-REG-7-antarctica-read",
         "OBEL-2014-REG-7-antarctica",
         "OBEL-2014-REG-7-expedition"
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "OBEL-2014-REG-7-20",
@@ -782,10 +907,14 @@
       "materialIds": [
         "OBEL-2014-REG-7-instructions",
         "OBEL-2014-REG-7-short-section",
+        "OBEL-2014-REG-7-antarctica-read",
         "OBEL-2014-REG-7-antarctica",
         "OBEL-2014-REG-7-expedition",
         "OBEL-2014-REG-7-directions"
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "OBEL-2014-REG-7-21",
@@ -801,10 +930,14 @@
       "materialIds": [
         "OBEL-2014-REG-7-instructions",
         "OBEL-2014-REG-7-short-section",
+        "OBEL-2014-REG-7-antarctica-read",
         "OBEL-2014-REG-7-antarctica",
         "OBEL-2014-REG-7-expedition",
         "OBEL-2014-REG-7-directions"
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "OBEL-2014-REG-7-22",
@@ -821,9 +954,13 @@
       "materialIds": [
         "OBEL-2014-REG-7-instructions",
         "OBEL-2014-REG-7-short-section",
+        "OBEL-2014-REG-7-antarctica-read",
         "OBEL-2014-REG-7-antarctica",
         "OBEL-2014-REG-7-expedition"
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "OBEL-2014-REG-7-23",
@@ -841,7 +978,10 @@
       "materialIds": [
         "OBEL-2014-REG-7-instructions",
         "OBEL-2014-REG-7-short-section"
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "OBEL-2014-REG-7-24",
@@ -857,7 +997,11 @@
       "materialIds": [
         "OBEL-2014-REG-7-instructions",
         "OBEL-2014-REG-7-short-section"
-      ]
+      ],
+      "print": {
+        "images": [],
+        "text": "Запишете един синонимен израз на подчертаното фразеологично словосъчетание в изречението.\nТой <u>зяпаше в устата</u> на разказвача и ловеше жадно всяка негова дума."
+      }
     },
     {
       "id": "OBEL-2014-REG-7-25",
@@ -875,7 +1019,10 @@
       "materialIds": [
         "OBEL-2014-REG-7-instructions",
         "OBEL-2014-REG-7-short-section"
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "OBEL-2014-REG-7-26",
@@ -892,7 +1039,10 @@
       "materialIds": [
         "OBEL-2014-REG-7-instructions",
         "OBEL-2014-REG-7-short-section"
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "OBEL-2014-REG-7-27",
@@ -912,7 +1062,10 @@
       "materialIds": [
         "OBEL-2014-REG-7-instructions",
         "OBEL-2014-REG-7-short-section"
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "OBEL-2014-REG-7-28",
@@ -929,7 +1082,10 @@
       "materialIds": [
         "OBEL-2014-REG-7-instructions",
         "OBEL-2014-REG-7-short-section"
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "OBEL-2014-REG-7-29",
@@ -946,7 +1102,13 @@
       "materialIds": [
         "OBEL-2014-REG-7-instructions",
         "OBEL-2014-REG-7-short-section"
-      ]
+      ],
+      "print": {
+        "images": [
+          "obel-2014-reg-7-test-p7-29-print.png"
+        ],
+        "text": "Запишете на съответното място в таблицата името на героя, за когото се отнася съответната характеристика:"
+      }
     },
     {
       "id": "OBEL-2014-REG-7-30",
@@ -962,7 +1124,13 @@
       "materialIds": [
         "OBEL-2014-REG-7-instructions",
         "OBEL-2014-REG-7-short-section"
-      ]
+      ],
+      "print": {
+        "images": [
+          "obel-2014-reg-7-test-p7-30-print.png"
+        ],
+        "text": "Срещу всеки цитат запишете в таблицата заглавието на съответната творба:"
+      }
     },
     {
       "id": "OBEL-2014-REG-7-literary",
@@ -980,7 +1148,10 @@
       "materialIds": [
         "OBEL-2014-REG-7-instructions",
         "OBEL-2014-REG-7-literary-direction"
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "OBEL-2014-REG-8-composition",
@@ -994,7 +1165,10 @@
       "responseType": "extended",
       "images": [
         "obel-2014-reg-8-topic-p1.png"
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "OBEL-2014-REG-9-composition",
@@ -1008,7 +1182,10 @@
       "responseType": "extended",
       "images": [
         "obel-2014-reg-9-topic-p1.png"
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "OBEL-2014-REG-10-composition",
@@ -1022,7 +1199,10 @@
       "responseType": "extended",
       "images": [
         "obel-2014-reg-10-topic-p1.png"
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "OBEL-2014-REG-11-composition",
@@ -1036,7 +1216,10 @@
       "responseType": "extended",
       "images": [
         "obel-2014-reg-11-topic-p1.png"
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "OBEL-2014-REG-12-composition",
@@ -1050,7 +1233,10 @@
       "responseType": "extended",
       "images": [
         "obel-2014-reg-12-topic-p1.png"
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     }
   ],
   "appearances": [
@@ -1090,7 +1276,10 @@
         "note": "No official example, key or scoring criteria for this retelling accompany the supplied text.",
         "checkedUrls": [
           "https://www.mon.bg/dyasno-menyu/olimpiadi-i-sastezaniya/izpitni-materiali-i-resheniya/arhiv-izpitni-materiali-i-resheniya-po-predmeti-za-olimpiadi-i-natsionalni-sastezaniya/balgarski-ezik-i-literatura/"
-        ]
+        ],
+        "print": {
+          "images": []
+        }
       },
       "credit": "Йордан Радичков, „Ако цветовете бяха сиви“"
     },
@@ -1119,7 +1308,10 @@
         "note": "No official key, example or scoring criteria for this question are present in the supplied grade 7 test or topic sheet.",
         "checkedUrls": [
           "https://www.mon.bg/dyasno-menyu/olimpiadi-i-sastezaniya/izpitni-materiali-i-resheniya/arhiv-izpitni-materiali-i-resheniya-po-predmeti-za-olimpiadi-i-natsionalni-sastezaniya/balgarski-ezik-i-literatura/"
-        ]
+        ],
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -1147,7 +1339,10 @@
         "note": "No official key, example or scoring criteria for this question are present in the supplied grade 7 test or topic sheet.",
         "checkedUrls": [
           "https://www.mon.bg/dyasno-menyu/olimpiadi-i-sastezaniya/izpitni-materiali-i-resheniya/arhiv-izpitni-materiali-i-resheniya-po-predmeti-za-olimpiadi-i-natsionalni-sastezaniya/balgarski-ezik-i-literatura/"
-        ]
+        ],
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -1175,7 +1370,10 @@
         "note": "No official key, example or scoring criteria for this question are present in the supplied grade 7 test or topic sheet.",
         "checkedUrls": [
           "https://www.mon.bg/dyasno-menyu/olimpiadi-i-sastezaniya/izpitni-materiali-i-resheniya/arhiv-izpitni-materiali-i-resheniya-po-predmeti-za-olimpiadi-i-natsionalni-sastezaniya/balgarski-ezik-i-literatura/"
-        ]
+        ],
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -1203,7 +1401,10 @@
         "note": "No official key, example or scoring criteria for this question are present in the supplied grade 7 test or topic sheet.",
         "checkedUrls": [
           "https://www.mon.bg/dyasno-menyu/olimpiadi-i-sastezaniya/izpitni-materiali-i-resheniya/arhiv-izpitni-materiali-i-resheniya-po-predmeti-za-olimpiadi-i-natsionalni-sastezaniya/balgarski-ezik-i-literatura/"
-        ]
+        ],
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -1231,7 +1432,10 @@
         "note": "No official key, example or scoring criteria for this question are present in the supplied grade 7 test or topic sheet.",
         "checkedUrls": [
           "https://www.mon.bg/dyasno-menyu/olimpiadi-i-sastezaniya/izpitni-materiali-i-resheniya/arhiv-izpitni-materiali-i-resheniya-po-predmeti-za-olimpiadi-i-natsionalni-sastezaniya/balgarski-ezik-i-literatura/"
-        ]
+        ],
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -1259,7 +1463,10 @@
         "note": "No official key, example or scoring criteria for this question are present in the supplied grade 7 test or topic sheet.",
         "checkedUrls": [
           "https://www.mon.bg/dyasno-menyu/olimpiadi-i-sastezaniya/izpitni-materiali-i-resheniya/arhiv-izpitni-materiali-i-resheniya-po-predmeti-za-olimpiadi-i-natsionalni-sastezaniya/balgarski-ezik-i-literatura/"
-        ]
+        ],
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -1287,7 +1494,10 @@
         "note": "No official key, example or scoring criteria for this question are present in the supplied grade 7 test or topic sheet.",
         "checkedUrls": [
           "https://www.mon.bg/dyasno-menyu/olimpiadi-i-sastezaniya/izpitni-materiali-i-resheniya/arhiv-izpitni-materiali-i-resheniya-po-predmeti-za-olimpiadi-i-natsionalni-sastezaniya/balgarski-ezik-i-literatura/"
-        ]
+        ],
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -1315,7 +1525,10 @@
         "note": "No official key, example or scoring criteria for this question are present in the supplied grade 7 test or topic sheet.",
         "checkedUrls": [
           "https://www.mon.bg/dyasno-menyu/olimpiadi-i-sastezaniya/izpitni-materiali-i-resheniya/arhiv-izpitni-materiali-i-resheniya-po-predmeti-za-olimpiadi-i-natsionalni-sastezaniya/balgarski-ezik-i-literatura/"
-        ]
+        ],
+        "print": {
+          "images": []
+        }
       },
       "credit": "„На прощаване в 1868 г.“"
     },
@@ -1344,7 +1557,10 @@
         "note": "No official key, example or scoring criteria for this question are present in the supplied grade 7 test or topic sheet.",
         "checkedUrls": [
           "https://www.mon.bg/dyasno-menyu/olimpiadi-i-sastezaniya/izpitni-materiali-i-resheniya/arhiv-izpitni-materiali-i-resheniya-po-predmeti-za-olimpiadi-i-natsionalni-sastezaniya/balgarski-ezik-i-literatura/"
-        ]
+        ],
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -1372,7 +1588,10 @@
         "note": "No official key, example or scoring criteria for this question are present in the supplied grade 7 test or topic sheet.",
         "checkedUrls": [
           "https://www.mon.bg/dyasno-menyu/olimpiadi-i-sastezaniya/izpitni-materiali-i-resheniya/arhiv-izpitni-materiali-i-resheniya-po-predmeti-za-olimpiadi-i-natsionalni-sastezaniya/balgarski-ezik-i-literatura/"
-        ]
+        ],
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -1400,7 +1619,10 @@
         "note": "No official key, example or scoring criteria for this question are present in the supplied grade 7 test or topic sheet.",
         "checkedUrls": [
           "https://www.mon.bg/dyasno-menyu/olimpiadi-i-sastezaniya/izpitni-materiali-i-resheniya/arhiv-izpitni-materiali-i-resheniya-po-predmeti-za-olimpiadi-i-natsionalni-sastezaniya/balgarski-ezik-i-literatura/"
-        ]
+        ],
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -1428,7 +1650,10 @@
         "note": "No official key, example or scoring criteria for this question are present in the supplied grade 7 test or topic sheet.",
         "checkedUrls": [
           "https://www.mon.bg/dyasno-menyu/olimpiadi-i-sastezaniya/izpitni-materiali-i-resheniya/arhiv-izpitni-materiali-i-resheniya-po-predmeti-za-olimpiadi-i-natsionalni-sastezaniya/balgarski-ezik-i-literatura/"
-        ]
+        ],
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -1456,7 +1681,10 @@
         "note": "No official key, example or scoring criteria for this question are present in the supplied grade 7 test or topic sheet.",
         "checkedUrls": [
           "https://www.mon.bg/dyasno-menyu/olimpiadi-i-sastezaniya/izpitni-materiali-i-resheniya/arhiv-izpitni-materiali-i-resheniya-po-predmeti-za-olimpiadi-i-natsionalni-sastezaniya/balgarski-ezik-i-literatura/"
-        ]
+        ],
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -1484,7 +1712,10 @@
         "note": "No official key, example or scoring criteria for this question are present in the supplied grade 7 test or topic sheet.",
         "checkedUrls": [
           "https://www.mon.bg/dyasno-menyu/olimpiadi-i-sastezaniya/izpitni-materiali-i-resheniya/arhiv-izpitni-materiali-i-resheniya-po-predmeti-za-olimpiadi-i-natsionalni-sastezaniya/balgarski-ezik-i-literatura/"
-        ]
+        ],
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -1512,7 +1743,10 @@
         "note": "No official key, example or scoring criteria for this question are present in the supplied grade 7 test or topic sheet.",
         "checkedUrls": [
           "https://www.mon.bg/dyasno-menyu/olimpiadi-i-sastezaniya/izpitni-materiali-i-resheniya/arhiv-izpitni-materiali-i-resheniya-po-predmeti-za-olimpiadi-i-natsionalni-sastezaniya/balgarski-ezik-i-literatura/"
-        ]
+        ],
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -1540,7 +1774,10 @@
         "note": "No official key, example or scoring criteria for this question are present in the supplied grade 7 test or topic sheet.",
         "checkedUrls": [
           "https://www.mon.bg/dyasno-menyu/olimpiadi-i-sastezaniya/izpitni-materiali-i-resheniya/arhiv-izpitni-materiali-i-resheniya-po-predmeti-za-olimpiadi-i-natsionalni-sastezaniya/balgarski-ezik-i-literatura/"
-        ]
+        ],
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -1568,7 +1805,10 @@
         "note": "No official key, example or scoring criteria for this question are present in the supplied grade 7 test or topic sheet.",
         "checkedUrls": [
           "https://www.mon.bg/dyasno-menyu/olimpiadi-i-sastezaniya/izpitni-materiali-i-resheniya/arhiv-izpitni-materiali-i-resheniya-po-predmeti-za-olimpiadi-i-natsionalni-sastezaniya/balgarski-ezik-i-literatura/"
-        ]
+        ],
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -1596,7 +1836,10 @@
         "note": "No official key, example or scoring criteria for this question are present in the supplied grade 7 test or topic sheet.",
         "checkedUrls": [
           "https://www.mon.bg/dyasno-menyu/olimpiadi-i-sastezaniya/izpitni-materiali-i-resheniya/arhiv-izpitni-materiali-i-resheniya-po-predmeti-za-olimpiadi-i-natsionalni-sastezaniya/balgarski-ezik-i-literatura/"
-        ]
+        ],
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -1624,7 +1867,10 @@
         "note": "No official key, example or scoring criteria for this question are present in the supplied grade 7 test or topic sheet.",
         "checkedUrls": [
           "https://www.mon.bg/dyasno-menyu/olimpiadi-i-sastezaniya/izpitni-materiali-i-resheniya/arhiv-izpitni-materiali-i-resheniya-po-predmeti-za-olimpiadi-i-natsionalni-sastezaniya/balgarski-ezik-i-literatura/"
-        ]
+        ],
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -1652,7 +1898,10 @@
         "note": "No official key, example or scoring criteria for this question are present in the supplied grade 7 test or topic sheet.",
         "checkedUrls": [
           "https://www.mon.bg/dyasno-menyu/olimpiadi-i-sastezaniya/izpitni-materiali-i-resheniya/arhiv-izpitni-materiali-i-resheniya-po-predmeti-za-olimpiadi-i-natsionalni-sastezaniya/balgarski-ezik-i-literatura/"
-        ]
+        ],
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -1680,7 +1929,10 @@
         "note": "No official key, example or scoring criteria for this question are present in the supplied grade 7 test or topic sheet.",
         "checkedUrls": [
           "https://www.mon.bg/dyasno-menyu/olimpiadi-i-sastezaniya/izpitni-materiali-i-resheniya/arhiv-izpitni-materiali-i-resheniya-po-predmeti-za-olimpiadi-i-natsionalni-sastezaniya/balgarski-ezik-i-literatura/"
-        ]
+        ],
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -1708,7 +1960,10 @@
         "note": "No official key, example or scoring criteria for this question are present in the supplied grade 7 test or topic sheet.",
         "checkedUrls": [
           "https://www.mon.bg/dyasno-menyu/olimpiadi-i-sastezaniya/izpitni-materiali-i-resheniya/arhiv-izpitni-materiali-i-resheniya-po-predmeti-za-olimpiadi-i-natsionalni-sastezaniya/balgarski-ezik-i-literatura/"
-        ]
+        ],
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -1736,7 +1991,10 @@
         "note": "No official key, example or scoring criteria for this question are present in the supplied grade 7 test or topic sheet.",
         "checkedUrls": [
           "https://www.mon.bg/dyasno-menyu/olimpiadi-i-sastezaniya/izpitni-materiali-i-resheniya/arhiv-izpitni-materiali-i-resheniya-po-predmeti-za-olimpiadi-i-natsionalni-sastezaniya/balgarski-ezik-i-literatura/"
-        ]
+        ],
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -1764,7 +2022,10 @@
         "note": "No official key, example or scoring criteria for this question are present in the supplied grade 7 test or topic sheet.",
         "checkedUrls": [
           "https://www.mon.bg/dyasno-menyu/olimpiadi-i-sastezaniya/izpitni-materiali-i-resheniya/arhiv-izpitni-materiali-i-resheniya-po-predmeti-za-olimpiadi-i-natsionalni-sastezaniya/balgarski-ezik-i-literatura/"
-        ]
+        ],
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -1792,7 +2053,10 @@
         "note": "No official key, example or scoring criteria for this question are present in the supplied grade 7 test or topic sheet.",
         "checkedUrls": [
           "https://www.mon.bg/dyasno-menyu/olimpiadi-i-sastezaniya/izpitni-materiali-i-resheniya/arhiv-izpitni-materiali-i-resheniya-po-predmeti-za-olimpiadi-i-natsionalni-sastezaniya/balgarski-ezik-i-literatura/"
-        ]
+        ],
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -1820,7 +2084,10 @@
         "note": "No official key, example or scoring criteria for this question are present in the supplied grade 7 test or topic sheet.",
         "checkedUrls": [
           "https://www.mon.bg/dyasno-menyu/olimpiadi-i-sastezaniya/izpitni-materiali-i-resheniya/arhiv-izpitni-materiali-i-resheniya-po-predmeti-za-olimpiadi-i-natsionalni-sastezaniya/balgarski-ezik-i-literatura/"
-        ]
+        ],
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -1848,7 +2115,10 @@
         "note": "No official key, example or scoring criteria for this question are present in the supplied grade 7 test or topic sheet.",
         "checkedUrls": [
           "https://www.mon.bg/dyasno-menyu/olimpiadi-i-sastezaniya/izpitni-materiali-i-resheniya/arhiv-izpitni-materiali-i-resheniya-po-predmeti-za-olimpiadi-i-natsionalni-sastezaniya/balgarski-ezik-i-literatura/"
-        ]
+        ],
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -1876,7 +2146,10 @@
         "note": "No official key, example or scoring criteria for this question are present in the supplied grade 7 test or topic sheet.",
         "checkedUrls": [
           "https://www.mon.bg/dyasno-menyu/olimpiadi-i-sastezaniya/izpitni-materiali-i-resheniya/arhiv-izpitni-materiali-i-resheniya-po-predmeti-za-olimpiadi-i-natsionalni-sastezaniya/balgarski-ezik-i-literatura/"
-        ]
+        ],
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -1904,7 +2177,10 @@
         "note": "No official key, example or scoring criteria for this question are present in the supplied grade 7 test or topic sheet.",
         "checkedUrls": [
           "https://www.mon.bg/dyasno-menyu/olimpiadi-i-sastezaniya/izpitni-materiali-i-resheniya/arhiv-izpitni-materiali-i-resheniya-po-predmeti-za-olimpiadi-i-natsionalni-sastezaniya/balgarski-ezik-i-literatura/"
-        ]
+        ],
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -1932,7 +2208,10 @@
         "note": "No official key, example or scoring criteria for this question are present in the supplied grade 7 test or topic sheet.",
         "checkedUrls": [
           "https://www.mon.bg/dyasno-menyu/olimpiadi-i-sastezaniya/izpitni-materiali-i-resheniya/arhiv-izpitni-materiali-i-resheniya-po-predmeti-za-olimpiadi-i-natsionalni-sastezaniya/balgarski-ezik-i-literatura/"
-        ]
+        ],
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -1971,7 +2250,10 @@
         "note": "The ministry test and topic sheet supply no grading guidance for the separate literary response.",
         "checkedUrls": [
           "https://www.mon.bg/dyasno-menyu/olimpiadi-i-sastezaniya/izpitni-materiali-i-resheniya/arhiv-izpitni-materiali-i-resheniya-po-predmeti-za-olimpiadi-i-natsionalni-sastezaniya/balgarski-ezik-i-literatura/"
-        ]
+        ],
+        "print": {
+          "images": []
+        }
       },
       "credit": "Иван Вазов, „Немили-недраги“"
     },
@@ -2000,7 +2282,10 @@
         "note": "The topic sheet supplies no model response or scoring criteria for this writing task.",
         "checkedUrls": [
           "https://www.mon.bg/dyasno-menyu/olimpiadi-i-sastezaniya/izpitni-materiali-i-resheniya/arhiv-izpitni-materiali-i-resheniya-po-predmeti-za-olimpiadi-i-natsionalni-sastezaniya/balgarski-ezik-i-literatura/"
-        ]
+        ],
+        "print": {
+          "images": []
+        }
       },
       "credit": "Николай Лилиев, „Тихият пролетен дъжд”"
     },
@@ -2029,7 +2314,10 @@
         "note": "The topic sheet supplies no model response or scoring criteria for this writing task.",
         "checkedUrls": [
           "https://www.mon.bg/dyasno-menyu/olimpiadi-i-sastezaniya/izpitni-materiali-i-resheniya/arhiv-izpitni-materiali-i-resheniya-po-predmeti-za-olimpiadi-i-natsionalni-sastezaniya/balgarski-ezik-i-literatura/"
-        ]
+        ],
+        "print": {
+          "images": []
+        }
       },
       "credit": "Софокъл, „Едип цар”"
     },
@@ -2058,7 +2346,10 @@
         "note": "The topic sheet supplies no model response or scoring criteria for this writing task.",
         "checkedUrls": [
           "https://www.mon.bg/dyasno-menyu/olimpiadi-i-sastezaniya/izpitni-materiali-i-resheniya/arhiv-izpitni-materiali-i-resheniya-po-predmeti-za-olimpiadi-i-natsionalni-sastezaniya/balgarski-ezik-i-literatura/"
-        ]
+        ],
+        "print": {
+          "images": []
+        }
       },
       "credit": "Шекспир, „Хамлет”"
     },
@@ -2087,7 +2378,10 @@
         "note": "The topic sheet supplies no model response or scoring criteria for this writing task.",
         "checkedUrls": [
           "https://www.mon.bg/dyasno-menyu/olimpiadi-i-sastezaniya/izpitni-materiali-i-resheniya/arhiv-izpitni-materiali-i-resheniya-po-predmeti-za-olimpiadi-i-natsionalni-sastezaniya/balgarski-ezik-i-literatura/"
-        ]
+        ],
+        "print": {
+          "images": []
+        }
       },
       "credit": "Христо Ботев, „До моето първо либе”"
     },
@@ -2116,7 +2410,10 @@
         "note": "The topic sheet supplies no model response or scoring criteria for this writing task.",
         "checkedUrls": [
           "https://www.mon.bg/dyasno-menyu/olimpiadi-i-sastezaniya/izpitni-materiali-i-resheniya/arhiv-izpitni-materiali-i-resheniya-po-predmeti-za-olimpiadi-i-natsionalni-sastezaniya/balgarski-ezik-i-literatura/"
-        ]
+        ],
+        "print": {
+          "images": []
+        }
       },
       "credit": "Атанас Далчев, „Повест“"
     }

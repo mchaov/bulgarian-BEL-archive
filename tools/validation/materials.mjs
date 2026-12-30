@@ -24,10 +24,13 @@ export function checkPages(doc, pages, label) {
 
 export function dependencies(paper, appearance) {
   const index = paper.positions.findIndex(row => row.position === appearance.position);
+  let last = -1;
   for (const number of appearance.dependsOn ?? []) {
-    if (!paper.positions.slice(0, index).some(row => row.position === number && row.problemId)) {
-      throw Error('Expected earlier published dependency ' + paper.id + '/' + number);
+    const at = paper.positions.findIndex(row => row.position === number && row.problemId);
+    if (at <= last || at >= index) {
+      throw Error('Expected earlier published dependency ' + paper.id + '/' + number + ' in dependsOn in register order');
     }
+    last = at;
   }
 }
 

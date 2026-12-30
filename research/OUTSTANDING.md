@@ -28,10 +28,7 @@ The watch list has 0 checks to retry or review and 0 pages awaiting a first chec
 
 ## Queued documents
 
-- DZI · 2009 · MAY · <https://www.mon.bg/nfs/2018/01/09_05_dzi_bel.zip>
-- DZI · 2008 · MAY · <https://www.mon.bg/nfs/2018/01/bel_2008.zip>
-- DZI · 2008 · AUG · <https://www.mon.bg/nfs/2018/01/bel_sept_2008.zip>
-- DZI · 2007 · TRIAL · <https://www.mon.bg/nfs/2018/01/bel_dzi_2007.zip>
+No documents are queued.
 
 ## Hosts awaiting approval
 

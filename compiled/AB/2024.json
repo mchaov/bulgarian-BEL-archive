@@ -11,7 +11,12 @@
       "pages": [
         1
       ],
-      "documentId": "630b78f4c0be0622ed57161bbfa4e5570e0ec13275fbd60042c241b2aa0e5dbf"
+      "documentId": "630b78f4c0be0622ed57161bbfa4e5570e0ec13275fbd60042c241b2aa0e5dbf",
+      "print": {
+        "images": [],
+        "role": "passage",
+        "audience": "student"
+      }
     }
   ],
   "problems": [
@@ -29,7 +34,10 @@
       ],
       "images": [
         "ab-2024-g3-ant.png"
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "AB-2024-3-02",
@@ -39,7 +47,10 @@
         "interpretation",
         "writing"
       ],
-      "responseType": "short"
+      "responseType": "short",
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "AB-2024-3-03",
@@ -51,7 +62,13 @@
       "responseType": "marking",
       "images": [
         "ab-2024-g3-birds.png"
-      ]
+      ],
+      "print": {
+        "images": [
+          "ab-2024-g3-birds.png"
+        ],
+        "text": "Огради фигурите, в които откриваш форми на спомагателния глагол СЪМ."
+      }
     },
     {
       "id": "AB-2024-3-04",
@@ -77,7 +94,12 @@
           "label": "В",
           "text": "съобщително"
         }
-      ]
+      ],
+      "print": {
+        "images": [
+          "ab-2024-g3-bird.png"
+        ]
+      }
     },
     {
       "id": "AB-2024-3-05",
@@ -101,7 +123,10 @@
           "label": "В",
           "text": "каменен, странен, временен"
         }
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "AB-2024-3-06",
@@ -113,7 +138,13 @@
       "responseType": "completion",
       "images": [
         "ab-2024-g3-pronouns.png"
-      ]
+      ],
+      "print": {
+        "images": [
+          "ab-2024-g3-pronouns.png"
+        ],
+        "text": "Запиши подходящо лично местоимение."
+      }
     },
     {
       "id": "AB-2024-3-07",
@@ -126,7 +157,10 @@
       "responseType": "correction",
       "images": [
         "ab-2024-g3-recipe.png"
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "AB-2024-3-08",
@@ -139,7 +173,13 @@
       "responseType": "completion",
       "images": [
         "ab-2024-g3-animals.png"
-      ]
+      ],
+      "print": {
+        "images": [
+          "ab-2024-g3-animals.png"
+        ],
+        "text": "Запиши подходящи прилагателни имена към всяко от дадените съществителни."
+      }
     },
     {
       "id": "AB-2024-3-09",
@@ -149,7 +189,10 @@
         "syntax",
         "writing"
       ],
-      "responseType": "short"
+      "responseType": "short",
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "AB-2024-3-10",
@@ -161,7 +204,10 @@
       "responseType": "marking",
       "images": [
         "ab-2024-g3-odd-word.png"
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "AB-2024-3-11",
@@ -187,7 +233,12 @@
           "label": "В",
           "text": "4"
         }
-      ]
+      ],
+      "print": {
+        "images": [
+          "ab-2024-g3-running-child.png"
+        ]
+      }
     },
     {
       "id": "AB-2024-3-12",
@@ -212,7 +263,10 @@
           "label": "В",
           "text": "разкази за деца"
         }
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "AB-2024-1-01",
@@ -224,7 +278,10 @@
       "responseType": "marking",
       "images": [
         "ab-2024-g1-01.png"
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "AB-2024-1-02",
@@ -236,7 +293,10 @@
       "responseType": "completion",
       "images": [
         "ab-2024-g1-02.png"
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "AB-2024-1-03",
@@ -248,7 +308,10 @@
       "responseType": "ordering",
       "images": [
         "ab-2024-g1-03.png"
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "AB-2024-1-04",
@@ -260,7 +323,10 @@
       "responseType": "matching",
       "images": [
         "ab-2024-g1-04.png"
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "AB-2024-1-05",
@@ -272,7 +338,10 @@
       "responseType": "marking",
       "images": [
         "ab-2024-g1-05.png"
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "AB-2024-1-06",
@@ -284,7 +353,12 @@
       "responseType": "marking",
       "images": [
         "ab-2024-g1-06.png"
-      ]
+      ],
+      "print": {
+        "images": [
+          "ab-2024-g1-06-print.png"
+        ]
+      }
     },
     {
       "id": "AB-2024-1-07",
@@ -296,7 +370,13 @@
       "responseType": "marking",
       "images": [
         "ab-2024-g1-07.png"
-      ]
+      ],
+      "print": {
+        "images": [
+          "ab-2024-g1-07-print.png"
+        ],
+        "text": "Оцвети гласните с червен цвят."
+      }
     },
     {
       "id": "AB-2024-1-08",
@@ -308,7 +388,13 @@
       "responseType": "completion",
       "images": [
         "ab-2024-g1-08.png"
-      ]
+      ],
+      "print": {
+        "images": [
+          "ab-2024-g1-08-print.png"
+        ],
+        "text": "От първата сричка на дадените думи състави нова дума\nи я запиши. Оцвети рисунката."
+      }
     },
     {
       "id": "AB-2024-1-09",
@@ -320,7 +406,10 @@
       "responseType": "completion",
       "images": [
         "ab-2024-g1-09.png"
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "AB-2024-1-10",
@@ -332,7 +421,10 @@
       "responseType": "completion",
       "images": [
         "ab-2024-g1-10.png"
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "AB-2024-2-01",
@@ -344,7 +436,10 @@
       "responseType": "marking",
       "images": [
         "ab-2024-g2-01.png"
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "AB-2024-2-02",
@@ -356,7 +451,13 @@
       "responseType": "matching",
       "images": [
         "ab-2024-g2-02.png"
-      ]
+      ],
+      "print": {
+        "images": [
+          "ab-2024-g2-02-print.png"
+        ],
+        "text": "Свържи така, че да се получи народна мъдрост."
+      }
     },
     {
       "id": "AB-2024-2-03",
@@ -368,7 +469,10 @@
       "responseType": "marking",
       "images": [
         "ab-2024-g2-03.png"
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "AB-2024-2-04",
@@ -380,7 +484,10 @@
       "responseType": "short",
       "images": [
         "ab-2024-g2-04.png"
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "AB-2024-2-05",
@@ -392,7 +499,13 @@
       "responseType": "marking",
       "images": [
         "ab-2024-g2-05.png"
-      ]
+      ],
+      "print": {
+        "images": [
+          "ab-2024-g2-05-print.png"
+        ],
+        "text": "Зачеркни излишната буква така, че да е вярно."
+      }
     },
     {
       "id": "AB-2024-2-06",
@@ -404,7 +517,13 @@
       "responseType": "matching",
       "images": [
         "ab-2024-g2-06.png"
-      ]
+      ],
+      "print": {
+        "images": [
+          "ab-2024-g2-06-print.png"
+        ],
+        "text": "Коя пчела в кой кошер ще влезе? Свържи."
+      }
     },
     {
       "id": "AB-2024-2-07",
@@ -416,7 +535,10 @@
       "responseType": "correction",
       "images": [
         "ab-2024-g2-07.png"
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "AB-2024-2-08",
@@ -442,7 +564,10 @@
           "label": "В",
           "text": "грее, свети, блести"
         }
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "AB-2024-2-09",
@@ -454,7 +579,10 @@
       "responseType": "correction",
       "images": [
         "ab-2024-g2-09.png"
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "AB-2024-2-10",
@@ -480,7 +608,10 @@
           "label": "В",
           "text": "Разходка в парка"
         }
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "AB-2024-2-11",
@@ -492,7 +623,10 @@
       "responseType": "matching",
       "images": [
         "ab-2024-g2-11.png"
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "AB-2024-4-01",
@@ -504,7 +638,10 @@
       "responseType": "marking",
       "images": [
         "ab-2024-g4-01.png"
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "AB-2024-4-02",
@@ -516,7 +653,13 @@
       "responseType": "marking",
       "images": [
         "ab-2024-g4-02.png"
-      ]
+      ],
+      "print": {
+        "images": [
+          "ab-2024-g4-02-print.png"
+        ],
+        "text": "Открий поне три сродни думи в игрословицата и ги\nогради."
+      }
     },
     {
       "id": "AB-2024-4-03",
@@ -528,7 +671,10 @@
       "responseType": "marking",
       "images": [
         "ab-2024-g4-03.png"
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "AB-2024-4-04",
@@ -540,7 +686,10 @@
       "responseType": "matching",
       "images": [
         "ab-2024-g4-04.png"
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "AB-2024-4-05",
@@ -552,7 +701,13 @@
       "responseType": "matching",
       "images": [
         "ab-2024-g4-05.png"
-      ]
+      ],
+      "print": {
+        "images": [
+          "ab-2024-g4-05-print.png"
+        ],
+        "text": "Свържи имената на писателите, както е показано."
+      }
     },
     {
       "id": "AB-2024-4-06",
@@ -564,7 +719,10 @@
       "responseType": "short",
       "images": [
         "ab-2024-g4-06.png"
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "AB-2024-4-07",
@@ -576,7 +734,10 @@
       "responseType": "short",
       "images": [
         "ab-2024-g4-07.png"
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "AB-2024-4-08",
@@ -588,7 +749,13 @@
       "responseType": "short",
       "images": [
         "ab-2024-g4-08.png"
-      ]
+      ],
+      "print": {
+        "images": [
+          "ab-2024-g4-08-print.png"
+        ],
+        "text": "Кой с кого си играе? Запиши."
+      }
     },
     {
       "id": "AB-2024-4-09",
@@ -600,7 +767,10 @@
       "responseType": "short",
       "images": [
         "ab-2024-g4-09.png"
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "AB-2024-4-10",
@@ -612,7 +782,10 @@
       "responseType": "short",
       "images": [
         "ab-2024-g4-10.png"
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "AB-2024-4-11",
@@ -624,7 +797,10 @@
       "responseType": "marking",
       "images": [
         "ab-2024-g4-11.png"
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "AB-2024-4-12",
@@ -636,7 +812,13 @@
       "responseType": "completion",
       "images": [
         "ab-2024-g4-12.png"
-      ]
+      ],
+      "print": {
+        "images": [
+          "ab-2024-g4-12-print.png"
+        ],
+        "text": "Попълни таблицата."
+      }
     }
   ],
   "appearances": [
@@ -669,7 +851,10 @@
           "https://www.sbnu.org/az-i-bukvite/",
           "https://www.sbnu.org/za-uchiteli-i-roditeli/reglament/"
         ],
-        "missingEvidence": "Official answers or marking criteria for the March 2024 grade 3 paper."
+        "missingEvidence": "Official answers or marking criteria for the March 2024 grade 3 paper.",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -701,7 +886,10 @@
           "https://www.sbnu.org/az-i-bukvite/",
           "https://www.sbnu.org/za-uchiteli-i-roditeli/reglament/"
         ],
-        "missingEvidence": "Official answers or marking criteria for the March 2024 grade 3 paper."
+        "missingEvidence": "Official answers or marking criteria for the March 2024 grade 3 paper.",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -733,7 +921,10 @@
           "https://www.sbnu.org/az-i-bukvite/",
           "https://www.sbnu.org/za-uchiteli-i-roditeli/reglament/"
         ],
-        "missingEvidence": "Official answers or marking criteria for the March 2024 grade 3 paper."
+        "missingEvidence": "Official answers or marking criteria for the March 2024 grade 3 paper.",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -765,7 +956,10 @@
           "https://www.sbnu.org/az-i-bukvite/",
           "https://www.sbnu.org/za-uchiteli-i-roditeli/reglament/"
         ],
-        "missingEvidence": "Official answers or marking criteria for the March 2024 grade 3 paper."
+        "missingEvidence": "Official answers or marking criteria for the March 2024 grade 3 paper.",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -797,7 +991,10 @@
           "https://www.sbnu.org/az-i-bukvite/",
           "https://www.sbnu.org/za-uchiteli-i-roditeli/reglament/"
         ],
-        "missingEvidence": "Official answers or marking criteria for the March 2024 grade 3 paper."
+        "missingEvidence": "Official answers or marking criteria for the March 2024 grade 3 paper.",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -829,7 +1026,10 @@
           "https://www.sbnu.org/az-i-bukvite/",
           "https://www.sbnu.org/za-uchiteli-i-roditeli/reglament/"
         ],
-        "missingEvidence": "Official answers or marking criteria for the March 2024 grade 3 paper."
+        "missingEvidence": "Official answers or marking criteria for the March 2024 grade 3 paper.",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -861,7 +1061,10 @@
           "https://www.sbnu.org/az-i-bukvite/",
           "https://www.sbnu.org/za-uchiteli-i-roditeli/reglament/"
         ],
-        "missingEvidence": "Official answers or marking criteria for the March 2024 grade 3 paper."
+        "missingEvidence": "Official answers or marking criteria for the March 2024 grade 3 paper.",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -893,7 +1096,10 @@
           "https://www.sbnu.org/az-i-bukvite/",
           "https://www.sbnu.org/za-uchiteli-i-roditeli/reglament/"
         ],
-        "missingEvidence": "Official answers or marking criteria for the March 2024 grade 3 paper."
+        "missingEvidence": "Official answers or marking criteria for the March 2024 grade 3 paper.",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -925,7 +1131,10 @@
           "https://www.sbnu.org/az-i-bukvite/",
           "https://www.sbnu.org/za-uchiteli-i-roditeli/reglament/"
         ],
-        "missingEvidence": "Official answers or marking criteria for the March 2024 grade 3 paper."
+        "missingEvidence": "Official answers or marking criteria for the March 2024 grade 3 paper.",
+        "print": {
+          "images": []
+        }
       },
       "dependsOn": [
         "8"
@@ -960,7 +1169,10 @@
           "https://www.sbnu.org/az-i-bukvite/",
           "https://www.sbnu.org/za-uchiteli-i-roditeli/reglament/"
         ],
-        "missingEvidence": "Official answers or marking criteria for the March 2024 grade 3 paper."
+        "missingEvidence": "Official answers or marking criteria for the March 2024 grade 3 paper.",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -992,7 +1204,10 @@
           "https://www.sbnu.org/az-i-bukvite/",
           "https://www.sbnu.org/za-uchiteli-i-roditeli/reglament/"
         ],
-        "missingEvidence": "Official answers or marking criteria for the March 2024 grade 3 paper."
+        "missingEvidence": "Official answers or marking criteria for the March 2024 grade 3 paper.",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -1024,7 +1239,10 @@
           "https://www.sbnu.org/az-i-bukvite/",
           "https://www.sbnu.org/za-uchiteli-i-roditeli/reglament/"
         ],
-        "missingEvidence": "Official answers or marking criteria for the March 2024 grade 3 paper."
+        "missingEvidence": "Official answers or marking criteria for the March 2024 grade 3 paper.",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -1056,7 +1274,10 @@
           "https://www.sbnu.org/az-i-bukvite/",
           "https://www.sbnu.org/za-uchiteli-i-roditeli/reglament/"
         ],
-        "missingEvidence": "Official answers or marking criteria for the grade 1 paper in 2023/2024."
+        "missingEvidence": "Official answers or marking criteria for the grade 1 paper in 2023/2024.",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -1088,7 +1309,10 @@
           "https://www.sbnu.org/az-i-bukvite/",
           "https://www.sbnu.org/za-uchiteli-i-roditeli/reglament/"
         ],
-        "missingEvidence": "Official answers or marking criteria for the grade 1 paper in 2023/2024."
+        "missingEvidence": "Official answers or marking criteria for the grade 1 paper in 2023/2024.",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -1120,7 +1344,10 @@
           "https://www.sbnu.org/az-i-bukvite/",
           "https://www.sbnu.org/za-uchiteli-i-roditeli/reglament/"
         ],
-        "missingEvidence": "Official answers or marking criteria for the grade 1 paper in 2023/2024."
+        "missingEvidence": "Official answers or marking criteria for the grade 1 paper in 2023/2024.",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -1152,7 +1379,10 @@
           "https://www.sbnu.org/az-i-bukvite/",
           "https://www.sbnu.org/za-uchiteli-i-roditeli/reglament/"
         ],
-        "missingEvidence": "Official answers or marking criteria for the grade 1 paper in 2023/2024."
+        "missingEvidence": "Official answers or marking criteria for the grade 1 paper in 2023/2024.",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -1184,7 +1414,10 @@
           "https://www.sbnu.org/az-i-bukvite/",
           "https://www.sbnu.org/za-uchiteli-i-roditeli/reglament/"
         ],
-        "missingEvidence": "Official answers or marking criteria for the grade 1 paper in 2023/2024."
+        "missingEvidence": "Official answers or marking criteria for the grade 1 paper in 2023/2024.",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -1216,7 +1449,10 @@
           "https://www.sbnu.org/az-i-bukvite/",
           "https://www.sbnu.org/za-uchiteli-i-roditeli/reglament/"
         ],
-        "missingEvidence": "Official answers or marking criteria for the grade 1 paper in 2023/2024."
+        "missingEvidence": "Official answers or marking criteria for the grade 1 paper in 2023/2024.",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -1248,7 +1484,10 @@
           "https://www.sbnu.org/az-i-bukvite/",
           "https://www.sbnu.org/za-uchiteli-i-roditeli/reglament/"
         ],
-        "missingEvidence": "Official answers or marking criteria for the grade 1 paper in 2023/2024."
+        "missingEvidence": "Official answers or marking criteria for the grade 1 paper in 2023/2024.",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -1280,7 +1519,10 @@
           "https://www.sbnu.org/az-i-bukvite/",
           "https://www.sbnu.org/za-uchiteli-i-roditeli/reglament/"
         ],
-        "missingEvidence": "Official answers or marking criteria for the grade 1 paper in 2023/2024."
+        "missingEvidence": "Official answers or marking criteria for the grade 1 paper in 2023/2024.",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -1312,7 +1554,10 @@
           "https://www.sbnu.org/az-i-bukvite/",
           "https://www.sbnu.org/za-uchiteli-i-roditeli/reglament/"
         ],
-        "missingEvidence": "Official answers or marking criteria for the grade 1 paper in 2023/2024."
+        "missingEvidence": "Official answers or marking criteria for the grade 1 paper in 2023/2024.",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -1344,7 +1589,10 @@
           "https://www.sbnu.org/az-i-bukvite/",
           "https://www.sbnu.org/za-uchiteli-i-roditeli/reglament/"
         ],
-        "missingEvidence": "Official answers or marking criteria for the grade 1 paper in 2023/2024."
+        "missingEvidence": "Official answers or marking criteria for the grade 1 paper in 2023/2024.",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -1376,7 +1624,10 @@
           "https://www.sbnu.org/az-i-bukvite/",
           "https://www.sbnu.org/za-uchiteli-i-roditeli/reglament/"
         ],
-        "missingEvidence": "Official answers or marking criteria for the grade 2 paper in 2023/2024."
+        "missingEvidence": "Official answers or marking criteria for the grade 2 paper in 2023/2024.",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -1408,7 +1659,10 @@
           "https://www.sbnu.org/az-i-bukvite/",
           "https://www.sbnu.org/za-uchiteli-i-roditeli/reglament/"
         ],
-        "missingEvidence": "Official answers or marking criteria for the grade 2 paper in 2023/2024."
+        "missingEvidence": "Official answers or marking criteria for the grade 2 paper in 2023/2024.",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -1440,7 +1694,10 @@
           "https://www.sbnu.org/az-i-bukvite/",
           "https://www.sbnu.org/za-uchiteli-i-roditeli/reglament/"
         ],
-        "missingEvidence": "Official answers or marking criteria for the grade 2 paper in 2023/2024."
+        "missingEvidence": "Official answers or marking criteria for the grade 2 paper in 2023/2024.",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -1472,7 +1729,10 @@
           "https://www.sbnu.org/az-i-bukvite/",
           "https://www.sbnu.org/za-uchiteli-i-roditeli/reglament/"
         ],
-        "missingEvidence": "Official answers or marking criteria for the grade 2 paper in 2023/2024."
+        "missingEvidence": "Official answers or marking criteria for the grade 2 paper in 2023/2024.",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -1504,7 +1764,10 @@
           "https://www.sbnu.org/az-i-bukvite/",
           "https://www.sbnu.org/za-uchiteli-i-roditeli/reglament/"
         ],
-        "missingEvidence": "Official answers or marking criteria for the grade 2 paper in 2023/2024."
+        "missingEvidence": "Official answers or marking criteria for the grade 2 paper in 2023/2024.",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -1536,7 +1799,10 @@
           "https://www.sbnu.org/az-i-bukvite/",
           "https://www.sbnu.org/za-uchiteli-i-roditeli/reglament/"
         ],
-        "missingEvidence": "Official answers or marking criteria for the grade 2 paper in 2023/2024."
+        "missingEvidence": "Official answers or marking criteria for the grade 2 paper in 2023/2024.",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -1568,7 +1834,10 @@
           "https://www.sbnu.org/az-i-bukvite/",
           "https://www.sbnu.org/za-uchiteli-i-roditeli/reglament/"
         ],
-        "missingEvidence": "Official answers or marking criteria for the grade 2 paper in 2023/2024."
+        "missingEvidence": "Official answers or marking criteria for the grade 2 paper in 2023/2024.",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -1600,7 +1869,10 @@
           "https://www.sbnu.org/az-i-bukvite/",
           "https://www.sbnu.org/za-uchiteli-i-roditeli/reglament/"
         ],
-        "missingEvidence": "Official answers or marking criteria for the grade 2 paper in 2023/2024."
+        "missingEvidence": "Official answers or marking criteria for the grade 2 paper in 2023/2024.",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -1632,7 +1904,10 @@
           "https://www.sbnu.org/az-i-bukvite/",
           "https://www.sbnu.org/za-uchiteli-i-roditeli/reglament/"
         ],
-        "missingEvidence": "Official answers or marking criteria for the grade 2 paper in 2023/2024."
+        "missingEvidence": "Official answers or marking criteria for the grade 2 paper in 2023/2024.",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -1664,7 +1939,10 @@
           "https://www.sbnu.org/az-i-bukvite/",
           "https://www.sbnu.org/za-uchiteli-i-roditeli/reglament/"
         ],
-        "missingEvidence": "Official answers or marking criteria for the grade 2 paper in 2023/2024."
+        "missingEvidence": "Official answers or marking criteria for the grade 2 paper in 2023/2024.",
+        "print": {
+          "images": []
+        }
       },
       "dependsOn": [
         "9"
@@ -1699,7 +1977,10 @@
           "https://www.sbnu.org/az-i-bukvite/",
           "https://www.sbnu.org/za-uchiteli-i-roditeli/reglament/"
         ],
-        "missingEvidence": "Official answers or marking criteria for the grade 2 paper in 2023/2024."
+        "missingEvidence": "Official answers or marking criteria for the grade 2 paper in 2023/2024.",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -1731,7 +2012,10 @@
           "https://www.sbnu.org/az-i-bukvite/",
           "https://www.sbnu.org/za-uchiteli-i-roditeli/reglament/"
         ],
-        "missingEvidence": "Official answers or marking criteria for the grade 4 paper in 2023/2024."
+        "missingEvidence": "Official answers or marking criteria for the grade 4 paper in 2023/2024.",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -1763,7 +2047,10 @@
           "https://www.sbnu.org/az-i-bukvite/",
           "https://www.sbnu.org/za-uchiteli-i-roditeli/reglament/"
         ],
-        "missingEvidence": "Official answers or marking criteria for the grade 4 paper in 2023/2024."
+        "missingEvidence": "Official answers or marking criteria for the grade 4 paper in 2023/2024.",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -1795,7 +2082,10 @@
           "https://www.sbnu.org/az-i-bukvite/",
           "https://www.sbnu.org/za-uchiteli-i-roditeli/reglament/"
         ],
-        "missingEvidence": "Official answers or marking criteria for the grade 4 paper in 2023/2024."
+        "missingEvidence": "Official answers or marking criteria for the grade 4 paper in 2023/2024.",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -1827,7 +2117,10 @@
           "https://www.sbnu.org/az-i-bukvite/",
           "https://www.sbnu.org/za-uchiteli-i-roditeli/reglament/"
         ],
-        "missingEvidence": "Official answers or marking criteria for the grade 4 paper in 2023/2024."
+        "missingEvidence": "Official answers or marking criteria for the grade 4 paper in 2023/2024.",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -1859,7 +2152,10 @@
           "https://www.sbnu.org/az-i-bukvite/",
           "https://www.sbnu.org/za-uchiteli-i-roditeli/reglament/"
         ],
-        "missingEvidence": "Official answers or marking criteria for the grade 4 paper in 2023/2024."
+        "missingEvidence": "Official answers or marking criteria for the grade 4 paper in 2023/2024.",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -1891,7 +2187,10 @@
           "https://www.sbnu.org/az-i-bukvite/",
           "https://www.sbnu.org/za-uchiteli-i-roditeli/reglament/"
         ],
-        "missingEvidence": "Official answers or marking criteria for the grade 4 paper in 2023/2024."
+        "missingEvidence": "Official answers or marking criteria for the grade 4 paper in 2023/2024.",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -1923,7 +2222,10 @@
           "https://www.sbnu.org/az-i-bukvite/",
           "https://www.sbnu.org/za-uchiteli-i-roditeli/reglament/"
         ],
-        "missingEvidence": "Official answers or marking criteria for the grade 4 paper in 2023/2024."
+        "missingEvidence": "Official answers or marking criteria for the grade 4 paper in 2023/2024.",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -1955,7 +2257,10 @@
           "https://www.sbnu.org/az-i-bukvite/",
           "https://www.sbnu.org/za-uchiteli-i-roditeli/reglament/"
         ],
-        "missingEvidence": "Official answers or marking criteria for the grade 4 paper in 2023/2024."
+        "missingEvidence": "Official answers or marking criteria for the grade 4 paper in 2023/2024.",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -1987,7 +2292,10 @@
           "https://www.sbnu.org/az-i-bukvite/",
           "https://www.sbnu.org/za-uchiteli-i-roditeli/reglament/"
         ],
-        "missingEvidence": "Official answers or marking criteria for the grade 4 paper in 2023/2024."
+        "missingEvidence": "Official answers or marking criteria for the grade 4 paper in 2023/2024.",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -2019,7 +2327,10 @@
           "https://www.sbnu.org/az-i-bukvite/",
           "https://www.sbnu.org/za-uchiteli-i-roditeli/reglament/"
         ],
-        "missingEvidence": "Official answers or marking criteria for the grade 4 paper in 2023/2024."
+        "missingEvidence": "Official answers or marking criteria for the grade 4 paper in 2023/2024.",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -2051,7 +2362,10 @@
           "https://www.sbnu.org/az-i-bukvite/",
           "https://www.sbnu.org/za-uchiteli-i-roditeli/reglament/"
         ],
-        "missingEvidence": "Official answers or marking criteria for the grade 4 paper in 2023/2024."
+        "missingEvidence": "Official answers or marking criteria for the grade 4 paper in 2023/2024.",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -2083,7 +2397,10 @@
           "https://www.sbnu.org/az-i-bukvite/",
           "https://www.sbnu.org/za-uchiteli-i-roditeli/reglament/"
         ],
-        "missingEvidence": "Official answers or marking criteria for the grade 4 paper in 2023/2024."
+        "missingEvidence": "Official answers or marking criteria for the grade 4 paper in 2023/2024.",
+        "print": {
+          "images": []
+        }
       }
     }
   ]

@@ -55,6 +55,33 @@
               "minLength": 1,
               "pattern": "\\S"
             }
+          },
+          "source": {
+            "type": "object",
+            "properties": {
+              "documentId": {
+                "$ref": "common.schema.json#/$defs/sha256"
+              },
+              "pages": {
+                "type": "array",
+                "items": {
+                  "type": "integer",
+                  "minimum": 1
+                },
+                "minItems": 1,
+                "uniqueItems": true
+              },
+              "description": {
+                "type": "string",
+                "pattern": "\\S"
+              }
+            },
+            "required": [
+              "documentId",
+              "pages",
+              "description"
+            ],
+            "additionalProperties": false
           }
         },
         "required": [

@@ -14,7 +14,13 @@
       "documentId": "83de803cf4445ab5ee6aee57fc3a197c764bfb76aaddfde91c1620f96a858c1b",
       "images": [
         "asb-2023-g3-story.png"
-      ]
+      ],
+      "print": {
+        "images": [],
+        "role": "passage",
+        "audience": "student",
+        "text": "... По чистото синьо небе се появи блед самотен облак - като кораб с платна! Лиско внезапно си спомни за морето, за делфините, за Прочутия Ленив Рак, за Сребърния кефал, за Глагоабазубадуза и най-вече за делфинчето Мони. Нито Домби, нито Димби, нито Мокси – помисли си лисичето – имат каквато и да е представа за морето. И какво прави, че не ги поведе по течението на реката? Всяка река свършва своя път в морето... Но после отново го обхвана тревогата за Димби, а и корабът с платната изчезна, раздроби се на парчета като след корабокрушение.\n\n<u>Марийка закрещя. Тримата изпонаскачаха. Маймунката висеше на опашката си на най-високия клон и се люлееше като махало. Лиско, Домби и Мокси се развикаха от радост, махалото им отвърна с крясък, скочи на друг клон, люшна се и тупна пред краката им.</u>\n\n- Да я хванем! – извика Лиско.\n\nМоже би маймунката искаше точно това – да я гонят. Приятелите бягаха, скачаха, къде не се мятаха, но Марийка им се изплъзваше ловко, прескачаше ги, спираше до тях, изчакваше, предизвикваше и в последния момент винаги се изплъзваше. Три пъти мина под Мокси, това отчая магарето и той се отказа първи. Втори напусна гонитбата Домби, отпусна се запъхтян на тревата и махна с ръка.\n\n- Безсмислено е! – отсече задъхано Лиско и седна до него.\n\n**Марийка се смееше от дървото и може би им се подиграваше на своя маймунски език, а накрая спокойно слезе на земята и подскочи върху рамото на Лиско. Хитрото лисиче дори не посегна, знаеше, че в последните мигове ще хване въздуха** и после все пак посегна, защото не можеше да не посегне, тъй като маймунката вече го прегръщаше и целуваше, а Домби и Мокси викаха \"ура“.\n\nЛиско взе маймунката в лапите си, а тя протегна ръчичката си и му подаде часовника на Димби..."
+      }
     },
     {
       "id": "ASB-2023-MAIN-3-language",
@@ -25,7 +31,13 @@
       "documentId": "83de803cf4445ab5ee6aee57fc3a197c764bfb76aaddfde91c1620f96a858c1b",
       "images": [
         "asb-2023-g3-instruction.png"
-      ]
+      ],
+      "print": {
+        "images": [],
+        "role": "instruction",
+        "audience": "student",
+        "text": "**<u>Огради буквата пред верния отговор!</u>**"
+      }
     },
     {
       "id": "ASB-2023-MAIN-4-instructions",
@@ -33,7 +45,13 @@
         1
       ],
       "text": "Прочети внимателно задачите от № 1 до № 10 и огради буквата на верния отговор.",
-      "documentId": "e493c84b7bf40b10cac4607d6a540a748c5402a3b01eae035dee3559fdb951fd"
+      "documentId": "e493c84b7bf40b10cac4607d6a540a748c5402a3b01eae035dee3559fdb951fd",
+      "print": {
+        "images": [],
+        "role": "instruction",
+        "audience": "student",
+        "text": "Прочети внимателно задачата и огради буквата на верния отговор."
+      }
     },
     {
       "id": "ASB-2023-MAIN-4-tsar",
@@ -44,7 +62,13 @@
       "documentId": "e493c84b7bf40b10cac4607d6a540a748c5402a3b01eae035dee3559fdb951fd",
       "images": [
         "asb-2023-main-4-tsar.png"
-      ]
+      ],
+      "print": {
+        "images": [],
+        "role": "passage",
+        "audience": "student",
+        "text": "Цар Иван Асен II\n\nЦар Иван Асен II бил най-големият син на цар Асен. След убийството на цар Калоян заговорниците искали да премахнат и законния престолонаследник. Иван Асен бил още дете и верни хора го отвели извън България – в далечно руско княжество.\n\nСлед десет години той се завърнал в родината си начело на малка наемна дружина. Българите възторжено посрещнали сина на великия Асен. Скоро младият мъж влязъл в Търново и бил провъзгласен за цар. С умели дипломатически ходове успял да върне обширни територии към българското царство. Същият успех постигнал и на бойното поле. При Клокотница разгромил нахлулата византийска армия. След тази победа България станала най-голяма държава на Балканския полуостров. Подобно на Симеон и Иван Асен II започнал да се нарича „цар на българи и гърци“.\n\nПо време на неговото управление Второто българско царство достигнало най-голямото си териториално разширение. България граничела с три морета - Черно, Бяло и Адриатическо. Това довело до голям разцвет на търговията."
+      }
     },
     {
       "id": "ASB-2023-MAIN-4-form",
@@ -52,7 +76,39 @@
         3
       ],
       "text": "В бланката за отговори запиши на съответното място отговора си на задачи от № 15 до № 20 към текста.",
-      "documentId": "e493c84b7bf40b10cac4607d6a540a748c5402a3b01eae035dee3559fdb951fd"
+      "documentId": "e493c84b7bf40b10cac4607d6a540a748c5402a3b01eae035dee3559fdb951fd",
+      "print": {
+        "images": [],
+        "role": "instruction",
+        "audience": "student",
+        "text": "В бланката за отговори запиши на съответното място отговора си на задачата към текста."
+      }
+    },
+    {
+      "id": "ASB-2023-MAIN-3-lisko-read",
+      "text": "**<u>Прочети текста и отговори на въпросите след него.</u>**",
+      "documentId": "83de803cf4445ab5ee6aee57fc3a197c764bfb76aaddfde91c1620f96a858c1b",
+      "pages": [
+        1
+      ],
+      "print": {
+        "images": [],
+        "role": "instruction",
+        "audience": "student"
+      }
+    },
+    {
+      "id": "ASB-2023-MAIN-4-tsar-read",
+      "text": "Прочети внимателно текста и отговори на задачите към него.",
+      "documentId": "e493c84b7bf40b10cac4607d6a540a748c5402a3b01eae035dee3559fdb951fd",
+      "pages": [
+        2
+      ],
+      "print": {
+        "images": [],
+        "role": "instruction",
+        "audience": "student"
+      }
     }
   ],
   "problems": [
@@ -66,11 +122,15 @@
       "statement": "Кои са героите в текста? Запиши.",
       "responseType": "short",
       "materialIds": [
+        "ASB-2023-MAIN-3-lisko-read",
         "ASB-2023-MAIN-3-lisko"
       ],
       "images": [
         "asb-2023-g3-q1.png"
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "ASB-2023-3-02",
@@ -96,8 +156,12 @@
         }
       ],
       "materialIds": [
+        "ASB-2023-MAIN-3-lisko-read",
         "ASB-2023-MAIN-3-lisko"
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "ASB-2023-3-03",
@@ -123,8 +187,12 @@
         }
       ],
       "materialIds": [
+        "ASB-2023-MAIN-3-lisko-read",
         "ASB-2023-MAIN-3-lisko"
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "ASB-2023-3-04",
@@ -150,8 +218,12 @@
         }
       ],
       "materialIds": [
+        "ASB-2023-MAIN-3-lisko-read",
         "ASB-2023-MAIN-3-lisko"
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "ASB-2023-3-05",
@@ -163,11 +235,15 @@
       "statement": "Извади епитетите от първото изречение.",
       "responseType": "short",
       "materialIds": [
+        "ASB-2023-MAIN-3-lisko-read",
         "ASB-2023-MAIN-3-lisko"
       ],
       "images": [
         "asb-2023-g3-q5.png"
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "ASB-2023-3-06",
@@ -179,11 +255,15 @@
       "statement": "Препиши сравненията от текста.",
       "responseType": "short",
       "materialIds": [
+        "ASB-2023-MAIN-3-lisko-read",
         "ASB-2023-MAIN-3-lisko"
       ],
       "images": [
         "asb-2023-g3-q6.png"
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "ASB-2023-3-07",
@@ -209,7 +289,10 @@
       ],
       "materialIds": [
         "ASB-2023-MAIN-3-language"
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "ASB-2023-3-08",
@@ -236,7 +319,10 @@
       ],
       "materialIds": [
         "ASB-2023-MAIN-3-language"
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "ASB-2023-3-09",
@@ -262,7 +348,10 @@
       ],
       "materialIds": [
         "ASB-2023-MAIN-3-language"
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "ASB-2023-3-10",
@@ -288,7 +377,10 @@
       ],
       "materialIds": [
         "ASB-2023-MAIN-3-language"
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "ASB-2023-3-11",
@@ -314,7 +406,10 @@
       ],
       "materialIds": [
         "ASB-2023-MAIN-3-language"
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "ASB-2023-3-12",
@@ -340,7 +435,10 @@
       ],
       "materialIds": [
         "ASB-2023-MAIN-3-language"
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "ASB-2023-3-13",
@@ -366,7 +464,10 @@
       ],
       "materialIds": [
         "ASB-2023-MAIN-3-language"
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "ASB-2023-3-14",
@@ -379,7 +480,10 @@
       "responseType": "correction",
       "images": [
         "asb-2023-g3-q14.png"
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "ASB-2023-3-15",
@@ -405,8 +509,12 @@
         }
       ],
       "materialIds": [
+        "ASB-2023-MAIN-3-lisko-read",
         "ASB-2023-MAIN-3-lisko"
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "ASB-2023-3-16",
@@ -418,11 +526,16 @@
       "statement": "От оцветената част на текста извади словосъчетанията, образувани от съществително и прилагателно име. Определете рода им.",
       "responseType": "short",
       "materialIds": [
+        "ASB-2023-MAIN-3-lisko-read",
         "ASB-2023-MAIN-3-lisko"
       ],
       "images": [
         "asb-2023-g3-q16.png"
-      ]
+      ],
+      "print": {
+        "images": [],
+        "text": "От частта, отбелязана с получер шрифт, на текста извади словосъчетанията, образувани от съществително и прилагателно име. Определете рода им."
+      }
     },
     {
       "id": "ASB-2023-3-17",
@@ -434,11 +547,18 @@
       "statement": "От подчертаната част на текста извади в първата колона на таблицата думите с представки и срещу всяка от тях в съответната колона посочи корен, представка и сродна дума.\n\nДума от текста с представка | Корен | Представка | Сродна дума\n________ | ________ | ________ | ________\n________ | ________ | ________ | ________\n________ | ________ | ________ | ________\n________ | ________ | ________ | ________",
       "responseType": "completion",
       "materialIds": [
+        "ASB-2023-MAIN-3-lisko-read",
         "ASB-2023-MAIN-3-lisko"
       ],
       "images": [
         "asb-2023-g3-q17.png"
-      ]
+      ],
+      "print": {
+        "images": [
+          "asb-2023-g3-q17-print.png"
+        ],
+        "text": "От подчертаната част на текста извади в първата колона на таблицата думите с представки и срещу всяка от тях в съответната колона посочи корен, представка и сродна дума."
+      }
     },
     {
       "id": "ASB-2023-3-18",
@@ -453,7 +573,11 @@
       "responseType": "short",
       "images": [
         "asb-2023-g3-q18.png"
-      ]
+      ],
+      "print": {
+        "images": [],
+        "text": "Прочетете стихотворението.\n\nКален Калчо\n\nКалчо с кал си опръска\nновата връзка\nи бялата ризка\nбез да иска.\nИзкаля си ботушките,\nприсмяха му се синегушките:\n\n– Калчо – Калчо-о-о,\nкално момченце\nс изцапано носленце\nВиж!\nОкаля си и панталоните сини\nи съвсем се освини!\n\nА) Извади сродните думи.\nБ) Извади римуваните думи.\nВ) Коя дума от текста е синоним на думата **кално**?\nГ) Коя дума има два корена?"
+      }
     },
     {
       "id": "ASB-2023-3-19",
@@ -465,7 +589,10 @@
       "responseType": "marking",
       "images": [
         "asb-2023-g3-q19.png"
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "ASB-2023-3-20",
@@ -479,7 +606,10 @@
       "responseType": "correction",
       "images": [
         "asb-2023-g3-q20.png"
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "ASB-2023-3-21",
@@ -492,11 +622,15 @@
       "statement": "От текста извади умалителните съществителни нарицателни имена?",
       "responseType": "short",
       "materialIds": [
+        "ASB-2023-MAIN-3-lisko-read",
         "ASB-2023-MAIN-3-lisko"
       ],
       "images": [
         "asb-2023-g3-q21.png"
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "ASB-2023-3-22",
@@ -509,7 +643,10 @@
       "responseType": "correction",
       "images": [
         "asb-2023-g3-q22.png"
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "ASB-2023-3-23",
@@ -522,7 +659,10 @@
       "responseType": "correction",
       "images": [
         "asb-2023-g3-q23.png"
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "ASB-2023-MAIN-4-02",
@@ -548,7 +688,10 @@
           "label": "В",
           "text": "безогледен, тирбошон, самосвал"
         }
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "ASB-2023-MAIN-4-03",
@@ -575,7 +718,10 @@
           "label": "В",
           "text": "особено, свещено, бетонно"
         }
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "ASB-2023-MAIN-4-04",
@@ -601,7 +747,10 @@
           "label": "В",
           "text": "кънкьор, водолаз, броня"
         }
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "ASB-2023-MAIN-4-05",
@@ -627,7 +776,11 @@
           "label": "В",
           "text": "горда"
         }
-      ]
+      ],
+      "print": {
+        "images": [],
+        "text": "Коя дума е синоним на думата **няма** в изречението:\n\n**„Но статуята стояла няма.“**"
+      }
     },
     {
       "id": "ASB-2023-MAIN-4-06",
@@ -653,7 +806,10 @@
           "label": "В",
           "text": "коса, кокошка, мравка"
         }
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "ASB-2023-MAIN-4-08",
@@ -679,7 +835,11 @@
           "label": "В",
           "text": "подлог – живота; сказуемо - са"
         }
-      ]
+      ],
+      "print": {
+        "images": [],
+        "text": "Кои са главните части в изречението:\n\n**През последните няколко години от живота си, Стоян се чувстваше много щастлив.** ?"
+      }
     },
     {
       "id": "ASB-2023-MAIN-4-09",
@@ -705,7 +865,10 @@
           "label": "В",
           "text": "Асеновград, черно-бял, десетгодишен"
         }
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "ASB-2023-MAIN-4-10",
@@ -731,7 +894,11 @@
           "label": "В",
           "text": "просто – без подлог"
         }
-      ]
+      ],
+      "print": {
+        "images": [],
+        "text": "Какво по вид е изречението:\n\n**Този велик владетел бил най-големият син на цар Асен.** ?"
+      }
     },
     {
       "id": "ASB-2023-MAIN-4-11",
@@ -742,6 +909,7 @@
       ],
       "responseType": "choice",
       "materialIds": [
+        "ASB-2023-MAIN-4-tsar-read",
         "ASB-2023-MAIN-4-tsar"
       ],
       "choices": [
@@ -757,7 +925,10 @@
           "label": "В",
           "text": "Иван Асен бил най-големият син на цар Асен."
         }
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "ASB-2023-MAIN-4-12",
@@ -768,6 +939,7 @@
       ],
       "responseType": "choice",
       "materialIds": [
+        "ASB-2023-MAIN-4-tsar-read",
         "ASB-2023-MAIN-4-tsar"
       ],
       "choices": [
@@ -783,7 +955,10 @@
           "label": "В",
           "text": "цар Иван Асен II, цар Асен, цар Калоян, цар Симеон"
         }
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "ASB-2023-MAIN-4-13",
@@ -794,6 +969,7 @@
       ],
       "responseType": "choice",
       "materialIds": [
+        "ASB-2023-MAIN-4-tsar-read",
         "ASB-2023-MAIN-4-tsar"
       ],
       "choices": [
@@ -809,7 +985,10 @@
           "label": "В",
           "text": "цар на българи"
         }
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "ASB-2023-MAIN-4-14",
@@ -820,6 +999,7 @@
       ],
       "responseType": "choice",
       "materialIds": [
+        "ASB-2023-MAIN-4-tsar-read",
         "ASB-2023-MAIN-4-tsar"
       ],
       "choices": [
@@ -835,7 +1015,10 @@
           "label": "В",
           "text": "Черно, Бяло, Атлантическо"
         }
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "ASB-2023-MAIN-4-15",
@@ -846,12 +1029,16 @@
       ],
       "responseType": "short",
       "materialIds": [
+        "ASB-2023-MAIN-4-tsar-read",
         "ASB-2023-MAIN-4-tsar",
         "ASB-2023-MAIN-4-form"
       ],
       "images": [
         "asb-2023-main-4-open.png"
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "ASB-2023-MAIN-4-16",
@@ -862,12 +1049,16 @@
       ],
       "responseType": "short",
       "materialIds": [
+        "ASB-2023-MAIN-4-tsar-read",
         "ASB-2023-MAIN-4-tsar",
         "ASB-2023-MAIN-4-form"
       ],
       "images": [
         "asb-2023-main-4-open.png"
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "ASB-2023-MAIN-4-17",
@@ -878,12 +1069,16 @@
       ],
       "responseType": "short",
       "materialIds": [
+        "ASB-2023-MAIN-4-tsar-read",
         "ASB-2023-MAIN-4-tsar",
         "ASB-2023-MAIN-4-form"
       ],
       "images": [
         "asb-2023-main-4-open.png"
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "ASB-2023-MAIN-4-18",
@@ -894,12 +1089,16 @@
       ],
       "responseType": "short",
       "materialIds": [
+        "ASB-2023-MAIN-4-tsar-read",
         "ASB-2023-MAIN-4-tsar",
         "ASB-2023-MAIN-4-form"
       ],
       "images": [
         "asb-2023-main-4-open.png"
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "ASB-2023-MAIN-4-19",
@@ -910,12 +1109,16 @@
       ],
       "responseType": "short",
       "materialIds": [
+        "ASB-2023-MAIN-4-tsar-read",
         "ASB-2023-MAIN-4-tsar",
         "ASB-2023-MAIN-4-form"
       ],
       "images": [
         "asb-2023-main-4-open.png"
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "ASB-2023-MAIN-4-20",
@@ -927,12 +1130,17 @@
       ],
       "responseType": "short",
       "materialIds": [
+        "ASB-2023-MAIN-4-tsar-read",
         "ASB-2023-MAIN-4-tsar",
         "ASB-2023-MAIN-4-form"
       ],
       "images": [
         "asb-2023-main-4-open.png"
-      ]
+      ],
+      "print": {
+        "images": [],
+        "text": "Какво според теб е значението на думата **разгромил** в текста?"
+      }
     },
     {
       "id": "ASB-2023-MAIN-4-21",
@@ -944,7 +1152,12 @@
       "responseType": "extended",
       "images": [
         "asb-2023-main-4-kitten.png"
-      ]
+      ],
+      "print": {
+        "images": [
+          "asb-2023-main-4-kitten-print.png"
+        ]
+      }
     }
   ],
   "appearances": [
@@ -991,7 +1204,10 @@
           {
             "text": "По 0,5т. за вярна дума"
           }
-        ]
+        ],
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -1040,7 +1256,10 @@
             "text": "Невярно – 0т.",
             "points": 0
           }
-        ]
+        ],
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -1089,7 +1308,10 @@
             "text": "Невярно – 0т",
             "points": 0
           }
-        ]
+        ],
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -1138,7 +1360,10 @@
             "text": "Невярно – 0т",
             "points": 0
           }
-        ]
+        ],
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -1184,7 +1409,10 @@
           {
             "text": "По 0,5т. за всяка дума."
           }
-        ]
+        ],
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -1231,7 +1459,11 @@
             "text": "За всяко сравнение по 1т."
           }
         ],
-        "conflict": "The key prints 5 twice. The second row lists three comparisons and awards one point for each. This uniquely matches the comparison task printed as 6, between the epithets in 5 and the spelling choices in 7."
+        "conflict": "The key prints 5 twice. The second row lists three comparisons and awards one point for each. This uniquely matches the comparison task printed as 6, between the epithets in 5 and the spelling choices in 7.",
+        "print": {
+          "images": [],
+          "note": "В ключа № 5 се повтаря. Вторият ред с този номер съдържа трите сравнения за задача 6."
+        }
       }
     },
     {
@@ -1280,7 +1512,10 @@
             "text": "Невярно – 0т",
             "points": 0
           }
-        ]
+        ],
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -1329,7 +1564,10 @@
             "text": "Невярно – 0т",
             "points": 0
           }
-        ]
+        ],
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -1378,7 +1616,10 @@
             "text": "Невярно – 0т",
             "points": 0
           }
-        ]
+        ],
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -1427,7 +1668,10 @@
             "text": "Невярно – 0т",
             "points": 0
           }
-        ]
+        ],
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -1476,7 +1720,10 @@
             "text": "Невярно – 0т",
             "points": 0
           }
-        ]
+        ],
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -1525,7 +1772,10 @@
             "text": "Невярно – 0т",
             "points": 0
           }
-        ]
+        ],
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -1574,7 +1824,10 @@
             "text": "Невярно – 0т",
             "points": 0
           }
-        ]
+        ],
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -1620,7 +1873,10 @@
           {
             "text": "По 0,5т. за всяка дума."
           }
-        ]
+        ],
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -1669,7 +1925,10 @@
             "text": "Невярно – 0т",
             "points": 0
           }
-        ]
+        ],
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -1716,7 +1975,10 @@
             "text": "За вярно словосъчетание - 1т."
           }
         ],
-        "note": "The prompt calls the passage colored. The source displays the relevant lines in bold black type."
+        "note": "The prompt calls the passage colored. The source displays the relevant lines in bold black type.",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -1775,7 +2037,10 @@
             "text": "За една сродна на дадена дума по 0,5т. – общо 2т.",
             "points": 2
           }
-        ]
+        ],
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -1856,7 +2121,10 @@
             "answer": "синегушки",
             "points": 1
           }
-        ]
+        ],
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -1908,7 +2176,10 @@
             "points": 0
           }
         ],
-        "note": "The key identifies the repeated word. The task asks for the whole tongue twister to be underlined."
+        "note": "The key identifies the repeated word. The task asks for the whole tongue twister to be underlined.",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -1955,7 +2226,11 @@
             "text": "За вярно посочена дума по 0,5т."
           }
         ],
-        "conflict": "The prompt asks for the corrected words. The eighth entry of the key ends at „о-твор“ for „утворената“, omitting the end of the word. Verify the intended answer with the organizer."
+        "conflict": "The prompt asks for the corrected words. The eighth entry of the key ends at „о-твор“ for „утворената“, omitting the end of the word. Verify the intended answer with the organizer.",
+        "print": {
+          "images": [],
+          "note": "В ключа осмата поправка за „утворената“ завършва с „о-твор“. Липсва краят на думата."
+        }
       }
     },
     {
@@ -2002,7 +2277,10 @@
             "text": "За вярно посочена дума по 0,5т."
           }
         ],
-        "note": "The four words in the key identify the opening passage as the text referenced in the question."
+        "note": "The four words in the key identify the opening passage as the text referenced in the question.",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -2051,7 +2329,11 @@
             "text": "За всяко вярно изречение по 1т."
           }
         ],
-        "conflict": "The instruction asks pupils to rearrange words. The key uses forms of „консумирам“ twice, omits „конструирам“ and changes verb endings. A simple rearrangement cannot yield the four keyed sentences."
+        "conflict": "The instruction asks pupils to rearrange words. The key uses forms of „консумирам“ twice, omits „конструирам“ and changes verb endings. A simple rearrangement cannot yield the four keyed sentences.",
+        "print": {
+          "images": [],
+          "note": "В ключа има два варианта на „консумирам“, липсва „конструирам“ и са променени глаголни окончания. Само разместване на дадените думи не води до записаните изречения."
+        }
       }
     },
     {
@@ -2098,7 +2380,11 @@
             "text": "За всяка коригирана грешка по 0,5т."
           }
         ],
-        "conflict": "The prompt prints „капини“. The key prints „капина – къпина -05т.“ in the singular with an unclear point value. Its ten groups cover twelve errors, with two groups marked as one each. The overall criterion gives half a point per corrected error."
+        "conflict": "The prompt prints „капини“. The key prints „капина – къпина -05т.“ in the singular with an unclear point value. Its ten groups cover twelve errors, with two groups marked as one each. The overall criterion gives half a point per corrected error.",
+        "print": {
+          "images": [],
+          "note": "В задачата пише „капини“, а в ключа „капина – къпина -05т.“. Десетте групи съдържат дванадесет грешки. Общият критерий е по половин точка за поправка."
+        }
       }
     },
     {
@@ -2136,7 +2422,10 @@
         "mode": "direct",
         "answer": "Б",
         "correctChoice": "Б",
-        "maxPoints": 2
+        "maxPoints": 2,
+        "print": {
+          "images": []
+        }
       },
       "presentation": {
         "statement": "На кой ред всички думи са написани вярно?",
@@ -2157,7 +2446,10 @@
             "label": "В",
             "text": "фастък, буболечка, възстание"
           }
-        ]
+        ],
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -2195,7 +2487,10 @@
         "mode": "direct",
         "answer": "А",
         "correctChoice": "А",
-        "maxPoints": 2
+        "maxPoints": 2,
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -2233,7 +2528,10 @@
         "mode": "direct",
         "answer": "В",
         "correctChoice": "В",
-        "maxPoints": 2
+        "maxPoints": 2,
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -2271,7 +2569,10 @@
         "mode": "direct",
         "answer": "Б",
         "correctChoice": "Б",
-        "maxPoints": 2
+        "maxPoints": 2,
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -2309,7 +2610,10 @@
         "mode": "direct",
         "answer": "А",
         "correctChoice": "А",
-        "maxPoints": 2
+        "maxPoints": 2,
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -2347,7 +2651,10 @@
         "mode": "direct",
         "answer": "Б",
         "correctChoice": "Б",
-        "maxPoints": 2
+        "maxPoints": 2,
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -2385,7 +2692,10 @@
         "mode": "direct",
         "answer": "В",
         "correctChoice": "В",
-        "maxPoints": 2
+        "maxPoints": 2,
+        "print": {
+          "images": []
+        }
       },
       "presentation": {
         "statement": "Кой е коренът в думите: *ожулен, ожулих, жулене* ?",
@@ -2406,7 +2716,11 @@
             "label": "В",
             "text": "жул"
           }
-        ]
+        ],
+        "print": {
+          "images": [],
+          "text": "Кой е коренът в думите: **ожулен, ожулих, жулене** ?"
+        }
       }
     },
     {
@@ -2444,7 +2758,10 @@
         "mode": "direct",
         "answer": "Б",
         "correctChoice": "Б",
-        "maxPoints": 2
+        "maxPoints": 2,
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -2482,7 +2799,10 @@
         "mode": "direct",
         "answer": "В",
         "correctChoice": "В",
-        "maxPoints": 2
+        "maxPoints": 2,
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -2520,7 +2840,10 @@
         "mode": "direct",
         "answer": "А",
         "correctChoice": "А",
-        "maxPoints": 2
+        "maxPoints": 2,
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -2558,7 +2881,10 @@
         "mode": "direct",
         "answer": "В",
         "correctChoice": "В",
-        "maxPoints": 2
+        "maxPoints": 2,
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -2596,7 +2922,10 @@
         "mode": "direct",
         "answer": "В",
         "correctChoice": "В",
-        "maxPoints": 2
+        "maxPoints": 2,
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -2634,7 +2963,10 @@
         "mode": "direct",
         "answer": "Б",
         "correctChoice": "Б",
-        "maxPoints": 2
+        "maxPoints": 2,
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -2672,7 +3004,10 @@
         "mode": "direct",
         "answer": "А",
         "correctChoice": "А",
-        "maxPoints": 2
+        "maxPoints": 2,
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -2709,7 +3044,10 @@
         "basis": "official-key",
         "mode": "human-assessment",
         "answer": "Българите възторжено посрещнали сина на Асен.",
-        "maxPoints": 2
+        "maxPoints": 2,
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -2751,7 +3089,10 @@
           "с умели дипломатически ходове",
           "чрез дипломация"
         ],
-        "requiredCount": 1
+        "requiredCount": 1,
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -2788,7 +3129,10 @@
         "basis": "official-key",
         "mode": "direct",
         "answer": "при Клокотница",
-        "maxPoints": 2
+        "maxPoints": 2,
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -2825,7 +3169,10 @@
         "basis": "official-key",
         "mode": "direct",
         "answer": "Второ българско царство",
-        "maxPoints": 2
+        "maxPoints": 2,
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -2862,7 +3209,10 @@
         "basis": "official-key",
         "mode": "direct",
         "answer": "цар  на българи и гърци",
-        "maxPoints": 2
+        "maxPoints": 2,
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -2905,7 +3255,10 @@
           "победил",
           "надвил"
         ],
-        "requiredCount": 1
+        "requiredCount": 1,
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -2978,7 +3331,10 @@
         "images": [
           "asb-2023-main-4-rubric.png"
         ],
-        "maxPoints": 25
+        "maxPoints": 25,
+        "print": {
+          "images": []
+        }
       }
     }
   ]

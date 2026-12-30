@@ -23,7 +23,7 @@ A paper can appear in several rows. Each question or subpart counts once per pap
 
 - **Missing or unclear questions.** Look up the paper ID in the [paper registers](../sources/papers/) or the `queue` in [tracking.json](tracking.json). The `reason` and `next` fields explain the gap and what would resolve it. Browse [pending numbers](OUTSTANDING.md#pending-paper-numbers) by competition.
 - **Upcoming work.** The [event calendar](events.json) tracks 0 announcements and 8 other follow-ups. Check the [next review dates](COVERAGE.md) and share a new paper, key or correction from the organizer.
-- **Source leads.** The [tracking file](tracking.json) holds 0 leads under `unreviewed`. Check [past decisions](../sources/scouting.json) before suggesting a link. The follow-up report lists [0 pages to inspect](OUTSTANDING.md#sources-to-inspect) and [4 queued documents](OUTSTANDING.md#queued-documents).
+- **Source leads.** The [tracking file](tracking.json) holds 0 leads under `unreviewed`. Check [past decisions](../sources/scouting.json) before suggesting a link. The follow-up report lists [0 pages to inspect](OUTSTANDING.md#sources-to-inspect) and [0 queued documents](OUTSTANDING.md#queued-documents).
 - **Published questions.** The [evidence summary](OVERVIEW.md#grading-evidence) covers keys, examples and marking criteria. The [external citations](OUTSTANDING.md#external-citations) list covers 0 URLs without a confirmed local copy.
 
 ## Share a lead
@@ -64,7 +64,10 @@ These questions are complete. Select a paper to read the assessment and source n
 | [ASB-2025-MAIN-3](../compiled/ASB/2025.json) | 0 | 0 | 14 |
 | [ASB-2026-MAIN-4](../compiled/ASB/2026.json) | 0 | 0 | 12, 24 |
 | [DZI-2007-SAMPLE-12](../compiled/DZI/2007.json) | 1 | 0 | — |
+| [DZI-2008-MAY-12](../compiled/DZI/2008.json) | 0 | 0 | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33 |
+| [DZI-2008-AUG-12](../compiled/DZI/2008.json) | 1 | 0 | — |
 | [DZI-2009-AUG-12](../compiled/DZI/2009.json) | 1 | 0 | — |
+| [DZI-2009-MAY-12](../compiled/DZI/2009.json) | 1 | 0 | — |
 | [DZI-2010-AUG-12](../compiled/DZI/2010.json) | 1 | 0 | — |
 | [DZI-2010-MAY-12](../compiled/DZI/2010.json) | 1 | 0 | — |
 | [DZI-2011-AUG-12](../compiled/DZI/2011.json) | 1 | 0 | — |

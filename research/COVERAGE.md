@@ -16,7 +16,7 @@ Select the competition for the research brief or the paper count for its registe
 | [SN · Стъпала на знанието. Български език и литература](competitions/SN.md) | active | [30](../sources/papers/SN.json) | 2019–2020, 2025–2026 | 359 | 0 | 0 | 0 | 1 | 2027-01-07 |
 | [NTBEL · Национално състезание тест по БЕЛ за VII клас](competitions/NTBEL.md) | active | [11](../sources/papers/NTBEL.json) | 2008–2011 | 653 | 7 | 0 | 0 | 0 | 2027-01-05 |
 | [NVO · НВО по БЕЛ](competitions/NVO.md) | active | [60](../sources/papers/NVO.json) | 2007–2027 | 930 | 74 | 0 | 0 | 2 | 2027-06-01 |
-| [DZI · ДЗИ по БЕЛ](competitions/DZI.md) | active | [37](../sources/papers/DZI.json) | 2007, 2009–2026 | 1,440 | 25 | 0 | 0 | 0 | 2027-06-01 |
+| [DZI · ДЗИ по БЕЛ](competitions/DZI.md) | active | [41](../sources/papers/DZI.json) | 2007–2026 | 1,604 | 25 | 0 | 0 | 0 | 2027-06-01 |
 
 ## Published questions by grade, series and year
 
@@ -315,8 +315,9 @@ Grades come from each published paper’s collections. A shared paper contribute
 | 11 | SN | 2019 | 1 | 25 | 25 | 0 | 25 | — |
 | 11 | SN | 2020 | 1 | 1 | 1 | 0 | 1 | — |
 | 11 | SN | 2026 | 2 | 26 | 26 | 0 | 26 | — |
-| 12 | DZI | 2007 | 1 | 41 | 41 | 0 | 41 | — |
-| 12 | DZI | 2009 | 1 | 41 | 41 | 40 | 1 | 93 |
+| 12 | DZI | 2007 | 2 | 82 | 82 | 39 | 43 | 63 |
+| 12 | DZI | 2008 | 2 | 82 | 82 | 80 | 2 | 186 |
+| 12 | DZI | 2009 | 2 | 82 | 82 | 80 | 2 | 186 |
 | 12 | DZI | 2010 | 2 | 82 | 82 | 80 | 2 | 186 |
 | 12 | DZI | 2011 | 2 | 82 | 82 | 80 | 2 | 186 |
 | 12 | DZI | 2012 | 3 | 123 | 123 | 82 | 41 | 200 |
@@ -384,6 +385,6 @@ A shared question contributes once to each eligible collection. Each school coll
 | 9 | Девети клас | 9 | 445 |
 | 10 | Десети клас | 10 | 583 |
 | 11 | Единадесети клас | 11 | 470 |
-| 12 | Дванадесети клас | 12 | 1,865 |
+| 12 | Дванадесети клас | 12 | 2,029 |
 
-8,495 question and collection pairs across 12 collections.
+8,659 question and collection pairs across 12 collections.

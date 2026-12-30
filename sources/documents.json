@@ -7728,6 +7728,327 @@
         "Further printed attributions by question number, 25. Н. Вапцаров, „Вяра“ и „Завод“ / 31. Елисавета Багряна / 37. Ив. Вазов, „Новото гробище над Сливница“ / 40. Александър Калчев, „Буря“. Пейо Яворов, „Градушка“.",
         "No. 41, Ат. Далчев, „Молитва“."
       ]
+    },
+    {
+      "id": "10d79b9ec17efc3dc682b27b73cb2b86e344f51815706b3aae392c23cac670ca",
+      "path": "raw/DZI/2009/grade-12-may-key-10d79b9e.pdf",
+      "sha256": "10d79b9ec17efc3dc682b27b73cb2b86e344f51815706b3aae392c23cac670ca",
+      "size": 110096,
+      "mediaType": "application/pdf",
+      "pageCount": 2,
+      "originalNames": [
+        "09_BEL_var1-otgovori.pdf"
+      ],
+      "urls": [],
+      "memberOf": "https://www.mon.bg/nfs/2018/01/09_05_dzi_bel.zip",
+      "referrers": [
+        "https://www.mon.bg/nfs/2018/01/09_05_dzi_bel.zip",
+        "https://github.com/ivandavidov/nvo/blob/main/data/mon/exam-tests.csv"
+      ],
+      "series": [
+        "DZI"
+      ],
+      "roles": [
+        "key",
+        "example",
+        "guidance"
+      ],
+      "rights": {
+        "status": "undocumented"
+      },
+      "publisher": "Министерство на образованието и науката",
+      "sourceNotes": [
+        "17 May 2009. Variant 1, pp. 1–2. No. 34(a) gives example topics. No. 34(b) and no. 41 have point values only.",
+        "The contributor supplied this PDF extracted from the linked archive. The checksum and size are for the member. The ZIP was not supplied."
+      ]
+    },
+    {
+      "id": "ae5c27afa789209c416a1faeeeca64fb2eccda4efab9a6b6cea5e5f68ff947f3",
+      "path": "raw/DZI/2009/grade-12-may-question-ae5c27af.pdf",
+      "sha256": "ae5c27afa789209c416a1faeeeca64fb2eccda4efab9a6b6cea5e5f68ff947f3",
+      "size": 240778,
+      "mediaType": "application/pdf",
+      "pageCount": 9,
+      "originalNames": [
+        "09_BEL_var1_17_maj.pdf"
+      ],
+      "urls": [],
+      "memberOf": "https://www.mon.bg/nfs/2018/01/09_05_dzi_bel.zip",
+      "referrers": [
+        "https://www.mon.bg/nfs/2018/01/09_05_dzi_bel.zip",
+        "https://github.com/ivandavidov/nvo/blob/main/data/mon/exam-tests.csv"
+      ],
+      "series": [
+        "DZI"
+      ],
+      "roles": [
+        "question",
+        "guidance"
+      ],
+      "rights": {
+        "status": "undocumented"
+      },
+      "publisher": "Министерство на образованието и науката",
+      "sourceNotes": [
+        "Variant 1, pp. 1–9, nos. 1–41. Shared passage on karate, p. 5. Printed excerpts from Христо Смирненски, „Юноша”, Пенчо Славейков, „Ралица” and Алеко Константинов, „Разни хора, разни идеали”.",
+        "The contributor supplied this PDF extracted from the linked archive. The checksum and size are for the member. The ZIP was not supplied."
+      ]
+    },
+    {
+      "id": "9aabf16f0af65de0d58d9b3dbb30551537b6a340473df845f2d09f60e2fb63e7",
+      "path": "raw/DZI/2008/grade-12-may-criteria-9aabf16f.pdf",
+      "sha256": "9aabf16f0af65de0d58d9b3dbb30551537b6a340473df845f2d09f60e2fb63e7",
+      "size": 89825,
+      "mediaType": "application/pdf",
+      "pageCount": 1,
+      "originalNames": [
+        "kriterii_ese.pdf"
+      ],
+      "urls": [],
+      "memberOf": "https://www.mon.bg/nfs/2018/01/bel_2008.zip",
+      "referrers": [
+        "https://www.mon.bg/nfs/2018/01/bel_2008.zip",
+        "https://github.com/ivandavidov/nvo/blob/main/data/mon/exam-tests.csv"
+      ],
+      "series": [
+        "DZI"
+      ],
+      "roles": [
+        "criteria"
+      ],
+      "rights": {
+        "status": "undocumented"
+      },
+      "publisher": "Министерство на образованието и науката",
+      "sourceNotes": [
+        "Alternative 30-point essay rubric for no. 41, one page.",
+        "The contributor supplied this PDF extracted from the linked archive. The checksum and size are for the member. The ZIP was not supplied."
+      ]
+    },
+    {
+      "id": "cfdbd386d20bd0cc888661161d1a9ee1bd475977bc71bbefaa64a25f448cbd79",
+      "path": "raw/DZI/2008/grade-12-may-criteria-cfdbd386.pdf",
+      "sha256": "cfdbd386d20bd0cc888661161d1a9ee1bd475977bc71bbefaa64a25f448cbd79",
+      "size": 88426,
+      "mediaType": "application/pdf",
+      "pageCount": 1,
+      "originalNames": [
+        "kriterii_interpr.pdf"
+      ],
+      "urls": [],
+      "memberOf": "https://www.mon.bg/nfs/2018/01/bel_2008.zip",
+      "referrers": [
+        "https://www.mon.bg/nfs/2018/01/bel_2008.zip",
+        "https://github.com/ivandavidov/nvo/blob/main/data/mon/exam-tests.csv"
+      ],
+      "series": [
+        "DZI"
+      ],
+      "roles": [
+        "criteria"
+      ],
+      "rights": {
+        "status": "undocumented"
+      },
+      "publisher": "Министерство на образованието и науката",
+      "sourceNotes": [
+        "Alternative 30-point literary interpretation rubric for no. 41, one page.",
+        "The contributor supplied this PDF extracted from the linked archive. The checksum and size are for the member. The ZIP was not supplied."
+      ]
+    },
+    {
+      "id": "4a5de239e98da4fcc512237ff6dc41267c6c2094a5d0065c67b9d6af5ac20105",
+      "path": "raw/DZI/2008/grade-12-may-key-4a5de239.pdf",
+      "sha256": "4a5de239e98da4fcc512237ff6dc41267c6c2094a5d0065c67b9d6af5ac20105",
+      "size": 102405,
+      "mediaType": "application/pdf",
+      "pageCount": 2,
+      "originalNames": [
+        "otgovori.pdf"
+      ],
+      "urls": [],
+      "memberOf": "https://www.mon.bg/nfs/2018/01/bel_2008.zip",
+      "referrers": [
+        "https://www.mon.bg/nfs/2018/01/bel_2008.zip",
+        "https://github.com/ivandavidov/nvo/blob/main/data/mon/exam-tests.csv"
+      ],
+      "series": [
+        "DZI"
+      ],
+      "roles": [
+        "key",
+        "example",
+        "guidance"
+      ],
+      "rights": {
+        "status": "undocumented"
+      },
+      "publisher": "Министерство на образованието и науката",
+      "sourceNotes": [
+        "1 June 2008. Heading identifies variant 2, both table headers say „Отговори – тест 1“. Free answers agree with the variant 2 paper. No. 34(b) has marks only. No. 41 refers to both attached rubrics.",
+        "The contributor supplied this PDF extracted from the linked archive. The checksum and size are for the member. The ZIP was not supplied."
+      ]
+    },
+    {
+      "id": "3942e464660fac3c858239931baae69556ef74612820d15bf6998b9fb45c1a2d",
+      "path": "raw/DZI/2008/grade-12-may-question-3942e464.pdf",
+      "sha256": "3942e464660fac3c858239931baae69556ef74612820d15bf6998b9fb45c1a2d",
+      "size": 204764,
+      "mediaType": "application/pdf",
+      "pageCount": 9,
+      "originalNames": [
+        "var2_site.pdf"
+      ],
+      "urls": [],
+      "memberOf": "https://www.mon.bg/nfs/2018/01/bel_2008.zip",
+      "referrers": [
+        "https://www.mon.bg/nfs/2018/01/bel_2008.zip",
+        "https://github.com/ivandavidov/nvo/blob/main/data/mon/exam-tests.csv"
+      ],
+      "series": [
+        "DZI"
+      ],
+      "roles": [
+        "question",
+        "guidance"
+      ],
+      "rights": {
+        "status": "undocumented"
+      },
+      "publisher": "Министерство на образованието и науката",
+      "sourceNotes": [
+        "Variant 2 on cover p. 1. Questions 1–41, pp. 2–9. Shared passage about saccharin on PDF p. 6, printed p. 5. Excerpts from Христо Смирненски, „Ний”, Гео Милев, „Септември” and Йордан Йовков, „Шибил”.",
+        "The contributor supplied this PDF extracted from the linked archive. The checksum and size are for the member. The ZIP was not supplied."
+      ]
+    },
+    {
+      "id": "2065d5d969850aec11a7779c7c81e83f3190eec4db43f47b7bbccf3353904e82",
+      "path": "raw/DZI/2008/grade-12-aug-question-2065d5d9.pdf",
+      "sha256": "2065d5d969850aec11a7779c7c81e83f3190eec4db43f47b7bbccf3353904e82",
+      "size": 268009,
+      "mediaType": "application/pdf",
+      "pageCount": 8,
+      "originalNames": [
+        "dzi_bel_test2_09.08.pdf"
+      ],
+      "urls": [],
+      "memberOf": "https://www.mon.bg/nfs/2018/01/bel_sept_2008.zip",
+      "referrers": [
+        "https://www.mon.bg/nfs/2018/01/bel_sept_2008.zip",
+        "https://github.com/ivandavidov/nvo/blob/main/data/mon/exam-tests.csv"
+      ],
+      "series": [
+        "DZI"
+      ],
+      "roles": [
+        "question",
+        "guidance"
+      ],
+      "rights": {
+        "status": "undocumented"
+      },
+      "publisher": "Министерство на образованието и науката",
+      "sourceNotes": [
+        "Variant 2, pp. 1–8, nos. 1–41. The archive and member names indicate September 2008. Shared passage on salt, pp. 4–5. Excerpts include Иван Вазов, „Левски”, and „Серафим”.",
+        "The contributor supplied this PDF extracted from the linked archive. The checksum and size are for the member. The ZIP was not supplied."
+      ]
+    },
+    {
+      "id": "dfa16396e4ac2b5fa992534465142d6a112502c7eb942f95181a8a94af3f85cb",
+      "path": "raw/DZI/2008/grade-12-aug-key-dfa16396.pdf",
+      "sha256": "dfa16396e4ac2b5fa992534465142d6a112502c7eb942f95181a8a94af3f85cb",
+      "size": 61067,
+      "mediaType": "application/pdf",
+      "pageCount": 2,
+      "originalNames": [
+        "dzi_otg_sept_08-bel.pdf"
+      ],
+      "urls": [],
+      "memberOf": "https://www.mon.bg/nfs/2018/01/bel_sept_2008.zip",
+      "referrers": [
+        "https://www.mon.bg/nfs/2018/01/bel_sept_2008.zip",
+        "https://github.com/ivandavidov/nvo/blob/main/data/mon/exam-tests.csv"
+      ],
+      "series": [
+        "DZI"
+      ],
+      "roles": [
+        "key",
+        "example",
+        "guidance"
+      ],
+      "rights": {
+        "status": "undocumented"
+      },
+      "publisher": "Министерство на образованието и науката",
+      "sourceNotes": [
+        "Second sitting, 2008. No printed date. Answer table on pp. 1–2 includes example topics for 34(a) and points only for 34(b) and 41.",
+        "The contributor supplied this PDF extracted from the linked archive. The checksum and size are for the member. The ZIP was not supplied."
+      ]
+    },
+    {
+      "id": "cdb0b20ec3e6e8e48a4882151054fe11f87e0229344ec0c6ccf26392386e9d14",
+      "path": "raw/DZI/2007/grade-12-trial-key-cdb0b20e.pdf",
+      "sha256": "cdb0b20ec3e6e8e48a4882151054fe11f87e0229344ec0c6ccf26392386e9d14",
+      "size": 191345,
+      "mediaType": "application/pdf",
+      "pageCount": 3,
+      "originalNames": [
+        "BEL_answers_dzi-2007.pdf"
+      ],
+      "urls": [],
+      "memberOf": "https://www.mon.bg/nfs/2018/01/bel_dzi_2007.zip",
+      "referrers": [
+        "https://www.mon.bg/nfs/2018/01/bel_dzi_2007.zip",
+        "https://github.com/ivandavidov/nvo/blob/main/data/mon/exam-tests.csv"
+      ],
+      "series": [
+        "DZI"
+      ],
+      "roles": [
+        "key",
+        "example",
+        "criteria"
+      ],
+      "rights": {
+        "status": "undocumented"
+      },
+      "publisher": "Министерство на образованието и науката",
+      "sourceNotes": [
+        "Trial key through no. 40 on pp. 1–2 including examples for 25(a). Summary rubric for 25(b) on p. 2 and interpretation rubric for no. 41 on p. 3.",
+        "The contributor supplied this PDF extracted from the linked archive. The checksum and size are for the member. The ZIP was not supplied."
+      ]
+    },
+    {
+      "id": "e05ed72a472eed64f6c5d0dc3e9b64b5e07865671d51f1493e3690d62e1acdc0",
+      "path": "raw/DZI/2007/grade-12-trial-question-e05ed72a.pdf",
+      "sha256": "e05ed72a472eed64f6c5d0dc3e9b64b5e07865671d51f1493e3690d62e1acdc0",
+      "size": 244887,
+      "mediaType": "application/pdf",
+      "pageCount": 13,
+      "originalNames": [
+        "BEL_proben_dzi-2007.pdf"
+      ],
+      "urls": [],
+      "memberOf": "https://www.mon.bg/nfs/2018/01/bel_dzi_2007.zip",
+      "referrers": [
+        "https://www.mon.bg/nfs/2018/01/bel_dzi_2007.zip",
+        "https://github.com/ivandavidov/nvo/blob/main/data/mon/exam-tests.csv"
+      ],
+      "series": [
+        "DZI"
+      ],
+      "roles": [
+        "question"
+      ],
+      "rights": {
+        "status": "undocumented"
+      },
+      "publisher": "Министерство на образованието и науката",
+      "sourceNotes": [
+        "Trial paper. No printed date. Questions 1–41 on pp. 1–9, with writing space through p. 13. Credits include Райчо Пожарлиев, „Философия”, XI клас, Ингрид Крепфийлд, „100 най-велики изобретения”, and Иван Вазов, „Опълченците на Шипка”.",
+        "The contributor supplied this PDF extracted from the linked archive. The checksum and size are for the member. The ZIP was not supplied."
+      ]
     }
   ]
 }

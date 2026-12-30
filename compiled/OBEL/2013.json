@@ -17,7 +17,12 @@
         "obel-2013-reg-5-passage-p1.png",
         "obel-2013-reg-5-passage-p2.png"
       ],
-      "credit": "Георги Златков, „Коледен дух”"
+      "credit": "Георги Златков, „Коледен дух”",
+      "print": {
+        "images": [],
+        "role": "passage",
+        "audience": "student"
+      }
     },
     {
       "id": "OBEL-2013-REG-7-instructions",
@@ -28,7 +33,12 @@
       "text": "УВАЖАЕМИ УЧЕНИЦИ,\nТестът съдържа 30 тестови задачи по български език и литература и отговор на литературен въпрос.\nТестовите задачи са два вида:\n• задачи с четири възможности за отговор, от които само един е верен;\n• задачи с кратък свободен отговор.\nОтговорите отбелязвайте със син/черен цвят на химикалката ВЪРХУ теста. Отбелязвания с молив НЕ се приемат за действителни.\nЗа да отбележите своя отговор, зачертайте със знака Х буквата на избрания от Вас отговор. Ако след това прецените, че първоначалният Ви отговор не е верен, запълнете с кръг буквата на грешния отговор и зачертайте със знака Х буквата на друг отговор, който приемате за верен.\nЗапомнете! Като действителен отговор на съответната задача се приема само този, чиято буква е зачертана с Х. За всяка задача трябва ясно да е отбелязан не повече от един действителен отговор.\nЗа задачите със свободен отговор са оставени празни редове. На това място запишете своя отговор. Ако след това прецените, че записаният от Вас свободен отговор не е верен, задраскайте го с хоризонтална черта и запишете над него отговора, който според Вас е правилен.\nОтговорът на литературния въпрос пишете върху допълнителните листове извън тестовата част. Вашият текст не трябва да надвишава три страници.\nПОЖЕЛАВАМЕ ВИ УСПЕШНА РАБОТА!",
       "images": [
         "obel-2013-reg-7-test-p1.png"
-      ]
+      ],
+      "print": {
+        "images": [],
+        "role": "paper-instruction",
+        "audience": "student"
+      }
     },
     {
       "id": "OBEL-2013-REG-7-choice-section",
@@ -39,7 +49,12 @@
       "text": "Въпроси с избираем отговор",
       "images": [
         "obel-2013-reg-7-test-p2.png"
-      ]
+      ],
+      "print": {
+        "images": [],
+        "role": "paper-instruction",
+        "audience": "student"
+      }
     },
     {
       "id": "OBEL-2013-REG-7-short-section",
@@ -50,7 +65,12 @@
       "text": "Въпроси с кратък свободен отговор",
       "images": [
         "obel-2013-reg-7-test-p6.png"
-      ]
+      ],
+      "print": {
+        "images": [],
+        "role": "paper-instruction",
+        "audience": "student"
+      }
     },
     {
       "id": "OBEL-2013-REG-7-dead-sea",
@@ -61,7 +81,13 @@
       "text": "Прочетете текста и разгледайте таблицата, за да изпълните задачи от 13. до 21. включително.\nИзвестно е, че най-ниската точка на земната повърхност е бреговата ивица на Мъртво море – около 400 м под морското равнище. За еколозите морето е чудо на природата. За химическата промишленост – златна мина. За политиците – място, където се води ожесточена борба за водните ресурси на Близкия изток. Познато е още като Източно море, Асфалтовото езеро, Солено море, Морето на равнината и др. Наречено е „мъртво” заради високото съдържание на минерали, което не позволява оцеляването на живи организми във водите му.\nПрез месец януари 2013 г. за първи път за последните десет години е отбелязано повишаване на неговото ниво с десет сантиметра. През последното десетилетие Мъртво море пострада силно от сушата, защото се захранва с вода основно от валежи и от река Йордан, чиито води се използват за производствени и за питейни нужди от Израел и от Йордания. Това, заедно със сухия и горещ климат, е довело до намаляване нивото на морските води средно с един метър годишно. Съществуват прогнози, че при подобно развитие към 2050 г. морето ще изчезне.\nГодишно се изпаряват тонове вода и солеността на морето се увеличава до 35%. Мъртво море е приблизително десет пъти по-солено от океаните и два пъти по-солено от Голямото солено езеро в САЩ. Ако съдържанието на сол в другите океански и морски басейни е 35 грама на литър, то в литър вода от Мъртво море тя е 275 грама. Всъщност по тази причина в него човек не може да потъне.\nТазгодишните валежи са надежда, че би могло да се съхрани уникалното море, чиито води още от древността са известни с лечебните си свойства, дължащи се на неповторимото съчетание на минерали.",
       "images": [
         "obel-2013-reg-7-test-p4.png"
-      ]
+      ],
+      "print": {
+        "images": [],
+        "role": "passage",
+        "audience": "student",
+        "text": "Известно е, че най-ниската точка на земната повърхност е бреговата ивица на Мъртво море – около 400 м под морското равнище. За еколозите морето е чудо на природата. За химическата промишленост – златна мина. За политиците – място, където се води ожесточена борба за водните ресурси на Близкия изток. Познато е още като Източно море, Асфалтовото езеро, Солено море, Морето на равнината и др. Наречено е „мъртво” заради високото съдържание на минерали, което не позволява оцеляването на живи организми във водите му.\nПрез месец януари 2013 г. за първи път за последните десет години е отбелязано повишаване на неговото ниво с десет сантиметра. През последното десетилетие Мъртво море пострада силно от сушата, защото се захранва с вода основно от валежи и от река Йордан, чиито води се използват за производствени и за питейни нужди от Израел и от Йордания. Това, заедно със сухия и горещ климат, е довело до намаляване нивото на морските води средно с един метър годишно. Съществуват прогнози, че при подобно развитие към 2050 г. морето ще изчезне.\nГодишно се изпаряват тонове вода и солеността на морето се увеличава до 35%. Мъртво море е приблизително десет пъти по-солено от океаните и два пъти по-солено от Голямото солено езеро в САЩ. Ако съдържанието на сол в другите океански и морски басейни е 35 грама на литър, то в литър вода от Мъртво море тя е 275 грама. Всъщност по тази причина в него човек не може да потъне.\nТазгодишните валежи са надежда, че би могло да се съхрани уникалното море, чиито води още от древността са известни с лечебните си свойства, дължащи се на неповторимото съчетание на минерали."
+      }
     },
     {
       "id": "OBEL-2013-REG-7-depths",
@@ -72,7 +98,15 @@
       "text": "Най-ниските точки в света | Наименование | Местоположение | Дълбочина | Учени, достигнали най-голяма дълбочина\nНай-ниската точка на Земята | Падината Чаланджър | Дъното на Марианската падина, Тихи океан | 10 911 метра под морското равнище | Жак Пикар, Дон Уолш, Джеймс Камерън\nНай-дълбоката пещера в света | Пещерата Вороня | Абхазия, Грузия | Над 2 191 метра от входа ù | Генадий Самокхин\nНай-ниската точка на сушата, която не е покрита с вода | Падината Бентли | Антарктика | 2 555 метра под морското равнище | Недостъпна, тъй като е покрита с лед\nНай-ниската брегова ивица на сушата | Мъртво море | Израел и Йордания | 418 метра под морското равнище | Водолази, които са част от съвместния проект на университета „Бен Гурион“ в Израел и на института „Макс Планк“ в Германия",
       "images": [
         "obel-2013-reg-7-test-p5.png"
-      ]
+      ],
+      "print": {
+        "images": [
+          "obel-2013-reg-7-test-p5-print.png"
+        ],
+        "role": "passage",
+        "audience": "student",
+        "text": "Таблица"
+      }
     },
     {
       "id": "OBEL-2013-REG-7-literary-direction",
@@ -83,7 +117,26 @@
       "text": "Тест и отговор на литературен въпрос върху\nвтора глава на повестта „Немили-недраги“ от Иван Вазов",
       "images": [
         "obel-2013-reg-7-topic-p1.png"
-      ]
+      ],
+      "print": {
+        "images": [],
+        "role": "paper-instruction",
+        "audience": "student"
+      }
+    },
+    {
+      "id": "OBEL-2013-REG-7-dead-sea-read",
+      "text": "Прочетете текста и разгледайте таблицата, за да изпълните задачи от 13. до 21. включително.",
+      "documentId": "fd6c9e5d4e1b5b8a4258b9cd15679572c5f71d243a595060b3c1542c1212cc3f",
+      "pages": [
+        4
+      ],
+      "print": {
+        "images": [],
+        "role": "instruction",
+        "audience": "student",
+        "text": "Прочетете текста и разгледайте таблицата."
+      }
     }
   ],
   "problems": [
@@ -103,7 +156,10 @@
       ],
       "materialIds": [
         "OBEL-2013-REG-5-passage"
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "OBEL-2013-REG-7-01",
@@ -137,7 +193,10 @@
           "label": "Г",
           "text": "сложно съставно с подчинено определително изречение"
         }
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "OBEL-2013-REG-7-02",
@@ -171,7 +230,10 @@
           "label": "Г",
           "text": "Очакваха ги пред сградата, за да им предадат всички документи, които бяха оцелели след големия пожар."
         }
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "OBEL-2013-REG-7-03",
@@ -206,7 +268,10 @@
           "label": "Г",
           "text": "И в двете изречения главното е пред подчиненото изречение."
         }
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "OBEL-2013-REG-7-04",
@@ -241,7 +306,10 @@
           "label": "Г",
           "text": "Тя знаеше, че той отново ще дойде и това я изпълваше с радост."
         }
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "OBEL-2013-REG-7-05",
@@ -276,7 +344,10 @@
           "label": "Г",
           "text": "Ако бъдеш обвинен незаслужено, и ти ще негодуваш, а и със сигурност ще се бориш правдата да възтържествува."
         }
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "OBEL-2013-REG-7-06",
@@ -310,7 +381,10 @@
           "label": "Г",
           "text": "изискван"
         }
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "OBEL-2013-REG-7-07",
@@ -345,7 +419,10 @@
           "label": "Г",
           "text": "Творбата „Немили-недраги“ проследява емигрантския живот на хъшовете."
         }
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "OBEL-2013-REG-7-08",
@@ -380,7 +457,10 @@
           "label": "Г",
           "text": "реторическо възклицание"
         }
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "OBEL-2013-REG-7-09",
@@ -415,7 +495,10 @@
           "label": "Г",
           "text": "Македонски самоотвержено преминава Дунава през пролетта."
         }
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "OBEL-2013-REG-7-10",
@@ -449,7 +532,10 @@
           "label": "Г",
           "text": "„...сега придошъл голям от дъждовете и къдравосребърен от вечерните лучи на слънцето...”"
         }
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "OBEL-2013-REG-7-11",
@@ -484,7 +570,10 @@
           "label": "Г",
           "text": "„Мечтател, идеалист, ветреник...“"
         }
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "OBEL-2013-REG-7-12",
@@ -518,7 +607,10 @@
           "label": "Г",
           "text": "след Освобождението"
         }
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "OBEL-2013-REG-7-13",
@@ -534,6 +626,7 @@
       "materialIds": [
         "OBEL-2013-REG-7-instructions",
         "OBEL-2013-REG-7-choice-section",
+        "OBEL-2013-REG-7-dead-sea-read",
         "OBEL-2013-REG-7-dead-sea",
         "OBEL-2013-REG-7-depths"
       ],
@@ -554,7 +647,10 @@
           "label": "Г",
           "text": "Животът в морските води"
         }
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "OBEL-2013-REG-7-14",
@@ -570,6 +666,7 @@
       "materialIds": [
         "OBEL-2013-REG-7-instructions",
         "OBEL-2013-REG-7-choice-section",
+        "OBEL-2013-REG-7-dead-sea-read",
         "OBEL-2013-REG-7-dead-sea",
         "OBEL-2013-REG-7-depths"
       ],
@@ -590,7 +687,10 @@
           "label": "Г",
           "text": "Таблицата информира за климатичните особености на моретата."
         }
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "OBEL-2013-REG-7-15",
@@ -606,6 +706,7 @@
       "materialIds": [
         "OBEL-2013-REG-7-instructions",
         "OBEL-2013-REG-7-choice-section",
+        "OBEL-2013-REG-7-dead-sea-read",
         "OBEL-2013-REG-7-dead-sea",
         "OBEL-2013-REG-7-depths"
       ],
@@ -626,7 +727,10 @@
           "label": "Г",
           "text": "Освен че река Йордан захранва с вода Мъртво море, нейните води се употребяват и като питейни."
         }
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "OBEL-2013-REG-7-16",
@@ -642,6 +746,7 @@
       "materialIds": [
         "OBEL-2013-REG-7-instructions",
         "OBEL-2013-REG-7-choice-section",
+        "OBEL-2013-REG-7-dead-sea-read",
         "OBEL-2013-REG-7-dead-sea",
         "OBEL-2013-REG-7-depths"
       ],
@@ -662,7 +767,10 @@
           "label": "Г",
           "text": "Падината Бентли е в Антарктида ."
         }
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "OBEL-2013-REG-7-17",
@@ -678,6 +786,7 @@
       "materialIds": [
         "OBEL-2013-REG-7-instructions",
         "OBEL-2013-REG-7-choice-section",
+        "OBEL-2013-REG-7-dead-sea-read",
         "OBEL-2013-REG-7-dead-sea",
         "OBEL-2013-REG-7-depths"
       ],
@@ -698,7 +807,10 @@
           "label": "Г",
           "text": "418 м"
         }
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "OBEL-2013-REG-7-18",
@@ -715,6 +827,7 @@
       "materialIds": [
         "OBEL-2013-REG-7-instructions",
         "OBEL-2013-REG-7-choice-section",
+        "OBEL-2013-REG-7-dead-sea-read",
         "OBEL-2013-REG-7-dead-sea",
         "OBEL-2013-REG-7-depths"
       ],
@@ -735,7 +848,10 @@
           "label": "Г",
           "text": "архаизъм"
         }
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "OBEL-2013-REG-7-19",
@@ -751,6 +867,7 @@
       "materialIds": [
         "OBEL-2013-REG-7-instructions",
         "OBEL-2013-REG-7-choice-section",
+        "OBEL-2013-REG-7-dead-sea-read",
         "OBEL-2013-REG-7-dead-sea",
         "OBEL-2013-REG-7-depths"
       ],
@@ -771,7 +888,10 @@
           "label": "Г",
           "text": "за изследователите му"
         }
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "OBEL-2013-REG-7-20",
@@ -788,9 +908,13 @@
       "materialIds": [
         "OBEL-2013-REG-7-instructions",
         "OBEL-2013-REG-7-short-section",
+        "OBEL-2013-REG-7-dead-sea-read",
         "OBEL-2013-REG-7-dead-sea",
         "OBEL-2013-REG-7-depths"
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "OBEL-2013-REG-7-21",
@@ -806,9 +930,13 @@
       "materialIds": [
         "OBEL-2013-REG-7-instructions",
         "OBEL-2013-REG-7-short-section",
+        "OBEL-2013-REG-7-dead-sea-read",
         "OBEL-2013-REG-7-dead-sea",
         "OBEL-2013-REG-7-depths"
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "OBEL-2013-REG-7-22",
@@ -824,7 +952,10 @@
       "materialIds": [
         "OBEL-2013-REG-7-instructions",
         "OBEL-2013-REG-7-short-section"
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "OBEL-2013-REG-7-23",
@@ -840,7 +971,11 @@
       "materialIds": [
         "OBEL-2013-REG-7-instructions",
         "OBEL-2013-REG-7-short-section"
-      ]
+      ],
+      "print": {
+        "images": [],
+        "text": "Запишете един синонимен израз на подчертаното фразеологично словосъчетание.\n<u>Пет пари не даваше</u> как ще се развият събитията."
+      }
     },
     {
       "id": "OBEL-2013-REG-7-24",
@@ -858,7 +993,10 @@
       "materialIds": [
         "OBEL-2013-REG-7-instructions",
         "OBEL-2013-REG-7-short-section"
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "OBEL-2013-REG-7-25",
@@ -874,7 +1012,10 @@
       "materialIds": [
         "OBEL-2013-REG-7-instructions",
         "OBEL-2013-REG-7-short-section"
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "OBEL-2013-REG-7-26",
@@ -895,7 +1036,10 @@
       "materialIds": [
         "OBEL-2013-REG-7-instructions",
         "OBEL-2013-REG-7-short-section"
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "OBEL-2013-REG-7-27",
@@ -912,7 +1056,10 @@
       "materialIds": [
         "OBEL-2013-REG-7-instructions",
         "OBEL-2013-REG-7-short-section"
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "OBEL-2013-REG-7-28",
@@ -929,7 +1076,10 @@
       "materialIds": [
         "OBEL-2013-REG-7-instructions",
         "OBEL-2013-REG-7-short-section"
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "OBEL-2013-REG-7-29",
@@ -945,7 +1095,10 @@
       "materialIds": [
         "OBEL-2013-REG-7-instructions",
         "OBEL-2013-REG-7-short-section"
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "OBEL-2013-REG-7-30",
@@ -961,7 +1114,10 @@
       "materialIds": [
         "OBEL-2013-REG-7-instructions",
         "OBEL-2013-REG-7-short-section"
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "OBEL-2013-REG-7-literary",
@@ -979,7 +1135,10 @@
       "materialIds": [
         "OBEL-2013-REG-7-instructions",
         "OBEL-2013-REG-7-literary-direction"
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "OBEL-2013-REG-8-composition",
@@ -993,7 +1152,10 @@
       "responseType": "extended",
       "images": [
         "obel-2013-reg-8-topic-p1.png"
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "OBEL-2013-REG-9-interpretation",
@@ -1007,7 +1169,10 @@
       "responseType": "extended",
       "images": [
         "obel-2013-reg-9-topic-p1.png"
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "OBEL-2013-REG-9-essay",
@@ -1020,7 +1185,10 @@
       "responseType": "extended",
       "images": [
         "obel-2013-reg-9-topic-p1.png"
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "OBEL-2013-REG-10-interpretation",
@@ -1034,7 +1202,10 @@
       "responseType": "extended",
       "images": [
         "obel-2013-reg-10-topic-p1.png"
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "OBEL-2013-REG-10-essay",
@@ -1047,7 +1218,10 @@
       "responseType": "extended",
       "images": [
         "obel-2013-reg-10-topic-p1.png"
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "OBEL-2013-REG-11-composition",
@@ -1061,7 +1235,10 @@
       "responseType": "extended",
       "images": [
         "obel-2013-reg-11-topic-p1.png"
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "OBEL-2013-REG-12-composition",
@@ -1075,7 +1252,10 @@
       "responseType": "extended",
       "images": [
         "obel-2013-reg-12-topic-p1.png"
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     }
   ],
   "appearances": [
@@ -1116,7 +1296,10 @@
         "note": "No official example, key or scoring criteria for this retelling accompany the supplied text.",
         "checkedUrls": [
           "https://www.mon.bg/dyasno-menyu/olimpiadi-i-sastezaniya/izpitni-materiali-i-resheniya/arhiv-izpitni-materiali-i-resheniya-po-predmeti-za-olimpiadi-i-natsionalni-sastezaniya/balgarski-ezik-i-literatura/"
-        ]
+        ],
+        "print": {
+          "images": []
+        }
       },
       "credit": "Георги Златков, „Коледен дух”"
     },
@@ -1158,7 +1341,10 @@
         "images": [
           "obel-2013-reg-7-key-p1.png"
         ],
-        "correctChoice": "Б"
+        "correctChoice": "Б",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -1199,7 +1385,10 @@
         "images": [
           "obel-2013-reg-7-key-p1.png"
         ],
-        "correctChoice": "В"
+        "correctChoice": "В",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -1240,7 +1429,10 @@
         "images": [
           "obel-2013-reg-7-key-p1.png"
         ],
-        "correctChoice": "В"
+        "correctChoice": "В",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -1281,7 +1473,10 @@
         "images": [
           "obel-2013-reg-7-key-p1.png"
         ],
-        "correctChoice": "Б"
+        "correctChoice": "Б",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -1322,7 +1517,10 @@
         "images": [
           "obel-2013-reg-7-key-p1.png"
         ],
-        "correctChoice": "Б"
+        "correctChoice": "Б",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -1363,7 +1561,10 @@
         "images": [
           "obel-2013-reg-7-key-p1.png"
         ],
-        "correctChoice": "В"
+        "correctChoice": "В",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -1404,7 +1605,10 @@
         "images": [
           "obel-2013-reg-7-key-p1.png"
         ],
-        "correctChoice": "Б"
+        "correctChoice": "Б",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -1445,7 +1649,10 @@
         "images": [
           "obel-2013-reg-7-key-p1.png"
         ],
-        "correctChoice": "Г"
+        "correctChoice": "Г",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -1486,7 +1693,10 @@
         "images": [
           "obel-2013-reg-7-key-p1.png"
         ],
-        "correctChoice": "Г"
+        "correctChoice": "Г",
+        "print": {
+          "images": []
+        }
       },
       "credit": "„Немили-недраги“"
     },
@@ -1528,7 +1738,10 @@
         "images": [
           "obel-2013-reg-7-key-p1.png"
         ],
-        "correctChoice": "Б"
+        "correctChoice": "Б",
+        "print": {
+          "images": []
+        }
       },
       "credit": "„До Чикаго и назад“"
     },
@@ -1570,7 +1783,10 @@
         "images": [
           "obel-2013-reg-7-key-p1.png"
         ],
-        "correctChoice": "В"
+        "correctChoice": "В",
+        "print": {
+          "images": []
+        }
       },
       "credit": "„Немили-недраги“"
     },
@@ -1612,7 +1828,10 @@
         "images": [
           "obel-2013-reg-7-key-p1.png"
         ],
-        "correctChoice": "Б"
+        "correctChoice": "Б",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -1653,7 +1872,10 @@
         "images": [
           "obel-2013-reg-7-key-p1.png"
         ],
-        "correctChoice": "А"
+        "correctChoice": "А",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -1694,7 +1916,10 @@
         "images": [
           "obel-2013-reg-7-key-p1.png"
         ],
-        "correctChoice": "Б"
+        "correctChoice": "Б",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -1735,7 +1960,10 @@
         "images": [
           "obel-2013-reg-7-key-p1.png"
         ],
-        "correctChoice": "В"
+        "correctChoice": "В",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -1776,7 +2004,10 @@
         "images": [
           "obel-2013-reg-7-key-p1.png"
         ],
-        "correctChoice": "Г"
+        "correctChoice": "Г",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -1817,7 +2048,10 @@
         "images": [
           "obel-2013-reg-7-key-p1.png"
         ],
-        "correctChoice": "Г"
+        "correctChoice": "Г",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -1858,7 +2092,10 @@
         "images": [
           "obel-2013-reg-7-key-p1.png"
         ],
-        "correctChoice": "Б"
+        "correctChoice": "Б",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -1899,7 +2136,10 @@
         "images": [
           "obel-2013-reg-7-key-p1.png"
         ],
-        "correctChoice": "Г"
+        "correctChoice": "Г",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -1939,7 +2179,10 @@
         "maxPoints": 3,
         "images": [
           "obel-2013-reg-7-key-p1.png"
-        ]
+        ],
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -1979,7 +2222,10 @@
         "maxPoints": 1,
         "images": [
           "obel-2013-reg-7-key-p1.png"
-        ]
+        ],
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -2019,7 +2265,10 @@
         "maxPoints": 2,
         "images": [
           "obel-2013-reg-7-key-p1.png"
-        ]
+        ],
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -2059,7 +2308,10 @@
         "maxPoints": 1,
         "images": [
           "obel-2013-reg-7-key-p1.png"
-        ]
+        ],
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -2099,7 +2351,10 @@
         "maxPoints": 3,
         "images": [
           "obel-2013-reg-7-key-p1.png"
-        ]
+        ],
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -2139,7 +2394,10 @@
         "maxPoints": 2,
         "images": [
           "obel-2013-reg-7-key-p2.png"
-        ]
+        ],
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -2181,7 +2439,10 @@
         "images": [
           "obel-2013-reg-7-key-p2.png"
         ],
-        "note": "Red print in the key image indicates the corrections. The key supplies only the overall weight for this task."
+        "note": "Red print in the key image indicates the corrections. The key supplies only the overall weight for this task.",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -2221,7 +2482,10 @@
         "maxPoints": 2,
         "images": [
           "obel-2013-reg-7-key-p2.png"
-        ]
+        ],
+        "print": {
+          "images": []
+        }
       },
       "credit": "„Ниагара!...“"
     },
@@ -2262,7 +2526,10 @@
         "maxPoints": 1,
         "images": [
           "obel-2013-reg-7-key-p2.png"
-        ]
+        ],
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -2320,7 +2587,10 @@
             "label": "Г",
             "answer": "„Немили-недраги”"
           }
-        ]
+        ],
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -2360,7 +2630,10 @@
         "maxPoints": 2,
         "images": [
           "obel-2013-reg-7-key-p2.png"
-        ]
+        ],
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -2400,7 +2673,10 @@
         "checkedUrls": [
           "https://www.mon.bg/dyasno-menyu/olimpiadi-i-sastezaniya/izpitni-materiali-i-resheniya/arhiv-izpitni-materiali-i-resheniya-po-predmeti-za-olimpiadi-i-natsionalni-sastezaniya/balgarski-ezik-i-literatura/",
           "https://www.mon.bg/nfs/2018/01/2013_bel_test_7kl_otgovori_1.pdf"
-        ]
+        ],
+        "print": {
+          "images": []
+        }
       },
       "credit": "Иван Вазов, „Немили-недраги“"
     },
@@ -2429,7 +2705,10 @@
         "note": "The topic sheet supplies no model response or scoring criteria for this writing task.",
         "checkedUrls": [
           "https://www.mon.bg/dyasno-menyu/olimpiadi-i-sastezaniya/izpitni-materiali-i-resheniya/arhiv-izpitni-materiali-i-resheniya-po-predmeti-za-olimpiadi-i-natsionalni-sastezaniya/balgarski-ezik-i-literatura/"
-        ]
+        ],
+        "print": {
+          "images": []
+        }
       },
       "credit": "Димчо Дебелянов, „Да се завърнеш …”"
     },
@@ -2458,7 +2737,10 @@
         "note": "The topic sheet supplies no model response or scoring criteria for this writing task.",
         "checkedUrls": [
           "https://www.mon.bg/dyasno-menyu/olimpiadi-i-sastezaniya/izpitni-materiali-i-resheniya/arhiv-izpitni-materiali-i-resheniya-po-predmeti-za-olimpiadi-i-natsionalni-sastezaniya/balgarski-ezik-i-literatura/"
-        ]
+        ],
+        "print": {
+          "images": []
+        }
       },
       "credit": "Омир, „Илиада”"
     },
@@ -2487,7 +2769,10 @@
         "note": "The topic sheet supplies no model response or scoring criteria for this writing task.",
         "checkedUrls": [
           "https://www.mon.bg/dyasno-menyu/olimpiadi-i-sastezaniya/izpitni-materiali-i-resheniya/arhiv-izpitni-materiali-i-resheniya-po-predmeti-za-olimpiadi-i-natsionalni-sastezaniya/balgarski-ezik-i-literatura/"
-        ]
+        ],
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -2515,7 +2800,10 @@
         "note": "The topic sheet supplies no model response or scoring criteria for this writing task.",
         "checkedUrls": [
           "https://www.mon.bg/dyasno-menyu/olimpiadi-i-sastezaniya/izpitni-materiali-i-resheniya/arhiv-izpitni-materiali-i-resheniya-po-predmeti-za-olimpiadi-i-natsionalni-sastezaniya/balgarski-ezik-i-literatura/"
-        ]
+        ],
+        "print": {
+          "images": []
+        }
       },
       "credit": "„Дон Кихот” и „Хамлет”"
     },
@@ -2544,7 +2832,10 @@
         "note": "The topic sheet supplies no model response or scoring criteria for this writing task.",
         "checkedUrls": [
           "https://www.mon.bg/dyasno-menyu/olimpiadi-i-sastezaniya/izpitni-materiali-i-resheniya/arhiv-izpitni-materiali-i-resheniya-po-predmeti-za-olimpiadi-i-natsionalni-sastezaniya/balgarski-ezik-i-literatura/"
-        ]
+        ],
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -2572,7 +2863,10 @@
         "note": "The topic sheet supplies no model response or scoring criteria for this writing task.",
         "checkedUrls": [
           "https://www.mon.bg/dyasno-menyu/olimpiadi-i-sastezaniya/izpitni-materiali-i-resheniya/arhiv-izpitni-materiali-i-resheniya-po-predmeti-za-olimpiadi-i-natsionalni-sastezaniya/balgarski-ezik-i-literatura/"
-        ]
+        ],
+        "print": {
+          "images": []
+        }
       },
       "credit": "Алеко Константинов, „Разни хора, разни идеали”"
     },
@@ -2601,7 +2895,10 @@
         "note": "The topic sheet supplies no model response or scoring criteria for this writing task.",
         "checkedUrls": [
           "https://www.mon.bg/dyasno-menyu/olimpiadi-i-sastezaniya/izpitni-materiali-i-resheniya/arhiv-izpitni-materiali-i-resheniya-po-predmeti-za-olimpiadi-i-natsionalni-sastezaniya/balgarski-ezik-i-literatura/"
-        ]
+        ],
+        "print": {
+          "images": []
+        }
       },
       "credit": "Елисавета Багряна"
     }

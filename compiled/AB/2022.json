@@ -14,7 +14,13 @@
       "documentId": "4efcd1db3fb498068f877aec6a9d7cc23821873b2c1cd3eb1d81af55799e0899",
       "pages": [
         1
-      ]
+      ],
+      "print": {
+        "images": [],
+        "role": "passage",
+        "audience": "student",
+        "text": "Слънцето изгря величествено. Кати и Емо изнесоха навън\nмалката птичка с надеждата, че вече е здрава. А тя веднага усети топлината на слънчевите лъчи. Плавно разпери крилете си и полетя към небесата."
+      }
     },
     {
       "id": "ab-2022-g4-text",
@@ -25,7 +31,39 @@
       "documentId": "9bf09e2fe1fd02564f63a49e14d751cfe6b22c82f4840c0dcfff7f6c8b17633f",
       "pages": [
         1
-      ]
+      ],
+      "print": {
+        "images": [],
+        "role": "passage",
+        "audience": "student",
+        "text": "Пролетни гласове\nБрезите бяха напъпили, а по крилата на скорците имаше\nсняг. Вятърът люлееше голите клони. Пъпките на клончетата бяха още малки, но им се искаше да растат.\n– Може ли? - попита една пъпка съседката си.\n– Не бързай, мила съседке! По земята има още сняг, а и\nвъздухът е студен."
+      }
+    },
+    {
+      "id": "ab-2022-g3-text-read",
+      "text": "Прочети текста и отговори на въпросите към него.",
+      "documentId": "4efcd1db3fb498068f877aec6a9d7cc23821873b2c1cd3eb1d81af55799e0899",
+      "pages": [
+        1
+      ],
+      "print": {
+        "images": [],
+        "role": "instruction",
+        "audience": "student"
+      }
+    },
+    {
+      "id": "ab-2022-g4-text-read",
+      "text": "Прочети текста и отговори на въпросите към него.",
+      "documentId": "9bf09e2fe1fd02564f63a49e14d751cfe6b22c82f4840c0dcfff7f6c8b17633f",
+      "pages": [
+        1
+      ],
+      "print": {
+        "images": [],
+        "role": "instruction",
+        "audience": "student"
+      }
     }
   ],
   "problems": [
@@ -39,7 +77,10 @@
       "responseType": "marking",
       "images": [
         "ab-2022-g1-01.png"
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "AB-2022-1-02",
@@ -51,7 +92,10 @@
       "responseType": "completion",
       "images": [
         "ab-2022-g1-02.png"
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "AB-2022-1-03",
@@ -63,7 +107,10 @@
       "responseType": "completion",
       "images": [
         "ab-2022-g1-03.png"
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "AB-2022-1-04",
@@ -89,7 +136,10 @@
           "label": "В",
           "text": "в, р, с, ъ, н, т"
         }
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "AB-2022-1-05",
@@ -101,7 +151,10 @@
       "responseType": "marking",
       "images": [
         "ab-2022-g1-05.png"
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "AB-2022-1-06",
@@ -113,7 +166,13 @@
       "responseType": "matching",
       "images": [
         "ab-2022-g1-06.png"
-      ]
+      ],
+      "print": {
+        "images": [
+          "ab-2022-g1-06-print.png"
+        ],
+        "text": "В коя къща живеят думите? Раздели ги на срички и свържи, както е показано."
+      }
     },
     {
       "id": "AB-2022-1-07",
@@ -125,7 +184,10 @@
       "responseType": "completion",
       "images": [
         "ab-2022-g1-07.png"
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "AB-2022-1-08",
@@ -137,7 +199,10 @@
       "responseType": "correction",
       "images": [
         "ab-2022-g1-08.png"
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "AB-2022-1-09",
@@ -149,7 +214,13 @@
       "responseType": "completion",
       "images": [
         "ab-2022-g1-09.png"
-      ]
+      ],
+      "print": {
+        "images": [
+          "ab-2022-g1-09-print.png"
+        ],
+        "text": "Направи стълбичка от думи, които да започват с Р, както е показано в модела."
+      }
     },
     {
       "id": "AB-2022-1-10",
@@ -171,7 +242,12 @@
           "label": "Б",
           "text": "пейка, гайда, шейна"
         }
-      ]
+      ],
+      "print": {
+        "images": [
+          "ab-2022-g1-10-print.png"
+        ]
+      }
     },
     {
       "id": "AB-2022-1-11",
@@ -183,7 +259,10 @@
       "responseType": "completion",
       "images": [
         "ab-2022-g1-11.png"
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "AB-2022-1-12",
@@ -195,7 +274,10 @@
       "responseType": "short",
       "images": [
         "ab-2022-g1-12.png"
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "AB-2022-2-01",
@@ -207,7 +289,10 @@
       "responseType": "short",
       "images": [
         "ab-2022-g2-01.png"
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "AB-2022-2-02",
@@ -219,7 +304,10 @@
       "responseType": "completion",
       "images": [
         "ab-2022-g2-02.png"
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "AB-2022-2-03",
@@ -231,7 +319,10 @@
       "responseType": "completion",
       "images": [
         "ab-2022-g2-03.png"
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "AB-2022-2-04",
@@ -243,7 +334,10 @@
       "responseType": "completion",
       "images": [
         "ab-2022-g2-04.png"
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "AB-2022-2-05",
@@ -255,7 +349,10 @@
       "responseType": "correction",
       "images": [
         "ab-2022-g2-05.png"
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "AB-2022-2-06",
@@ -267,7 +364,10 @@
       "responseType": "completion",
       "images": [
         "ab-2022-g2-06.png"
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "AB-2022-2-07",
@@ -279,7 +379,10 @@
       "responseType": "matching",
       "images": [
         "ab-2022-g2-07.png"
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "AB-2022-2-08",
@@ -291,7 +394,10 @@
       "responseType": "marking",
       "images": [
         "ab-2022-g2-08.png"
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "AB-2022-2-09",
@@ -303,7 +409,13 @@
       "responseType": "completion",
       "images": [
         "ab-2022-g2-09.png"
-      ]
+      ],
+      "print": {
+        "images": [
+          "ab-2022-g2-09-print.png"
+        ],
+        "text": "Замени звучните съгласни със съответните им беззвучни, а беззвучните - със съответните им звучни и ще получиш пословица."
+      }
     },
     {
       "id": "AB-2022-2-10",
@@ -315,7 +427,10 @@
       "responseType": "completion",
       "images": [
         "ab-2022-g2-10.png"
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "AB-2022-2-11",
@@ -327,7 +442,10 @@
       "responseType": "marking",
       "images": [
         "ab-2022-g2-11.png"
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "AB-2022-3-01",
@@ -341,6 +459,7 @@
         "ab-2022-g3-01.png"
       ],
       "materialIds": [
+        "ab-2022-g3-text-read",
         "ab-2022-g3-text"
       ],
       "choices": [
@@ -356,7 +475,10 @@
           "label": "В",
           "text": "7"
         }
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "AB-2022-3-02",
@@ -370,6 +492,7 @@
         "ab-2022-g3-02.png"
       ],
       "materialIds": [
+        "ab-2022-g3-text-read",
         "ab-2022-g3-text"
       ],
       "choices": [
@@ -385,7 +508,10 @@
           "label": "В",
           "text": "6"
         }
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "AB-2022-3-03",
@@ -399,8 +525,12 @@
         "ab-2022-g3-03.png"
       ],
       "materialIds": [
+        "ab-2022-g3-text-read",
         "ab-2022-g3-text"
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "AB-2022-3-04",
@@ -426,7 +556,10 @@
           "label": "В",
           "text": "наводнение, водя, водопад"
         }
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "AB-2022-3-05",
@@ -438,7 +571,10 @@
       "responseType": "correction",
       "images": [
         "ab-2022-g3-05.png"
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "AB-2022-3-06",
@@ -450,7 +586,10 @@
       "responseType": "short",
       "images": [
         "ab-2022-g3-06.png"
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "AB-2022-3-07",
@@ -462,7 +601,10 @@
       "responseType": "correction",
       "images": [
         "ab-2022-g3-07.png"
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "AB-2022-3-08",
@@ -474,7 +616,13 @@
       "responseType": "matching",
       "images": [
         "ab-2022-g3-08.png"
-      ]
+      ],
+      "print": {
+        "images": [
+          "ab-2022-g3-08-print.png"
+        ],
+        "text": "Свържи всяка дума с гласна така, че да е вярно.\nОцвети цветята."
+      }
     },
     {
       "id": "AB-2022-3-09",
@@ -486,7 +634,10 @@
       "responseType": "marking",
       "images": [
         "ab-2022-g3-09.png"
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "AB-2022-3-10",
@@ -498,7 +649,10 @@
       "responseType": "marking",
       "images": [
         "ab-2022-g3-10.png"
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "AB-2022-3-11",
@@ -524,7 +678,10 @@
           "label": "В",
           "text": "вмъкна, сбърка, изпея"
         }
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "AB-2022-3-12",
@@ -536,7 +693,13 @@
       "responseType": "completion",
       "images": [
         "ab-2022-g3-12.png"
-      ]
+      ],
+      "print": {
+        "images": [
+          "ab-2022-g3-12-print.png"
+        ],
+        "text": "Открий в игрословицата и запиши:\n– две сродни думи с корен ум\n– един синоним на хубав"
+      }
     },
     {
       "id": "AB-2022-3-13",
@@ -562,7 +725,10 @@
           "label": "В",
           "text": "Господин Директор,\nКаним те на нашето тържество!"
         }
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "AB-2022-3-14",
@@ -588,7 +754,10 @@
           "label": "В",
           "text": "„Малкият принц“"
         }
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "AB-2022-4-01",
@@ -602,6 +771,7 @@
         "ab-2022-g4-01.png"
       ],
       "materialIds": [
+        "ab-2022-g4-text-read",
         "ab-2022-g4-text"
       ],
       "choices": [
@@ -613,7 +783,10 @@
           "label": "Б",
           "text": "художествен"
         }
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "AB-2022-4-02",
@@ -627,6 +800,7 @@
         "ab-2022-g4-02.png"
       ],
       "materialIds": [
+        "ab-2022-g4-text-read",
         "ab-2022-g4-text"
       ],
       "choices": [
@@ -642,7 +816,10 @@
           "label": "В",
           "text": "за голите клони на дърветата"
         }
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "AB-2022-4-03",
@@ -656,6 +833,7 @@
         "ab-2022-g4-03.png"
       ],
       "materialIds": [
+        "ab-2022-g4-text-read",
         "ab-2022-g4-text"
       ],
       "choices": [
@@ -671,7 +849,10 @@
           "label": "В",
           "text": "нетърпеливи"
         }
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "AB-2022-4-04",
@@ -685,8 +866,12 @@
         "ab-2022-g4-04.png"
       ],
       "materialIds": [
+        "ab-2022-g4-text-read",
         "ab-2022-g4-text"
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "AB-2022-4-05",
@@ -700,8 +885,12 @@
         "ab-2022-g4-05.png"
       ],
       "materialIds": [
+        "ab-2022-g4-text-read",
         "ab-2022-g4-text"
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "AB-2022-4-06",
@@ -713,7 +902,10 @@
       "responseType": "marking",
       "images": [
         "ab-2022-g4-06.png"
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "AB-2022-4-07",
@@ -725,7 +917,10 @@
       "responseType": "completion",
       "images": [
         "ab-2022-g4-07.png"
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "AB-2022-4-08",
@@ -737,7 +932,10 @@
       "responseType": "completion",
       "images": [
         "ab-2022-g4-08.png"
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "AB-2022-4-09",
@@ -751,8 +949,12 @@
         "ab-2022-g4-09.png"
       ],
       "materialIds": [
+        "ab-2022-g4-text-read",
         "ab-2022-g4-text"
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "AB-2022-4-10",
@@ -764,7 +966,13 @@
       "responseType": "matching",
       "images": [
         "ab-2022-g4-10.png"
-      ]
+      ],
+      "print": {
+        "images": [
+          "ab-2022-g4-10-print.png"
+        ],
+        "text": "Разпредели глаголите в таблица.\nмечтаем, ще играя, четях, купувам, рисуваха, писахме,\nще гледат, гали, ходя"
+      }
     },
     {
       "id": "AB-2022-4-11",
@@ -776,7 +984,10 @@
       "responseType": "short",
       "images": [
         "ab-2022-g4-11.png"
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "AB-2022-4-12",
@@ -788,7 +999,10 @@
       "responseType": "correction",
       "images": [
         "ab-2022-g4-12.png"
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "AB-2022-4-13",
@@ -814,7 +1028,10 @@
           "label": "В",
           "text": "описание"
         }
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "AB-2022-4-14",
@@ -840,7 +1057,10 @@
           "label": "В",
           "text": "само олицетворение"
         }
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     }
   ],
   "appearances": [
@@ -873,7 +1093,10 @@
           "https://www.sbnu.org/az-i-bukvite/",
           "https://www.sbnu.org/za-uchiteli-i-roditeli/reglament/"
         ],
-        "missingEvidence": "Official answers or marking criteria for the grade 1 paper in 2021/2022."
+        "missingEvidence": "Official answers or marking criteria for the grade 1 paper in 2021/2022.",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -905,7 +1128,10 @@
           "https://www.sbnu.org/az-i-bukvite/",
           "https://www.sbnu.org/za-uchiteli-i-roditeli/reglament/"
         ],
-        "missingEvidence": "Official answers or marking criteria for the grade 1 paper in 2021/2022."
+        "missingEvidence": "Official answers or marking criteria for the grade 1 paper in 2021/2022.",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -937,7 +1163,10 @@
           "https://www.sbnu.org/az-i-bukvite/",
           "https://www.sbnu.org/za-uchiteli-i-roditeli/reglament/"
         ],
-        "missingEvidence": "Official answers or marking criteria for the grade 1 paper in 2021/2022."
+        "missingEvidence": "Official answers or marking criteria for the grade 1 paper in 2021/2022.",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -969,7 +1198,10 @@
           "https://www.sbnu.org/az-i-bukvite/",
           "https://www.sbnu.org/za-uchiteli-i-roditeli/reglament/"
         ],
-        "missingEvidence": "Official answers or marking criteria for the grade 1 paper in 2021/2022."
+        "missingEvidence": "Official answers or marking criteria for the grade 1 paper in 2021/2022.",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -1001,7 +1233,10 @@
           "https://www.sbnu.org/az-i-bukvite/",
           "https://www.sbnu.org/za-uchiteli-i-roditeli/reglament/"
         ],
-        "missingEvidence": "Official answers or marking criteria for the grade 1 paper in 2021/2022."
+        "missingEvidence": "Official answers or marking criteria for the grade 1 paper in 2021/2022.",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -1033,7 +1268,10 @@
           "https://www.sbnu.org/az-i-bukvite/",
           "https://www.sbnu.org/za-uchiteli-i-roditeli/reglament/"
         ],
-        "missingEvidence": "Official answers or marking criteria for the grade 1 paper in 2021/2022."
+        "missingEvidence": "Official answers or marking criteria for the grade 1 paper in 2021/2022.",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -1065,7 +1303,10 @@
           "https://www.sbnu.org/az-i-bukvite/",
           "https://www.sbnu.org/za-uchiteli-i-roditeli/reglament/"
         ],
-        "missingEvidence": "Official answers or marking criteria for the grade 1 paper in 2021/2022."
+        "missingEvidence": "Official answers or marking criteria for the grade 1 paper in 2021/2022.",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -1097,7 +1338,10 @@
           "https://www.sbnu.org/az-i-bukvite/",
           "https://www.sbnu.org/za-uchiteli-i-roditeli/reglament/"
         ],
-        "missingEvidence": "Official answers or marking criteria for the grade 1 paper in 2021/2022."
+        "missingEvidence": "Official answers or marking criteria for the grade 1 paper in 2021/2022.",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -1129,7 +1373,10 @@
           "https://www.sbnu.org/az-i-bukvite/",
           "https://www.sbnu.org/za-uchiteli-i-roditeli/reglament/"
         ],
-        "missingEvidence": "Official answers or marking criteria for the grade 1 paper in 2021/2022."
+        "missingEvidence": "Official answers or marking criteria for the grade 1 paper in 2021/2022.",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -1161,7 +1408,10 @@
           "https://www.sbnu.org/az-i-bukvite/",
           "https://www.sbnu.org/za-uchiteli-i-roditeli/reglament/"
         ],
-        "missingEvidence": "Official answers or marking criteria for the grade 1 paper in 2021/2022."
+        "missingEvidence": "Official answers or marking criteria for the grade 1 paper in 2021/2022.",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -1193,7 +1443,10 @@
           "https://www.sbnu.org/az-i-bukvite/",
           "https://www.sbnu.org/za-uchiteli-i-roditeli/reglament/"
         ],
-        "missingEvidence": "Official answers or marking criteria for the grade 1 paper in 2021/2022."
+        "missingEvidence": "Official answers or marking criteria for the grade 1 paper in 2021/2022.",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -1225,7 +1478,10 @@
           "https://www.sbnu.org/az-i-bukvite/",
           "https://www.sbnu.org/za-uchiteli-i-roditeli/reglament/"
         ],
-        "missingEvidence": "Official answers or marking criteria for the grade 1 paper in 2021/2022."
+        "missingEvidence": "Official answers or marking criteria for the grade 1 paper in 2021/2022.",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -1257,7 +1513,10 @@
           "https://www.sbnu.org/az-i-bukvite/",
           "https://www.sbnu.org/za-uchiteli-i-roditeli/reglament/"
         ],
-        "missingEvidence": "Official answers or marking criteria for the grade 2 paper in 2021/2022."
+        "missingEvidence": "Official answers or marking criteria for the grade 2 paper in 2021/2022.",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -1289,7 +1548,10 @@
           "https://www.sbnu.org/az-i-bukvite/",
           "https://www.sbnu.org/za-uchiteli-i-roditeli/reglament/"
         ],
-        "missingEvidence": "Official answers or marking criteria for the grade 2 paper in 2021/2022."
+        "missingEvidence": "Official answers or marking criteria for the grade 2 paper in 2021/2022.",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -1321,7 +1583,10 @@
           "https://www.sbnu.org/az-i-bukvite/",
           "https://www.sbnu.org/za-uchiteli-i-roditeli/reglament/"
         ],
-        "missingEvidence": "Official answers or marking criteria for the grade 2 paper in 2021/2022."
+        "missingEvidence": "Official answers or marking criteria for the grade 2 paper in 2021/2022.",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -1353,7 +1618,10 @@
           "https://www.sbnu.org/az-i-bukvite/",
           "https://www.sbnu.org/za-uchiteli-i-roditeli/reglament/"
         ],
-        "missingEvidence": "Official answers or marking criteria for the grade 2 paper in 2021/2022."
+        "missingEvidence": "Official answers or marking criteria for the grade 2 paper in 2021/2022.",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -1385,7 +1653,10 @@
           "https://www.sbnu.org/az-i-bukvite/",
           "https://www.sbnu.org/za-uchiteli-i-roditeli/reglament/"
         ],
-        "missingEvidence": "Official answers or marking criteria for the grade 2 paper in 2021/2022."
+        "missingEvidence": "Official answers or marking criteria for the grade 2 paper in 2021/2022.",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -1417,7 +1688,10 @@
           "https://www.sbnu.org/az-i-bukvite/",
           "https://www.sbnu.org/za-uchiteli-i-roditeli/reglament/"
         ],
-        "missingEvidence": "Official answers or marking criteria for the grade 2 paper in 2021/2022."
+        "missingEvidence": "Official answers or marking criteria for the grade 2 paper in 2021/2022.",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -1449,7 +1723,10 @@
           "https://www.sbnu.org/az-i-bukvite/",
           "https://www.sbnu.org/za-uchiteli-i-roditeli/reglament/"
         ],
-        "missingEvidence": "Official answers or marking criteria for the grade 2 paper in 2021/2022."
+        "missingEvidence": "Official answers or marking criteria for the grade 2 paper in 2021/2022.",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -1481,7 +1758,10 @@
           "https://www.sbnu.org/az-i-bukvite/",
           "https://www.sbnu.org/za-uchiteli-i-roditeli/reglament/"
         ],
-        "missingEvidence": "Official answers or marking criteria for the grade 2 paper in 2021/2022."
+        "missingEvidence": "Official answers or marking criteria for the grade 2 paper in 2021/2022.",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -1513,7 +1793,10 @@
           "https://www.sbnu.org/az-i-bukvite/",
           "https://www.sbnu.org/za-uchiteli-i-roditeli/reglament/"
         ],
-        "missingEvidence": "Official answers or marking criteria for the grade 2 paper in 2021/2022."
+        "missingEvidence": "Official answers or marking criteria for the grade 2 paper in 2021/2022.",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -1545,7 +1828,10 @@
           "https://www.sbnu.org/az-i-bukvite/",
           "https://www.sbnu.org/za-uchiteli-i-roditeli/reglament/"
         ],
-        "missingEvidence": "Official answers or marking criteria for the grade 2 paper in 2021/2022."
+        "missingEvidence": "Official answers or marking criteria for the grade 2 paper in 2021/2022.",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -1577,7 +1863,10 @@
           "https://www.sbnu.org/az-i-bukvite/",
           "https://www.sbnu.org/za-uchiteli-i-roditeli/reglament/"
         ],
-        "missingEvidence": "Official answers or marking criteria for the grade 2 paper in 2021/2022."
+        "missingEvidence": "Official answers or marking criteria for the grade 2 paper in 2021/2022.",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -1609,7 +1898,10 @@
           "https://www.sbnu.org/az-i-bukvite/",
           "https://www.sbnu.org/za-uchiteli-i-roditeli/reglament/"
         ],
-        "missingEvidence": "Official answers or marking criteria for the grade 3 paper in 2021/2022."
+        "missingEvidence": "Official answers or marking criteria for the grade 3 paper in 2021/2022.",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -1641,7 +1933,10 @@
           "https://www.sbnu.org/az-i-bukvite/",
           "https://www.sbnu.org/za-uchiteli-i-roditeli/reglament/"
         ],
-        "missingEvidence": "Official answers or marking criteria for the grade 3 paper in 2021/2022."
+        "missingEvidence": "Official answers or marking criteria for the grade 3 paper in 2021/2022.",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -1673,7 +1968,10 @@
           "https://www.sbnu.org/az-i-bukvite/",
           "https://www.sbnu.org/za-uchiteli-i-roditeli/reglament/"
         ],
-        "missingEvidence": "Official answers or marking criteria for the grade 3 paper in 2021/2022."
+        "missingEvidence": "Official answers or marking criteria for the grade 3 paper in 2021/2022.",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -1705,7 +2003,10 @@
           "https://www.sbnu.org/az-i-bukvite/",
           "https://www.sbnu.org/za-uchiteli-i-roditeli/reglament/"
         ],
-        "missingEvidence": "Official answers or marking criteria for the grade 3 paper in 2021/2022."
+        "missingEvidence": "Official answers or marking criteria for the grade 3 paper in 2021/2022.",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -1737,7 +2038,10 @@
           "https://www.sbnu.org/az-i-bukvite/",
           "https://www.sbnu.org/za-uchiteli-i-roditeli/reglament/"
         ],
-        "missingEvidence": "Official answers or marking criteria for the grade 3 paper in 2021/2022."
+        "missingEvidence": "Official answers or marking criteria for the grade 3 paper in 2021/2022.",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -1769,7 +2073,10 @@
           "https://www.sbnu.org/az-i-bukvite/",
           "https://www.sbnu.org/za-uchiteli-i-roditeli/reglament/"
         ],
-        "missingEvidence": "Official answers or marking criteria for the grade 3 paper in 2021/2022."
+        "missingEvidence": "Official answers or marking criteria for the grade 3 paper in 2021/2022.",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -1801,7 +2108,10 @@
           "https://www.sbnu.org/az-i-bukvite/",
           "https://www.sbnu.org/za-uchiteli-i-roditeli/reglament/"
         ],
-        "missingEvidence": "Official answers or marking criteria for the grade 3 paper in 2021/2022."
+        "missingEvidence": "Official answers or marking criteria for the grade 3 paper in 2021/2022.",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -1833,7 +2143,10 @@
           "https://www.sbnu.org/az-i-bukvite/",
           "https://www.sbnu.org/za-uchiteli-i-roditeli/reglament/"
         ],
-        "missingEvidence": "Official answers or marking criteria for the grade 3 paper in 2021/2022."
+        "missingEvidence": "Official answers or marking criteria for the grade 3 paper in 2021/2022.",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -1865,7 +2178,10 @@
           "https://www.sbnu.org/az-i-bukvite/",
           "https://www.sbnu.org/za-uchiteli-i-roditeli/reglament/"
         ],
-        "missingEvidence": "Official answers or marking criteria for the grade 3 paper in 2021/2022."
+        "missingEvidence": "Official answers or marking criteria for the grade 3 paper in 2021/2022.",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -1897,7 +2213,10 @@
           "https://www.sbnu.org/az-i-bukvite/",
           "https://www.sbnu.org/za-uchiteli-i-roditeli/reglament/"
         ],
-        "missingEvidence": "Official answers or marking criteria for the grade 3 paper in 2021/2022."
+        "missingEvidence": "Official answers or marking criteria for the grade 3 paper in 2021/2022.",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -1929,7 +2248,10 @@
           "https://www.sbnu.org/az-i-bukvite/",
           "https://www.sbnu.org/za-uchiteli-i-roditeli/reglament/"
         ],
-        "missingEvidence": "Official answers or marking criteria for the grade 3 paper in 2021/2022."
+        "missingEvidence": "Official answers or marking criteria for the grade 3 paper in 2021/2022.",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -1961,7 +2283,10 @@
           "https://www.sbnu.org/az-i-bukvite/",
           "https://www.sbnu.org/za-uchiteli-i-roditeli/reglament/"
         ],
-        "missingEvidence": "Official answers or marking criteria for the grade 3 paper in 2021/2022."
+        "missingEvidence": "Official answers or marking criteria for the grade 3 paper in 2021/2022.",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -1993,7 +2318,10 @@
           "https://www.sbnu.org/az-i-bukvite/",
           "https://www.sbnu.org/za-uchiteli-i-roditeli/reglament/"
         ],
-        "missingEvidence": "Official answers or marking criteria for the grade 3 paper in 2021/2022."
+        "missingEvidence": "Official answers or marking criteria for the grade 3 paper in 2021/2022.",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -2025,7 +2353,10 @@
           "https://www.sbnu.org/az-i-bukvite/",
           "https://www.sbnu.org/za-uchiteli-i-roditeli/reglament/"
         ],
-        "missingEvidence": "Official answers or marking criteria for the grade 3 paper in 2021/2022."
+        "missingEvidence": "Official answers or marking criteria for the grade 3 paper in 2021/2022.",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -2057,7 +2388,10 @@
           "https://www.sbnu.org/az-i-bukvite/",
           "https://www.sbnu.org/za-uchiteli-i-roditeli/reglament/"
         ],
-        "missingEvidence": "Official answers or marking criteria for the grade 4 paper in 2021/2022."
+        "missingEvidence": "Official answers or marking criteria for the grade 4 paper in 2021/2022.",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -2089,7 +2423,10 @@
           "https://www.sbnu.org/az-i-bukvite/",
           "https://www.sbnu.org/za-uchiteli-i-roditeli/reglament/"
         ],
-        "missingEvidence": "Official answers or marking criteria for the grade 4 paper in 2021/2022."
+        "missingEvidence": "Official answers or marking criteria for the grade 4 paper in 2021/2022.",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -2121,7 +2458,10 @@
           "https://www.sbnu.org/az-i-bukvite/",
           "https://www.sbnu.org/za-uchiteli-i-roditeli/reglament/"
         ],
-        "missingEvidence": "Official answers or marking criteria for the grade 4 paper in 2021/2022."
+        "missingEvidence": "Official answers or marking criteria for the grade 4 paper in 2021/2022.",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -2153,7 +2493,10 @@
           "https://www.sbnu.org/az-i-bukvite/",
           "https://www.sbnu.org/za-uchiteli-i-roditeli/reglament/"
         ],
-        "missingEvidence": "Official answers or marking criteria for the grade 4 paper in 2021/2022."
+        "missingEvidence": "Official answers or marking criteria for the grade 4 paper in 2021/2022.",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -2185,7 +2528,10 @@
           "https://www.sbnu.org/az-i-bukvite/",
           "https://www.sbnu.org/za-uchiteli-i-roditeli/reglament/"
         ],
-        "missingEvidence": "Official answers or marking criteria for the grade 4 paper in 2021/2022."
+        "missingEvidence": "Official answers or marking criteria for the grade 4 paper in 2021/2022.",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -2217,7 +2563,10 @@
           "https://www.sbnu.org/az-i-bukvite/",
           "https://www.sbnu.org/za-uchiteli-i-roditeli/reglament/"
         ],
-        "missingEvidence": "Official answers or marking criteria for the grade 4 paper in 2021/2022."
+        "missingEvidence": "Official answers or marking criteria for the grade 4 paper in 2021/2022.",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -2249,7 +2598,10 @@
           "https://www.sbnu.org/az-i-bukvite/",
           "https://www.sbnu.org/za-uchiteli-i-roditeli/reglament/"
         ],
-        "missingEvidence": "Official answers or marking criteria for the grade 4 paper in 2021/2022."
+        "missingEvidence": "Official answers or marking criteria for the grade 4 paper in 2021/2022.",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -2281,7 +2633,10 @@
           "https://www.sbnu.org/az-i-bukvite/",
           "https://www.sbnu.org/za-uchiteli-i-roditeli/reglament/"
         ],
-        "missingEvidence": "Official answers or marking criteria for the grade 4 paper in 2021/2022."
+        "missingEvidence": "Official answers or marking criteria for the grade 4 paper in 2021/2022.",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -2313,7 +2668,10 @@
           "https://www.sbnu.org/az-i-bukvite/",
           "https://www.sbnu.org/za-uchiteli-i-roditeli/reglament/"
         ],
-        "missingEvidence": "Official answers or marking criteria for the grade 4 paper in 2021/2022."
+        "missingEvidence": "Official answers or marking criteria for the grade 4 paper in 2021/2022.",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -2345,7 +2703,10 @@
           "https://www.sbnu.org/az-i-bukvite/",
           "https://www.sbnu.org/za-uchiteli-i-roditeli/reglament/"
         ],
-        "missingEvidence": "Official answers or marking criteria for the grade 4 paper in 2021/2022."
+        "missingEvidence": "Official answers or marking criteria for the grade 4 paper in 2021/2022.",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -2377,7 +2738,10 @@
           "https://www.sbnu.org/az-i-bukvite/",
           "https://www.sbnu.org/za-uchiteli-i-roditeli/reglament/"
         ],
-        "missingEvidence": "Official answers or marking criteria for the grade 4 paper in 2021/2022."
+        "missingEvidence": "Official answers or marking criteria for the grade 4 paper in 2021/2022.",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -2409,7 +2773,10 @@
           "https://www.sbnu.org/az-i-bukvite/",
           "https://www.sbnu.org/za-uchiteli-i-roditeli/reglament/"
         ],
-        "missingEvidence": "Official answers or marking criteria for the grade 4 paper in 2021/2022."
+        "missingEvidence": "Official answers or marking criteria for the grade 4 paper in 2021/2022.",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -2441,7 +2808,10 @@
           "https://www.sbnu.org/az-i-bukvite/",
           "https://www.sbnu.org/za-uchiteli-i-roditeli/reglament/"
         ],
-        "missingEvidence": "Official answers or marking criteria for the grade 4 paper in 2021/2022."
+        "missingEvidence": "Official answers or marking criteria for the grade 4 paper in 2021/2022.",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -2473,7 +2843,10 @@
           "https://www.sbnu.org/az-i-bukvite/",
           "https://www.sbnu.org/za-uchiteli-i-roditeli/reglament/"
         ],
-        "missingEvidence": "Official answers or marking criteria for the grade 4 paper in 2021/2022."
+        "missingEvidence": "Official answers or marking criteria for the grade 4 paper in 2021/2022.",
+        "print": {
+          "images": []
+        }
       }
     }
   ]

@@ -14,7 +14,13 @@
       "documentId": "5bfed99583de9552184a1a663557765bacd49c7087352e61e13a4fb81e99d7fb",
       "images": [
         "sn-2026-final-7-passage.png"
-      ]
+      ],
+      "print": {
+        "images": [],
+        "role": "passage",
+        "audience": "student",
+        "text": "Скоро концертът, устроен от тримата заспали, се усили още повече от гръмогласното хъркане и от пискливо гръдно свирене на Странджата. Сънят успокояваше поне навреме тия измъчени от бедността същества; тия хлътнали от бдения и невъздържание очи; тия недояли корми, тия отслабнали и обелени от скитане крака. Утрешният ден беше начало на нови нужди, на нови борби с живота за тия бедни и пренебрегнати сега поборници. <u>Душата им щеше изново да се трови пред вида на богатствата и великолепието, които на всяка стъпка им се мяркаха в хубавия ромънски град.</u> Докога ще се продължава това съществувание? Какво ще правят в тая чужда земя? Кога ще видят своите семейства, своите мили съпруги, своите стари майки? България беше затворена за тях."
+      }
     },
     {
       "id": "SN-2026-FINAL-7-verse",
@@ -25,7 +31,13 @@
       "documentId": "5bfed99583de9552184a1a663557765bacd49c7087352e61e13a4fb81e99d7fb",
       "images": [
         "sn-2026-final-7-verse.png"
-      ]
+      ],
+      "print": {
+        "images": [],
+        "role": "passage",
+        "audience": "student",
+        "text": "**През навалицата виком полетях и се промъкнах,\nвидях Ива, видях кърви... и не сетих как измъкнах\n\nостро ножче из сърце му и в сърцето си забих го,\nвърху Ива мъртва паднах и в прегръдки си обвих го.**"
+      }
     },
     {
       "id": "SN-2026-SECOND-7-reading",
@@ -34,7 +46,39 @@
       "pages": [
         2
       ],
-      "credit": "Ран Босилек"
+      "credit": "Ран Босилек",
+      "print": {
+        "images": [],
+        "role": "passage",
+        "audience": "student"
+      }
+    },
+    {
+      "id": "SN-2026-FINAL-7-prose-read",
+      "text": "ПРОЧЕТЕТЕ ТЕКСТА И ОТГОВОРЕТЕ НА ВЪПРОСИТЕ КЪМ НЕГО.",
+      "documentId": "5bfed99583de9552184a1a663557765bacd49c7087352e61e13a4fb81e99d7fb",
+      "pages": [
+        1
+      ],
+      "print": {
+        "images": [],
+        "role": "instruction",
+        "audience": "student"
+      }
+    },
+    {
+      "id": "SN-2026-FINAL-7-verse-read",
+      "text": "Прочетете откъса и изпълнете задачи 18. - 20.",
+      "documentId": "5bfed99583de9552184a1a663557765bacd49c7087352e61e13a4fb81e99d7fb",
+      "pages": [
+        3
+      ],
+      "print": {
+        "images": [],
+        "role": "instruction",
+        "audience": "student",
+        "text": "Прочетете откъса."
+      }
     }
   ],
   "problems": [
@@ -47,8 +91,12 @@
       ],
       "responseType": "short",
       "materialIds": [
+        "SN-2026-FINAL-7-prose-read",
         "SN-2026-FINAL-7-prose"
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "SN-2026-FINAL-7-02",
@@ -59,6 +107,7 @@
       ],
       "responseType": "choice",
       "materialIds": [
+        "SN-2026-FINAL-7-prose-read",
         "SN-2026-FINAL-7-prose"
       ],
       "choices": [
@@ -78,7 +127,10 @@
           "label": "Г",
           "text": "роман"
         }
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "SN-2026-FINAL-7-03",
@@ -89,6 +141,7 @@
       ],
       "responseType": "choice",
       "materialIds": [
+        "SN-2026-FINAL-7-prose-read",
         "SN-2026-FINAL-7-prose"
       ],
       "choices": [
@@ -108,7 +161,10 @@
           "label": "Г",
           "text": "Елин Пелин"
         }
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "SN-2026-FINAL-7-04",
@@ -119,6 +175,7 @@
       ],
       "responseType": "choice",
       "materialIds": [
+        "SN-2026-FINAL-7-prose-read",
         "SN-2026-FINAL-7-prose"
       ],
       "choices": [
@@ -138,7 +195,10 @@
           "label": "Г",
           "text": "Героите са избрали чуждия град в търсене на по-добър живот."
         }
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "SN-2026-FINAL-7-05",
@@ -149,6 +209,7 @@
       ],
       "responseType": "choice",
       "materialIds": [
+        "SN-2026-FINAL-7-prose-read",
         "SN-2026-FINAL-7-prose"
       ],
       "choices": [
@@ -168,7 +229,10 @@
           "label": "Г",
           "text": "сложно съчинено"
         }
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "SN-2026-FINAL-7-06",
@@ -180,8 +244,12 @@
       ],
       "responseType": "correction",
       "materialIds": [
+        "SN-2026-FINAL-7-prose-read",
         "SN-2026-FINAL-7-prose"
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "SN-2026-FINAL-7-07",
@@ -190,7 +258,10 @@
       "skills": [
         "syntax"
       ],
-      "responseType": "short"
+      "responseType": "short",
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "SN-2026-FINAL-7-08",
@@ -217,7 +288,10 @@
           "label": "Г",
           "text": "Трявна"
         }
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "SN-2026-FINAL-7-09",
@@ -229,7 +303,11 @@
       "responseType": "correction",
       "images": [
         "sn-2026-final-7-q9.png"
-      ]
+      ],
+      "print": {
+        "images": [],
+        "text": "Поставете запетаите в изречението:\n\n**Той беше оставил бащината си магазия защото му беше омръзнало това тихо сигурно и егоистично съществувание което беше монотония.**"
+      }
     },
     {
       "id": "SN-2026-FINAL-7-10",
@@ -256,7 +334,10 @@
           "label": "Г",
           "text": "сложно съчинено"
         }
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "SN-2026-FINAL-7-11",
@@ -268,7 +349,11 @@
       "responseType": "short",
       "images": [
         "sn-2026-final-7-q11.png"
-      ]
+      ],
+      "print": {
+        "images": [],
+        "text": "В коя от подчертаните думи в изречението НЕ е допусната грешка? Запишете.\n\n**Той видя в тези хора <u>въплащение</u> на една висока <u>мисъл</u>, те бяха висши <u>сащества</u>, родени за страдания, за борба и за слава.**\n………………………………"
+      }
     },
     {
       "id": "SN-2026-FINAL-7-12",
@@ -281,7 +366,10 @@
       "responseType": "correction",
       "images": [
         "sn-2026-final-7-q12.png"
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "SN-2026-FINAL-7-13",
@@ -308,7 +396,10 @@
           "label": "Г",
           "text": "нито едно от изброените"
         }
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "SN-2026-FINAL-7-14",
@@ -335,7 +426,10 @@
           "label": "Г",
           "text": "парвеню"
         }
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "SN-2026-FINAL-7-15",
@@ -362,7 +456,10 @@
           "label": "Г",
           "text": "Котката скочи на плота в кухнята, целеустремена към пакета с котешка храна."
         }
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "SN-2026-FINAL-7-16",
@@ -390,7 +487,10 @@
           "label": "Г",
           "text": "„По жътва“"
         }
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "SN-2026-FINAL-7-17",
@@ -417,7 +517,10 @@
           "label": "Г",
           "text": "пестеливост"
         }
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "SN-2026-FINAL-7-18",
@@ -428,8 +531,12 @@
       ],
       "responseType": "short",
       "materialIds": [
+        "SN-2026-FINAL-7-verse-read",
         "SN-2026-FINAL-7-verse"
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "SN-2026-FINAL-7-19",
@@ -440,6 +547,7 @@
       ],
       "responseType": "choice",
       "materialIds": [
+        "SN-2026-FINAL-7-verse-read",
         "SN-2026-FINAL-7-verse"
       ],
       "choices": [
@@ -459,7 +567,10 @@
           "label": "Г",
           "text": "Иван Вазов"
         }
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "SN-2026-FINAL-7-20",
@@ -470,6 +581,7 @@
       ],
       "responseType": "choice",
       "materialIds": [
+        "SN-2026-FINAL-7-verse-read",
         "SN-2026-FINAL-7-verse"
       ],
       "choices": [
@@ -489,7 +601,10 @@
           "label": "Г",
           "text": "нито едно от изброените"
         }
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "SN-2026-FINAL-7-21",
@@ -516,7 +631,10 @@
           "label": "Г",
           "text": "за несподелената любов"
         }
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "SN-2026-FINAL-7-22",
@@ -543,7 +661,10 @@
           "label": "Г",
           "text": "балада"
         }
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "SN-2026-FINAL-7-23",
@@ -570,7 +691,10 @@
           "label": "Г",
           "text": "Българският павилион на изложението създава усещане за недобра представителност."
         }
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "SN-2026-FINAL-7-24",
@@ -597,7 +721,10 @@
           "label": "Г",
           "text": "за мелодичността на езика"
         }
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "SN-2026-FINAL-7-25",
@@ -609,7 +736,10 @@
       "responseType": "matching",
       "images": [
         "sn-2026-final-7-q25.png"
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "SN-2026-FINAL-9-01",
@@ -636,7 +766,10 @@
           "label": "Г",
           "text": "древността"
         }
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "SN-2026-FINAL-9-02",
@@ -663,7 +796,10 @@
           "label": "Г",
           "text": "озадачен, съоражение, фастъци"
         }
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "SN-2026-FINAL-9-03",
@@ -690,7 +826,10 @@
           "label": "Г",
           "text": "Той седеше замислен на пейката, гледаше в далечината чудейки се какво да предприеме."
         }
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "SN-2026-FINAL-9-04",
@@ -717,7 +856,11 @@
           "label": "Г",
           "text": "нереален"
         }
-      ]
+      ],
+      "print": {
+        "images": [],
+        "text": "Коя от изброените думи НЕ е синоним на **абстрактен**?"
+      }
     },
     {
       "id": "SN-2026-FINAL-9-05",
@@ -745,7 +888,10 @@
           "label": "Г",
           "text": "Майсторът боядиса стените на хола, докато чирака го наблюдаваше отстрани."
         }
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "SN-2026-FINAL-9-06",
@@ -772,7 +918,10 @@
           "label": "Г",
           "text": "Господине, поканен сте на официалната премиера на книгата през месец май."
         }
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "SN-2026-FINAL-9-07",
@@ -799,7 +948,10 @@
           "label": "Г",
           "text": "Негово Светейшество отслужи литургия по случай празника."
         }
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "SN-2026-FINAL-9-08",
@@ -826,7 +978,10 @@
           "label": "Г",
           "text": "евфемизъм"
         }
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "SN-2026-FINAL-9-09",
@@ -853,7 +1008,10 @@
           "label": "Г",
           "text": "пет карамфили"
         }
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "SN-2026-FINAL-9-10",
@@ -883,7 +1041,10 @@
           "label": "Г",
           "text": "изящен – неугледен"
         }
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "SN-2026-FINAL-9-11",
@@ -910,7 +1071,10 @@
           "label": "Г",
           "text": "Литература с подчертано рационалистичен характер с оглед на връзката човек – общество."
         }
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "SN-2026-FINAL-9-12",
@@ -937,7 +1101,10 @@
           "label": "Г",
           "text": "Густав Флобер – Реализъм"
         }
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "SN-2026-FINAL-9-13",
@@ -964,7 +1131,10 @@
           "label": "Г",
           "text": "Реализма"
         }
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "SN-2026-FINAL-9-14",
@@ -991,7 +1161,10 @@
           "label": "Г",
           "text": "поема"
         }
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "SN-2026-FINAL-9-15",
@@ -1019,7 +1192,10 @@
           "label": "Г",
           "text": "се акцентира върху ненадминатите слава и мъдрост, които притежават гърците."
         }
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "SN-2026-FINAL-9-16",
@@ -1046,7 +1222,10 @@
           "label": "Г",
           "text": "грижовност"
         }
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "SN-2026-FINAL-9-17",
@@ -1073,7 +1252,10 @@
           "label": "Г",
           "text": "„Странник“"
         }
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "SN-2026-FINAL-9-18",
@@ -1085,7 +1267,10 @@
       "responseType": "matching",
       "images": [
         "sn-2026-final-9-q18.png"
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "SN-2026-FINAL-9-19",
@@ -1112,7 +1297,10 @@
           "label": "Г",
           "text": "Представители са автори като Пол Валери, Реми дьо Гурмон, Артюр Рембо."
         }
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "SN-2026-FINAL-9-20",
@@ -1125,7 +1313,10 @@
       "responseType": "matching",
       "images": [
         "sn-2026-final-9-q20.png"
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "SN-2026-FINAL-9-21",
@@ -1152,7 +1343,10 @@
           "label": "Г",
           "text": "Банско"
         }
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "SN-2026-FINAL-9-22",
@@ -1179,7 +1373,10 @@
           "label": "Г",
           "text": "„ Странник“"
         }
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "SN-2026-FINAL-9-23",
@@ -1206,7 +1403,10 @@
           "label": "Г",
           "text": "VIII песен проблематизира темите за войната и смъртта."
         }
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "SN-2026-FINAL-9-24",
@@ -1233,7 +1433,10 @@
           "label": "Г",
           "text": "за самотата"
         }
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "SN-2026-FINAL-9-25",
@@ -1260,7 +1463,10 @@
           "label": "Г",
           "text": "Преживяванията на субекта са свързани с обществени, национални или лични проблеми."
         }
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "SN-2026-FINAL-11-01",
@@ -1287,7 +1493,10 @@
           "label": "Г",
           "text": "уплътнявам"
         }
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "SN-2026-FINAL-11-02",
@@ -1314,7 +1523,10 @@
           "label": "Г",
           "text": "свещенник, преданост, мошенник"
         }
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "SN-2026-FINAL-11-03",
@@ -1341,7 +1553,10 @@
           "label": "Г",
           "text": "В стаята са влезли две уплашени врабчета."
         }
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "SN-2026-FINAL-11-04",
@@ -1368,7 +1583,10 @@
           "label": "Г",
           "text": "пет служителя"
         }
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "SN-2026-FINAL-11-05",
@@ -1395,7 +1613,11 @@
           "label": "Г",
           "text": "растеж"
         }
-      ]
+      ],
+      "print": {
+        "images": [],
+        "text": "Коя от думите е синоним на **стагнация**?"
+      }
     },
     {
       "id": "SN-2026-FINAL-11-06",
@@ -1423,7 +1645,10 @@
           "label": "Г",
           "text": "Машинистът се качи на локомотива, приготвяйки се да задвижи влака."
         }
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "SN-2026-FINAL-11-07",
@@ -1450,7 +1675,10 @@
           "label": "Г",
           "text": "Адвокатите изчакаха излизането на съдебно-медицинската експертиза."
         }
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "SN-2026-FINAL-11-08",
@@ -1477,7 +1705,10 @@
           "label": "Г",
           "text": "Най-любима ми е литературата на Италианския ренесанс."
         }
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "SN-2026-FINAL-11-09",
@@ -1504,7 +1735,10 @@
           "label": "Г",
           "text": "прибързан – необмислен"
         }
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "SN-2026-FINAL-11-10",
@@ -1531,7 +1765,10 @@
           "label": "Г",
           "text": "Ще ми бъде открита банкова сметка едва, след като попълня всички документи."
         }
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "SN-2026-FINAL-11-11",
@@ -1558,7 +1795,10 @@
           "label": "Г",
           "text": "„Крадецът на праскови“"
         }
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "SN-2026-FINAL-11-12",
@@ -1585,7 +1825,10 @@
           "label": "Г",
           "text": "Описваните събития се развиват на фона на Първата световна война."
         }
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "SN-2026-FINAL-11-13",
@@ -1612,7 +1855,10 @@
           "label": "Г",
           "text": "елегия"
         }
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "SN-2026-FINAL-11-14",
@@ -1639,7 +1885,10 @@
           "label": "Г",
           "text": "хитрост"
         }
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "SN-2026-FINAL-11-15",
@@ -1652,7 +1901,10 @@
       "responseType": "matching",
       "images": [
         "sn-2026-final-11-q15.png"
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "SN-2026-FINAL-11-16",
@@ -1679,7 +1931,10 @@
           "label": "Г",
           "text": "Водещи са мотивите за майчината любов, съгласието и песента."
         }
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "SN-2026-FINAL-11-17",
@@ -1709,7 +1964,11 @@
           "label": "Г",
           "text": "Димитър Талев"
         }
-      ]
+      ],
+      "print": {
+        "images": [],
+        "text": "За кой автор се отнася описанието: **писател, роден в с. Байлово, автор на сборници с разкази, повести и литература за деца. Изобразява герои, принадлежащи на патриархалния свят.**"
+      }
     },
     {
       "id": "SN-2026-FINAL-11-18",
@@ -1736,7 +1995,10 @@
           "label": "Г",
           "text": "за робството"
         }
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "SN-2026-FINAL-11-19",
@@ -1763,7 +2025,10 @@
           "label": "Г",
           "text": "„Бай Ганьо журналист“"
         }
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "SN-2026-FINAL-11-20",
@@ -1790,7 +2055,10 @@
           "label": "Г",
           "text": "В кризисния момент е изобразена молитвата към Бога като последен пристан на надеждата."
         }
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "SN-2026-FINAL-11-21",
@@ -1817,7 +2085,10 @@
           "label": "Г",
           "text": "„Паисий“, Приказка за стълбата“, „Андрешко“"
         }
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "SN-2026-FINAL-11-22",
@@ -1845,7 +2116,10 @@
           "label": "Г",
           "text": "Полковникът, научил за изневярата на жена си, убива Иво от ревност."
         }
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "SN-2026-FINAL-11-23",
@@ -1875,7 +2149,11 @@
           "label": "Г",
           "text": "„История“"
         }
-      ]
+      ],
+      "print": {
+        "images": [],
+        "text": "Посочете заглавието на творбата, от която е цитираният откъс:\n\n**Сега съм у дома — не съм тук странен гост.\nПриродата всегда, но буйната природа,\nщо пълни я живот, шум, песен и свобода,\nбе моят идеал величествен и прост.**"
+      }
     },
     {
       "id": "SN-2026-FINAL-11-24",
@@ -1902,7 +2180,10 @@
           "label": "Г",
           "text": "за борбата като алтернатива на злото"
         }
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "SN-2026-FINAL-11-25",
@@ -1914,7 +2195,10 @@
       "responseType": "matching",
       "images": [
         "sn-2026-final-11-q25.png"
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "SN-2026-SECOND-5-composition",
@@ -1923,7 +2207,10 @@
       "skills": [
         "writing"
       ],
-      "responseType": "extended"
+      "responseType": "extended",
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "SN-2026-SECOND-6-composition",
@@ -1933,7 +2220,10 @@
         "interpretation",
         "writing"
       ],
-      "responseType": "extended"
+      "responseType": "extended",
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "SN-2026-SECOND-7-retelling",
@@ -1946,7 +2236,10 @@
       "responseType": "extended",
       "materialIds": [
         "SN-2026-SECOND-7-reading"
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "SN-2026-SECOND-8-composition",
@@ -1957,7 +2250,10 @@
         "interpretation",
         "writing"
       ],
-      "responseType": "extended"
+      "responseType": "extended",
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "SN-2026-SECOND-9-composition",
@@ -1968,7 +2264,10 @@
         "interpretation",
         "writing"
       ],
-      "responseType": "extended"
+      "responseType": "extended",
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "SN-2026-SECOND-10-composition",
@@ -1979,7 +2278,10 @@
         "interpretation",
         "writing"
       ],
-      "responseType": "extended"
+      "responseType": "extended",
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "SN-2026-SECOND-11-composition",
@@ -1990,7 +2292,10 @@
         "interpretation",
         "writing"
       ],
-      "responseType": "extended"
+      "responseType": "extended",
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "SN-2026-SECOND-12-composition",
@@ -2001,7 +2306,10 @@
         "interpretation",
         "writing"
       ],
-      "responseType": "extended"
+      "responseType": "extended",
+      "print": {
+        "images": []
+      }
     }
   ],
   "appearances": [
@@ -2032,7 +2340,10 @@
           "https://edu.10knigi.org/testove-i-temi-BEL-2025-2026/final/7-klas-2026.pdf",
           "https://www.edu.10knigi.org/bel/testove-i-temi-bel"
         ],
-        "missingEvidence": "Official grading evidence for the 2026 final."
+        "missingEvidence": "Official grading evidence for the 2026 final.",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -2062,7 +2373,10 @@
           "https://edu.10knigi.org/testove-i-temi-BEL-2025-2026/final/7-klas-2026.pdf",
           "https://www.edu.10knigi.org/bel/testove-i-temi-bel"
         ],
-        "missingEvidence": "Official grading evidence for the 2026 final."
+        "missingEvidence": "Official grading evidence for the 2026 final.",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -2092,7 +2406,10 @@
           "https://edu.10knigi.org/testove-i-temi-BEL-2025-2026/final/7-klas-2026.pdf",
           "https://www.edu.10knigi.org/bel/testove-i-temi-bel"
         ],
-        "missingEvidence": "Official grading evidence for the 2026 final."
+        "missingEvidence": "Official grading evidence for the 2026 final.",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -2122,7 +2439,10 @@
           "https://edu.10knigi.org/testove-i-temi-BEL-2025-2026/final/7-klas-2026.pdf",
           "https://www.edu.10knigi.org/bel/testove-i-temi-bel"
         ],
-        "missingEvidence": "Official grading evidence for the 2026 final."
+        "missingEvidence": "Official grading evidence for the 2026 final.",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -2152,7 +2472,10 @@
           "https://edu.10knigi.org/testove-i-temi-BEL-2025-2026/final/7-klas-2026.pdf",
           "https://www.edu.10knigi.org/bel/testove-i-temi-bel"
         ],
-        "missingEvidence": "Official grading evidence for the 2026 final."
+        "missingEvidence": "Official grading evidence for the 2026 final.",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -2182,7 +2505,10 @@
           "https://edu.10knigi.org/testove-i-temi-BEL-2025-2026/final/7-klas-2026.pdf",
           "https://www.edu.10knigi.org/bel/testove-i-temi-bel"
         ],
-        "missingEvidence": "Official grading evidence for the 2026 final."
+        "missingEvidence": "Official grading evidence for the 2026 final.",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -2212,7 +2538,10 @@
           "https://edu.10knigi.org/testove-i-temi-BEL-2025-2026/final/7-klas-2026.pdf",
           "https://www.edu.10knigi.org/bel/testove-i-temi-bel"
         ],
-        "missingEvidence": "Official grading evidence for the 2026 final."
+        "missingEvidence": "Official grading evidence for the 2026 final.",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -2242,7 +2571,10 @@
           "https://edu.10knigi.org/testove-i-temi-BEL-2025-2026/final/7-klas-2026.pdf",
           "https://www.edu.10knigi.org/bel/testove-i-temi-bel"
         ],
-        "missingEvidence": "Official grading evidence for the 2026 final."
+        "missingEvidence": "Official grading evidence for the 2026 final.",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -2272,7 +2604,10 @@
           "https://edu.10knigi.org/testove-i-temi-BEL-2025-2026/final/7-klas-2026.pdf",
           "https://www.edu.10knigi.org/bel/testove-i-temi-bel"
         ],
-        "missingEvidence": "Official grading evidence for the 2026 final."
+        "missingEvidence": "Official grading evidence for the 2026 final.",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -2302,7 +2637,10 @@
           "https://edu.10knigi.org/testove-i-temi-BEL-2025-2026/final/7-klas-2026.pdf",
           "https://www.edu.10knigi.org/bel/testove-i-temi-bel"
         ],
-        "missingEvidence": "Official grading evidence for the 2026 final."
+        "missingEvidence": "Official grading evidence for the 2026 final.",
+        "print": {
+          "images": []
+        }
       },
       "dependsOn": [
         "9"
@@ -2335,7 +2673,10 @@
           "https://edu.10knigi.org/testove-i-temi-BEL-2025-2026/final/7-klas-2026.pdf",
           "https://www.edu.10knigi.org/bel/testove-i-temi-bel"
         ],
-        "missingEvidence": "Official grading evidence for the 2026 final."
+        "missingEvidence": "Official grading evidence for the 2026 final.",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -2365,7 +2706,10 @@
           "https://edu.10knigi.org/testove-i-temi-BEL-2025-2026/final/7-klas-2026.pdf",
           "https://www.edu.10knigi.org/bel/testove-i-temi-bel"
         ],
-        "missingEvidence": "Official grading evidence for the 2026 final."
+        "missingEvidence": "Official grading evidence for the 2026 final.",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -2395,7 +2739,10 @@
           "https://edu.10knigi.org/testove-i-temi-BEL-2025-2026/final/7-klas-2026.pdf",
           "https://www.edu.10knigi.org/bel/testove-i-temi-bel"
         ],
-        "missingEvidence": "Official grading evidence for the 2026 final."
+        "missingEvidence": "Official grading evidence for the 2026 final.",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -2425,7 +2772,10 @@
           "https://edu.10knigi.org/testove-i-temi-BEL-2025-2026/final/7-klas-2026.pdf",
           "https://www.edu.10knigi.org/bel/testove-i-temi-bel"
         ],
-        "missingEvidence": "Official grading evidence for the 2026 final."
+        "missingEvidence": "Official grading evidence for the 2026 final.",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -2455,7 +2805,10 @@
           "https://edu.10knigi.org/testove-i-temi-BEL-2025-2026/final/7-klas-2026.pdf",
           "https://www.edu.10knigi.org/bel/testove-i-temi-bel"
         ],
-        "missingEvidence": "Official grading evidence for the 2026 final."
+        "missingEvidence": "Official grading evidence for the 2026 final.",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -2485,7 +2838,10 @@
           "https://edu.10knigi.org/testove-i-temi-BEL-2025-2026/final/7-klas-2026.pdf",
           "https://www.edu.10knigi.org/bel/testove-i-temi-bel"
         ],
-        "missingEvidence": "Official grading evidence for the 2026 final."
+        "missingEvidence": "Official grading evidence for the 2026 final.",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -2515,7 +2871,10 @@
           "https://edu.10knigi.org/testove-i-temi-BEL-2025-2026/final/7-klas-2026.pdf",
           "https://www.edu.10knigi.org/bel/testove-i-temi-bel"
         ],
-        "missingEvidence": "Official grading evidence for the 2026 final."
+        "missingEvidence": "Official grading evidence for the 2026 final.",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -2545,7 +2904,10 @@
           "https://edu.10knigi.org/testove-i-temi-BEL-2025-2026/final/7-klas-2026.pdf",
           "https://www.edu.10knigi.org/bel/testove-i-temi-bel"
         ],
-        "missingEvidence": "Official grading evidence for the 2026 final."
+        "missingEvidence": "Official grading evidence for the 2026 final.",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -2575,7 +2937,10 @@
           "https://edu.10knigi.org/testove-i-temi-BEL-2025-2026/final/7-klas-2026.pdf",
           "https://www.edu.10knigi.org/bel/testove-i-temi-bel"
         ],
-        "missingEvidence": "Official grading evidence for the 2026 final."
+        "missingEvidence": "Official grading evidence for the 2026 final.",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -2605,7 +2970,10 @@
           "https://edu.10knigi.org/testove-i-temi-BEL-2025-2026/final/7-klas-2026.pdf",
           "https://www.edu.10knigi.org/bel/testove-i-temi-bel"
         ],
-        "missingEvidence": "Official grading evidence for the 2026 final."
+        "missingEvidence": "Official grading evidence for the 2026 final.",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -2635,7 +3003,10 @@
           "https://edu.10knigi.org/testove-i-temi-BEL-2025-2026/final/7-klas-2026.pdf",
           "https://www.edu.10knigi.org/bel/testove-i-temi-bel"
         ],
-        "missingEvidence": "Official grading evidence for the 2026 final."
+        "missingEvidence": "Official grading evidence for the 2026 final.",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -2665,7 +3036,10 @@
           "https://edu.10knigi.org/testove-i-temi-BEL-2025-2026/final/7-klas-2026.pdf",
           "https://www.edu.10knigi.org/bel/testove-i-temi-bel"
         ],
-        "missingEvidence": "Official grading evidence for the 2026 final."
+        "missingEvidence": "Official grading evidence for the 2026 final.",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -2695,7 +3069,10 @@
           "https://edu.10knigi.org/testove-i-temi-BEL-2025-2026/final/7-klas-2026.pdf",
           "https://www.edu.10knigi.org/bel/testove-i-temi-bel"
         ],
-        "missingEvidence": "Official grading evidence for the 2026 final."
+        "missingEvidence": "Official grading evidence for the 2026 final.",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -2725,7 +3102,10 @@
           "https://edu.10knigi.org/testove-i-temi-BEL-2025-2026/final/7-klas-2026.pdf",
           "https://www.edu.10knigi.org/bel/testove-i-temi-bel"
         ],
-        "missingEvidence": "Official grading evidence for the 2026 final."
+        "missingEvidence": "Official grading evidence for the 2026 final.",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -2755,7 +3135,10 @@
           "https://edu.10knigi.org/testove-i-temi-BEL-2025-2026/final/7-klas-2026.pdf",
           "https://www.edu.10knigi.org/bel/testove-i-temi-bel"
         ],
-        "missingEvidence": "Official grading evidence for the 2026 final."
+        "missingEvidence": "Official grading evidence for the 2026 final.",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -2785,7 +3168,10 @@
           "https://www.edu.10knigi.org/testove-i-temi-BEL-2025-2026/final/9-klas-2026.pdf",
           "https://www.edu.10knigi.org/bel/testove-i-temi-bel"
         ],
-        "missingEvidence": "Official grading evidence for the 2026 final."
+        "missingEvidence": "Official grading evidence for the 2026 final.",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -2815,7 +3201,10 @@
           "https://www.edu.10knigi.org/testove-i-temi-BEL-2025-2026/final/9-klas-2026.pdf",
           "https://www.edu.10knigi.org/bel/testove-i-temi-bel"
         ],
-        "missingEvidence": "Official grading evidence for the 2026 final."
+        "missingEvidence": "Official grading evidence for the 2026 final.",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -2845,7 +3234,10 @@
           "https://www.edu.10knigi.org/testove-i-temi-BEL-2025-2026/final/9-klas-2026.pdf",
           "https://www.edu.10knigi.org/bel/testove-i-temi-bel"
         ],
-        "missingEvidence": "Official grading evidence for the 2026 final."
+        "missingEvidence": "Official grading evidence for the 2026 final.",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -2875,7 +3267,10 @@
           "https://www.edu.10knigi.org/testove-i-temi-BEL-2025-2026/final/9-klas-2026.pdf",
           "https://www.edu.10knigi.org/bel/testove-i-temi-bel"
         ],
-        "missingEvidence": "Official grading evidence for the 2026 final."
+        "missingEvidence": "Official grading evidence for the 2026 final.",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -2905,7 +3300,10 @@
           "https://www.edu.10knigi.org/testove-i-temi-BEL-2025-2026/final/9-klas-2026.pdf",
           "https://www.edu.10knigi.org/bel/testove-i-temi-bel"
         ],
-        "missingEvidence": "Official grading evidence for the 2026 final."
+        "missingEvidence": "Official grading evidence for the 2026 final.",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -2935,7 +3333,10 @@
           "https://www.edu.10knigi.org/testove-i-temi-BEL-2025-2026/final/9-klas-2026.pdf",
           "https://www.edu.10knigi.org/bel/testove-i-temi-bel"
         ],
-        "missingEvidence": "Official grading evidence for the 2026 final."
+        "missingEvidence": "Official grading evidence for the 2026 final.",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -2965,7 +3366,10 @@
           "https://www.edu.10knigi.org/testove-i-temi-BEL-2025-2026/final/9-klas-2026.pdf",
           "https://www.edu.10knigi.org/bel/testove-i-temi-bel"
         ],
-        "missingEvidence": "Official grading evidence for the 2026 final."
+        "missingEvidence": "Official grading evidence for the 2026 final.",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -2995,7 +3399,10 @@
           "https://www.edu.10knigi.org/testove-i-temi-BEL-2025-2026/final/9-klas-2026.pdf",
           "https://www.edu.10knigi.org/bel/testove-i-temi-bel"
         ],
-        "missingEvidence": "Official grading evidence for the 2026 final."
+        "missingEvidence": "Official grading evidence for the 2026 final.",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -3025,7 +3432,10 @@
           "https://www.edu.10knigi.org/testove-i-temi-BEL-2025-2026/final/9-klas-2026.pdf",
           "https://www.edu.10knigi.org/bel/testove-i-temi-bel"
         ],
-        "missingEvidence": "Official grading evidence for the 2026 final."
+        "missingEvidence": "Official grading evidence for the 2026 final.",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -3055,7 +3465,10 @@
           "https://www.edu.10knigi.org/testove-i-temi-BEL-2025-2026/final/9-klas-2026.pdf",
           "https://www.edu.10knigi.org/bel/testove-i-temi-bel"
         ],
-        "missingEvidence": "Official grading evidence for the 2026 final."
+        "missingEvidence": "Official grading evidence for the 2026 final.",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -3085,7 +3498,10 @@
           "https://www.edu.10knigi.org/testove-i-temi-BEL-2025-2026/final/9-klas-2026.pdf",
           "https://www.edu.10knigi.org/bel/testove-i-temi-bel"
         ],
-        "missingEvidence": "Official grading evidence for the 2026 final."
+        "missingEvidence": "Official grading evidence for the 2026 final.",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -3115,7 +3531,10 @@
           "https://www.edu.10knigi.org/testove-i-temi-BEL-2025-2026/final/9-klas-2026.pdf",
           "https://www.edu.10knigi.org/bel/testove-i-temi-bel"
         ],
-        "missingEvidence": "Official grading evidence for the 2026 final."
+        "missingEvidence": "Official grading evidence for the 2026 final.",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -3145,7 +3564,10 @@
           "https://www.edu.10knigi.org/testove-i-temi-BEL-2025-2026/final/9-klas-2026.pdf",
           "https://www.edu.10knigi.org/bel/testove-i-temi-bel"
         ],
-        "missingEvidence": "Official grading evidence for the 2026 final."
+        "missingEvidence": "Official grading evidence for the 2026 final.",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -3175,7 +3597,10 @@
           "https://www.edu.10knigi.org/testove-i-temi-BEL-2025-2026/final/9-klas-2026.pdf",
           "https://www.edu.10knigi.org/bel/testove-i-temi-bel"
         ],
-        "missingEvidence": "Official grading evidence for the 2026 final."
+        "missingEvidence": "Official grading evidence for the 2026 final.",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -3205,7 +3630,10 @@
           "https://www.edu.10knigi.org/testove-i-temi-BEL-2025-2026/final/9-klas-2026.pdf",
           "https://www.edu.10knigi.org/bel/testove-i-temi-bel"
         ],
-        "missingEvidence": "Official grading evidence for the 2026 final."
+        "missingEvidence": "Official grading evidence for the 2026 final.",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -3235,7 +3663,10 @@
           "https://www.edu.10knigi.org/testove-i-temi-BEL-2025-2026/final/9-klas-2026.pdf",
           "https://www.edu.10knigi.org/bel/testove-i-temi-bel"
         ],
-        "missingEvidence": "Official grading evidence for the 2026 final."
+        "missingEvidence": "Official grading evidence for the 2026 final.",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -3265,7 +3696,10 @@
           "https://www.edu.10knigi.org/testove-i-temi-BEL-2025-2026/final/9-klas-2026.pdf",
           "https://www.edu.10knigi.org/bel/testove-i-temi-bel"
         ],
-        "missingEvidence": "Official grading evidence for the 2026 final."
+        "missingEvidence": "Official grading evidence for the 2026 final.",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -3295,7 +3729,10 @@
           "https://www.edu.10knigi.org/testove-i-temi-BEL-2025-2026/final/9-klas-2026.pdf",
           "https://www.edu.10knigi.org/bel/testove-i-temi-bel"
         ],
-        "missingEvidence": "Official grading evidence for the 2026 final."
+        "missingEvidence": "Official grading evidence for the 2026 final.",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -3325,7 +3762,10 @@
           "https://www.edu.10knigi.org/testove-i-temi-BEL-2025-2026/final/9-klas-2026.pdf",
           "https://www.edu.10knigi.org/bel/testove-i-temi-bel"
         ],
-        "missingEvidence": "Official grading evidence for the 2026 final."
+        "missingEvidence": "Official grading evidence for the 2026 final.",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -3355,7 +3795,10 @@
           "https://www.edu.10knigi.org/testove-i-temi-BEL-2025-2026/final/9-klas-2026.pdf",
           "https://www.edu.10knigi.org/bel/testove-i-temi-bel"
         ],
-        "missingEvidence": "Official grading evidence for the 2026 final."
+        "missingEvidence": "Official grading evidence for the 2026 final.",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -3385,7 +3828,10 @@
           "https://www.edu.10knigi.org/testove-i-temi-BEL-2025-2026/final/9-klas-2026.pdf",
           "https://www.edu.10knigi.org/bel/testove-i-temi-bel"
         ],
-        "missingEvidence": "Official grading evidence for the 2026 final."
+        "missingEvidence": "Official grading evidence for the 2026 final.",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -3415,7 +3861,10 @@
           "https://www.edu.10knigi.org/testove-i-temi-BEL-2025-2026/final/9-klas-2026.pdf",
           "https://www.edu.10knigi.org/bel/testove-i-temi-bel"
         ],
-        "missingEvidence": "Official grading evidence for the 2026 final."
+        "missingEvidence": "Official grading evidence for the 2026 final.",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -3445,7 +3894,10 @@
           "https://www.edu.10knigi.org/testove-i-temi-BEL-2025-2026/final/9-klas-2026.pdf",
           "https://www.edu.10knigi.org/bel/testove-i-temi-bel"
         ],
-        "missingEvidence": "Official grading evidence for the 2026 final."
+        "missingEvidence": "Official grading evidence for the 2026 final.",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -3475,7 +3927,10 @@
           "https://www.edu.10knigi.org/testove-i-temi-BEL-2025-2026/final/9-klas-2026.pdf",
           "https://www.edu.10knigi.org/bel/testove-i-temi-bel"
         ],
-        "missingEvidence": "Official grading evidence for the 2026 final."
+        "missingEvidence": "Official grading evidence for the 2026 final.",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -3505,7 +3960,10 @@
           "https://www.edu.10knigi.org/testove-i-temi-BEL-2025-2026/final/9-klas-2026.pdf",
           "https://www.edu.10knigi.org/bel/testove-i-temi-bel"
         ],
-        "missingEvidence": "Official grading evidence for the 2026 final."
+        "missingEvidence": "Official grading evidence for the 2026 final.",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -3535,7 +3993,10 @@
           "https://www.edu.10knigi.org/testove-i-temi-BEL-2025-2026/final/11-klas-2026.pdf",
           "https://www.edu.10knigi.org/bel/testove-i-temi-bel"
         ],
-        "missingEvidence": "Official grading evidence for the 2026 final."
+        "missingEvidence": "Official grading evidence for the 2026 final.",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -3565,7 +4026,10 @@
           "https://www.edu.10knigi.org/testove-i-temi-BEL-2025-2026/final/11-klas-2026.pdf",
           "https://www.edu.10knigi.org/bel/testove-i-temi-bel"
         ],
-        "missingEvidence": "Official grading evidence for the 2026 final."
+        "missingEvidence": "Official grading evidence for the 2026 final.",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -3595,7 +4059,10 @@
           "https://www.edu.10knigi.org/testove-i-temi-BEL-2025-2026/final/11-klas-2026.pdf",
           "https://www.edu.10knigi.org/bel/testove-i-temi-bel"
         ],
-        "missingEvidence": "Official grading evidence for the 2026 final."
+        "missingEvidence": "Official grading evidence for the 2026 final.",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -3625,7 +4092,10 @@
           "https://www.edu.10knigi.org/testove-i-temi-BEL-2025-2026/final/11-klas-2026.pdf",
           "https://www.edu.10knigi.org/bel/testove-i-temi-bel"
         ],
-        "missingEvidence": "Official grading evidence for the 2026 final."
+        "missingEvidence": "Official grading evidence for the 2026 final.",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -3655,7 +4125,10 @@
           "https://www.edu.10knigi.org/testove-i-temi-BEL-2025-2026/final/11-klas-2026.pdf",
           "https://www.edu.10knigi.org/bel/testove-i-temi-bel"
         ],
-        "missingEvidence": "Official grading evidence for the 2026 final."
+        "missingEvidence": "Official grading evidence for the 2026 final.",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -3685,7 +4158,10 @@
           "https://www.edu.10knigi.org/testove-i-temi-BEL-2025-2026/final/11-klas-2026.pdf",
           "https://www.edu.10knigi.org/bel/testove-i-temi-bel"
         ],
-        "missingEvidence": "Official grading evidence for the 2026 final."
+        "missingEvidence": "Official grading evidence for the 2026 final.",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -3715,7 +4191,10 @@
           "https://www.edu.10knigi.org/testove-i-temi-BEL-2025-2026/final/11-klas-2026.pdf",
           "https://www.edu.10knigi.org/bel/testove-i-temi-bel"
         ],
-        "missingEvidence": "Official grading evidence for the 2026 final."
+        "missingEvidence": "Official grading evidence for the 2026 final.",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -3745,7 +4224,10 @@
           "https://www.edu.10knigi.org/testove-i-temi-BEL-2025-2026/final/11-klas-2026.pdf",
           "https://www.edu.10knigi.org/bel/testove-i-temi-bel"
         ],
-        "missingEvidence": "Official grading evidence for the 2026 final."
+        "missingEvidence": "Official grading evidence for the 2026 final.",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -3775,7 +4257,10 @@
           "https://www.edu.10knigi.org/testove-i-temi-BEL-2025-2026/final/11-klas-2026.pdf",
           "https://www.edu.10knigi.org/bel/testove-i-temi-bel"
         ],
-        "missingEvidence": "Official grading evidence for the 2026 final."
+        "missingEvidence": "Official grading evidence for the 2026 final.",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -3805,7 +4290,10 @@
           "https://www.edu.10knigi.org/testove-i-temi-BEL-2025-2026/final/11-klas-2026.pdf",
           "https://www.edu.10knigi.org/bel/testove-i-temi-bel"
         ],
-        "missingEvidence": "Official grading evidence for the 2026 final."
+        "missingEvidence": "Official grading evidence for the 2026 final.",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -3835,7 +4323,10 @@
           "https://www.edu.10knigi.org/testove-i-temi-BEL-2025-2026/final/11-klas-2026.pdf",
           "https://www.edu.10knigi.org/bel/testove-i-temi-bel"
         ],
-        "missingEvidence": "Official grading evidence for the 2026 final."
+        "missingEvidence": "Official grading evidence for the 2026 final.",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -3865,7 +4356,10 @@
           "https://www.edu.10knigi.org/testove-i-temi-BEL-2025-2026/final/11-klas-2026.pdf",
           "https://www.edu.10knigi.org/bel/testove-i-temi-bel"
         ],
-        "missingEvidence": "Official grading evidence for the 2026 final."
+        "missingEvidence": "Official grading evidence for the 2026 final.",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -3895,7 +4389,10 @@
           "https://www.edu.10knigi.org/testove-i-temi-BEL-2025-2026/final/11-klas-2026.pdf",
           "https://www.edu.10knigi.org/bel/testove-i-temi-bel"
         ],
-        "missingEvidence": "Official grading evidence for the 2026 final."
+        "missingEvidence": "Official grading evidence for the 2026 final.",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -3925,7 +4422,10 @@
           "https://www.edu.10knigi.org/testove-i-temi-BEL-2025-2026/final/11-klas-2026.pdf",
           "https://www.edu.10knigi.org/bel/testove-i-temi-bel"
         ],
-        "missingEvidence": "Official grading evidence for the 2026 final."
+        "missingEvidence": "Official grading evidence for the 2026 final.",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -3955,7 +4455,10 @@
           "https://www.edu.10knigi.org/testove-i-temi-BEL-2025-2026/final/11-klas-2026.pdf",
           "https://www.edu.10knigi.org/bel/testove-i-temi-bel"
         ],
-        "missingEvidence": "Official grading evidence for the 2026 final."
+        "missingEvidence": "Official grading evidence for the 2026 final.",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -3985,7 +4488,10 @@
           "https://www.edu.10knigi.org/testove-i-temi-BEL-2025-2026/final/11-klas-2026.pdf",
           "https://www.edu.10knigi.org/bel/testove-i-temi-bel"
         ],
-        "missingEvidence": "Official grading evidence for the 2026 final."
+        "missingEvidence": "Official grading evidence for the 2026 final.",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -4015,7 +4521,10 @@
           "https://www.edu.10knigi.org/testove-i-temi-BEL-2025-2026/final/11-klas-2026.pdf",
           "https://www.edu.10knigi.org/bel/testove-i-temi-bel"
         ],
-        "missingEvidence": "Official grading evidence for the 2026 final."
+        "missingEvidence": "Official grading evidence for the 2026 final.",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -4045,7 +4554,10 @@
           "https://www.edu.10knigi.org/testove-i-temi-BEL-2025-2026/final/11-klas-2026.pdf",
           "https://www.edu.10knigi.org/bel/testove-i-temi-bel"
         ],
-        "missingEvidence": "Official grading evidence for the 2026 final."
+        "missingEvidence": "Official grading evidence for the 2026 final.",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -4075,7 +4587,10 @@
           "https://www.edu.10knigi.org/testove-i-temi-BEL-2025-2026/final/11-klas-2026.pdf",
           "https://www.edu.10knigi.org/bel/testove-i-temi-bel"
         ],
-        "missingEvidence": "Official grading evidence for the 2026 final."
+        "missingEvidence": "Official grading evidence for the 2026 final.",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -4105,7 +4620,10 @@
           "https://www.edu.10knigi.org/testove-i-temi-BEL-2025-2026/final/11-klas-2026.pdf",
           "https://www.edu.10knigi.org/bel/testove-i-temi-bel"
         ],
-        "missingEvidence": "Official grading evidence for the 2026 final."
+        "missingEvidence": "Official grading evidence for the 2026 final.",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -4135,7 +4653,10 @@
           "https://www.edu.10knigi.org/testove-i-temi-BEL-2025-2026/final/11-klas-2026.pdf",
           "https://www.edu.10knigi.org/bel/testove-i-temi-bel"
         ],
-        "missingEvidence": "Official grading evidence for the 2026 final."
+        "missingEvidence": "Official grading evidence for the 2026 final.",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -4165,7 +4686,10 @@
           "https://www.edu.10knigi.org/testove-i-temi-BEL-2025-2026/final/11-klas-2026.pdf",
           "https://www.edu.10knigi.org/bel/testove-i-temi-bel"
         ],
-        "missingEvidence": "Official grading evidence for the 2026 final."
+        "missingEvidence": "Official grading evidence for the 2026 final.",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -4195,7 +4719,10 @@
           "https://www.edu.10knigi.org/testove-i-temi-BEL-2025-2026/final/11-klas-2026.pdf",
           "https://www.edu.10knigi.org/bel/testove-i-temi-bel"
         ],
-        "missingEvidence": "Official grading evidence for the 2026 final."
+        "missingEvidence": "Official grading evidence for the 2026 final.",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -4225,7 +4752,10 @@
           "https://www.edu.10knigi.org/testove-i-temi-BEL-2025-2026/final/11-klas-2026.pdf",
           "https://www.edu.10knigi.org/bel/testove-i-temi-bel"
         ],
-        "missingEvidence": "Official grading evidence for the 2026 final."
+        "missingEvidence": "Official grading evidence for the 2026 final.",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -4255,7 +4785,10 @@
           "https://www.edu.10knigi.org/testove-i-temi-BEL-2025-2026/final/11-klas-2026.pdf",
           "https://www.edu.10knigi.org/bel/testove-i-temi-bel"
         ],
-        "missingEvidence": "Official grading evidence for the 2026 final."
+        "missingEvidence": "Official grading evidence for the 2026 final.",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -4285,7 +4818,10 @@
           "https://www.edu.10knigi.org/testove-i-temi-BEL-2025-2026/2-krag/BEL-Temi-2-krag.docx",
           "https://www.edu.10knigi.org/bel/testove-i-temi-bel"
         ],
-        "missingEvidence": "Official writing criteria for this grade and round."
+        "missingEvidence": "Official writing criteria for this grade and round.",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -4315,7 +4851,10 @@
           "https://www.edu.10knigi.org/testove-i-temi-BEL-2025-2026/2-krag/BEL-Temi-2-krag.docx",
           "https://www.edu.10knigi.org/bel/testove-i-temi-bel"
         ],
-        "missingEvidence": "Official writing criteria for this grade and round."
+        "missingEvidence": "Official writing criteria for this grade and round.",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -4346,7 +4885,10 @@
           "https://www.edu.10knigi.org/testove-i-temi-BEL-2025-2026/2-krag/BEL-Temi-2-krag.docx",
           "https://www.edu.10knigi.org/bel/testove-i-temi-bel"
         ],
-        "missingEvidence": "Official writing criteria for this grade and round."
+        "missingEvidence": "Official writing criteria for this grade and round.",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -4376,7 +4918,10 @@
           "https://www.edu.10knigi.org/testove-i-temi-BEL-2025-2026/2-krag/BEL-Temi-2-krag.docx",
           "https://www.edu.10knigi.org/bel/testove-i-temi-bel"
         ],
-        "missingEvidence": "Official writing criteria for this grade and round."
+        "missingEvidence": "Official writing criteria for this grade and round.",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -4406,7 +4951,10 @@
           "https://www.edu.10knigi.org/testove-i-temi-BEL-2025-2026/2-krag/BEL-Temi-2-krag.docx",
           "https://www.edu.10knigi.org/bel/testove-i-temi-bel"
         ],
-        "missingEvidence": "Official writing criteria for this grade and round."
+        "missingEvidence": "Official writing criteria for this grade and round.",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -4436,7 +4984,10 @@
           "https://www.edu.10knigi.org/testove-i-temi-BEL-2025-2026/2-krag/BEL-Temi-2-krag.docx",
           "https://www.edu.10knigi.org/bel/testove-i-temi-bel"
         ],
-        "missingEvidence": "Official writing criteria for this grade and round."
+        "missingEvidence": "Official writing criteria for this grade and round.",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -4466,7 +5017,10 @@
           "https://www.edu.10knigi.org/testove-i-temi-BEL-2025-2026/2-krag/BEL-Temi-2-krag.docx",
           "https://www.edu.10knigi.org/bel/testove-i-temi-bel"
         ],
-        "missingEvidence": "Official writing criteria for this grade and round."
+        "missingEvidence": "Official writing criteria for this grade and round.",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -4496,7 +5050,10 @@
           "https://www.edu.10knigi.org/testove-i-temi-BEL-2025-2026/2-krag/BEL-Temi-2-krag.docx",
           "https://www.edu.10knigi.org/bel/testove-i-temi-bel"
         ],
-        "missingEvidence": "Official writing criteria for this grade and round."
+        "missingEvidence": "Official writing criteria for this grade and round.",
+        "print": {
+          "images": []
+        }
       }
     }
   ]

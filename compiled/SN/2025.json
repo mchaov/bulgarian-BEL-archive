@@ -14,7 +14,13 @@
       ],
       "images": [
         "sn-2025-final-5-passage.png"
-      ]
+      ],
+      "print": {
+        "images": [],
+        "role": "passage",
+        "audience": "student",
+        "text": "Прочул се вредом тоя град. В неговите кервансараи започнали да прииждат от близки и далечни земи уморени камили и мулета, накамарени с чуждоземни стоки за размяна, а в пристанището хвърляли котва тежки гемии и едва сварвали ред да товарят и разтоварват. <u>В джобовете на гражданите златото весело напявало тирилин-тирилин и те вдигали ръце към небето и викали</u>: „Слава на тоя, който е надарил нашата мома с такава хубост!“\nАла ето че един страшен главатар, който живеел на отсрещния морски бряг, чул за тия чудеса. Такава завист го замъчила, както дяволите в пъкала не мъчат. И решил той да завладее богатствата на тоя град, да отвлече чудната мома. Викнал:\n— Нека се готвят моите воини безбройни! Нека наточат ятаганите си! Нека потопят стрелите си в смъртоносна отрова! Нека покрият щитовете си с още един слой желязо! Нека си сложат железните капи, нека си облекат ризниците и се строят на големия мегдан!\nСкоро безчет войници се качили на бързокрили кораби и се стоварили на отвъдния бряг. С викове те нахълтали в щастливия град, като хвърляли облаци стрели на всички страни. Пламнали хубавите къщи, по улиците рукнали реки от кръв, охкания и стонове на умиращи заменили безгрижните песни и смехове."
+      }
     },
     {
       "id": "SN-2025-FINAL-6-prose",
@@ -25,7 +31,13 @@
       ],
       "images": [
         "sn-2025-final-6-passage.png"
-      ]
+      ],
+      "print": {
+        "images": [],
+        "role": "passage",
+        "audience": "student",
+        "text": "Тежка е участта на всички сирачета момичета. <u>Рано обезнаследени от бащина любов и защита и от майчина нежна грижа, хвърлени на произвола на хорската милост или жестокосърдие, те отрасват и виреят, без да ги е огряла сладка, животворна усмивка, сред чужди тям равнодушни лица.</u> Те са цветя, поникнали под покрив: невесели и без дъх. Пропуснете въз тях една великодушна струя светлина и техният скрит аромат умирисва въздуха.\nРада беше порасла в тая задушлива и мъртвешка атмосфера на килийния живот, под строгия несъчувствен надзор на старата сплетница. На Хаджи Ровоама нито минаваше през ума, че е възможно по-човеколюбиво отношение към тая сирота; тя не можеше да съзре колко деспотизмът ѝ ставаше по-чувствителен и несносен за Рада, заедно с разбуждане на съзнанието ѝ и човешката ѝ гордост. Ето защо преди няколко време видяхме Рада, учителка вече, че шета на чорбаджийската трапеза на Хаджи Ровоаминия брат."
+      }
     },
     {
       "id": "SN-2025-FINAL-7-prose",
@@ -36,7 +48,13 @@
       ],
       "images": [
         "sn-2025-final-7-passage.png"
-      ]
+      ],
+      "print": {
+        "images": [],
+        "role": "passage",
+        "audience": "student",
+        "text": "А песента се ширеше, волна и млада, чиста като извор, пълна с надежди и желания. Тя кичеше на китки мили хубави думи и ги пращаше с любов някому някъде. И ту развълнувано глъхнеше, ту смело се вдигаше, сякаш се бореше с някоя безкрайна скръб, с някое злокобно съмнение, и победоносно взимаше връх и се носеше стремително и гордо.\nНе изтърпя Никола, а се изстъпи сред нивата и се провикна:\n— Еее-ех!\nЕкливи и ободрителни смехове му отговориха от околните нивя.\n<u>Леко се завълнуваха oзрели класове и весело си зашушукаха нещо.</u>\nЧу го Пенка отдалече и му прати закачлива и обична песен."
+      }
     },
     {
       "id": "SN-2025-FINAL-7-verse",
@@ -47,7 +65,51 @@
       ],
       "images": [
         "sn-2025-final-7-verse.png"
-      ]
+      ],
+      "print": {
+        "images": [],
+        "role": "passage",
+        "audience": "student"
+      }
+    },
+    {
+      "id": "SN-2025-FINAL-5-prose-read",
+      "text": "ПРОЧЕТЕТЕ ТЕКСТА И ОТГОВОРЕТЕ НА ВЪПРОСИТЕ КЪМ НЕГО.",
+      "documentId": "68aee5f0390256e29def436a2e63158867b17743a2d759ba96db75dc2309f95d",
+      "pages": [
+        1
+      ],
+      "print": {
+        "images": [],
+        "role": "instruction",
+        "audience": "student"
+      }
+    },
+    {
+      "id": "SN-2025-FINAL-6-prose-read",
+      "text": "Прочетете текста и отговорете на въпросите, свързани с него.",
+      "documentId": "fbdab6992c5d0a74e5bf56ebeb7983561367313d3539be2315283213241387ff",
+      "pages": [
+        1
+      ],
+      "print": {
+        "images": [],
+        "role": "instruction",
+        "audience": "student"
+      }
+    },
+    {
+      "id": "SN-2025-FINAL-7-prose-read",
+      "text": "ПРОЧЕТЕТЕ ТЕКСТА И ОТГОВОРЕТЕ НА ВЪПРОСИТЕ КЪМ НЕГО.",
+      "documentId": "1b09b8d08f8c916f0505a04be7ec0236e901ae26c0328b23c71fbeaec5102b4a",
+      "pages": [
+        1
+      ],
+      "print": {
+        "images": [],
+        "role": "instruction",
+        "audience": "student"
+      }
     }
   ],
   "problems": [
@@ -72,7 +134,10 @@
           "label": "В",
           "text": "Останах озадачен от финала на сериала, който гледах това лято."
         }
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "SN-2025-FIRST-5-02",
@@ -95,7 +160,10 @@
           "label": "В",
           "text": "Сънувах, че се разхождам по брега на морето, и съзерцавам лунната пътека."
         }
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "SN-2025-FIRST-5-03",
@@ -118,7 +186,10 @@
           "label": "В",
           "text": "Доставиха по погрешка два еднакви учебника и се наложи да върна единия."
         }
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "SN-2025-FIRST-5-04",
@@ -142,7 +213,10 @@
           "label": "В",
           "text": "Въпреки проливния дъжд концерта се проведе докрай."
         }
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "SN-2025-FIRST-5-05",
@@ -166,7 +240,10 @@
           "label": "В",
           "text": "играеме, пътуваме, вървиме"
         }
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "SN-2025-FIRST-5-06",
@@ -189,7 +266,10 @@
           "label": "В",
           "text": "Случиха се усилни и тежки години."
         }
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "SN-2025-FIRST-5-07",
@@ -212,7 +292,10 @@
           "label": "В",
           "text": "аудио-визуален"
         }
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "SN-2025-FIRST-5-08",
@@ -235,7 +318,10 @@
           "label": "В",
           "text": "По време на ремонта се получи неочакван теч в банята."
         }
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "SN-2025-FIRST-5-09",
@@ -258,7 +344,11 @@
           "label": "В",
           "text": "бъдеще време"
         }
-      ]
+      ],
+      "print": {
+        "images": [],
+        "text": "В кое глаголно време са глаголите в изречението **„Майското слънце свети празнично на чистото лазурно небе и към него се повдигат зелените върхове на Стара планина.“**?"
+      }
     },
     {
       "id": "SN-2025-FIRST-5-10",
@@ -281,7 +371,10 @@
           "label": "В",
           "text": "съд – съдебен"
         }
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "SN-2025-FIRST-5-11",
@@ -304,7 +397,10 @@
           "label": "В",
           "text": "чиновникът, тръгна"
         }
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "SN-2025-FIRST-5-12",
@@ -327,7 +423,10 @@
           "label": "В",
           "text": "примка, присмех"
         }
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "SN-2025-FIRST-5-13",
@@ -350,7 +449,10 @@
           "label": "В",
           "text": "първи, пети, петдесет"
         }
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "SN-2025-FIRST-5-14",
@@ -373,7 +475,10 @@
           "label": "В",
           "text": "Обзе го въодушевление при новината за предстоящото пътуване."
         }
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "SN-2025-FIRST-5-15",
@@ -396,7 +501,10 @@
           "label": "В",
           "text": "честен – непочтен"
         }
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "SN-2025-FIRST-5-16",
@@ -420,7 +528,10 @@
           "label": "В",
           "text": "описание на герой"
         }
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "SN-2025-FIRST-5-17",
@@ -443,7 +554,10 @@
           "label": "В",
           "text": "прозаически текст, в който се смесват исторически, фолклорни и фантастични елементи"
         }
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "SN-2025-FIRST-5-18",
@@ -466,7 +580,10 @@
           "label": "В",
           "text": "имаше кротки очи като на агънце"
         }
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "SN-2025-FIRST-5-19",
@@ -489,7 +606,10 @@
           "label": "В",
           "text": "Елин Пелин, Емилиян Станев"
         }
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "SN-2025-FIRST-5-20",
@@ -515,7 +635,11 @@
           "label": "В",
           "text": "Леда Милева"
         }
-      ]
+      ],
+      "print": {
+        "images": [],
+        "text": "Кой е авторът на стихотворението „Обичам те, Родино“?\n\n**Обичам те, родино, пролет\nпод накита зелен\nи с първите цветя наболи\nпрез първи слънчев ден.**"
+      }
     },
     {
       "id": "SN-2025-FINAL-5-01",
@@ -544,8 +668,12 @@
         }
       ],
       "materialIds": [
+        "SN-2025-FINAL-5-prose-read",
         "SN-2025-FINAL-5-prose"
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "SN-2025-FINAL-5-02",
@@ -575,8 +703,12 @@
         }
       ],
       "materialIds": [
+        "SN-2025-FINAL-5-prose-read",
         "SN-2025-FINAL-5-prose"
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "SN-2025-FINAL-5-03",
@@ -606,8 +738,12 @@
         }
       ],
       "materialIds": [
+        "SN-2025-FINAL-5-prose-read",
         "SN-2025-FINAL-5-prose"
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "SN-2025-FINAL-5-04",
@@ -636,8 +772,12 @@
         }
       ],
       "materialIds": [
+        "SN-2025-FINAL-5-prose-read",
         "SN-2025-FINAL-5-prose"
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "SN-2025-FINAL-5-05",
@@ -666,8 +806,12 @@
         }
       ],
       "materialIds": [
+        "SN-2025-FINAL-5-prose-read",
         "SN-2025-FINAL-5-prose"
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "SN-2025-FINAL-5-06",
@@ -699,8 +843,12 @@
         "sn-2025-final-5-task-06.png"
       ],
       "materialIds": [
+        "SN-2025-FINAL-5-prose-read",
         "SN-2025-FINAL-5-prose"
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "SN-2025-FINAL-5-07",
@@ -732,8 +880,12 @@
         "sn-2025-final-5-task-07.png"
       ],
       "materialIds": [
+        "SN-2025-FINAL-5-prose-read",
         "SN-2025-FINAL-5-prose"
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "SN-2025-FINAL-5-08",
@@ -765,8 +917,12 @@
         "sn-2025-final-5-task-08.png"
       ],
       "materialIds": [
+        "SN-2025-FINAL-5-prose-read",
         "SN-2025-FINAL-5-prose"
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "SN-2025-FINAL-5-09",
@@ -795,8 +951,12 @@
         }
       ],
       "materialIds": [
+        "SN-2025-FINAL-5-prose-read",
         "SN-2025-FINAL-5-prose"
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "SN-2025-FINAL-5-10",
@@ -828,8 +988,12 @@
         "sn-2025-final-5-task-10.png"
       ],
       "materialIds": [
+        "SN-2025-FINAL-5-prose-read",
         "SN-2025-FINAL-5-prose"
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "SN-2025-FINAL-5-11",
@@ -856,7 +1020,10 @@
           "label": "Г",
           "text": "бъдеще време"
         }
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "SN-2025-FINAL-5-12",
@@ -883,7 +1050,10 @@
           "label": "Г",
           "text": "вървя, донесеш, летя"
         }
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "SN-2025-FINAL-5-13",
@@ -895,7 +1065,10 @@
       "responseType": "completion",
       "images": [
         "sn-2025-final-5-task-13.png"
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "SN-2025-FINAL-5-14",
@@ -923,7 +1096,10 @@
           "label": "Г",
           "text": "Гея"
         }
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "SN-2025-FINAL-5-15",
@@ -951,7 +1127,10 @@
           "label": "Г",
           "text": "вълшебна приказка"
         }
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "SN-2025-FINAL-5-16",
@@ -978,7 +1157,10 @@
           "label": "Г",
           "text": "Всяко проклятие на Цар Баба е придружено от добро заклинание на Царица Дай."
         }
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "SN-2025-FINAL-5-17",
@@ -1005,7 +1187,10 @@
           "label": "Г",
           "text": "Благовещение"
         }
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "SN-2025-FINAL-5-18",
@@ -1032,7 +1217,10 @@
           "label": "Г",
           "text": "се поставя проблемът за красотата, която може да бъде не само външна, но и вътрешна."
         }
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "SN-2025-FINAL-5-19",
@@ -1060,7 +1248,10 @@
           "label": "Г",
           "text": "съобразително"
         }
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "SN-2025-FINAL-5-20",
@@ -1087,7 +1278,10 @@
           "label": "Г",
           "text": "Христо Ботев"
         }
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "SN-2025-FINAL-6-01",
@@ -1116,8 +1310,12 @@
         }
       ],
       "materialIds": [
+        "SN-2025-FINAL-6-prose-read",
         "SN-2025-FINAL-6-prose"
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "SN-2025-FINAL-6-02",
@@ -1146,8 +1344,12 @@
         }
       ],
       "materialIds": [
+        "SN-2025-FINAL-6-prose-read",
         "SN-2025-FINAL-6-prose"
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "SN-2025-FINAL-6-03",
@@ -1177,8 +1379,12 @@
         }
       ],
       "materialIds": [
+        "SN-2025-FINAL-6-prose-read",
         "SN-2025-FINAL-6-prose"
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "SN-2025-FINAL-6-04",
@@ -1207,8 +1413,12 @@
         }
       ],
       "materialIds": [
+        "SN-2025-FINAL-6-prose-read",
         "SN-2025-FINAL-6-prose"
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "SN-2025-FINAL-6-05",
@@ -1220,8 +1430,12 @@
       ],
       "responseType": "correction",
       "materialIds": [
+        "SN-2025-FINAL-6-prose-read",
         "SN-2025-FINAL-6-prose"
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "SN-2025-FINAL-6-06",
@@ -1251,7 +1465,10 @@
       ],
       "images": [
         "sn-2025-final-6-task-06.png"
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "SN-2025-FINAL-6-07",
@@ -1278,7 +1495,10 @@
           "label": "Г",
           "text": "минало свършено време"
         }
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "SN-2025-FINAL-6-08",
@@ -1290,7 +1510,10 @@
       "responseType": "short",
       "images": [
         "sn-2025-final-6-task-08.png"
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "SN-2025-FINAL-6-09",
@@ -1317,7 +1540,10 @@
           "label": "Г",
           "text": "персонал, куминочистач, остойностяване"
         }
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "SN-2025-FINAL-6-10",
@@ -1347,7 +1573,10 @@
       ],
       "images": [
         "sn-2025-final-6-task-10.png"
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "SN-2025-FINAL-6-11",
@@ -1356,7 +1585,10 @@
       "skills": [
         "syntax"
       ],
-      "responseType": "short"
+      "responseType": "short",
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "SN-2025-FINAL-6-12",
@@ -1368,7 +1600,10 @@
       "responseType": "completion",
       "images": [
         "sn-2025-final-6-task-12.png"
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "SN-2025-FINAL-6-13",
@@ -1396,7 +1631,10 @@
           "label": "Г",
           "text": "на змията"
         }
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "SN-2025-FINAL-6-14",
@@ -1424,7 +1662,10 @@
           "label": "Г",
           "text": "за красотата на природата"
         }
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "SN-2025-FINAL-6-15",
@@ -1454,7 +1695,10 @@
       ],
       "images": [
         "sn-2025-final-6-task-15.png"
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "SN-2025-FINAL-6-16",
@@ -1481,7 +1725,10 @@
           "label": "Г",
           "text": "Жеравна"
         }
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "SN-2025-FINAL-6-17",
@@ -1493,7 +1740,10 @@
       "responseType": "short",
       "images": [
         "sn-2025-final-6-task-17.png"
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "SN-2025-FINAL-6-18",
@@ -1520,7 +1770,10 @@
           "label": "Г",
           "text": "Темата за богатството е осмислена посредством многоликостта на света."
         }
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "SN-2025-FINAL-6-19",
@@ -1547,7 +1800,10 @@
           "label": "Г",
           "text": "Антоан дьо Сент-Екзюпери"
         }
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "SN-2025-FINAL-6-20",
@@ -1575,7 +1831,10 @@
           "label": "Г",
           "text": "„Косачи“"
         }
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "SN-2025-FINAL-7-01",
@@ -1586,8 +1845,12 @@
       ],
       "responseType": "short",
       "materialIds": [
+        "SN-2025-FINAL-7-prose-read",
         "SN-2025-FINAL-7-prose"
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "SN-2025-FINAL-7-02",
@@ -1617,8 +1880,12 @@
         }
       ],
       "materialIds": [
+        "SN-2025-FINAL-7-prose-read",
         "SN-2025-FINAL-7-prose"
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "SN-2025-FINAL-7-03",
@@ -1647,8 +1914,12 @@
         }
       ],
       "materialIds": [
+        "SN-2025-FINAL-7-prose-read",
         "SN-2025-FINAL-7-prose"
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "SN-2025-FINAL-7-04",
@@ -1677,8 +1948,12 @@
         }
       ],
       "materialIds": [
+        "SN-2025-FINAL-7-prose-read",
         "SN-2025-FINAL-7-prose"
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "SN-2025-FINAL-7-05",
@@ -1690,8 +1965,12 @@
       ],
       "responseType": "correction",
       "materialIds": [
+        "SN-2025-FINAL-7-prose-read",
         "SN-2025-FINAL-7-prose"
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "SN-2025-FINAL-7-06",
@@ -1700,7 +1979,10 @@
       "skills": [
         "syntax"
       ],
-      "responseType": "short"
+      "responseType": "short",
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "SN-2025-FINAL-7-07",
@@ -1727,7 +2009,10 @@
           "label": "Г",
           "text": "Трявна"
         }
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "SN-2025-FINAL-7-08",
@@ -1754,7 +2039,10 @@
           "label": "Г",
           "text": "Творбата проследява клетнишката съдба на българските изгнаници."
         }
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "SN-2025-FINAL-7-09",
@@ -1782,7 +2070,10 @@
           "label": "Г",
           "text": "„Заточеници“"
         }
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "SN-2025-FINAL-7-10",
@@ -1794,7 +2085,10 @@
       "responseType": "correction",
       "images": [
         "sn-2025-final-7-task-10.png"
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "SN-2025-FINAL-7-11",
@@ -1821,7 +2115,10 @@
           "label": "Г",
           "text": "сложно съчинено"
         }
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "SN-2025-FINAL-7-12",
@@ -1833,7 +2130,10 @@
       "responseType": "short",
       "images": [
         "sn-2025-final-7-task-12.png"
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "SN-2025-FINAL-7-13",
@@ -1845,7 +2145,10 @@
       "responseType": "short",
       "images": [
         "sn-2025-final-7-task-13.png"
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "SN-2025-FINAL-7-14",
@@ -1875,7 +2178,10 @@
       ],
       "images": [
         "sn-2025-final-7-task-14.png"
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "SN-2025-FINAL-7-15",
@@ -1902,7 +2208,10 @@
           "label": "Г",
           "text": "мейнстрийм"
         }
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "SN-2025-FINAL-7-16",
@@ -1929,7 +2238,10 @@
           "label": "Г",
           "text": "Продължавам да уча нови думи по френски език."
         }
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "SN-2025-FINAL-7-17",
@@ -1957,7 +2269,10 @@
           "label": "Г",
           "text": "„Стани, стани, юнак балкански“"
         }
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "SN-2025-FINAL-7-18",
@@ -1969,7 +2284,10 @@
       "responseType": "short",
       "materialIds": [
         "SN-2025-FINAL-7-verse"
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "SN-2025-FINAL-7-19",
@@ -1999,7 +2317,10 @@
       ],
       "materialIds": [
         "SN-2025-FINAL-7-verse"
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "SN-2025-FINAL-7-20",
@@ -2030,7 +2351,10 @@
       ],
       "materialIds": [
         "SN-2025-FINAL-7-verse"
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "SN-2025-FINAL-7-21",
@@ -2058,7 +2382,10 @@
           "label": "Г",
           "text": "„Заточеници“"
         }
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "SN-2025-FINAL-7-22",
@@ -2086,7 +2413,10 @@
           "label": "Г",
           "text": "балада"
         }
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "SN-2025-FINAL-7-23",
@@ -2113,7 +2443,10 @@
           "label": "Г",
           "text": "Авторът на творбата е Христо Ботев."
         }
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "SN-2025-FINAL-7-24",
@@ -2141,7 +2474,10 @@
           "label": "Г",
           "text": "за клетвата"
         }
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "SN-2025-FINAL-7-25",
@@ -2153,7 +2489,10 @@
       "responseType": "matching",
       "images": [
         "sn-2025-final-7-task-25.png"
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     }
   ],
   "appearances": [
@@ -2186,7 +2525,10 @@
           "https://edu.10knigi.org/bel/reglament-bel",
           "https://www.edu.10knigi.org/bel/grafik-bel"
         ],
-        "missingEvidence": "Official answers or marking criteria for the autumn 2025 grade 5 first round."
+        "missingEvidence": "Official answers or marking criteria for the autumn 2025 grade 5 first round.",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -2218,7 +2560,10 @@
           "https://edu.10knigi.org/bel/reglament-bel",
           "https://www.edu.10knigi.org/bel/grafik-bel"
         ],
-        "missingEvidence": "Official answers or marking criteria for the autumn 2025 grade 5 first round."
+        "missingEvidence": "Official answers or marking criteria for the autumn 2025 grade 5 first round.",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -2250,7 +2595,10 @@
           "https://edu.10knigi.org/bel/reglament-bel",
           "https://www.edu.10knigi.org/bel/grafik-bel"
         ],
-        "missingEvidence": "Official answers or marking criteria for the autumn 2025 grade 5 first round."
+        "missingEvidence": "Official answers or marking criteria for the autumn 2025 grade 5 first round.",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -2282,7 +2630,10 @@
           "https://edu.10knigi.org/bel/reglament-bel",
           "https://www.edu.10knigi.org/bel/grafik-bel"
         ],
-        "missingEvidence": "Official answers or marking criteria for the autumn 2025 grade 5 first round."
+        "missingEvidence": "Official answers or marking criteria for the autumn 2025 grade 5 first round.",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -2314,7 +2665,10 @@
           "https://edu.10knigi.org/bel/reglament-bel",
           "https://www.edu.10knigi.org/bel/grafik-bel"
         ],
-        "missingEvidence": "Official answers or marking criteria for the autumn 2025 grade 5 first round."
+        "missingEvidence": "Official answers or marking criteria for the autumn 2025 grade 5 first round.",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -2346,7 +2700,10 @@
           "https://edu.10knigi.org/bel/reglament-bel",
           "https://www.edu.10knigi.org/bel/grafik-bel"
         ],
-        "missingEvidence": "Official answers or marking criteria for the autumn 2025 grade 5 first round."
+        "missingEvidence": "Official answers or marking criteria for the autumn 2025 grade 5 first round.",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -2378,7 +2735,10 @@
           "https://edu.10knigi.org/bel/reglament-bel",
           "https://www.edu.10knigi.org/bel/grafik-bel"
         ],
-        "missingEvidence": "Official answers or marking criteria for the autumn 2025 grade 5 first round."
+        "missingEvidence": "Official answers or marking criteria for the autumn 2025 grade 5 first round.",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -2410,7 +2770,10 @@
           "https://edu.10knigi.org/bel/reglament-bel",
           "https://www.edu.10knigi.org/bel/grafik-bel"
         ],
-        "missingEvidence": "Official answers or marking criteria for the autumn 2025 grade 5 first round."
+        "missingEvidence": "Official answers or marking criteria for the autumn 2025 grade 5 first round.",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -2442,7 +2805,10 @@
           "https://edu.10knigi.org/bel/reglament-bel",
           "https://www.edu.10knigi.org/bel/grafik-bel"
         ],
-        "missingEvidence": "Official answers or marking criteria for the autumn 2025 grade 5 first round."
+        "missingEvidence": "Official answers or marking criteria for the autumn 2025 grade 5 first round.",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -2474,7 +2840,10 @@
           "https://edu.10knigi.org/bel/reglament-bel",
           "https://www.edu.10knigi.org/bel/grafik-bel"
         ],
-        "missingEvidence": "Official answers or marking criteria for the autumn 2025 grade 5 first round."
+        "missingEvidence": "Official answers or marking criteria for the autumn 2025 grade 5 first round.",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -2506,7 +2875,10 @@
           "https://edu.10knigi.org/bel/reglament-bel",
           "https://www.edu.10knigi.org/bel/grafik-bel"
         ],
-        "missingEvidence": "Official answers or marking criteria for the autumn 2025 grade 5 first round."
+        "missingEvidence": "Official answers or marking criteria for the autumn 2025 grade 5 first round.",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -2538,7 +2910,10 @@
           "https://edu.10knigi.org/bel/reglament-bel",
           "https://www.edu.10knigi.org/bel/grafik-bel"
         ],
-        "missingEvidence": "Official answers or marking criteria for the autumn 2025 grade 5 first round."
+        "missingEvidence": "Official answers or marking criteria for the autumn 2025 grade 5 first round.",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -2570,7 +2945,10 @@
           "https://edu.10knigi.org/bel/reglament-bel",
           "https://www.edu.10knigi.org/bel/grafik-bel"
         ],
-        "missingEvidence": "Official answers or marking criteria for the autumn 2025 grade 5 first round."
+        "missingEvidence": "Official answers or marking criteria for the autumn 2025 grade 5 first round.",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -2602,7 +2980,10 @@
           "https://edu.10knigi.org/bel/reglament-bel",
           "https://www.edu.10knigi.org/bel/grafik-bel"
         ],
-        "missingEvidence": "Official answers or marking criteria for the autumn 2025 grade 5 first round."
+        "missingEvidence": "Official answers or marking criteria for the autumn 2025 grade 5 first round.",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -2634,7 +3015,10 @@
           "https://edu.10knigi.org/bel/reglament-bel",
           "https://www.edu.10knigi.org/bel/grafik-bel"
         ],
-        "missingEvidence": "Official answers or marking criteria for the autumn 2025 grade 5 first round."
+        "missingEvidence": "Official answers or marking criteria for the autumn 2025 grade 5 first round.",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -2666,7 +3050,10 @@
           "https://edu.10knigi.org/bel/reglament-bel",
           "https://www.edu.10knigi.org/bel/grafik-bel"
         ],
-        "missingEvidence": "Official answers or marking criteria for the autumn 2025 grade 5 first round."
+        "missingEvidence": "Official answers or marking criteria for the autumn 2025 grade 5 first round.",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -2698,7 +3085,10 @@
           "https://edu.10knigi.org/bel/reglament-bel",
           "https://www.edu.10knigi.org/bel/grafik-bel"
         ],
-        "missingEvidence": "Official answers or marking criteria for the autumn 2025 grade 5 first round."
+        "missingEvidence": "Official answers or marking criteria for the autumn 2025 grade 5 first round.",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -2730,7 +3120,10 @@
           "https://edu.10knigi.org/bel/reglament-bel",
           "https://www.edu.10knigi.org/bel/grafik-bel"
         ],
-        "missingEvidence": "Official answers or marking criteria for the autumn 2025 grade 5 first round."
+        "missingEvidence": "Official answers or marking criteria for the autumn 2025 grade 5 first round.",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -2762,7 +3155,10 @@
           "https://edu.10knigi.org/bel/reglament-bel",
           "https://www.edu.10knigi.org/bel/grafik-bel"
         ],
-        "missingEvidence": "Official answers or marking criteria for the autumn 2025 grade 5 first round."
+        "missingEvidence": "Official answers or marking criteria for the autumn 2025 grade 5 first round.",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -2794,7 +3190,10 @@
           "https://edu.10knigi.org/bel/reglament-bel",
           "https://www.edu.10knigi.org/bel/grafik-bel"
         ],
-        "missingEvidence": "Official answers or marking criteria for the autumn 2025 grade 5 first round."
+        "missingEvidence": "Official answers or marking criteria for the autumn 2025 grade 5 first round.",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -2824,7 +3223,10 @@
           "https://www.edu.10knigi.org/testove-i-temi-2024-2025/final/5%20klas%2024-25_F.pdf",
           "https://www.edu.10knigi.org/bel/testove-i-temi-bel"
         ],
-        "missingEvidence": "Official answer key or marking guidance for this grade and round."
+        "missingEvidence": "Official answer key or marking guidance for this grade and round.",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -2854,7 +3256,10 @@
           "https://www.edu.10knigi.org/testove-i-temi-2024-2025/final/5%20klas%2024-25_F.pdf",
           "https://www.edu.10knigi.org/bel/testove-i-temi-bel"
         ],
-        "missingEvidence": "Official answer key or marking guidance for this grade and round."
+        "missingEvidence": "Official answer key or marking guidance for this grade and round.",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -2884,7 +3289,10 @@
           "https://www.edu.10knigi.org/testove-i-temi-2024-2025/final/5%20klas%2024-25_F.pdf",
           "https://www.edu.10knigi.org/bel/testove-i-temi-bel"
         ],
-        "missingEvidence": "Official answer key or marking guidance for this grade and round."
+        "missingEvidence": "Official answer key or marking guidance for this grade and round.",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -2914,7 +3322,10 @@
           "https://www.edu.10knigi.org/testove-i-temi-2024-2025/final/5%20klas%2024-25_F.pdf",
           "https://www.edu.10knigi.org/bel/testove-i-temi-bel"
         ],
-        "missingEvidence": "Official answer key or marking guidance for this grade and round."
+        "missingEvidence": "Official answer key or marking guidance for this grade and round.",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -2944,7 +3355,10 @@
           "https://www.edu.10knigi.org/testove-i-temi-2024-2025/final/5%20klas%2024-25_F.pdf",
           "https://www.edu.10knigi.org/bel/testove-i-temi-bel"
         ],
-        "missingEvidence": "Official answer key or marking guidance for this grade and round."
+        "missingEvidence": "Official answer key or marking guidance for this grade and round.",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -2974,7 +3388,10 @@
           "https://www.edu.10knigi.org/testove-i-temi-2024-2025/final/5%20klas%2024-25_F.pdf",
           "https://www.edu.10knigi.org/bel/testove-i-temi-bel"
         ],
-        "missingEvidence": "Official answer key or marking guidance for this grade and round."
+        "missingEvidence": "Official answer key or marking guidance for this grade and round.",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -3004,7 +3421,10 @@
           "https://www.edu.10knigi.org/testove-i-temi-2024-2025/final/5%20klas%2024-25_F.pdf",
           "https://www.edu.10knigi.org/bel/testove-i-temi-bel"
         ],
-        "missingEvidence": "Official answer key or marking guidance for this grade and round."
+        "missingEvidence": "Official answer key or marking guidance for this grade and round.",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -3034,7 +3454,10 @@
           "https://www.edu.10knigi.org/testove-i-temi-2024-2025/final/5%20klas%2024-25_F.pdf",
           "https://www.edu.10knigi.org/bel/testove-i-temi-bel"
         ],
-        "missingEvidence": "Official answer key or marking guidance for this grade and round."
+        "missingEvidence": "Official answer key or marking guidance for this grade and round.",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -3064,7 +3487,10 @@
           "https://www.edu.10knigi.org/testove-i-temi-2024-2025/final/5%20klas%2024-25_F.pdf",
           "https://www.edu.10knigi.org/bel/testove-i-temi-bel"
         ],
-        "missingEvidence": "Official answer key or marking guidance for this grade and round."
+        "missingEvidence": "Official answer key or marking guidance for this grade and round.",
+        "print": {
+          "images": []
+        }
       },
       "dependsOn": [
         "8"
@@ -3097,7 +3523,10 @@
           "https://www.edu.10knigi.org/testove-i-temi-2024-2025/final/5%20klas%2024-25_F.pdf",
           "https://www.edu.10knigi.org/bel/testove-i-temi-bel"
         ],
-        "missingEvidence": "Official answer key or marking guidance for this grade and round."
+        "missingEvidence": "Official answer key or marking guidance for this grade and round.",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -3127,7 +3556,10 @@
           "https://www.edu.10knigi.org/testove-i-temi-2024-2025/final/5%20klas%2024-25_F.pdf",
           "https://www.edu.10knigi.org/bel/testove-i-temi-bel"
         ],
-        "missingEvidence": "Official answer key or marking guidance for this grade and round."
+        "missingEvidence": "Official answer key or marking guidance for this grade and round.",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -3157,7 +3589,10 @@
           "https://www.edu.10knigi.org/testove-i-temi-2024-2025/final/5%20klas%2024-25_F.pdf",
           "https://www.edu.10knigi.org/bel/testove-i-temi-bel"
         ],
-        "missingEvidence": "Official answer key or marking guidance for this grade and round."
+        "missingEvidence": "Official answer key or marking guidance for this grade and round.",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -3187,7 +3622,10 @@
           "https://www.edu.10knigi.org/testove-i-temi-2024-2025/final/5%20klas%2024-25_F.pdf",
           "https://www.edu.10knigi.org/bel/testove-i-temi-bel"
         ],
-        "missingEvidence": "Official answer key or marking guidance for this grade and round."
+        "missingEvidence": "Official answer key or marking guidance for this grade and round.",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -3217,7 +3655,10 @@
           "https://www.edu.10knigi.org/testove-i-temi-2024-2025/final/5%20klas%2024-25_F.pdf",
           "https://www.edu.10knigi.org/bel/testove-i-temi-bel"
         ],
-        "missingEvidence": "Official answer key or marking guidance for this grade and round."
+        "missingEvidence": "Official answer key or marking guidance for this grade and round.",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -3247,7 +3688,10 @@
           "https://www.edu.10knigi.org/testove-i-temi-2024-2025/final/5%20klas%2024-25_F.pdf",
           "https://www.edu.10knigi.org/bel/testove-i-temi-bel"
         ],
-        "missingEvidence": "Official answer key or marking guidance for this grade and round."
+        "missingEvidence": "Official answer key or marking guidance for this grade and round.",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -3277,7 +3721,10 @@
           "https://www.edu.10knigi.org/testove-i-temi-2024-2025/final/5%20klas%2024-25_F.pdf",
           "https://www.edu.10knigi.org/bel/testove-i-temi-bel"
         ],
-        "missingEvidence": "Official answer key or marking guidance for this grade and round."
+        "missingEvidence": "Official answer key or marking guidance for this grade and round.",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -3307,7 +3754,10 @@
           "https://www.edu.10knigi.org/testove-i-temi-2024-2025/final/5%20klas%2024-25_F.pdf",
           "https://www.edu.10knigi.org/bel/testove-i-temi-bel"
         ],
-        "missingEvidence": "Official answer key or marking guidance for this grade and round."
+        "missingEvidence": "Official answer key or marking guidance for this grade and round.",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -3337,7 +3787,10 @@
           "https://www.edu.10knigi.org/testove-i-temi-2024-2025/final/5%20klas%2024-25_F.pdf",
           "https://www.edu.10knigi.org/bel/testove-i-temi-bel"
         ],
-        "missingEvidence": "Official answer key or marking guidance for this grade and round."
+        "missingEvidence": "Official answer key or marking guidance for this grade and round.",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -3367,7 +3820,10 @@
           "https://www.edu.10knigi.org/testove-i-temi-2024-2025/final/5%20klas%2024-25_F.pdf",
           "https://www.edu.10knigi.org/bel/testove-i-temi-bel"
         ],
-        "missingEvidence": "Official answer key or marking guidance for this grade and round."
+        "missingEvidence": "Official answer key or marking guidance for this grade and round.",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -3397,7 +3853,10 @@
           "https://www.edu.10knigi.org/testove-i-temi-2024-2025/final/5%20klas%2024-25_F.pdf",
           "https://www.edu.10knigi.org/bel/testove-i-temi-bel"
         ],
-        "missingEvidence": "Official answer key or marking guidance for this grade and round."
+        "missingEvidence": "Official answer key or marking guidance for this grade and round.",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -3427,7 +3886,10 @@
           "https://www.edu.10knigi.org/testove-i-temi-2024-2025/final/6%20klas%2024-25_F.pdf",
           "https://www.edu.10knigi.org/bel/testove-i-temi-bel"
         ],
-        "missingEvidence": "Official answer key or marking guidance for this grade and round."
+        "missingEvidence": "Official answer key or marking guidance for this grade and round.",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -3457,7 +3919,10 @@
           "https://www.edu.10knigi.org/testove-i-temi-2024-2025/final/6%20klas%2024-25_F.pdf",
           "https://www.edu.10knigi.org/bel/testove-i-temi-bel"
         ],
-        "missingEvidence": "Official answer key or marking guidance for this grade and round."
+        "missingEvidence": "Official answer key or marking guidance for this grade and round.",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -3487,7 +3952,10 @@
           "https://www.edu.10knigi.org/testove-i-temi-2024-2025/final/6%20klas%2024-25_F.pdf",
           "https://www.edu.10knigi.org/bel/testove-i-temi-bel"
         ],
-        "missingEvidence": "Official answer key or marking guidance for this grade and round."
+        "missingEvidence": "Official answer key or marking guidance for this grade and round.",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -3517,7 +3985,10 @@
           "https://www.edu.10knigi.org/testove-i-temi-2024-2025/final/6%20klas%2024-25_F.pdf",
           "https://www.edu.10knigi.org/bel/testove-i-temi-bel"
         ],
-        "missingEvidence": "Official answer key or marking guidance for this grade and round."
+        "missingEvidence": "Official answer key or marking guidance for this grade and round.",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -3547,7 +4018,10 @@
           "https://www.edu.10knigi.org/testove-i-temi-2024-2025/final/6%20klas%2024-25_F.pdf",
           "https://www.edu.10knigi.org/bel/testove-i-temi-bel"
         ],
-        "missingEvidence": "Official answer key or marking guidance for this grade and round."
+        "missingEvidence": "Official answer key or marking guidance for this grade and round.",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -3577,7 +4051,10 @@
           "https://www.edu.10knigi.org/testove-i-temi-2024-2025/final/6%20klas%2024-25_F.pdf",
           "https://www.edu.10knigi.org/bel/testove-i-temi-bel"
         ],
-        "missingEvidence": "Official answer key or marking guidance for this grade and round."
+        "missingEvidence": "Official answer key or marking guidance for this grade and round.",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -3607,7 +4084,10 @@
           "https://www.edu.10knigi.org/testove-i-temi-2024-2025/final/6%20klas%2024-25_F.pdf",
           "https://www.edu.10knigi.org/bel/testove-i-temi-bel"
         ],
-        "missingEvidence": "Official answer key or marking guidance for this grade and round."
+        "missingEvidence": "Official answer key or marking guidance for this grade and round.",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -3637,7 +4117,10 @@
           "https://www.edu.10knigi.org/testove-i-temi-2024-2025/final/6%20klas%2024-25_F.pdf",
           "https://www.edu.10knigi.org/bel/testove-i-temi-bel"
         ],
-        "missingEvidence": "Official answer key or marking guidance for this grade and round."
+        "missingEvidence": "Official answer key or marking guidance for this grade and round.",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -3667,7 +4150,10 @@
           "https://www.edu.10knigi.org/testove-i-temi-2024-2025/final/6%20klas%2024-25_F.pdf",
           "https://www.edu.10knigi.org/bel/testove-i-temi-bel"
         ],
-        "missingEvidence": "Official answer key or marking guidance for this grade and round."
+        "missingEvidence": "Official answer key or marking guidance for this grade and round.",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -3697,7 +4183,10 @@
           "https://www.edu.10knigi.org/testove-i-temi-2024-2025/final/6%20klas%2024-25_F.pdf",
           "https://www.edu.10knigi.org/bel/testove-i-temi-bel"
         ],
-        "missingEvidence": "Official answer key or marking guidance for this grade and round."
+        "missingEvidence": "Official answer key or marking guidance for this grade and round.",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -3727,7 +4216,10 @@
           "https://www.edu.10knigi.org/testove-i-temi-2024-2025/final/6%20klas%2024-25_F.pdf",
           "https://www.edu.10knigi.org/bel/testove-i-temi-bel"
         ],
-        "missingEvidence": "Official answer key or marking guidance for this grade and round."
+        "missingEvidence": "Official answer key or marking guidance for this grade and round.",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -3757,7 +4249,10 @@
           "https://www.edu.10knigi.org/testove-i-temi-2024-2025/final/6%20klas%2024-25_F.pdf",
           "https://www.edu.10knigi.org/bel/testove-i-temi-bel"
         ],
-        "missingEvidence": "Official answer key or marking guidance for this grade and round."
+        "missingEvidence": "Official answer key or marking guidance for this grade and round.",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -3787,7 +4282,10 @@
           "https://www.edu.10knigi.org/testove-i-temi-2024-2025/final/6%20klas%2024-25_F.pdf",
           "https://www.edu.10knigi.org/bel/testove-i-temi-bel"
         ],
-        "missingEvidence": "Official answer key or marking guidance for this grade and round."
+        "missingEvidence": "Official answer key or marking guidance for this grade and round.",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -3817,7 +4315,10 @@
           "https://www.edu.10knigi.org/testove-i-temi-2024-2025/final/6%20klas%2024-25_F.pdf",
           "https://www.edu.10knigi.org/bel/testove-i-temi-bel"
         ],
-        "missingEvidence": "Official answer key or marking guidance for this grade and round."
+        "missingEvidence": "Official answer key or marking guidance for this grade and round.",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -3847,7 +4348,10 @@
           "https://www.edu.10knigi.org/testove-i-temi-2024-2025/final/6%20klas%2024-25_F.pdf",
           "https://www.edu.10knigi.org/bel/testove-i-temi-bel"
         ],
-        "missingEvidence": "Official answer key or marking guidance for this grade and round."
+        "missingEvidence": "Official answer key or marking guidance for this grade and round.",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -3877,7 +4381,10 @@
           "https://www.edu.10knigi.org/testove-i-temi-2024-2025/final/6%20klas%2024-25_F.pdf",
           "https://www.edu.10knigi.org/bel/testove-i-temi-bel"
         ],
-        "missingEvidence": "Official answer key or marking guidance for this grade and round."
+        "missingEvidence": "Official answer key or marking guidance for this grade and round.",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -3907,7 +4414,10 @@
           "https://www.edu.10knigi.org/testove-i-temi-2024-2025/final/6%20klas%2024-25_F.pdf",
           "https://www.edu.10knigi.org/bel/testove-i-temi-bel"
         ],
-        "missingEvidence": "Official answer key or marking guidance for this grade and round."
+        "missingEvidence": "Official answer key or marking guidance for this grade and round.",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -3937,7 +4447,10 @@
           "https://www.edu.10knigi.org/testove-i-temi-2024-2025/final/6%20klas%2024-25_F.pdf",
           "https://www.edu.10knigi.org/bel/testove-i-temi-bel"
         ],
-        "missingEvidence": "Official answer key or marking guidance for this grade and round."
+        "missingEvidence": "Official answer key or marking guidance for this grade and round.",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -3967,7 +4480,10 @@
           "https://www.edu.10knigi.org/testove-i-temi-2024-2025/final/6%20klas%2024-25_F.pdf",
           "https://www.edu.10knigi.org/bel/testove-i-temi-bel"
         ],
-        "missingEvidence": "Official answer key or marking guidance for this grade and round."
+        "missingEvidence": "Official answer key or marking guidance for this grade and round.",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -3997,7 +4513,10 @@
           "https://www.edu.10knigi.org/testove-i-temi-2024-2025/final/6%20klas%2024-25_F.pdf",
           "https://www.edu.10knigi.org/bel/testove-i-temi-bel"
         ],
-        "missingEvidence": "Official answer key or marking guidance for this grade and round."
+        "missingEvidence": "Official answer key or marking guidance for this grade and round.",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -4027,7 +4546,10 @@
           "https://www.edu.10knigi.org/testove-i-temi-2024-2025/final/7%20klas%2024-25_F.pdf",
           "https://www.edu.10knigi.org/bel/testove-i-temi-bel"
         ],
-        "missingEvidence": "Official answer key or marking guidance for this grade and round."
+        "missingEvidence": "Official answer key or marking guidance for this grade and round.",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -4057,7 +4579,10 @@
           "https://www.edu.10knigi.org/testove-i-temi-2024-2025/final/7%20klas%2024-25_F.pdf",
           "https://www.edu.10knigi.org/bel/testove-i-temi-bel"
         ],
-        "missingEvidence": "Official answer key or marking guidance for this grade and round."
+        "missingEvidence": "Official answer key or marking guidance for this grade and round.",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -4087,7 +4612,10 @@
           "https://www.edu.10knigi.org/testove-i-temi-2024-2025/final/7%20klas%2024-25_F.pdf",
           "https://www.edu.10knigi.org/bel/testove-i-temi-bel"
         ],
-        "missingEvidence": "Official answer key or marking guidance for this grade and round."
+        "missingEvidence": "Official answer key or marking guidance for this grade and round.",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -4117,7 +4645,10 @@
           "https://www.edu.10knigi.org/testove-i-temi-2024-2025/final/7%20klas%2024-25_F.pdf",
           "https://www.edu.10knigi.org/bel/testove-i-temi-bel"
         ],
-        "missingEvidence": "Official answer key or marking guidance for this grade and round."
+        "missingEvidence": "Official answer key or marking guidance for this grade and round.",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -4147,7 +4678,10 @@
           "https://www.edu.10knigi.org/testove-i-temi-2024-2025/final/7%20klas%2024-25_F.pdf",
           "https://www.edu.10knigi.org/bel/testove-i-temi-bel"
         ],
-        "missingEvidence": "Official answer key or marking guidance for this grade and round."
+        "missingEvidence": "Official answer key or marking guidance for this grade and round.",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -4177,7 +4711,10 @@
           "https://www.edu.10knigi.org/testove-i-temi-2024-2025/final/7%20klas%2024-25_F.pdf",
           "https://www.edu.10knigi.org/bel/testove-i-temi-bel"
         ],
-        "missingEvidence": "Official answer key or marking guidance for this grade and round."
+        "missingEvidence": "Official answer key or marking guidance for this grade and round.",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -4207,7 +4744,10 @@
           "https://www.edu.10knigi.org/testove-i-temi-2024-2025/final/7%20klas%2024-25_F.pdf",
           "https://www.edu.10knigi.org/bel/testove-i-temi-bel"
         ],
-        "missingEvidence": "Official answer key or marking guidance for this grade and round."
+        "missingEvidence": "Official answer key or marking guidance for this grade and round.",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -4237,7 +4777,10 @@
           "https://www.edu.10knigi.org/testove-i-temi-2024-2025/final/7%20klas%2024-25_F.pdf",
           "https://www.edu.10knigi.org/bel/testove-i-temi-bel"
         ],
-        "missingEvidence": "Official answer key or marking guidance for this grade and round."
+        "missingEvidence": "Official answer key or marking guidance for this grade and round.",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -4267,7 +4810,10 @@
           "https://www.edu.10knigi.org/testove-i-temi-2024-2025/final/7%20klas%2024-25_F.pdf",
           "https://www.edu.10knigi.org/bel/testove-i-temi-bel"
         ],
-        "missingEvidence": "Official answer key or marking guidance for this grade and round."
+        "missingEvidence": "Official answer key or marking guidance for this grade and round.",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -4297,7 +4843,10 @@
           "https://www.edu.10knigi.org/testove-i-temi-2024-2025/final/7%20klas%2024-25_F.pdf",
           "https://www.edu.10knigi.org/bel/testove-i-temi-bel"
         ],
-        "missingEvidence": "Official answer key or marking guidance for this grade and round."
+        "missingEvidence": "Official answer key or marking guidance for this grade and round.",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -4327,7 +4876,10 @@
           "https://www.edu.10knigi.org/testove-i-temi-2024-2025/final/7%20klas%2024-25_F.pdf",
           "https://www.edu.10knigi.org/bel/testove-i-temi-bel"
         ],
-        "missingEvidence": "Official answer key or marking guidance for this grade and round."
+        "missingEvidence": "Official answer key or marking guidance for this grade and round.",
+        "print": {
+          "images": []
+        }
       },
       "dependsOn": [
         "10"
@@ -4360,7 +4912,10 @@
           "https://www.edu.10knigi.org/testove-i-temi-2024-2025/final/7%20klas%2024-25_F.pdf",
           "https://www.edu.10knigi.org/bel/testove-i-temi-bel"
         ],
-        "missingEvidence": "Official answer key or marking guidance for this grade and round."
+        "missingEvidence": "Official answer key or marking guidance for this grade and round.",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -4390,7 +4945,10 @@
           "https://www.edu.10knigi.org/testove-i-temi-2024-2025/final/7%20klas%2024-25_F.pdf",
           "https://www.edu.10knigi.org/bel/testove-i-temi-bel"
         ],
-        "missingEvidence": "Official answer key or marking guidance for this grade and round."
+        "missingEvidence": "Official answer key or marking guidance for this grade and round.",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -4420,7 +4978,10 @@
           "https://www.edu.10knigi.org/testove-i-temi-2024-2025/final/7%20klas%2024-25_F.pdf",
           "https://www.edu.10knigi.org/bel/testove-i-temi-bel"
         ],
-        "missingEvidence": "Official answer key or marking guidance for this grade and round."
+        "missingEvidence": "Official answer key or marking guidance for this grade and round.",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -4450,7 +5011,10 @@
           "https://www.edu.10knigi.org/testove-i-temi-2024-2025/final/7%20klas%2024-25_F.pdf",
           "https://www.edu.10knigi.org/bel/testove-i-temi-bel"
         ],
-        "missingEvidence": "Official answer key or marking guidance for this grade and round."
+        "missingEvidence": "Official answer key or marking guidance for this grade and round.",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -4480,7 +5044,10 @@
           "https://www.edu.10knigi.org/testove-i-temi-2024-2025/final/7%20klas%2024-25_F.pdf",
           "https://www.edu.10knigi.org/bel/testove-i-temi-bel"
         ],
-        "missingEvidence": "Official answer key or marking guidance for this grade and round."
+        "missingEvidence": "Official answer key or marking guidance for this grade and round.",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -4510,7 +5077,10 @@
           "https://www.edu.10knigi.org/testove-i-temi-2024-2025/final/7%20klas%2024-25_F.pdf",
           "https://www.edu.10knigi.org/bel/testove-i-temi-bel"
         ],
-        "missingEvidence": "Official answer key or marking guidance for this grade and round."
+        "missingEvidence": "Official answer key or marking guidance for this grade and round.",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -4540,7 +5110,10 @@
           "https://www.edu.10knigi.org/testove-i-temi-2024-2025/final/7%20klas%2024-25_F.pdf",
           "https://www.edu.10knigi.org/bel/testove-i-temi-bel"
         ],
-        "missingEvidence": "Official answer key or marking guidance for this grade and round."
+        "missingEvidence": "Official answer key or marking guidance for this grade and round.",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -4570,7 +5143,10 @@
           "https://www.edu.10knigi.org/testove-i-temi-2024-2025/final/7%20klas%2024-25_F.pdf",
           "https://www.edu.10knigi.org/bel/testove-i-temi-bel"
         ],
-        "missingEvidence": "Official answer key or marking guidance for this grade and round."
+        "missingEvidence": "Official answer key or marking guidance for this grade and round.",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -4600,7 +5176,10 @@
           "https://www.edu.10knigi.org/testove-i-temi-2024-2025/final/7%20klas%2024-25_F.pdf",
           "https://www.edu.10knigi.org/bel/testove-i-temi-bel"
         ],
-        "missingEvidence": "Official answer key or marking guidance for this grade and round."
+        "missingEvidence": "Official answer key or marking guidance for this grade and round.",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -4630,7 +5209,10 @@
           "https://www.edu.10knigi.org/testove-i-temi-2024-2025/final/7%20klas%2024-25_F.pdf",
           "https://www.edu.10knigi.org/bel/testove-i-temi-bel"
         ],
-        "missingEvidence": "Official answer key or marking guidance for this grade and round."
+        "missingEvidence": "Official answer key or marking guidance for this grade and round.",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -4660,7 +5242,10 @@
           "https://www.edu.10knigi.org/testove-i-temi-2024-2025/final/7%20klas%2024-25_F.pdf",
           "https://www.edu.10knigi.org/bel/testove-i-temi-bel"
         ],
-        "missingEvidence": "Official answer key or marking guidance for this grade and round."
+        "missingEvidence": "Official answer key or marking guidance for this grade and round.",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -4690,7 +5275,10 @@
           "https://www.edu.10knigi.org/testove-i-temi-2024-2025/final/7%20klas%2024-25_F.pdf",
           "https://www.edu.10knigi.org/bel/testove-i-temi-bel"
         ],
-        "missingEvidence": "Official answer key or marking guidance for this grade and round."
+        "missingEvidence": "Official answer key or marking guidance for this grade and round.",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -4720,7 +5308,10 @@
           "https://www.edu.10knigi.org/testove-i-temi-2024-2025/final/7%20klas%2024-25_F.pdf",
           "https://www.edu.10knigi.org/bel/testove-i-temi-bel"
         ],
-        "missingEvidence": "Official answer key or marking guidance for this grade and round."
+        "missingEvidence": "Official answer key or marking guidance for this grade and round.",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -4750,7 +5341,10 @@
           "https://www.edu.10knigi.org/testove-i-temi-2024-2025/final/7%20klas%2024-25_F.pdf",
           "https://www.edu.10knigi.org/bel/testove-i-temi-bel"
         ],
-        "missingEvidence": "Official answer key or marking guidance for this grade and round."
+        "missingEvidence": "Official answer key or marking guidance for this grade and round.",
+        "print": {
+          "images": []
+        }
       }
     }
   ]

@@ -1,0 +1,82 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "print.schema.json",
+  "title": "WEB-21.1 • Reviewed print fields v1",
+  "$defs": {
+    "presentation": {
+      "type": "object",
+      "properties": {
+        "images": {
+          "type": "array",
+          "items": {
+            "$ref": "common.schema.json#/$defs/assetId"
+          },
+          "uniqueItems": true
+        },
+        "text": {
+          "type": "string",
+          "pattern": "\\S"
+        }
+      },
+      "required": [
+        "images"
+      ],
+      "additionalProperties": false
+    },
+    "material": {
+      "type": "object",
+      "properties": {
+        "images": {
+          "type": "array",
+          "items": {
+            "$ref": "common.schema.json#/$defs/assetId"
+          },
+          "uniqueItems": true
+        },
+        "text": {
+          "type": "string",
+          "pattern": "\\S"
+        },
+        "role": {
+          "enum": [
+            "passage",
+            "instruction",
+            "paper-instruction"
+          ]
+        },
+        "audience": {
+          "enum": [
+            "student",
+            "adult"
+          ]
+        }
+      },
+      "required": [
+        "images",
+        "role",
+        "audience"
+      ],
+      "additionalProperties": false
+    },
+    "assessment": {
+      "type": "object",
+      "properties": {
+        "images": {
+          "type": "array",
+          "items": {
+            "$ref": "common.schema.json#/$defs/assetId"
+          },
+          "uniqueItems": true
+        },
+        "note": {
+          "type": "string",
+          "pattern": "[А-Яа-яѝЍ]"
+        }
+      },
+      "required": [
+        "images"
+      ],
+      "additionalProperties": false
+    }
+  }
+}

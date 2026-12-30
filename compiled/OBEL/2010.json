@@ -19,7 +19,12 @@
         "obel-2010-reg-5-passage-p3.png",
         "obel-2010-reg-5-passage-p4.png"
       ],
-      "credit": "Иван Вазов, „Урок”"
+      "credit": "Иван Вазов, „Урок”",
+      "print": {
+        "images": [],
+        "role": "passage",
+        "audience": "student"
+      }
     },
     {
       "id": "OBEL-2010-REG-6-passage",
@@ -33,7 +38,25 @@
         "obel-2010-reg-6-passage-p5.png",
         "obel-2010-reg-6-passage-p6.png"
       ],
-      "credit": "Евгения Йорданова, „Мостът”"
+      "credit": "Евгения Йорданова, „Мостът”",
+      "print": {
+        "images": [],
+        "role": "passage",
+        "audience": "adult"
+      }
+    },
+    {
+      "id": "OBEL-2010-REG-6-reading-directions",
+      "text": "Прочетете на учениците текста „Мостът“ от Евгения Йорданова два пъти последователно.",
+      "documentId": "7b67de4a1eaf91fc97644cf4c044b1872a5e91798dcfca7c33ad046d08006c93",
+      "pages": [
+        5
+      ],
+      "print": {
+        "images": [],
+        "role": "instruction",
+        "audience": "adult"
+      }
     }
   ],
   "problems": [
@@ -53,7 +76,10 @@
       ],
       "materialIds": [
         "OBEL-2010-REG-5-passage"
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "OBEL-2010-REG-6-retelling",
@@ -70,8 +96,12 @@
         "obel-2010-reg-6-topic-p1.png"
       ],
       "materialIds": [
+        "OBEL-2010-REG-6-reading-directions",
         "OBEL-2010-REG-6-passage"
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "OBEL-2010-REG-7-composition",
@@ -85,7 +115,10 @@
       "responseType": "extended",
       "images": [
         "obel-2010-reg-7-topic-p1.png"
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "OBEL-2010-REG-8-interpretation",
@@ -99,7 +132,10 @@
       "responseType": "extended",
       "images": [
         "obel-2010-reg-8-topic-p1.png"
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "OBEL-2010-REG-8-essay",
@@ -113,7 +149,10 @@
       "responseType": "extended",
       "images": [
         "obel-2010-reg-8-topic-p1.png"
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "OBEL-2010-REG-9-composition",
@@ -127,7 +166,10 @@
       "responseType": "extended",
       "images": [
         "obel-2010-reg-9-topic-p1.png"
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "OBEL-2010-REG-10-composition",
@@ -141,7 +183,10 @@
       "responseType": "extended",
       "images": [
         "obel-2010-reg-10-topic-p1.png"
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "OBEL-2010-REG-11-interpretation",
@@ -155,7 +200,10 @@
       "responseType": "extended",
       "images": [
         "obel-2010-reg-11-topic-p1.png"
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "OBEL-2010-REG-11-essay",
@@ -169,7 +217,10 @@
       "responseType": "extended",
       "images": [
         "obel-2010-reg-11-topic-p1.png"
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "OBEL-2010-REG-12-interpretation",
@@ -183,7 +234,10 @@
       "responseType": "extended",
       "images": [
         "obel-2010-reg-12-topic-p1.png"
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "OBEL-2010-REG-12-essay",
@@ -197,7 +251,10 @@
       "responseType": "extended",
       "images": [
         "obel-2010-reg-12-topic-p1.png"
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     }
   ],
   "appearances": [
@@ -239,7 +296,10 @@
         "note": "No official example, key or scoring criteria for this retelling accompany the supplied text.",
         "checkedUrls": [
           "https://www.mon.bg/nfs/2018/01/bel_2010o.pdf"
-        ]
+        ],
+        "print": {
+          "images": []
+        }
       },
       "credit": "Иван Вазов, „Урок”"
     },
@@ -280,7 +340,10 @@
         "note": "No official example, key or scoring criteria for this retelling accompany the supplied text.",
         "checkedUrls": [
           "https://www.mon.bg/nfs/2018/01/bel_2010o.pdf"
-        ]
+        ],
+        "print": {
+          "images": []
+        }
       },
       "credit": "Евгения Йорданова, „Мостът”"
     },
@@ -309,7 +372,10 @@
         "note": "The topic sheet supplies no model response or scoring criteria for this writing task.",
         "checkedUrls": [
           "https://www.mon.bg/nfs/2018/01/bel_2010o.pdf"
-        ]
+        ],
+        "print": {
+          "images": []
+        }
       },
       "credit": "Христо Ботев, „На прощаване”"
     },
@@ -338,7 +404,10 @@
         "note": "The topic sheet supplies no model response or scoring criteria for this writing task.",
         "checkedUrls": [
           "https://www.mon.bg/nfs/2018/01/bel_2010o.pdf"
-        ]
+        ],
+        "print": {
+          "images": []
+        }
       },
       "credit": "Николай Лилиев, „Тихият пролетен дъжд”"
     },
@@ -367,7 +436,10 @@
         "note": "The topic sheet supplies no model response or scoring criteria for this writing task.",
         "checkedUrls": [
           "https://www.mon.bg/nfs/2018/01/bel_2010o.pdf"
-        ]
+        ],
+        "print": {
+          "images": []
+        }
       },
       "credit": "Николай Лилиев, „Тихият пролетен дъжд”"
     },
@@ -396,7 +468,10 @@
         "note": "The topic sheet supplies no model response or scoring criteria for this writing task.",
         "checkedUrls": [
           "https://www.mon.bg/nfs/2018/01/bel_2010o.pdf"
-        ]
+        ],
+        "print": {
+          "images": []
+        }
       },
       "credit": "Софокъл, „Антигона”"
     },
@@ -425,7 +500,10 @@
         "note": "The topic sheet supplies no model response or scoring criteria for this writing task.",
         "checkedUrls": [
           "https://www.mon.bg/nfs/2018/01/bel_2010o.pdf"
-        ]
+        ],
+        "print": {
+          "images": []
+        }
       },
       "credit": "Даниел Дефо, „Робинзон Крузо”"
     },
@@ -454,7 +532,10 @@
         "note": "The topic sheet supplies no model response or scoring criteria for this writing task.",
         "checkedUrls": [
           "https://www.mon.bg/nfs/2018/01/bel_2010o.pdf"
-        ]
+        ],
+        "print": {
+          "images": []
+        }
       },
       "credit": "Иван Вазов, „Дядо Йоцо гледа”"
     },
@@ -483,7 +564,10 @@
         "note": "The topic sheet supplies no model response or scoring criteria for this writing task.",
         "checkedUrls": [
           "https://www.mon.bg/nfs/2018/01/bel_2010o.pdf"
-        ]
+        ],
+        "print": {
+          "images": []
+        }
       },
       "credit": "Иван Вазов, „Дядо Йоцо гледа”"
     },
@@ -512,7 +596,10 @@
         "note": "The topic sheet supplies no model response or scoring criteria for this writing task.",
         "checkedUrls": [
           "https://www.mon.bg/nfs/2018/01/bel_2010o.pdf"
-        ]
+        ],
+        "print": {
+          "images": []
+        }
       },
       "credit": "Христо Смирненски"
     },
@@ -541,7 +628,10 @@
         "note": "The topic sheet supplies no model response or scoring criteria for this writing task.",
         "checkedUrls": [
           "https://www.mon.bg/nfs/2018/01/bel_2010o.pdf"
-        ]
+        ],
+        "print": {
+          "images": []
+        }
       },
       "credit": "Христо Смирненски, „Три години”"
     }

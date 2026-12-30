@@ -15,7 +15,13 @@
       "documentId": "a29dbacebc3272b8c3611a723b8c0e94f97a377a5cf9410a976e34d47186cedd",
       "images": [
         "asb-2025-g3-form2-13.png"
-      ]
+      ],
+      "print": {
+        "images": [],
+        "role": "instruction",
+        "audience": "student",
+        "text": "» Прочети внимателно задачата и в бланката за отговори отбележи с X буквата на верния отговор срещу номера на съответната задача."
+      }
     },
     {
       "id": "ASB-2025-MAIN-3-selection",
@@ -27,7 +33,13 @@
       "documentId": "a29dbacebc3272b8c3611a723b8c0e94f97a377a5cf9410a976e34d47186cedd",
       "images": [
         "asb-2025-g3-form14-17.png"
-      ]
+      ],
+      "print": {
+        "images": [],
+        "role": "instruction",
+        "audience": "student",
+        "text": "» Прочети внимателно текста и задачите към него. В бланката за отговори отбележи с Х буквата на верния отговор."
+      }
     },
     {
       "id": "ASB-2025-MAIN-3-story",
@@ -40,7 +52,13 @@
       "images": [
         "asb-2025-g3-story-a.png",
         "asb-2025-g3-story-b.png"
-      ]
+      ],
+      "print": {
+        "images": [],
+        "role": "passage",
+        "audience": "student",
+        "text": "**Магарешки съвет**\n\n**Два работни вола влезли в обора, капнали от дневния труд. Заварили магарето: хрупа прясно накосено сено в яслата и си върти доволно опашката.**\n\n– Добър вечер, братко! – рекъл единият вол. – Как си?\n\n– Отлично! – отвърнало магарето.\n\n– Ти си едно щастливо магаре – със завист добавил волът и въздъхнал, - а пък аз съм един нещастен вол.\n\n– Защо? – попитало магарето.\n\n– Защото съм роден без късмет, цял ден тегля ралото, а вечерно време мъкна към село и колата, и ралото, и стопанина.\n\n– Ако не искаш да се трепеш – рекло магарето, – престори се на болен. Легни на земята, почни да пъшкаш и утре стопанинът няма да те впрегне.\n\nСтопанинът бил до вратата и чул разговора между вола и магарето. Той нищо не казал, само се усмихнал и поклатил глава. На другия ден волът постъпил както го научило магарето. Тръшнал се на земята и захванал да пъшка. В обора влязъл стопанинът, поклатил глава и рекъл:\n\n– Разболял се е добрият ми вол. Няма що. Ще впрегна на негово място магарето. И си подострил остена. Цял ден хитроумното магаре теглило ралото и се спъвало в браздите. Вечерта се върнало в обора с увиснали уши. Болният вол лежал и си пригризвал.\n\n– Благодаря ти, братко! – рекъл той на магарето. – Ти си моят спасител. Обещавам ти цял живот да се преструвам на болен!\n\n– Не ще можеш дълго време да се преструваш на болен! – викнало ядосано магарето.\n\n– Защо?\n\n– Защото днес чух как стопанинът рече на съседа си: „Волът ми се разболя тежко. Ако не стане до утре, ще го закарам на месаря да му тегли ножа!”.\n\nВолът се разтреперил. Цяла нощ не мигнал. А на другия ден се дигнал, преди да пропеят първи петли."
+      }
     },
     {
       "id": "ASB-2025-MAIN-3-written",
@@ -54,7 +72,13 @@
       "images": [
         "asb-2025-g3-form18-20.png",
         "asb-2025-g3-form20-24.png"
-      ]
+      ],
+      "print": {
+        "images": [],
+        "role": "instruction",
+        "audience": "student",
+        "text": "» В бланката за отговори запиши на съответното място отговора си на задачата към текста."
+      }
     },
     {
       "id": "ASB-2025-MAIN-4-language",
@@ -66,7 +90,13 @@
       "documentId": "85e86605c9b23a21f68af9190b7b4a17593d055193ccc7a4b09ea86d9df5eb0c",
       "images": [
         "asb-2025-g4-form2-13.png"
-      ]
+      ],
+      "print": {
+        "images": [],
+        "role": "instruction",
+        "audience": "student",
+        "text": "» Прочети внимателно задачата и в бланката за отговори отбележи с X буквата на верния отговор срещу номера на съответната задача."
+      }
     },
     {
       "id": "ASB-2025-MAIN-4-selection",
@@ -78,7 +108,13 @@
       "documentId": "85e86605c9b23a21f68af9190b7b4a17593d055193ccc7a4b09ea86d9df5eb0c",
       "images": [
         "asb-2025-g4-form14-17.png"
-      ]
+      ],
+      "print": {
+        "images": [],
+        "role": "instruction",
+        "audience": "student",
+        "text": "» Прочети внимателно текста и задачите към него. В бланката за отговори отбележи с Х буквата на верния отговор."
+      }
     },
     {
       "id": "ASB-2025-MAIN-4-story",
@@ -89,7 +125,13 @@
       "documentId": "85e86605c9b23a21f68af9190b7b4a17593d055193ccc7a4b09ea86d9df5eb0c",
       "images": [
         "asb-2025-g4-europe.png"
-      ]
+      ],
+      "print": {
+        "images": [],
+        "role": "passage",
+        "audience": "student",
+        "text": "**Европа**\n\nЕвропа е вторият най-малък континент в света. Северната му граница се мие от водите на Северния ледовит океан. В тези студени области живеят северните елени и полярните мечки. Планините на Скандинавския полуостров са най-високите в района. Държавите в западната част граничат с Атлантическия океан, където се намира остров Исландия, наричан още и **Земя на огън и лед** заради вулканите, горещите гейзери, извиращи от земята, ледените равнини и глетчерите. Придвижвайки се на изток, стигаме до Финландия и балтийските държави Естония, Латвия и Литва, разположени в Северноевропейската равнина. Към нея спадат и някои райони от Северна Франция и Германия. Северноевропейската равнина е най-гъстонаселеният регион на Европа. В северните части на континента зимата е дълга и студена, а лятото – кратко. Там се отглеждат зеленчуци, картофи, пшеница, овес и ръж.\n\nЮжната част на Европа граничи със Средиземно море. Италия, Испания и Гърция са разположени по Средиземноморието. Тези държави се радват на дълго и топло лято, а зимата е мека. Климатът е много подходящ за отглеждане на цитруси и маслини.\n\nЕвропейският съюз има свой парламент и съд."
+      }
     },
     {
       "id": "ASB-2025-MAIN-4-written",
@@ -103,7 +145,13 @@
       "images": [
         "asb-2025-g4-form18-20.png",
         "asb-2025-g4-form20-24.png"
-      ]
+      ],
+      "print": {
+        "images": [],
+        "role": "instruction",
+        "audience": "student",
+        "text": "» В бланката за отговори запиши на съответното място отговора си на задачата към текста."
+      }
     }
   ],
   "problems": [
@@ -118,7 +166,10 @@
       "responseType": "correction",
       "images": [
         "asb-2025-g3-q1.png"
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "ASB-2025-3-02",
@@ -144,7 +195,10 @@
       ],
       "materialIds": [
         "ASB-2025-MAIN-3-language"
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "ASB-2025-3-03",
@@ -170,7 +224,10 @@
       ],
       "materialIds": [
         "ASB-2025-MAIN-3-language"
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "ASB-2025-3-04",
@@ -197,7 +254,11 @@
       ],
       "materialIds": [
         "ASB-2025-MAIN-3-language"
-      ]
+      ],
+      "print": {
+        "images": [],
+        "text": "Правописът на думата **стъкло** се проверява чрез:"
+      }
     },
     {
       "id": "ASB-2025-3-05",
@@ -223,7 +284,11 @@
       ],
       "materialIds": [
         "ASB-2025-MAIN-3-language"
-      ]
+      ],
+      "print": {
+        "images": [],
+        "text": "На кой ред прилагателното име **солена** е използвано в преносното си значение?"
+      }
     },
     {
       "id": "ASB-2025-3-06",
@@ -249,7 +314,11 @@
       ],
       "materialIds": [
         "ASB-2025-MAIN-3-language"
-      ]
+      ],
+      "print": {
+        "images": [],
+        "text": "С коя дума можем да заменим думата **вцепенен** в следното изречение.\n**Момъкът стоеше вцепенен до мъртвата птица.**"
+      }
     },
     {
       "id": "ASB-2025-3-07",
@@ -275,7 +344,11 @@
       ],
       "materialIds": [
         "ASB-2025-MAIN-3-language"
-      ]
+      ],
+      "print": {
+        "images": [],
+        "text": "Колко са представките в думата **изпонарисувах**?"
+      }
     },
     {
       "id": "ASB-2025-3-08",
@@ -301,7 +374,10 @@
       ],
       "materialIds": [
         "ASB-2025-MAIN-3-language"
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "ASB-2025-3-09",
@@ -328,7 +404,10 @@
       ],
       "materialIds": [
         "ASB-2025-MAIN-3-language"
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "ASB-2025-3-10",
@@ -354,7 +433,10 @@
       ],
       "materialIds": [
         "ASB-2025-MAIN-3-language"
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "ASB-2025-3-11",
@@ -380,7 +462,10 @@
       ],
       "materialIds": [
         "ASB-2025-MAIN-3-language"
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "ASB-2025-3-12",
@@ -406,7 +491,10 @@
       ],
       "materialIds": [
         "ASB-2025-MAIN-3-language"
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "ASB-2025-3-13",
@@ -432,7 +520,10 @@
       ],
       "materialIds": [
         "ASB-2025-MAIN-3-language"
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "ASB-2025-3-14",
@@ -459,7 +550,10 @@
       "materialIds": [
         "ASB-2025-MAIN-3-selection",
         "ASB-2025-MAIN-3-story"
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "ASB-2025-3-15",
@@ -487,7 +581,10 @@
       "materialIds": [
         "ASB-2025-MAIN-3-selection",
         "ASB-2025-MAIN-3-story"
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "ASB-2025-3-16",
@@ -514,7 +611,10 @@
       "materialIds": [
         "ASB-2025-MAIN-3-selection",
         "ASB-2025-MAIN-3-story"
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "ASB-2025-3-17",
@@ -542,7 +642,10 @@
       "materialIds": [
         "ASB-2025-MAIN-3-selection",
         "ASB-2025-MAIN-3-story"
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "ASB-2025-3-18",
@@ -556,7 +659,11 @@
       "materialIds": [
         "ASB-2025-MAIN-3-story",
         "ASB-2025-MAIN-3-written"
-      ]
+      ],
+      "print": {
+        "images": [],
+        "text": "Препиши думите с противоположно значение от изречението:\n**„Ти си едно щастливо магаре – със завист добавил волът и въздъхнал, а пък аз съм един нещастен вол“**."
+      }
     },
     {
       "id": "ASB-2025-3-19",
@@ -570,7 +677,11 @@
       "materialIds": [
         "ASB-2025-MAIN-3-story",
         "ASB-2025-MAIN-3-written"
-      ]
+      ],
+      "print": {
+        "images": [],
+        "text": "Какво според теб е значението на словосъчетанието **„роден без късмет“** в текста?"
+      }
     },
     {
       "id": "ASB-2025-3-20",
@@ -584,7 +695,11 @@
       "materialIds": [
         "ASB-2025-MAIN-3-story",
         "ASB-2025-MAIN-3-written"
-      ]
+      ],
+      "print": {
+        "images": [],
+        "text": "Извади епитетите от частта, отбелязана с получер шрифт, на текста."
+      }
     },
     {
       "id": "ASB-2025-3-21",
@@ -599,7 +714,10 @@
       "materialIds": [
         "ASB-2025-MAIN-3-story",
         "ASB-2025-MAIN-3-written"
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "ASB-2025-3-22",
@@ -614,7 +732,10 @@
       "materialIds": [
         "ASB-2025-MAIN-3-story",
         "ASB-2025-MAIN-3-written"
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "ASB-2025-3-23",
@@ -629,7 +750,10 @@
       "materialIds": [
         "ASB-2025-MAIN-3-story",
         "ASB-2025-MAIN-3-written"
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "ASB-2025-3-24",
@@ -643,7 +767,11 @@
       "materialIds": [
         "ASB-2025-MAIN-3-story",
         "ASB-2025-MAIN-3-written"
-      ]
+      ],
+      "print": {
+        "images": [],
+        "text": "Запиши глагол, близък по значение на глагола **си пригризвал** от изречението в текста **„Болният вол лежал и си пригризвал.“**"
+      }
     },
     {
       "id": "ASB-2025-3-25",
@@ -659,7 +787,13 @@
         "asb-2025-g3-pool.png",
         "asb-2025-g3-support.png",
         "asb-2025-g3-form25.png"
-      ]
+      ],
+      "print": {
+        "images": [
+          "asb-2025-g3-pool.png"
+        ],
+        "text": "» Прочети внимателно следващата задача и състави текст от няколко изречения. Запиши го в бланката за отговори.\n\nСъстави кратък текст по картинката, като си помагаш с опорните думи и въпросите. Озаглави текста.\n\n**Опорни думи:**\nбасейн, състезание, лято, радост, победител\n\n**Въпроси:**\nКъде се развива действието?\nКакво се случва?\nКак се чувстват героите?\nКак според теб завършва случката?"
+      }
     },
     {
       "id": "ASB-2025-4-01",
@@ -672,7 +806,10 @@
       "responseType": "correction",
       "images": [
         "asb-2025-g4-q1.png"
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "ASB-2025-4-02",
@@ -698,7 +835,10 @@
       ],
       "materialIds": [
         "ASB-2025-MAIN-4-language"
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "ASB-2025-4-03",
@@ -725,7 +865,10 @@
       ],
       "materialIds": [
         "ASB-2025-MAIN-4-language"
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "ASB-2025-4-04",
@@ -751,7 +894,11 @@
       ],
       "materialIds": [
         "ASB-2025-MAIN-4-language"
-      ]
+      ],
+      "print": {
+        "images": [],
+        "text": "На кой ред са написани антонимите на думите **немощен, навря, смъкна**?"
+      }
     },
     {
       "id": "ASB-2025-4-05",
@@ -777,7 +924,11 @@
       ],
       "materialIds": [
         "ASB-2025-MAIN-4-language"
-      ]
+      ],
+      "print": {
+        "images": [],
+        "text": "Какво по вид е следното изречение: **Девет дена летях.**"
+      }
     },
     {
       "id": "ASB-2025-4-06",
@@ -803,7 +954,10 @@
       ],
       "materialIds": [
         "ASB-2025-MAIN-4-language"
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "ASB-2025-4-07",
@@ -829,7 +983,11 @@
       ],
       "materialIds": [
         "ASB-2025-MAIN-4-language"
-      ]
+      ],
+      "print": {
+        "images": [],
+        "text": "На кой ред са написани синоними на думите **отмалялата, занизаха се, наквасеното**?"
+      }
     },
     {
       "id": "ASB-2025-4-09",
@@ -855,7 +1013,11 @@
       ],
       "materialIds": [
         "ASB-2025-MAIN-4-language"
-      ]
+      ],
+      "print": {
+        "images": [],
+        "text": "Кои са епитетите в следните изречения: **Расла хубава Богданка, свидно галено чедо на майка. Била стройна и гиздава, но мързелива мома.**"
+      }
     },
     {
       "id": "ASB-2025-4-10",
@@ -882,7 +1044,10 @@
       ],
       "materialIds": [
         "ASB-2025-MAIN-4-language"
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "ASB-2025-4-11",
@@ -908,7 +1073,11 @@
       ],
       "materialIds": [
         "ASB-2025-MAIN-4-language"
-      ]
+      ],
+      "print": {
+        "images": [],
+        "text": "Кои са главните части в следното изречение: **По-възрастните при никакви обстоятелства не изоставят малките и ги бранят при опасности.**"
+      }
     },
     {
       "id": "ASB-2025-4-12",
@@ -934,7 +1103,10 @@
       ],
       "materialIds": [
         "ASB-2025-MAIN-4-language"
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "ASB-2025-4-13",
@@ -961,7 +1133,11 @@
       ],
       "materialIds": [
         "ASB-2025-MAIN-4-language"
-      ]
+      ],
+      "print": {
+        "images": [],
+        "text": "Коя е думата за проверка на думата **звездни**?"
+      }
     },
     {
       "id": "ASB-2025-4-14",
@@ -988,7 +1164,10 @@
       "materialIds": [
         "ASB-2025-MAIN-4-selection",
         "ASB-2025-MAIN-4-story"
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "ASB-2025-4-15",
@@ -1015,7 +1194,10 @@
       "materialIds": [
         "ASB-2025-MAIN-4-selection",
         "ASB-2025-MAIN-4-story"
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "ASB-2025-4-16",
@@ -1042,7 +1224,10 @@
       "materialIds": [
         "ASB-2025-MAIN-4-selection",
         "ASB-2025-MAIN-4-story"
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "ASB-2025-4-17",
@@ -1069,7 +1254,10 @@
       "materialIds": [
         "ASB-2025-MAIN-4-selection",
         "ASB-2025-MAIN-4-story"
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "ASB-2025-4-18",
@@ -1082,7 +1270,10 @@
       "materialIds": [
         "ASB-2025-MAIN-4-story",
         "ASB-2025-MAIN-4-written"
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "ASB-2025-4-19",
@@ -1096,7 +1287,11 @@
       "materialIds": [
         "ASB-2025-MAIN-4-story",
         "ASB-2025-MAIN-4-written"
-      ]
+      ],
+      "print": {
+        "images": [],
+        "text": "Кой остров и защо, според текста, се нарича **Земя на огън и лед**?"
+      }
     },
     {
       "id": "ASB-2025-4-20",
@@ -1109,7 +1304,10 @@
       "materialIds": [
         "ASB-2025-MAIN-4-story",
         "ASB-2025-MAIN-4-written"
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "ASB-2025-4-21",
@@ -1122,7 +1320,10 @@
       "materialIds": [
         "ASB-2025-MAIN-4-story",
         "ASB-2025-MAIN-4-written"
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "ASB-2025-4-22",
@@ -1135,7 +1336,10 @@
       "materialIds": [
         "ASB-2025-MAIN-4-story",
         "ASB-2025-MAIN-4-written"
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "ASB-2025-4-23",
@@ -1149,7 +1353,11 @@
       "materialIds": [
         "ASB-2025-MAIN-4-story",
         "ASB-2025-MAIN-4-written"
-      ]
+      ],
+      "print": {
+        "images": [],
+        "text": "Какво според теб е значението на думата **гейзер** в текста?"
+      }
     },
     {
       "id": "ASB-2025-4-24",
@@ -1162,7 +1370,10 @@
       "materialIds": [
         "ASB-2025-MAIN-4-story",
         "ASB-2025-MAIN-4-written"
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "ASB-2025-4-25",
@@ -1178,7 +1389,13 @@
         "asb-2025-g4-parrot.png",
         "asb-2025-g4-support.png",
         "asb-2025-g4-form25.png"
-      ]
+      ],
+      "print": {
+        "images": [
+          "asb-2025-g4-parrot.png"
+        ],
+        "text": "» Прочети внимателно следващата задача и състави текст от няколко изречения. Запиши го в бланката за отговори.\n\nСъстави кратък текст по картинката, като си помагаш с опорните думи и въпросите. Озаглави текста.\n\n**Опорни думи:**\nдеца, картина, бои, четки, папагал\n\n**Въпроси:**\nКъде се развива действието?\nКакво се случва?\nКак се чувстват героите?\nКак според теб завършва случката?"
+      }
     }
   ],
   "appearances": [
@@ -1227,7 +1444,10 @@
             "text": "Всяка грешка отнема 1 точка"
           }
         ],
-        "deductionPerError": 1
+        "deductionPerError": 1,
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -1265,7 +1485,10 @@
         "mode": "direct",
         "answer": "В",
         "maxPoints": 2,
-        "correctChoice": "В"
+        "correctChoice": "В",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -1303,7 +1526,10 @@
         "mode": "direct",
         "answer": "Б",
         "maxPoints": 2,
-        "correctChoice": "Б"
+        "correctChoice": "Б",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -1341,7 +1567,10 @@
         "mode": "direct",
         "answer": "В",
         "maxPoints": 2,
-        "correctChoice": "В"
+        "correctChoice": "В",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -1379,7 +1608,10 @@
         "mode": "direct",
         "answer": "Б",
         "maxPoints": 2,
-        "correctChoice": "Б"
+        "correctChoice": "Б",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -1417,7 +1649,10 @@
         "mode": "direct",
         "answer": "А",
         "maxPoints": 2,
-        "correctChoice": "А"
+        "correctChoice": "А",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -1455,7 +1690,10 @@
         "mode": "direct",
         "answer": "Б",
         "maxPoints": 2,
-        "correctChoice": "Б"
+        "correctChoice": "Б",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -1493,7 +1731,10 @@
         "mode": "direct",
         "answer": "В",
         "maxPoints": 2,
-        "correctChoice": "В"
+        "correctChoice": "В",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -1531,7 +1772,10 @@
         "mode": "direct",
         "answer": "В",
         "maxPoints": 2,
-        "correctChoice": "В"
+        "correctChoice": "В",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -1569,7 +1813,10 @@
         "mode": "direct",
         "answer": "В",
         "maxPoints": 2,
-        "correctChoice": "В"
+        "correctChoice": "В",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -1607,7 +1854,10 @@
         "mode": "direct",
         "answer": "Б",
         "maxPoints": 2,
-        "correctChoice": "Б"
+        "correctChoice": "Б",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -1645,7 +1895,10 @@
         "mode": "direct",
         "answer": "В",
         "maxPoints": 2,
-        "correctChoice": "В"
+        "correctChoice": "В",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -1683,7 +1936,10 @@
         "mode": "direct",
         "answer": "А",
         "maxPoints": 2,
-        "correctChoice": "А"
+        "correctChoice": "А",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -1722,7 +1978,11 @@
         "answer": "В",
         "maxPoints": 2,
         "correctChoice": "В",
-        "conflict": "The key gives В, which places the oxen in the yard (двора). The story says they entered the barn (обора). Only choice А names the barn, but it describes them as „окапани“. Verify the wording and key with the organizer."
+        "conflict": "The key gives В, which places the oxen in the yard (двора). The story says they entered the barn (обора). Only choice А names the barn, but it describes them as „окапани“. Verify the wording and key with the organizer.",
+        "print": {
+          "images": [],
+          "note": "Ключът посочва В (двора). В разказа воловете влизат в обора. В А се споменава оборът, но е написано „окапани“."
+        }
       }
     },
     {
@@ -1760,7 +2020,10 @@
         "mode": "direct",
         "answer": "В",
         "maxPoints": 2,
-        "correctChoice": "В"
+        "correctChoice": "В",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -1798,7 +2061,10 @@
         "mode": "direct",
         "answer": "Б",
         "maxPoints": 2,
-        "correctChoice": "Б"
+        "correctChoice": "Б",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -1836,7 +2102,10 @@
         "mode": "direct",
         "answer": "В",
         "maxPoints": 2,
-        "correctChoice": "В"
+        "correctChoice": "В",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -1876,7 +2145,10 @@
         "maxPoints": 2,
         "images": [
           "asb-2025-g3-k18.png"
-        ]
+        ],
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -1920,7 +2192,10 @@
         "alternatives": [
           "нещастен",
           "не му върви в живота"
-        ]
+        ],
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -1961,7 +2236,10 @@
         "images": [
           "asb-2025-g3-k20.png"
         ],
-        "note": "The key lists five words for four points. It gives no allocation per word."
+        "note": "The key lists five words for four points. It gives no allocation per word.",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -2007,7 +2285,10 @@
           {
             "text": "Всеки отговор в този контекст."
           }
-        ]
+        ],
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -2047,7 +2328,10 @@
         "maxPoints": 2,
         "images": [
           "asb-2025-g3-k22.png"
-        ]
+        ],
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -2087,7 +2371,10 @@
         "maxPoints": 6,
         "images": [
           "asb-2025-g3-k23.png"
-        ]
+        ],
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -2134,7 +2421,10 @@
           "си хапвал",
           "ядял"
         ],
-        "requiredCount": 1
+        "requiredCount": 1,
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -2208,7 +2498,10 @@
             "text": "Наличие на творческо и оригинално мислене при предаване края на случката.",
             "points": 4
           }
-        ]
+        ],
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -2256,7 +2549,10 @@
             "text": "Всяка грешка отнема 1 точка"
           }
         ],
-        "deductionPerError": 1
+        "deductionPerError": 1,
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -2294,7 +2590,10 @@
         "mode": "direct",
         "answer": "Б",
         "maxPoints": 2,
-        "correctChoice": "Б"
+        "correctChoice": "Б",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -2332,7 +2631,10 @@
         "mode": "direct",
         "answer": "В",
         "maxPoints": 2,
-        "correctChoice": "В"
+        "correctChoice": "В",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -2370,7 +2672,10 @@
         "mode": "direct",
         "answer": "Б",
         "maxPoints": 2,
-        "correctChoice": "Б"
+        "correctChoice": "Б",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -2408,7 +2713,10 @@
         "mode": "direct",
         "answer": "В",
         "maxPoints": 2,
-        "correctChoice": "В"
+        "correctChoice": "В",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -2446,7 +2754,10 @@
         "mode": "direct",
         "answer": "Б",
         "maxPoints": 2,
-        "correctChoice": "Б"
+        "correctChoice": "Б",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -2484,7 +2795,10 @@
         "mode": "direct",
         "answer": "В",
         "maxPoints": 2,
-        "correctChoice": "В"
+        "correctChoice": "В",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -2522,7 +2836,10 @@
         "mode": "direct",
         "answer": "Б",
         "maxPoints": 2,
-        "correctChoice": "Б"
+        "correctChoice": "Б",
+        "print": {
+          "images": []
+        }
       },
       "presentation": {
         "statement": "На кой ред всички думи са сродни?",
@@ -2543,7 +2860,10 @@
         ],
         "materialIds": [
           "ASB-2025-MAIN-4-language"
-        ]
+        ],
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -2581,7 +2901,10 @@
         "mode": "direct",
         "answer": "В",
         "maxPoints": 2,
-        "correctChoice": "В"
+        "correctChoice": "В",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -2619,7 +2942,10 @@
         "mode": "direct",
         "answer": "Б",
         "maxPoints": 2,
-        "correctChoice": "Б"
+        "correctChoice": "Б",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -2657,7 +2983,10 @@
         "mode": "direct",
         "answer": "А",
         "maxPoints": 2,
-        "correctChoice": "А"
+        "correctChoice": "А",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -2695,7 +3024,10 @@
         "mode": "direct",
         "answer": "В",
         "maxPoints": 2,
-        "correctChoice": "В"
+        "correctChoice": "В",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -2733,7 +3065,10 @@
         "mode": "direct",
         "answer": "Б",
         "maxPoints": 2,
-        "correctChoice": "Б"
+        "correctChoice": "Б",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -2771,7 +3106,10 @@
         "mode": "direct",
         "answer": "Б",
         "maxPoints": 2,
-        "correctChoice": "Б"
+        "correctChoice": "Б",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -2810,7 +3148,10 @@
         "mode": "direct",
         "answer": "В",
         "maxPoints": 2,
-        "correctChoice": "В"
+        "correctChoice": "В",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -2848,7 +3189,10 @@
         "mode": "direct",
         "answer": "А",
         "maxPoints": 2,
-        "correctChoice": "А"
+        "correctChoice": "А",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -2886,7 +3230,10 @@
         "mode": "direct",
         "answer": "В",
         "maxPoints": 2,
-        "correctChoice": "В"
+        "correctChoice": "В",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -2926,7 +3273,10 @@
         "maxPoints": 2,
         "images": [
           "asb-2025-g4-k18.png"
-        ]
+        ],
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -2966,7 +3316,10 @@
         "maxPoints": 4,
         "images": [
           "asb-2025-g4-k19.png"
-        ]
+        ],
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -3006,7 +3359,10 @@
         "maxPoints": 4,
         "images": [
           "asb-2025-g4-k20.png"
-        ]
+        ],
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -3057,7 +3413,10 @@
             "label": "На юг",
             "answer": "цитруси и маслини."
           }
-        ]
+        ],
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -3097,7 +3456,10 @@
         "maxPoints": 2,
         "images": [
           "asb-2025-g4-k22.png"
-        ]
+        ],
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -3143,7 +3505,10 @@
           {
             "text": "друго обяснение в този контекст"
           }
-        ]
+        ],
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -3183,7 +3548,10 @@
         "maxPoints": 2,
         "images": [
           "asb-2025-g4-k24.png"
-        ]
+        ],
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -3257,7 +3625,10 @@
             "text": "Наличие на творческо и оригинално мислене при предаване края на случката.",
             "points": 4
           }
-        ]
+        ],
+        "print": {
+          "images": []
+        }
       }
     }
   ]

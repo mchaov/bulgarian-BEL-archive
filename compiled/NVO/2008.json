@@ -11,7 +11,12 @@
       "documentId": "f094dfe046ed6d535f5c406789d1a66c85c255c8ced6caf1188277fdc9353894",
       "pages": [
         3
-      ]
+      ],
+      "print": {
+        "images": [],
+        "role": "instruction",
+        "audience": "adult"
+      }
     },
     {
       "id": "NVO-2008-MAIN-4-dictation",
@@ -22,7 +27,12 @@
       ],
       "images": [
         "nvo-2008-main-4-page-p3.png"
-      ]
+      ],
+      "print": {
+        "images": [],
+        "role": "passage",
+        "audience": "adult"
+      }
     },
     {
       "id": "NVO-2008-MAIN-4-instructions",
@@ -30,7 +40,12 @@
       "documentId": "f094dfe046ed6d535f5c406789d1a66c85c255c8ced6caf1188277fdc9353894",
       "pages": [
         1
-      ]
+      ],
+      "print": {
+        "images": [],
+        "role": "paper-instruction",
+        "audience": "student"
+      }
     }
   ],
   "problems": [
@@ -49,7 +64,10 @@
       "materialIds": [
         "NVO-2008-MAIN-4-teacher",
         "NVO-2008-MAIN-4-dictation"
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "NVO-2008-MAIN-4-01",
@@ -79,7 +97,10 @@
           "label": "в",
           "text": "Костенурката"
         }
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "NVO-2008-MAIN-4-02",
@@ -110,7 +131,10 @@
           "label": "в",
           "text": "повествование"
         }
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "NVO-2008-MAIN-4-03",
@@ -141,7 +165,10 @@
           "label": "в",
           "text": "бързина"
         }
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "NVO-2008-MAIN-4-04",
@@ -172,7 +199,10 @@
           "label": "в",
           "text": "обяснили"
         }
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "NVO-2008-MAIN-4-05",
@@ -203,7 +233,10 @@
           "label": "в",
           "text": "Човек може винаги да побеждава, ако разчита на силата и бързината си."
         }
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "NVO-2008-MAIN-4-06",
@@ -232,7 +265,10 @@
           "label": "в",
           "text": "нисък"
         }
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "NVO-2008-MAIN-4-07",
@@ -261,7 +297,10 @@
           "label": "в",
           "text": "Учителят се усмихна на децата в класната стая."
         }
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "NVO-2008-MAIN-4-08",
@@ -290,7 +329,10 @@
           "label": "в",
           "text": "играят, играч, игрище"
         }
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "NVO-2008-MAIN-4-09",
@@ -319,7 +361,10 @@
           "label": "в",
           "text": "бъдеще време"
         }
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "NVO-2008-MAIN-4-10",
@@ -348,7 +393,10 @@
           "label": "в",
           "text": "луна, филм, езеро"
         }
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "NVO-2008-MAIN-4-11",
@@ -377,7 +425,10 @@
           "label": "в",
           "text": "Старецът се умори и спря за кратка почивка."
         }
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "NVO-2008-MAIN-4-12",
@@ -406,7 +457,10 @@
           "label": "в",
           "text": "През деня зимната пързалка се огласяше от весел детски смях."
         }
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "NVO-2008-MAIN-4-13",
@@ -435,7 +489,10 @@
           "label": "в",
           "text": "удивителен знак"
         }
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "NVO-2008-MAIN-4-14",
@@ -464,7 +521,10 @@
           "label": "в",
           "text": "разказ"
         }
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     },
     {
       "id": "NVO-2008-MAIN-4-15",
@@ -493,7 +553,10 @@
           "label": "в",
           "text": "Дора Габе"
         }
-      ]
+      ],
+      "print": {
+        "images": []
+      }
     }
   ],
   "appearances": [
@@ -545,7 +608,10 @@
         "missingEvidence": "The script is on p. 3. The key on p. 4 covers only the numbered questions and gives no dictation criteria or weight.",
         "checkedUrls": [
           "https://www.mon.bg/nfs/2018/01/4kl_bel_test_2008.pdf"
-        ]
+        ],
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -594,7 +660,10 @@
         "mode": "direct",
         "answer": "а",
         "maxPoints": 1,
-        "correctChoice": "а"
+        "correctChoice": "а",
+        "print": {
+          "images": []
+        }
       },
       "dependsOn": [
         "dictation"
@@ -646,7 +715,10 @@
         "mode": "direct",
         "answer": "в",
         "maxPoints": 1,
-        "correctChoice": "в"
+        "correctChoice": "в",
+        "print": {
+          "images": []
+        }
       },
       "dependsOn": [
         "dictation"
@@ -698,7 +770,10 @@
         "mode": "direct",
         "answer": "в",
         "maxPoints": 1,
-        "correctChoice": "в"
+        "correctChoice": "в",
+        "print": {
+          "images": []
+        }
       },
       "dependsOn": [
         "dictation"
@@ -750,7 +825,10 @@
         "mode": "direct",
         "answer": "б",
         "maxPoints": 1,
-        "correctChoice": "б"
+        "correctChoice": "б",
+        "print": {
+          "images": []
+        }
       },
       "dependsOn": [
         "dictation"
@@ -802,7 +880,10 @@
         "mode": "direct",
         "answer": "б",
         "maxPoints": 1,
-        "correctChoice": "б"
+        "correctChoice": "б",
+        "print": {
+          "images": []
+        }
       },
       "dependsOn": [
         "dictation"
@@ -854,7 +935,10 @@
         "mode": "direct",
         "answer": "в",
         "maxPoints": 1,
-        "correctChoice": "в"
+        "correctChoice": "в",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -903,7 +987,10 @@
         "mode": "direct",
         "answer": "б",
         "maxPoints": 1,
-        "correctChoice": "б"
+        "correctChoice": "б",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -952,7 +1039,10 @@
         "mode": "direct",
         "answer": "б",
         "maxPoints": 1,
-        "correctChoice": "б"
+        "correctChoice": "б",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -1001,7 +1091,10 @@
         "mode": "direct",
         "answer": "а",
         "maxPoints": 1,
-        "correctChoice": "а"
+        "correctChoice": "а",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -1050,7 +1143,10 @@
         "mode": "direct",
         "answer": "а",
         "maxPoints": 1,
-        "correctChoice": "а"
+        "correctChoice": "а",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -1099,7 +1195,10 @@
         "mode": "direct",
         "answer": "а",
         "maxPoints": 1,
-        "correctChoice": "а"
+        "correctChoice": "а",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -1148,7 +1247,10 @@
         "mode": "direct",
         "answer": "в",
         "maxPoints": 1,
-        "correctChoice": "в"
+        "correctChoice": "в",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -1197,7 +1299,10 @@
         "mode": "direct",
         "answer": "в",
         "maxPoints": 1,
-        "correctChoice": "в"
+        "correctChoice": "в",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -1246,7 +1351,10 @@
         "mode": "direct",
         "answer": "а",
         "maxPoints": 1,
-        "correctChoice": "а"
+        "correctChoice": "а",
+        "print": {
+          "images": []
+        }
       }
     },
     {
@@ -1295,7 +1403,10 @@
         "mode": "direct",
         "answer": "б",
         "maxPoints": 1,
-        "correctChoice": "б"
+        "correctChoice": "б",
+        "print": {
+          "images": []
+        }
       }
     }
   ]

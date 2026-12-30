@@ -290,13 +290,31 @@
           "type": "string",
           "pattern": "\\S",
           "minLength": 1
+        },
+        "print": {
+          "$ref": "print.schema.json#/$defs/assessment"
         }
       },
       "required": [
         "basis",
-        "mode"
+        "mode",
+        "print"
       ],
-      "additionalProperties": false
+      "additionalProperties": false,
+      "if": {
+        "required": [
+          "conflict"
+        ]
+      },
+      "then": {
+        "properties": {
+          "print": {
+            "required": [
+              "note"
+            ]
+          }
+        }
+      }
     },
     "dependsOn": {
       "type": "array",
