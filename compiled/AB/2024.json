@@ -1,0 +1,607 @@
+{
+  "$schema": "../../schemas/edition.schema.json",
+  "version": 1,
+  "language": "bg",
+  "competitionId": "AB",
+  "year": 2024,
+  "materials": [
+    {
+      "id": "AB-2024-MAIN-3-ant",
+      "text": "Било лято. Мравка вървяла към своя мравуняк. На рамо носела ябълкова семка. Тежка за носене, но сладка за ядене. Пътят ѝ минавал по полянка край буен поток.\n\nНо както вървяла, мравката се спънала и паднала в потока. Водата я завъртяла. Понесла я далече от двата бряга... В това време прелетяло едно водно конче. Видяло я...\n\n– Няма страшно, ще ти помогна! – викнало ѝ то.\nСпуснало се. Измъкнало я от студения поток.",
+      "pages": [
+        1
+      ],
+      "documentId": "630b78f4c0be0622ed57161bbfa4e5570e0ec13275fbd60042c241b2aa0e5dbf"
+    }
+  ],
+  "problems": [
+    {
+      "id": "AB-2024-3-01",
+      "title": "Пътят на мравката и спасението ѝ",
+      "statement": "Прочети текста и отговори на въпросите.\n\nКъде отивала мравката?\nА. на другия бряг\nБ. към своя мравуняк\nВ. към потока\n\nКой спасил мравката?\nА. друга мравка\nБ. водното конче\nВ. сама се спасила",
+      "skills": [
+        "reading",
+        "characters"
+      ],
+      "responseType": "marking",
+      "materialIds": [
+        "AB-2024-MAIN-3-ant"
+      ],
+      "images": [
+        "ab-2024-g3-ant.png"
+      ]
+    },
+    {
+      "id": "AB-2024-3-02",
+      "title": "Как се познава приятелят",
+      "statement": "Как разбираш народната мъдрост „Приятел в нужда се познава.“? Запиши.",
+      "skills": [
+        "interpretation",
+        "writing"
+      ],
+      "responseType": "short"
+    },
+    {
+      "id": "AB-2024-3-03",
+      "title": "Форми на спомагателния глагол „съм“",
+      "statement": "Огради фигурите, в които откриваш форми на спомагателния глагол СЪМ.\nраз    из    е    сме    ли",
+      "skills": [
+        "morphology"
+      ],
+      "responseType": "marking",
+      "images": [
+        "ab-2024-g3-birds.png"
+      ]
+    },
+    {
+      "id": "AB-2024-3-04",
+      "title": "Вид на изречението за птичето",
+      "statement": "Какво по вид е изречението?\n\n„Птиченце, ела при мен,\nгост бъди ми тоя ден!“.",
+      "skills": [
+        "syntax"
+      ],
+      "responseType": "choice",
+      "images": [
+        "ab-2024-g3-bird.png"
+      ],
+      "choices": [
+        {
+          "label": "А",
+          "text": "подбудително"
+        },
+        {
+          "label": "Б",
+          "text": "възклицателно"
+        },
+        {
+          "label": "В",
+          "text": "съобщително"
+        }
+      ]
+    },
+    {
+      "id": "AB-2024-3-05",
+      "title": "Двойно н при прилагателни в множествено число",
+      "statement": "На кой ред всички прилагателни се пишат с двойно -нн- в множествено число? Огради.",
+      "skills": [
+        "spelling",
+        "morphology"
+      ],
+      "responseType": "choice",
+      "choices": [
+        {
+          "label": "А",
+          "text": "прекрасен, студен, мирен"
+        },
+        {
+          "label": "Б",
+          "text": "вълшебен, хладен, шумен"
+        },
+        {
+          "label": "В",
+          "text": "каменен, странен, временен"
+        }
+      ]
+    },
+    {
+      "id": "AB-2024-3-06",
+      "title": "Лични местоимения по картинки",
+      "statement": "Запиши подходящо лично местоимение.\n_____пее    _____се гонят    _____рисува",
+      "skills": [
+        "morphology"
+      ],
+      "responseType": "completion",
+      "images": [
+        "ab-2024-g3-pronouns.png"
+      ]
+    },
+    {
+      "id": "AB-2024-3-07",
+      "title": "Редактиране на рецептата на Иван",
+      "statement": "Редактирай рецептата на Иван „Как се прави вкусен сандвич“. Запиши я вярно.\n\nРицепта за приятели\nОдрязваш тънка филия. Намазваш я с масло. Слагаш четери парчета шунка. Подправките и окрасата са по избор.",
+      "skills": [
+        "editing",
+        "spelling"
+      ],
+      "responseType": "correction",
+      "images": [
+        "ab-2024-g3-recipe.png"
+      ]
+    },
+    {
+      "id": "AB-2024-3-08",
+      "title": "Прилагателни към имената на три животни",
+      "statement": "Запиши подходящи прилагателни имена към всяко от дадените съществителни.\n__________ куче    __________ лисица    __________ заек",
+      "skills": [
+        "morphology",
+        "vocabulary"
+      ],
+      "responseType": "completion",
+      "images": [
+        "ab-2024-g3-animals.png"
+      ]
+    },
+    {
+      "id": "AB-2024-3-09",
+      "title": "Изречение с избрано словосъчетание от задача 8",
+      "statement": "От зад. 8 избери едно словосъчетание и състави изречение.",
+      "skills": [
+        "syntax",
+        "writing"
+      ],
+      "responseType": "short"
+    },
+    {
+      "id": "AB-2024-3-10",
+      "title": "Излишна дума сред местоимения",
+      "statement": "Коя дума не е на мястото си? Огради.\nаз    вие    ние    ли    той    те    тя    то    ти",
+      "skills": [
+        "morphology"
+      ],
+      "responseType": "marking",
+      "images": [
+        "ab-2024-g3-odd-word.png"
+      ]
+    },
+    {
+      "id": "AB-2024-3-11",
+      "title": "Брой на глаголите в стихче",
+      "statement": "Третокласници спорят, колко са глаголите в стихчето?\nПомогни им.\n\nПриказка чудна ме носи,\nпее край мене светът,\nтичам с крачетата боси,\nптички над мене летят.",
+      "skills": [
+        "morphology"
+      ],
+      "responseType": "choice",
+      "images": [
+        "ab-2024-g3-running-child.png"
+      ],
+      "choices": [
+        {
+          "label": "А",
+          "text": "5"
+        },
+        {
+          "label": "Б",
+          "text": "6"
+        },
+        {
+          "label": "В",
+          "text": "4"
+        }
+      ]
+    },
+    {
+      "id": "AB-2024-3-12",
+      "title": "Литературен жанр и Хитър Петър",
+      "statement": "Хитър Петър е герой от:",
+      "skills": [
+        "literature",
+        "genres",
+        "characters"
+      ],
+      "responseType": "choice",
+      "choices": [
+        {
+          "label": "А",
+          "text": "стихотворения за деца"
+        },
+        {
+          "label": "Б",
+          "text": "български народни приказки"
+        },
+        {
+          "label": "В",
+          "text": "разкази за деца"
+        }
+      ]
+    }
+  ],
+  "appearances": [
+    {
+      "problemId": "AB-2024-3-01",
+      "paperId": "AB-2024-MAIN-3",
+      "position": "1",
+      "number": "1",
+      "primary": true,
+      "citations": [
+        {
+          "url": "https://www.sbnu.org/wp-content/uploads/2021/11/3.-AB-23-24.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "pages": [
+            1
+          ],
+          "label": "Аз и буквите, 3. клас, №1, с. 1",
+          "documentId": "630b78f4c0be0622ed57161bbfa4e5570e0ec13275fbd60042c241b2aa0e5dbf"
+        }
+      ],
+      "assessment": {
+        "basis": "unavailable",
+        "mode": "human-assessment",
+        "note": "No official answer or marking criteria were found for the March 2024 grade 3 paper. The СБНУ PDF contains only the questions.",
+        "checkedUrls": [
+          "https://www.sbnu.org/wp-content/uploads/2021/11/3.-AB-23-24.pdf",
+          "https://www.sbnu.org/testove/",
+          "https://www.sbnu.org/az-i-bukvite/",
+          "https://www.sbnu.org/za-uchiteli-i-roditeli/reglament/"
+        ],
+        "missingEvidence": "Official answers or marking criteria for the March 2024 grade 3 paper."
+      }
+    },
+    {
+      "problemId": "AB-2024-3-02",
+      "paperId": "AB-2024-MAIN-3",
+      "position": "2",
+      "number": "2",
+      "primary": true,
+      "citations": [
+        {
+          "url": "https://www.sbnu.org/wp-content/uploads/2021/11/3.-AB-23-24.pdf#page=2",
+          "roles": [
+            "question"
+          ],
+          "pages": [
+            2
+          ],
+          "label": "Аз и буквите, 3. клас, №2, с. 2",
+          "documentId": "630b78f4c0be0622ed57161bbfa4e5570e0ec13275fbd60042c241b2aa0e5dbf"
+        }
+      ],
+      "assessment": {
+        "basis": "unavailable",
+        "mode": "human-assessment",
+        "note": "No official answer or marking criteria were found for the March 2024 grade 3 paper. The СБНУ PDF contains only the questions.",
+        "checkedUrls": [
+          "https://www.sbnu.org/wp-content/uploads/2021/11/3.-AB-23-24.pdf",
+          "https://www.sbnu.org/testove/",
+          "https://www.sbnu.org/az-i-bukvite/",
+          "https://www.sbnu.org/za-uchiteli-i-roditeli/reglament/"
+        ],
+        "missingEvidence": "Official answers or marking criteria for the March 2024 grade 3 paper."
+      }
+    },
+    {
+      "problemId": "AB-2024-3-03",
+      "paperId": "AB-2024-MAIN-3",
+      "position": "3",
+      "number": "3",
+      "primary": true,
+      "citations": [
+        {
+          "url": "https://www.sbnu.org/wp-content/uploads/2021/11/3.-AB-23-24.pdf#page=2",
+          "roles": [
+            "question"
+          ],
+          "pages": [
+            2
+          ],
+          "label": "Аз и буквите, 3. клас, №3, с. 2",
+          "documentId": "630b78f4c0be0622ed57161bbfa4e5570e0ec13275fbd60042c241b2aa0e5dbf"
+        }
+      ],
+      "assessment": {
+        "basis": "unavailable",
+        "mode": "human-assessment",
+        "note": "No official answer or marking criteria were found for the March 2024 grade 3 paper. The СБНУ PDF contains only the questions.",
+        "checkedUrls": [
+          "https://www.sbnu.org/wp-content/uploads/2021/11/3.-AB-23-24.pdf",
+          "https://www.sbnu.org/testove/",
+          "https://www.sbnu.org/az-i-bukvite/",
+          "https://www.sbnu.org/za-uchiteli-i-roditeli/reglament/"
+        ],
+        "missingEvidence": "Official answers or marking criteria for the March 2024 grade 3 paper."
+      }
+    },
+    {
+      "problemId": "AB-2024-3-04",
+      "paperId": "AB-2024-MAIN-3",
+      "position": "4",
+      "number": "4",
+      "primary": true,
+      "citations": [
+        {
+          "url": "https://www.sbnu.org/wp-content/uploads/2021/11/3.-AB-23-24.pdf#page=2",
+          "roles": [
+            "question"
+          ],
+          "pages": [
+            2
+          ],
+          "label": "Аз и буквите, 3. клас, №4, с. 2",
+          "documentId": "630b78f4c0be0622ed57161bbfa4e5570e0ec13275fbd60042c241b2aa0e5dbf"
+        }
+      ],
+      "assessment": {
+        "basis": "unavailable",
+        "mode": "human-assessment",
+        "note": "No official answer or marking criteria were found for the March 2024 grade 3 paper. The СБНУ PDF contains only the questions.",
+        "checkedUrls": [
+          "https://www.sbnu.org/wp-content/uploads/2021/11/3.-AB-23-24.pdf",
+          "https://www.sbnu.org/testove/",
+          "https://www.sbnu.org/az-i-bukvite/",
+          "https://www.sbnu.org/za-uchiteli-i-roditeli/reglament/"
+        ],
+        "missingEvidence": "Official answers or marking criteria for the March 2024 grade 3 paper."
+      }
+    },
+    {
+      "problemId": "AB-2024-3-05",
+      "paperId": "AB-2024-MAIN-3",
+      "position": "5",
+      "number": "5",
+      "primary": true,
+      "citations": [
+        {
+          "url": "https://www.sbnu.org/wp-content/uploads/2021/11/3.-AB-23-24.pdf#page=2",
+          "roles": [
+            "question"
+          ],
+          "pages": [
+            2
+          ],
+          "label": "Аз и буквите, 3. клас, №5, с. 2",
+          "documentId": "630b78f4c0be0622ed57161bbfa4e5570e0ec13275fbd60042c241b2aa0e5dbf"
+        }
+      ],
+      "assessment": {
+        "basis": "unavailable",
+        "mode": "human-assessment",
+        "note": "No official answer or marking criteria were found for the March 2024 grade 3 paper. The СБНУ PDF contains only the questions.",
+        "checkedUrls": [
+          "https://www.sbnu.org/wp-content/uploads/2021/11/3.-AB-23-24.pdf",
+          "https://www.sbnu.org/testove/",
+          "https://www.sbnu.org/az-i-bukvite/",
+          "https://www.sbnu.org/za-uchiteli-i-roditeli/reglament/"
+        ],
+        "missingEvidence": "Official answers or marking criteria for the March 2024 grade 3 paper."
+      }
+    },
+    {
+      "problemId": "AB-2024-3-06",
+      "paperId": "AB-2024-MAIN-3",
+      "position": "6",
+      "number": "6",
+      "primary": true,
+      "citations": [
+        {
+          "url": "https://www.sbnu.org/wp-content/uploads/2021/11/3.-AB-23-24.pdf#page=3",
+          "roles": [
+            "question"
+          ],
+          "pages": [
+            3
+          ],
+          "label": "Аз и буквите, 3. клас, №6, с. 3",
+          "documentId": "630b78f4c0be0622ed57161bbfa4e5570e0ec13275fbd60042c241b2aa0e5dbf"
+        }
+      ],
+      "assessment": {
+        "basis": "unavailable",
+        "mode": "human-assessment",
+        "note": "No official answer or marking criteria were found for the March 2024 grade 3 paper. The СБНУ PDF contains only the questions.",
+        "checkedUrls": [
+          "https://www.sbnu.org/wp-content/uploads/2021/11/3.-AB-23-24.pdf",
+          "https://www.sbnu.org/testove/",
+          "https://www.sbnu.org/az-i-bukvite/",
+          "https://www.sbnu.org/za-uchiteli-i-roditeli/reglament/"
+        ],
+        "missingEvidence": "Official answers or marking criteria for the March 2024 grade 3 paper."
+      }
+    },
+    {
+      "problemId": "AB-2024-3-07",
+      "paperId": "AB-2024-MAIN-3",
+      "position": "7",
+      "number": "7",
+      "primary": true,
+      "citations": [
+        {
+          "url": "https://www.sbnu.org/wp-content/uploads/2021/11/3.-AB-23-24.pdf#page=3",
+          "roles": [
+            "question"
+          ],
+          "pages": [
+            3
+          ],
+          "label": "Аз и буквите, 3. клас, №7, с. 3",
+          "documentId": "630b78f4c0be0622ed57161bbfa4e5570e0ec13275fbd60042c241b2aa0e5dbf"
+        }
+      ],
+      "assessment": {
+        "basis": "unavailable",
+        "mode": "human-assessment",
+        "note": "No official answer or marking criteria were found for the March 2024 grade 3 paper. The СБНУ PDF contains only the questions.",
+        "checkedUrls": [
+          "https://www.sbnu.org/wp-content/uploads/2021/11/3.-AB-23-24.pdf",
+          "https://www.sbnu.org/testove/",
+          "https://www.sbnu.org/az-i-bukvite/",
+          "https://www.sbnu.org/za-uchiteli-i-roditeli/reglament/"
+        ],
+        "missingEvidence": "Official answers or marking criteria for the March 2024 grade 3 paper."
+      }
+    },
+    {
+      "problemId": "AB-2024-3-08",
+      "paperId": "AB-2024-MAIN-3",
+      "position": "8",
+      "number": "8",
+      "primary": true,
+      "citations": [
+        {
+          "url": "https://www.sbnu.org/wp-content/uploads/2021/11/3.-AB-23-24.pdf#page=3",
+          "roles": [
+            "question"
+          ],
+          "pages": [
+            3
+          ],
+          "label": "Аз и буквите, 3. клас, №8, с. 3",
+          "documentId": "630b78f4c0be0622ed57161bbfa4e5570e0ec13275fbd60042c241b2aa0e5dbf"
+        }
+      ],
+      "assessment": {
+        "basis": "unavailable",
+        "mode": "human-assessment",
+        "note": "No official marking guidance was found for acceptable adjectives. Task 9 uses one of the pupil’s phrases from this task.",
+        "checkedUrls": [
+          "https://www.sbnu.org/wp-content/uploads/2021/11/3.-AB-23-24.pdf",
+          "https://www.sbnu.org/testove/",
+          "https://www.sbnu.org/az-i-bukvite/",
+          "https://www.sbnu.org/za-uchiteli-i-roditeli/reglament/"
+        ],
+        "missingEvidence": "Official answers or marking criteria for the March 2024 grade 3 paper."
+      }
+    },
+    {
+      "problemId": "AB-2024-3-09",
+      "paperId": "AB-2024-MAIN-3",
+      "position": "9",
+      "number": "9",
+      "primary": true,
+      "citations": [
+        {
+          "url": "https://www.sbnu.org/wp-content/uploads/2021/11/3.-AB-23-24.pdf#page=4",
+          "roles": [
+            "question"
+          ],
+          "pages": [
+            4
+          ],
+          "label": "Аз и буквите, 3. клас, №9, с. 4",
+          "documentId": "630b78f4c0be0622ed57161bbfa4e5570e0ec13275fbd60042c241b2aa0e5dbf"
+        }
+      ],
+      "assessment": {
+        "basis": "unavailable",
+        "mode": "human-assessment",
+        "note": "No official criteria were found for the sentence or for alternatives based on the phrase the pupil produced in task 8.",
+        "checkedUrls": [
+          "https://www.sbnu.org/wp-content/uploads/2021/11/3.-AB-23-24.pdf",
+          "https://www.sbnu.org/testove/",
+          "https://www.sbnu.org/az-i-bukvite/",
+          "https://www.sbnu.org/za-uchiteli-i-roditeli/reglament/"
+        ],
+        "missingEvidence": "Official answers or marking criteria for the March 2024 grade 3 paper."
+      },
+      "dependsOn": [
+        "8"
+      ]
+    },
+    {
+      "problemId": "AB-2024-3-10",
+      "paperId": "AB-2024-MAIN-3",
+      "position": "10",
+      "number": "10",
+      "primary": true,
+      "citations": [
+        {
+          "url": "https://www.sbnu.org/wp-content/uploads/2021/11/3.-AB-23-24.pdf#page=4",
+          "roles": [
+            "question"
+          ],
+          "pages": [
+            4
+          ],
+          "label": "Аз и буквите, 3. клас, №10, с. 4",
+          "documentId": "630b78f4c0be0622ed57161bbfa4e5570e0ec13275fbd60042c241b2aa0e5dbf"
+        }
+      ],
+      "assessment": {
+        "basis": "unavailable",
+        "mode": "human-assessment",
+        "note": "No official answer or marking criteria were found for the March 2024 grade 3 paper. The СБНУ PDF contains only the questions.",
+        "checkedUrls": [
+          "https://www.sbnu.org/wp-content/uploads/2021/11/3.-AB-23-24.pdf",
+          "https://www.sbnu.org/testove/",
+          "https://www.sbnu.org/az-i-bukvite/",
+          "https://www.sbnu.org/za-uchiteli-i-roditeli/reglament/"
+        ],
+        "missingEvidence": "Official answers or marking criteria for the March 2024 grade 3 paper."
+      }
+    },
+    {
+      "problemId": "AB-2024-3-11",
+      "paperId": "AB-2024-MAIN-3",
+      "position": "11",
+      "number": "11",
+      "primary": true,
+      "citations": [
+        {
+          "url": "https://www.sbnu.org/wp-content/uploads/2021/11/3.-AB-23-24.pdf#page=4",
+          "roles": [
+            "question"
+          ],
+          "pages": [
+            4
+          ],
+          "label": "Аз и буквите, 3. клас, №11, с. 4",
+          "documentId": "630b78f4c0be0622ed57161bbfa4e5570e0ec13275fbd60042c241b2aa0e5dbf"
+        }
+      ],
+      "assessment": {
+        "basis": "unavailable",
+        "mode": "human-assessment",
+        "note": "No official answer or marking criteria were found for the March 2024 grade 3 paper. The СБНУ PDF contains only the questions.",
+        "checkedUrls": [
+          "https://www.sbnu.org/wp-content/uploads/2021/11/3.-AB-23-24.pdf",
+          "https://www.sbnu.org/testove/",
+          "https://www.sbnu.org/az-i-bukvite/",
+          "https://www.sbnu.org/za-uchiteli-i-roditeli/reglament/"
+        ],
+        "missingEvidence": "Official answers or marking criteria for the March 2024 grade 3 paper."
+      }
+    },
+    {
+      "problemId": "AB-2024-3-12",
+      "paperId": "AB-2024-MAIN-3",
+      "position": "12",
+      "number": "12",
+      "primary": true,
+      "citations": [
+        {
+          "url": "https://www.sbnu.org/wp-content/uploads/2021/11/3.-AB-23-24.pdf#page=4",
+          "roles": [
+            "question"
+          ],
+          "pages": [
+            4
+          ],
+          "label": "Аз и буквите, 3. клас, №12, с. 4",
+          "documentId": "630b78f4c0be0622ed57161bbfa4e5570e0ec13275fbd60042c241b2aa0e5dbf"
+        }
+      ],
+      "assessment": {
+        "basis": "unavailable",
+        "mode": "human-assessment",
+        "note": "No official answer or marking criteria were found for the March 2024 grade 3 paper. The СБНУ PDF contains only the questions.",
+        "checkedUrls": [
+          "https://www.sbnu.org/wp-content/uploads/2021/11/3.-AB-23-24.pdf",
+          "https://www.sbnu.org/testove/",
+          "https://www.sbnu.org/az-i-bukvite/",
+          "https://www.sbnu.org/za-uchiteli-i-roditeli/reglament/"
+        ],
+        "missingEvidence": "Official answers or marking criteria for the March 2024 grade 3 paper."
+      }
+    }
+  ]
+}

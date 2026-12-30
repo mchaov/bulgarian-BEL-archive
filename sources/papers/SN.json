@@ -16,6 +16,151 @@
       ],
       "note": "The grade 11 PDF identifies the 2026 final. The survey found work-to-genre matching on page 2, with a matching key still unverified. Confirm the sitting date and printed task numbers, then locate the grade 11 final answer sheet and compare both columns.",
       "positions": []
+    },
+    {
+      "id": "SN-2025-FIRST-5",
+      "year": 2025,
+      "roundCode": "FIRST",
+      "collectionIds": [
+        5
+      ],
+      "positions": [
+        {
+          "position": "1",
+          "status": "published",
+          "problemId": "SN-2025-FIRST-5-01",
+          "question": "Стъпала на знанието. Български език и литература, 5. клас, №1, с. 1"
+        },
+        {
+          "position": "2",
+          "status": "published",
+          "problemId": "SN-2025-FIRST-5-02",
+          "question": "Стъпала на знанието. Български език и литература, 5. клас, №2, с. 1"
+        },
+        {
+          "position": "3",
+          "status": "published",
+          "problemId": "SN-2025-FIRST-5-03",
+          "question": "Стъпала на знанието. Български език и литература, 5. клас, №3, с. 1"
+        },
+        {
+          "position": "4",
+          "status": "published",
+          "problemId": "SN-2025-FIRST-5-04",
+          "question": "Стъпала на знанието. Български език и литература, 5. клас, №4, с. 1"
+        },
+        {
+          "position": "5",
+          "status": "published",
+          "problemId": "SN-2025-FIRST-5-05",
+          "question": "Стъпала на знанието. Български език и литература, 5. клас, №5, с. 1"
+        },
+        {
+          "position": "6",
+          "status": "published",
+          "problemId": "SN-2025-FIRST-5-06",
+          "question": "Стъпала на знанието. Български език и литература, 5. клас, №6, с. 1"
+        },
+        {
+          "position": "7",
+          "status": "published",
+          "problemId": "SN-2025-FIRST-5-07",
+          "question": "Стъпала на знанието. Български език и литература, 5. клас, №7, с. 2"
+        },
+        {
+          "position": "8",
+          "status": "published",
+          "problemId": "SN-2025-FIRST-5-08",
+          "question": "Стъпала на знанието. Български език и литература, 5. клас, №8, с. 2"
+        },
+        {
+          "position": "9",
+          "status": "published",
+          "problemId": "SN-2025-FIRST-5-09",
+          "question": "Стъпала на знанието. Български език и литература, 5. клас, №9, с. 2"
+        },
+        {
+          "position": "10",
+          "status": "published",
+          "problemId": "SN-2025-FIRST-5-10",
+          "question": "Стъпала на знанието. Български език и литература, 5. клас, №10, с. 2"
+        },
+        {
+          "position": "11",
+          "status": "published",
+          "problemId": "SN-2025-FIRST-5-11",
+          "question": "Стъпала на знанието. Български език и литература, 5. клас, №11, с. 2"
+        },
+        {
+          "position": "12",
+          "status": "published",
+          "problemId": "SN-2025-FIRST-5-12",
+          "question": "Стъпала на знанието. Български език и литература, 5. клас, №12, с. 2"
+        },
+        {
+          "position": "13",
+          "status": "published",
+          "problemId": "SN-2025-FIRST-5-13",
+          "question": "Стъпала на знанието. Български език и литература, 5. клас, №13, с. 2"
+        },
+        {
+          "position": "14",
+          "status": "published",
+          "problemId": "SN-2025-FIRST-5-14",
+          "question": "Стъпала на знанието. Български език и литература, 5. клас, №14, с. 2"
+        },
+        {
+          "position": "15",
+          "status": "published",
+          "problemId": "SN-2025-FIRST-5-15",
+          "question": "Стъпала на знанието. Български език и литература, 5. клас, №15, с. 2"
+        },
+        {
+          "position": "16",
+          "status": "published",
+          "problemId": "SN-2025-FIRST-5-16",
+          "question": "Стъпала на знанието. Български език и литература, 5. клас, №16, с. 3"
+        },
+        {
+          "position": "17",
+          "status": "published",
+          "problemId": "SN-2025-FIRST-5-17",
+          "question": "Стъпала на знанието. Български език и литература, 5. клас, №17, с. 3"
+        },
+        {
+          "position": "18",
+          "status": "published",
+          "problemId": "SN-2025-FIRST-5-18",
+          "question": "Стъпала на знанието. Български език и литература, 5. клас, №18, с. 3"
+        },
+        {
+          "position": "19",
+          "status": "published",
+          "problemId": "SN-2025-FIRST-5-19",
+          "question": "Стъпала на знанието. Български език и литература, 5. клас, №19, с. 3"
+        },
+        {
+          "position": "20",
+          "status": "published",
+          "problemId": "SN-2025-FIRST-5-20",
+          "question": "Стъпала на знанието. Български език и литература, 5. клас, №20, с. 3"
+        }
+      ],
+      "title": "Стъпала на знанието. Български език и литература – 5. клас",
+      "credit": "Сдружение „10 книги“",
+      "documentIds": [
+        "852d02c26d281e6f305ae292b116294598ef761e8689b2c6640fbe8bb4c91b1b"
+      ],
+      "urls": [
+        "https://www.edu.10knigi.org/testove-i-temi-BEL-2025-2026/1-krag/5-klas-esen-2025_F.pdf"
+      ],
+      "period": {
+        "year": 2025,
+        "season": "Есен"
+      },
+      "dateLabel": "Есен 2025 г.",
+      "round": "Първи кръг",
+      "note": "The heading identifies grade 5 and the first round, and page 3 prints „2025 г.“. The organizer’s 2025/26 first-round file path ends in 5-klas-esen-2025_F.pdf, providing the autumn label. The paper gives no exact sitting date or grading evidence."
     }
   ]
 }

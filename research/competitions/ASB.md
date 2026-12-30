@@ -12,7 +12,11 @@ The [2026 PDF](https://smb-pleven.com/wp-content/uploads/2026/03/Tema_3klas_2026
 
 ## Check the edition before applying a rule
 
-The grade 4 total changes from [65 in 2023](https://smb-pleven.com/wp-content/uploads/2024/09/Az_sam_balgarche_4_klas_2023.pdf#page=6) to [60 in 2024](https://smb-pleven.com/wp-content/uploads/2024/09/Az_sam_bylgarche_4_klas_2024.pdf#page=6). The [2025 grade 4 key](https://smb-pleven.com/wp-content/uploads/2025/03/Tema_4.pdf#page=6) deducts a point per editing error from 20. Keep that penalty with its original task. The next comparison is the full 2026 grade 4 paper against its own key.
+The grade 4 total changes from [65 in 2023](https://smb-pleven.com/wp-content/uploads/2024/09/Az_sam_balgarche_4_klas_2023.pdf#page=6) to [60 in 2024](https://smb-pleven.com/wp-content/uploads/2024/09/Az_sam_bylgarche_4_klas_2024.pdf#page=6). The [2025 grade 4 key](https://smb-pleven.com/wp-content/uploads/2025/03/Tema_4.pdf#page=6) deducts a point per editing error from 20. Keep that penalty with its original task. Check grade 4 task 12 and the spelling of the fourth correction at task 24 in the [2026 original](../../raw/ASB/2026/grade-4-paper-and-key.pdf#page=6) against any later amendments.
+
+In the [grade 3 key for 2023](../../raw/ASB/2023/grade-3-paper-and-key.pdf#page=5), the first row labeled 5 gives epithets and the second gives comparisons. The latter corresponds to task 6 by content. The individual maxima sum to 59 while page 7 prints 65. Keep the discrepancy open. The [grade 4 paper for that year](../../raw/ASB/2023/grade-4-paper-and-key.pdf) awaits transcription.
+
+The [2024 papers](../../compiled/ASB/2024.json) share the biography and the passage from „Бяла приказка“. Task 12 uses the same missing pronoun with different printed layouts. Grade 3 task 19 reappears in [2025 grade 4](../../compiled/ASB/2025.json) as task 8. Each appearance has its own citations and grading.
 
 [Source survey](../survey.md) · [Paper register](../../sources/papers/ASB.json) · [Document inventory](../../sources/documents.json)
 

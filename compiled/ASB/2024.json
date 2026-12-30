@@ -1,0 +1,3180 @@
+{
+  "$schema": "../../schemas/edition.schema.json",
+  "version": 1,
+  "language": "bg",
+  "competitionId": "ASB",
+  "year": 2024,
+  "materials": [
+    {
+      "id": "ASB-2024-MAIN-3-biography",
+      "pages": [
+        1
+      ],
+      "text": "Валери Петров е български поет и писател. Роден е на 22 април през 1920г. в гр. Варна. Завършва медицина и известно време работи като лекар. На 15 години издава първата си самостоятелна книжка „Птици към север“. През 1977 г. издава „Бяла приказка“. През 2013г. получава награда за принос към българската култура и разбирателството между нациите. Вписан е в списъка на Международния съвет за детска книга заради „Пет приказки“. Негови произведения са преведени на повече от двадесет езика. Според него „Поезията е царство на красотата, а красотата и добротата вървят ръка за ръка. Мислите и чувствата на поета намират пукнатинка в душата на читателя, за да пуснат семенцата на доброто в нея“.",
+      "documentId": "b995920cf5d24f34b55f7291427596a15c1c4e985548bce940a5cfa462db385d"
+    },
+    {
+      "id": "ASB-2024-MAIN-3-biography-form",
+      "pages": [
+        1
+      ],
+      "text": "Прочети внимателно информацията за Валери Петров и отговори на въпросите след нея.",
+      "documentId": "b995920cf5d24f34b55f7291427596a15c1c4e985548bce940a5cfa462db385d",
+      "images": [
+        "asb-2024-g3-biography.png"
+      ]
+    },
+    {
+      "id": "ASB-2024-MAIN-3-white-story",
+      "pages": [
+        2
+      ],
+      "text": "Високо в бялата планина имало малка метеорологическа станция и в нея живеел един стар метеоролог*. Той бил съвсем сам и когато му оставало свободно време, си съчинявал разни приказки и стихотворения. Ето и сега, като гледал през прозорчето тихия сняг, който валял навън, той си бил намислил нещо и вече го пишел на машинката си върху опакото на един лист за метеорологическо съобщение. И това, което си бил намислил, започвало така:\n\n*Над капчука в игли,\nсред парцали мъгли,\nпо заспали ели\nсняг вали, сняг вали.*\n\n*Тук през целия ден\nняма никой освен\nедин малък елен,\nпросещ хлебец от мен…*\n\nНо като стигнал до това място, едно малко еленче почукало с рогца по стъклото:\n\n— Това за ме-е-е-не ли е?\n\nМетеорологът вдигнал очи от машинката.\n\n— За те-е-е-бе! — казал той и продължил да пише.\n\n— Ама аз не ти прося хлебец! — казало еленчето малко обидено.\n\n— Зная! — казал метеорологът. — Само че не ми пречи, защото не мога да си я донамисля.\n\n— Какво да донамислиш? — попитало еленчето.\n\n— Е как какво? Приказката!\n\nКато чуло „приказка“, еленчето подскокнало от радост:\n\n— Ама и аз искам да играя в нея!\n\n— Че ти вече играеш.\n\n— Ама и ти тогава!\n\nМетеорологът се усмихнал.\n\n— Не, аз съм голям — казал той. И прибавил: — И тъжен.\n\n— Нищо! — настояло еленчето. — Ще играеш голям и тъжен! А пък ние ще те развеселим!\n\n— Малко се съмнявам — казал метеорологът. Но все пак прибавил: — Добре. Бързай надолу, че приказката почва!\n\n— Как почва? — попитало еленчето.\n\n— Ами така. Не виждаш ли? Не чуваш ли?\n\nЕленчето се огледало: снегът бил спрял! Ослушало се: отдолу, иззад елхите, долитали детски гласове!\n\n— Децата от училището са дошли на ски. — казал метеорологът. — Бягай на полянката! Много интересно ще бъде!\n\nТой излязъл навън, за да очисти своите уреди от снега, който ги бил затрупал. Отворил сандъчето на единия, отворил на другия…\n\n— А термометъра няма ли да погледнеш? — запитало го еленчето. То още не било тръгнало.\n\n— Няма — казал метеорологът.\n\n— Защо?\n\n— Не е твоя работа. Какво разбираш ти от метеорология!\n\n— Знам аз! — казало еленчето и заприпкало надолу. (А какво знаело, после ще разберем.)\n\nИ приказката започнала.\n\n*метеоролог – човек, който изготвя прогнозата за времето",
+      "documentId": "b995920cf5d24f34b55f7291427596a15c1c4e985548bce940a5cfa462db385d",
+      "credit": "Автор: Валери Петров"
+    },
+    {
+      "id": "ASB-2024-MAIN-3-story-form",
+      "pages": [
+        2
+      ],
+      "text": "Прочети откъса от „Бяла приказка“ и отговори на въпросите към него.",
+      "documentId": "b995920cf5d24f34b55f7291427596a15c1c4e985548bce940a5cfa462db385d",
+      "images": [
+        "asb-2024-g3-story.png"
+      ]
+    },
+    {
+      "id": "ASB-2024-MAIN-3-marked",
+      "pages": [
+        3
+      ],
+      "text": "Прочети внимателно маркирания откъс в текста и изпълни следващите задачи.",
+      "documentId": "b995920cf5d24f34b55f7291427596a15c1c4e985548bce940a5cfa462db385d"
+    },
+    {
+      "id": "ASB-2024-MAIN-3-language",
+      "pages": [
+        3
+      ],
+      "text": "Прочети следващите въпроси и им отговори.",
+      "documentId": "b995920cf5d24f34b55f7291427596a15c1c4e985548bce940a5cfa462db385d"
+    },
+    {
+      "id": "ASB-2024-MAIN-4-biography-form",
+      "pages": [
+        1
+      ],
+      "text": "Прочети внимателно информацията за Валери Петров и отговори на въпросите след нея.",
+      "documentId": "c50ec84b6055a3242171799015a90a24c4ffd28a7115d1c95e21af08f07201fd",
+      "images": [
+        "asb-2024-g4-biography.png"
+      ]
+    },
+    {
+      "id": "ASB-2024-MAIN-4-story-form",
+      "pages": [
+        2
+      ],
+      "text": "Прочети откъса от „Бяла приказка“ и отговори на въпросите към него.",
+      "documentId": "c50ec84b6055a3242171799015a90a24c4ffd28a7115d1c95e21af08f07201fd",
+      "images": [
+        "asb-2024-g4-story.png"
+      ]
+    }
+  ],
+  "problems": [
+    {
+      "id": "ASB-2024-3-01",
+      "title": "Дата и място на раждане на Валери Петров",
+      "skills": [
+        "reading"
+      ],
+      "statement": "Кога и къде е роден Валери Петров?",
+      "responseType": "short",
+      "materialIds": [
+        "ASB-2024-MAIN-3-biography-form",
+        "ASB-2024-MAIN-3-biography"
+      ],
+      "images": [
+        "asb-2024-g3-q1.png"
+      ]
+    },
+    {
+      "id": "ASB-2024-3-02",
+      "title": "Произведение в списъка на Международния съвет за детска книга",
+      "skills": [
+        "reading",
+        "literature"
+      ],
+      "statement": "Заради кое произведение авторът е вписан в списъка на Международния съвет за детска книга?",
+      "responseType": "short",
+      "materialIds": [
+        "ASB-2024-MAIN-3-biography-form",
+        "ASB-2024-MAIN-3-biography"
+      ],
+      "images": [
+        "asb-2024-g3-q2.png"
+      ]
+    },
+    {
+      "id": "ASB-2024-3-03",
+      "title": "Първа самостоятелна книга на Валери Петров",
+      "skills": [
+        "reading",
+        "literature"
+      ],
+      "statement": "Коя е първата му самостоятелна книга?",
+      "responseType": "short",
+      "materialIds": [
+        "ASB-2024-MAIN-3-biography-form",
+        "ASB-2024-MAIN-3-biography"
+      ],
+      "images": [
+        "asb-2024-g3-q3.png"
+      ]
+    },
+    {
+      "id": "ASB-2024-3-04",
+      "title": "Преводи на произведения на Валери Петров",
+      "skills": [
+        "reading"
+      ],
+      "statement": "На колко езика е преведено творчеството му?",
+      "responseType": "short",
+      "materialIds": [
+        "ASB-2024-MAIN-3-biography-form",
+        "ASB-2024-MAIN-3-biography"
+      ],
+      "images": [
+        "asb-2024-g3-q4.png"
+      ]
+    },
+    {
+      "id": "ASB-2024-3-05",
+      "title": "Род и число на умалителни съществителни имена",
+      "skills": [
+        "morphology",
+        "word-formation"
+      ],
+      "statement": "Извади съществителните умалителни имена от текста и определи рода и числото им.",
+      "responseType": "short",
+      "materialIds": [
+        "ASB-2024-MAIN-3-biography-form",
+        "ASB-2024-MAIN-3-biography"
+      ],
+      "images": [
+        "asb-2024-g3-q5.png"
+      ]
+    },
+    {
+      "id": "ASB-2024-3-06",
+      "title": "Прилагателни имена в текста за Валери Петров",
+      "skills": [
+        "morphology"
+      ],
+      "statement": "Извади прилагателните имена от текста.",
+      "responseType": "short",
+      "materialIds": [
+        "ASB-2024-MAIN-3-biography-form",
+        "ASB-2024-MAIN-3-biography"
+      ],
+      "images": [
+        "asb-2024-g3-q6.png"
+      ]
+    },
+    {
+      "id": "ASB-2024-3-07",
+      "title": "Герои в откъса от „Бяла приказка“",
+      "skills": [
+        "reading",
+        "characters"
+      ],
+      "statement": "Кои са героите?",
+      "responseType": "short",
+      "materialIds": [
+        "ASB-2024-MAIN-3-story-form",
+        "ASB-2024-MAIN-3-white-story"
+      ],
+      "images": [
+        "asb-2024-g3-q7.png"
+      ]
+    },
+    {
+      "id": "ASB-2024-3-08",
+      "title": "Кога метеорологът съчинява приказки и стихотворения",
+      "skills": [
+        "reading",
+        "characters"
+      ],
+      "statement": "Кога метеорологът съчинявал приказки и стихотворения?",
+      "responseType": "choice",
+      "choices": [
+        {
+          "label": "а",
+          "text": "когато бил сам и имал свободно време;"
+        },
+        {
+          "label": "б",
+          "text": "когато бил тъжен и сам;"
+        },
+        {
+          "label": "в",
+          "text": "когато имал свободно време и се чудел какво да прави."
+        }
+      ],
+      "materialIds": [
+        "ASB-2024-MAIN-3-story-form",
+        "ASB-2024-MAIN-3-white-story"
+      ]
+    },
+    {
+      "id": "ASB-2024-3-09",
+      "title": "Римувани думи в стиховете на метеоролога",
+      "skills": [
+        "reading",
+        "devices"
+      ],
+      "statement": "Препишете двойките думи, които образуват римата от стихотворението в текста.",
+      "responseType": "short",
+      "materialIds": [
+        "ASB-2024-MAIN-3-story-form",
+        "ASB-2024-MAIN-3-white-story"
+      ],
+      "images": [
+        "asb-2024-g3-q9.png"
+      ]
+    },
+    {
+      "id": "ASB-2024-3-10",
+      "title": "Къде вали снегът в стихотворението",
+      "skills": [
+        "reading"
+      ],
+      "statement": "Къде вали снегът в стихотворението от откъса?",
+      "responseType": "choice",
+      "choices": [
+        {
+          "label": "а",
+          "text": "под капчука в игли,\nслед парцали мъгли,\nпод заспали ели..."
+        },
+        {
+          "label": "б",
+          "text": "зад капчука игли,\nвъв парцали мъгли,\nсред заспали ели..."
+        },
+        {
+          "label": "в",
+          "text": "над капчука игли,\nсред парцали мъгли,\nпо заспали ели..."
+        }
+      ],
+      "materialIds": [
+        "ASB-2024-MAIN-3-story-form",
+        "ASB-2024-MAIN-3-white-story"
+      ],
+      "images": [
+        "asb-2024-g3-q10.png"
+      ]
+    },
+    {
+      "id": "ASB-2024-3-11",
+      "title": "Пет епитета в първия абзац",
+      "skills": [
+        "reading",
+        "devices"
+      ],
+      "statement": "От първия абзац на текста препиши ПЕТ епитета.",
+      "responseType": "short",
+      "materialIds": [
+        "ASB-2024-MAIN-3-story-form",
+        "ASB-2024-MAIN-3-white-story"
+      ],
+      "images": [
+        "asb-2024-g3-q11.png"
+      ]
+    },
+    {
+      "id": "ASB-2024-3-12",
+      "title": "Липсващо лично местоимение в единствено число",
+      "skills": [
+        "reading",
+        "morphology"
+      ],
+      "statement": "Кое лично местоимение от ед. ч. е пропуснато в текста.",
+      "responseType": "short",
+      "materialIds": [
+        "ASB-2024-MAIN-3-story-form",
+        "ASB-2024-MAIN-3-white-story"
+      ],
+      "images": [
+        "asb-2024-g3-q12.png"
+      ]
+    },
+    {
+      "id": "ASB-2024-3-13",
+      "title": "Представки в откъса за уредите на метеоролога",
+      "skills": [
+        "word-formation"
+      ],
+      "statement": "Препиши думите образувани с представка. Огради представката.",
+      "responseType": "marking",
+      "materialIds": [
+        "ASB-2024-MAIN-3-story-form",
+        "ASB-2024-MAIN-3-white-story",
+        "ASB-2024-MAIN-3-marked"
+      ],
+      "images": [
+        "asb-2024-g3-q13.png"
+      ]
+    },
+    {
+      "id": "ASB-2024-3-14",
+      "title": "Разпределяне на съществителни нарицателни имена по род",
+      "skills": [
+        "morphology"
+      ],
+      "statement": "Извади по две същ. нар. имена от м. р., ж. р. и ср. р.\n\nм. р. __________ __________\nж. р. __________ __________\nср. р __________ __________",
+      "responseType": "completion",
+      "materialIds": [
+        "ASB-2024-MAIN-3-story-form",
+        "ASB-2024-MAIN-3-white-story",
+        "ASB-2024-MAIN-3-marked"
+      ],
+      "images": [
+        "asb-2024-g3-q14.png"
+      ]
+    },
+    {
+      "id": "ASB-2024-3-15",
+      "title": "Пример за пряка реч без авторова реч",
+      "skills": [
+        "reading",
+        "syntax"
+      ],
+      "statement": "Извади пример за пряка реч /без авторова реч/.",
+      "responseType": "short",
+      "materialIds": [
+        "ASB-2024-MAIN-3-story-form",
+        "ASB-2024-MAIN-3-white-story",
+        "ASB-2024-MAIN-3-marked"
+      ],
+      "images": [
+        "asb-2024-g3-q15.png"
+      ]
+    },
+    {
+      "id": "ASB-2024-3-16",
+      "title": "Правопис на „сеитба“, „сделка“ и „сговор“",
+      "skills": [
+        "spelling"
+      ],
+      "statement": "На кой ред всички думи са написани вярно?",
+      "responseType": "choice",
+      "choices": [
+        {
+          "label": "А",
+          "text": "сдание, футбол, сватба;"
+        },
+        {
+          "label": "Б",
+          "text": "сборник, баскетбол, вършидба;"
+        },
+        {
+          "label": "В",
+          "text": "сеитба, сделка, сговор."
+        }
+      ],
+      "materialIds": [
+        "ASB-2024-MAIN-3-language"
+      ]
+    },
+    {
+      "id": "ASB-2024-3-17",
+      "title": "Правопис на думи с представки",
+      "skills": [
+        "spelling",
+        "word-formation"
+      ],
+      "statement": "На кой ред всички думи са написани вярно?",
+      "responseType": "choice",
+      "choices": [
+        {
+          "label": "А",
+          "text": "подход, отговор, згъвам;"
+        },
+        {
+          "label": "Б",
+          "text": "безстрашен, разчупя, подпис;"
+        },
+        {
+          "label": "В",
+          "text": "шчупя, згрешил, безсчет."
+        }
+      ],
+      "materialIds": [
+        "ASB-2024-MAIN-3-language"
+      ]
+    },
+    {
+      "id": "ASB-2024-3-18",
+      "title": "Рени като част на речта",
+      "skills": [
+        "morphology"
+      ],
+      "statement": "Кое е вярно за думата *Рени* като част на речта?",
+      "responseType": "choice",
+      "choices": [
+        {
+          "label": "А",
+          "text": "същ. соб. име, ж.р., мн.ч."
+        },
+        {
+          "label": "Б",
+          "text": "същ. соб. име, ж.р., ед.ч."
+        },
+        {
+          "label": "В",
+          "text": "същ. соб. име"
+        }
+      ],
+      "materialIds": [
+        "ASB-2024-MAIN-3-language"
+      ]
+    },
+    {
+      "id": "ASB-2024-3-19",
+      "title": "Сродните думи „вода“, „воденица“ и „водоем“",
+      "skills": [
+        "word-formation"
+      ],
+      "statement": "На кой ред всички думи са сродни?",
+      "responseType": "choice",
+      "choices": [
+        {
+          "label": "А",
+          "text": "мръсен, изцапан, гладен"
+        },
+        {
+          "label": "Б",
+          "text": "вода, воденица, водоем"
+        },
+        {
+          "label": "В",
+          "text": "студен, хладен, мразовит"
+        }
+      ],
+      "materialIds": [
+        "ASB-2024-MAIN-3-language"
+      ]
+    },
+    {
+      "id": "ASB-2024-3-20",
+      "title": "Правопис на прилагателни имена с „н“ и „нн“",
+      "skills": [
+        "spelling",
+        "morphology"
+      ],
+      "statement": "На кой ред всички прилагателни имена са написани правилно?",
+      "responseType": "choice",
+      "choices": [
+        {
+          "label": "А",
+          "text": "тънкостенна, конни, есени"
+        },
+        {
+          "label": "Б",
+          "text": "рожденна, искрени, всеотдайна"
+        },
+        {
+          "label": "В",
+          "text": "особено, свещено, бетонно"
+        }
+      ],
+      "materialIds": [
+        "ASB-2024-MAIN-3-language"
+      ]
+    },
+    {
+      "id": "ASB-2024-3-21",
+      "title": "Корен в думите „ожулен“, „ожулих“ и „жулене“",
+      "skills": [
+        "word-formation"
+      ],
+      "statement": "Кой е коренът в думите: *ожулен, ожулих, жулене* ?",
+      "responseType": "choice",
+      "choices": [
+        {
+          "label": "А",
+          "text": "ожул"
+        },
+        {
+          "label": "Б",
+          "text": "жулен"
+        },
+        {
+          "label": "В",
+          "text": "жул"
+        }
+      ],
+      "materialIds": [
+        "ASB-2024-MAIN-3-language"
+      ]
+    },
+    {
+      "id": "ASB-2024-3-22",
+      "title": "Правопис на „фъстък“, „буболечка“ и „въстание“",
+      "skills": [
+        "spelling"
+      ],
+      "statement": "На кой ред всички думи са написани вярно?",
+      "responseType": "choice",
+      "choices": [
+        {
+          "label": "А",
+          "text": "фастък, бубулечка, възтание"
+        },
+        {
+          "label": "Б",
+          "text": "фъстък, буболечка, въстание"
+        },
+        {
+          "label": "В",
+          "text": "фастък, буболечка, възстание"
+        }
+      ],
+      "materialIds": [
+        "ASB-2024-MAIN-3-language"
+      ]
+    },
+    {
+      "id": "ASB-2024-3-23",
+      "title": "Брой на представките в „изпоцапах“",
+      "skills": [
+        "word-formation"
+      ],
+      "statement": "Колко са представките в думата *изпоцапах*?",
+      "responseType": "choice",
+      "choices": [
+        {
+          "label": "А",
+          "text": "1"
+        },
+        {
+          "label": "Б",
+          "text": "2"
+        },
+        {
+          "label": "В",
+          "text": "3"
+        }
+      ],
+      "materialIds": [
+        "ASB-2024-MAIN-3-language"
+      ]
+    },
+    {
+      "id": "ASB-2024-3-24",
+      "title": "Правописни поправки в разговора между еленчето и котето",
+      "skills": [
+        "editing",
+        "spelling"
+      ],
+      "statement": "Открий и поправи правописните грешки. Препиши вярно сгрешените думи.\n\n— Ас — казъло еленчето. Защото храсчето били неговите рокца. То излязло иззат пряспата и се преближило към котето.\n\n— Няма дасе пудиграваш, че знаеш ли? — казало котето.\n\n— Аз несе подигравам. Много хубаво беше — казало еленчето.\n\n— Така може — казало котето. — Викаи още!",
+      "responseType": "correction",
+      "materialIds": [
+        "ASB-2024-MAIN-3-language"
+      ],
+      "images": [
+        "asb-2024-g3-q24.png"
+      ]
+    },
+    {
+      "id": "ASB-2024-4-01",
+      "title": "Професия на Валери Петров",
+      "skills": [
+        "reading",
+        "literature"
+      ],
+      "statement": "Кой е Валери Петров?",
+      "responseType": "short",
+      "materialIds": [
+        "ASB-2024-MAIN-4-biography-form",
+        "ASB-2024-MAIN-3-biography"
+      ],
+      "images": [
+        "asb-2024-g4-q1.png"
+      ]
+    },
+    {
+      "id": "ASB-2024-4-02",
+      "title": "Година на първата самостоятелна книга на Валери Петров",
+      "skills": [
+        "reading"
+      ],
+      "statement": "През коя година е издадена първата му самостоятелна книга?",
+      "responseType": "short",
+      "materialIds": [
+        "ASB-2024-MAIN-4-biography-form",
+        "ASB-2024-MAIN-3-biography"
+      ],
+      "images": [
+        "asb-2024-g4-q2.png"
+      ]
+    },
+    {
+      "id": "ASB-2024-4-03",
+      "title": "Смисълът на поезията според Валери Петров",
+      "skills": [
+        "reading",
+        "literature"
+      ],
+      "statement": "Какво казва творецът за поезията?",
+      "responseType": "short",
+      "materialIds": [
+        "ASB-2024-MAIN-4-biography-form",
+        "ASB-2024-MAIN-3-biography"
+      ],
+      "images": [
+        "asb-2024-g4-q3.png"
+      ]
+    },
+    {
+      "id": "ASB-2024-4-04",
+      "title": "Образование на Валери Петров",
+      "skills": [
+        "reading"
+      ],
+      "statement": "Какво образование получава Валери Петров?",
+      "responseType": "short",
+      "materialIds": [
+        "ASB-2024-MAIN-4-biography-form",
+        "ASB-2024-MAIN-3-biography"
+      ],
+      "images": [
+        "asb-2024-g4-q4.png"
+      ]
+    },
+    {
+      "id": "ASB-2024-4-05",
+      "title": "Вид по състав и главни части на маркираното изречение",
+      "skills": [
+        "syntax"
+      ],
+      "statement": "Определи вида на маркираното в текста изречение по състав. Извади главните му части.",
+      "responseType": "short",
+      "materialIds": [
+        "ASB-2024-MAIN-4-biography-form",
+        "ASB-2024-MAIN-3-biography"
+      ],
+      "images": [
+        "asb-2024-g4-q5.png"
+      ]
+    },
+    {
+      "id": "ASB-2024-4-06",
+      "title": "Съществителни имена от женски и среден род в изречението за мислите и чувствата",
+      "skills": [
+        "morphology"
+      ],
+      "statement": "От същото изречение извади същ. имена от ж. р. и ср. р.\n\nж. р. __________ __________ __________\nср. р. __________ __________ __________",
+      "responseType": "completion",
+      "materialIds": [
+        "ASB-2024-MAIN-4-biography-form",
+        "ASB-2024-MAIN-3-biography"
+      ],
+      "images": [
+        "asb-2024-g4-q6.png"
+      ]
+    },
+    {
+      "id": "ASB-2024-4-07",
+      "title": "Заглавие и автор на откъса",
+      "skills": [
+        "reading",
+        "literature"
+      ],
+      "statement": "От кое произведение и на кой автор е откъсът?",
+      "responseType": "short",
+      "materialIds": [
+        "ASB-2024-MAIN-4-story-form",
+        "ASB-2024-MAIN-3-white-story"
+      ],
+      "images": [
+        "asb-2024-g4-q7.png"
+      ]
+    },
+    {
+      "id": "ASB-2024-4-08",
+      "title": "Домът на метеоролога",
+      "skills": [
+        "reading",
+        "characters"
+      ],
+      "statement": "Къде живее метеорологът ?",
+      "responseType": "choice",
+      "choices": [
+        {
+          "label": "а",
+          "text": "високо в бялата планина;"
+        },
+        {
+          "label": "б",
+          "text": "високо в бялата гора;"
+        },
+        {
+          "label": "в",
+          "text": "високо до бялата скала."
+        }
+      ],
+      "materialIds": [
+        "ASB-2024-MAIN-4-story-form",
+        "ASB-2024-MAIN-3-white-story"
+      ]
+    },
+    {
+      "id": "ASB-2024-4-09",
+      "title": "Предлозите в стихотворението на метеоролога",
+      "skills": [
+        "reading",
+        "morphology"
+      ],
+      "statement": "Извадете предлозите от стихотворението.",
+      "responseType": "short",
+      "materialIds": [
+        "ASB-2024-MAIN-4-story-form",
+        "ASB-2024-MAIN-3-white-story"
+      ],
+      "images": [
+        "asb-2024-g4-q9.png"
+      ]
+    },
+    {
+      "id": "ASB-2024-4-10",
+      "title": "Епитетите в стихотворението на метеоролога",
+      "skills": [
+        "reading",
+        "devices"
+      ],
+      "statement": "Извадете епитетите от стихотворението.",
+      "responseType": "short",
+      "materialIds": [
+        "ASB-2024-MAIN-4-story-form",
+        "ASB-2024-MAIN-3-white-story"
+      ],
+      "images": [
+        "asb-2024-g4-q10.png"
+      ]
+    },
+    {
+      "id": "ASB-2024-4-11",
+      "title": "Глаголи и антоними в изречението за уредите",
+      "skills": [
+        "morphology",
+        "vocabulary"
+      ],
+      "statement": "От предложените изречения извади глаголите и напиши техните антоними.\n\n*Той излязъл навън, за да очисти своите уреди от снега, който ги бил затрупал.*",
+      "responseType": "short",
+      "materialIds": [
+        "ASB-2024-MAIN-4-story-form",
+        "ASB-2024-MAIN-3-white-story"
+      ],
+      "images": [
+        "asb-2024-g4-q11.png"
+      ]
+    },
+    {
+      "id": "ASB-2024-4-13",
+      "title": "Представки и корени в началото на „Бяла приказка“",
+      "skills": [
+        "word-formation"
+      ],
+      "statement": "Извади думите с представки. Определи тяхната представка и корен.\n\nдума | представка | корен\n________ | ________ | ________\n________ | ________ | ________\n________ | ________ | ________",
+      "responseType": "completion",
+      "materialIds": [
+        "ASB-2024-MAIN-4-story-form",
+        "ASB-2024-MAIN-3-white-story",
+        "ASB-2024-MAIN-3-marked"
+      ],
+      "images": [
+        "asb-2024-g4-q13.png"
+      ]
+    },
+    {
+      "id": "ASB-2024-4-14",
+      "title": "Разпределяне на прилагателни имена по род",
+      "skills": [
+        "morphology"
+      ],
+      "statement": "Извади по две прилагателни имена от м. р., ж. р. и ср. р.\n\nм. р. __________ __________\nж. р. __________ __________\nср. р __________ __________",
+      "responseType": "completion",
+      "materialIds": [
+        "ASB-2024-MAIN-4-story-form",
+        "ASB-2024-MAIN-3-white-story",
+        "ASB-2024-MAIN-3-marked"
+      ],
+      "images": [
+        "asb-2024-g4-q14.png"
+      ]
+    },
+    {
+      "id": "ASB-2024-4-15",
+      "title": "Брой на сложните изречения в първия абзац",
+      "skills": [
+        "reading",
+        "syntax"
+      ],
+      "statement": "Колко на брой са сложните изречения.",
+      "responseType": "short",
+      "materialIds": [
+        "ASB-2024-MAIN-4-story-form",
+        "ASB-2024-MAIN-3-white-story",
+        "ASB-2024-MAIN-3-marked"
+      ],
+      "images": [
+        "asb-2024-g4-q15.png"
+      ]
+    },
+    {
+      "id": "ASB-2024-4-16",
+      "title": "Правопис на „безспорен“, „анцуг“ и „абсолютно“",
+      "skills": [
+        "spelling"
+      ],
+      "statement": "На кой ред всички думи са написани вярно?",
+      "responseType": "choice",
+      "choices": [
+        {
+          "label": "А",
+          "text": "овца, небосфод, подтискам;"
+        },
+        {
+          "label": "Б",
+          "text": "конфитюр, калдъръм, двоомя се;"
+        },
+        {
+          "label": "В",
+          "text": "безспорен, анцуг, абсолютно."
+        }
+      ],
+      "materialIds": [
+        "ASB-2024-MAIN-3-language"
+      ]
+    },
+    {
+      "id": "ASB-2024-4-17",
+      "title": "Членуване на съществителни имена",
+      "skills": [
+        "spelling",
+        "morphology"
+      ],
+      "statement": "На кой ред съществителните имена са членувани правилно?",
+      "responseType": "choice",
+      "choices": [
+        {
+          "label": "А",
+          "text": "Мостта над малката рекичка се срути."
+        },
+        {
+          "label": "Б",
+          "text": "Свеща бавно догаряше."
+        },
+        {
+          "label": "В",
+          "text": "Разбойникът се готвеше да нападне пътника."
+        }
+      ],
+      "materialIds": [
+        "ASB-2024-MAIN-3-language"
+      ]
+    },
+    {
+      "id": "ASB-2024-4-18",
+      "title": "Думата „гора“ като подлог",
+      "skills": [
+        "syntax"
+      ],
+      "statement": "В кое изречение думата *гора* е подлог?",
+      "responseType": "choice",
+      "choices": [
+        {
+          "label": "А",
+          "text": "Шуми и пее старата гора."
+        },
+        {
+          "label": "Б",
+          "text": "Стадото бавно тръгна към гората."
+        },
+        {
+          "label": "В",
+          "text": "Йоан отиде в гората за гъби."
+        }
+      ],
+      "materialIds": [
+        "ASB-2024-MAIN-3-language"
+      ]
+    },
+    {
+      "id": "ASB-2024-4-19",
+      "title": "Цел на изказване в изречението „Затвори вратата.“",
+      "skills": [
+        "syntax"
+      ],
+      "statement": "Какво по цел на изказване е изречението: „ *Затвори вратата.*“ ?",
+      "responseType": "choice",
+      "choices": [
+        {
+          "label": "А",
+          "text": "съобщително"
+        },
+        {
+          "label": "Б",
+          "text": "подбудително"
+        },
+        {
+          "label": "В",
+          "text": "възклицателно"
+        }
+      ],
+      "materialIds": [
+        "ASB-2024-MAIN-3-language"
+      ]
+    },
+    {
+      "id": "ASB-2024-4-20",
+      "title": "Правопис на сложни думи",
+      "skills": [
+        "spelling",
+        "word-formation"
+      ],
+      "statement": "На кой ред всички сложни думи са написани правилно?",
+      "responseType": "choice",
+      "choices": [
+        {
+          "label": "А",
+          "text": "синьо – зелен, тъмнокос, помощник – директор"
+        },
+        {
+          "label": "Б",
+          "text": "жълтокафяв, бледо – зелен, ветропоказател"
+        },
+        {
+          "label": "В",
+          "text": "Асеновград, тъмносин, корабо – крушенец"
+        }
+      ],
+      "materialIds": [
+        "ASB-2024-MAIN-3-language"
+      ],
+      "images": [
+        "asb-2024-g4-q20.png"
+      ]
+    },
+    {
+      "id": "ASB-2024-4-21",
+      "title": "Думата „печиво“ като част на речта",
+      "skills": [
+        "morphology"
+      ],
+      "statement": "Каква част на речта е думата *печиво*?",
+      "responseType": "choice",
+      "choices": [
+        {
+          "label": "А",
+          "text": "прилагателно име"
+        },
+        {
+          "label": "Б",
+          "text": "глагол"
+        },
+        {
+          "label": "В",
+          "text": "съществително име"
+        }
+      ],
+      "materialIds": [
+        "ASB-2024-MAIN-3-language"
+      ]
+    },
+    {
+      "id": "ASB-2024-4-22",
+      "title": "Думи само с тесни гласни",
+      "skills": [
+        "phonetics"
+      ],
+      "statement": "На кой ред думите съдържат само тесни гласни?",
+      "responseType": "choice",
+      "choices": [
+        {
+          "label": "А",
+          "text": "петел, агне, телескоп"
+        },
+        {
+          "label": "Б",
+          "text": "тетрадка, бухал, обувки"
+        },
+        {
+          "label": "В",
+          "text": "ъгъл, кръстник, куб"
+        }
+      ],
+      "materialIds": [
+        "ASB-2024-MAIN-3-language"
+      ]
+    },
+    {
+      "id": "ASB-2024-4-23",
+      "title": "Членуване в изречението за компютъра",
+      "skills": [
+        "spelling",
+        "morphology"
+      ],
+      "statement": "На кой ред изречението е написано вярно?",
+      "responseType": "choice",
+      "choices": [
+        {
+          "label": "А",
+          "text": "Човекът сложи компютърът на шкафа."
+        },
+        {
+          "label": "Б",
+          "text": "Човекът сложи компютъра на шкафа."
+        },
+        {
+          "label": "В",
+          "text": "Човека сложи компютъра на шкафа."
+        }
+      ],
+      "materialIds": [
+        "ASB-2024-MAIN-3-language"
+      ]
+    },
+    {
+      "id": "ASB-2024-4-24",
+      "title": "Правописни поправки в разговора за издръжливостта",
+      "skills": [
+        "editing",
+        "spelling"
+      ],
+      "statement": "Открий и поправи правописните грешки. Препиши вярно сгрешените думи.\n\nКато се нагуворили, всички вдигнали глъви.\n\n— Ще видите, че ще издаржи! — казъло котето.\n\n— Вие, да видим, дали ще издържите! — казал метеурулогът.\n\n— Ще издържиме! Ще издържим! — развикали се всички.\n\nИ се пръснали в разни посоки, като уставили големия си и тъжен приятел дагледа слет тях.",
+      "responseType": "correction",
+      "materialIds": [
+        "ASB-2024-MAIN-3-language"
+      ],
+      "images": [
+        "asb-2024-g4-q24.png"
+      ]
+    }
+  ],
+  "appearances": [
+    {
+      "problemId": "ASB-2024-3-01",
+      "paperId": "ASB-2024-MAIN-3",
+      "position": "1",
+      "number": "1",
+      "primary": true,
+      "citations": [
+        {
+          "url": "https://smb-pleven.com/wp-content/uploads/2024/09/Az_sam_balgarche_3_klas_2024.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "pages": [
+            1
+          ],
+          "label": "Аз съм българче, 3. клас, №1, с. 1",
+          "documentId": "b995920cf5d24f34b55f7291427596a15c1c4e985548bce940a5cfa462db385d"
+        },
+        {
+          "url": "https://smb-pleven.com/wp-content/uploads/2024/09/Az_sam_balgarche_3_klas_2024.pdf#page=5",
+          "roles": [
+            "key"
+          ],
+          "pages": [
+            5
+          ],
+          "label": "Аз съм българче, 3. клас, №1, с. 5",
+          "documentId": "b995920cf5d24f34b55f7291427596a15c1c4e985548bce940a5cfa462db385d"
+        }
+      ],
+      "assessment": {
+        "basis": "official-key",
+        "mode": "direct",
+        "answer": "Роден на 22.04. 1920г. в гр. Варна.",
+        "maxPoints": 1,
+        "images": [
+          "asb-2024-g3-k1.png"
+        ],
+        "note": "The birthplace is transcribed from the provided biography and key."
+      }
+    },
+    {
+      "problemId": "ASB-2024-3-02",
+      "paperId": "ASB-2024-MAIN-3",
+      "position": "2",
+      "number": "2",
+      "primary": true,
+      "citations": [
+        {
+          "url": "https://smb-pleven.com/wp-content/uploads/2024/09/Az_sam_balgarche_3_klas_2024.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "pages": [
+            1
+          ],
+          "label": "Аз съм българче, 3. клас, №2, с. 1",
+          "documentId": "b995920cf5d24f34b55f7291427596a15c1c4e985548bce940a5cfa462db385d"
+        },
+        {
+          "url": "https://smb-pleven.com/wp-content/uploads/2024/09/Az_sam_balgarche_3_klas_2024.pdf#page=5",
+          "roles": [
+            "key"
+          ],
+          "pages": [
+            5
+          ],
+          "label": "Аз съм българче, 3. клас, №2, с. 5",
+          "documentId": "b995920cf5d24f34b55f7291427596a15c1c4e985548bce940a5cfa462db385d"
+        }
+      ],
+      "assessment": {
+        "basis": "official-key",
+        "mode": "human-assessment",
+        "answer": "Произведението е „Пет приказка“.",
+        "maxPoints": 1,
+        "images": [
+          "asb-2024-g3-k2.png"
+        ],
+        "conflict": "The biography names „Пет приказки“. The answer in the key reads „Пет приказка“."
+      }
+    },
+    {
+      "problemId": "ASB-2024-3-03",
+      "paperId": "ASB-2024-MAIN-3",
+      "position": "3",
+      "number": "3",
+      "primary": true,
+      "citations": [
+        {
+          "url": "https://smb-pleven.com/wp-content/uploads/2024/09/Az_sam_balgarche_3_klas_2024.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "pages": [
+            1
+          ],
+          "label": "Аз съм българче, 3. клас, №3, с. 1",
+          "documentId": "b995920cf5d24f34b55f7291427596a15c1c4e985548bce940a5cfa462db385d"
+        },
+        {
+          "url": "https://smb-pleven.com/wp-content/uploads/2024/09/Az_sam_balgarche_3_klas_2024.pdf#page=5",
+          "roles": [
+            "key"
+          ],
+          "pages": [
+            5
+          ],
+          "label": "Аз съм българче, 3. клас, №3, с. 5",
+          "documentId": "b995920cf5d24f34b55f7291427596a15c1c4e985548bce940a5cfa462db385d"
+        }
+      ],
+      "assessment": {
+        "basis": "official-key",
+        "mode": "direct",
+        "answer": "Книгата е „Птици към север“.",
+        "maxPoints": 1,
+        "images": [
+          "asb-2024-g3-k3.png"
+        ]
+      }
+    },
+    {
+      "problemId": "ASB-2024-3-04",
+      "paperId": "ASB-2024-MAIN-3",
+      "position": "4",
+      "number": "4",
+      "primary": true,
+      "citations": [
+        {
+          "url": "https://smb-pleven.com/wp-content/uploads/2024/09/Az_sam_balgarche_3_klas_2024.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "pages": [
+            1
+          ],
+          "label": "Аз съм българче, 3. клас, №4, с. 1",
+          "documentId": "b995920cf5d24f34b55f7291427596a15c1c4e985548bce940a5cfa462db385d"
+        },
+        {
+          "url": "https://smb-pleven.com/wp-content/uploads/2024/09/Az_sam_balgarche_3_klas_2024.pdf#page=5",
+          "roles": [
+            "key"
+          ],
+          "pages": [
+            5
+          ],
+          "label": "Аз съм българче, 3. клас, №4, с. 5",
+          "documentId": "b995920cf5d24f34b55f7291427596a15c1c4e985548bce940a5cfa462db385d"
+        }
+      ],
+      "assessment": {
+        "basis": "official-key",
+        "mode": "direct",
+        "answer": "На повече от 20/ двадесет езика.",
+        "maxPoints": 1,
+        "images": [
+          "asb-2024-g3-k4.png"
+        ]
+      }
+    },
+    {
+      "problemId": "ASB-2024-3-05",
+      "paperId": "ASB-2024-MAIN-3",
+      "position": "5",
+      "number": "5",
+      "primary": true,
+      "citations": [
+        {
+          "url": "https://smb-pleven.com/wp-content/uploads/2024/09/Az_sam_balgarche_3_klas_2024.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "pages": [
+            1
+          ],
+          "label": "Аз съм българче, 3. клас, №5, с. 1",
+          "documentId": "b995920cf5d24f34b55f7291427596a15c1c4e985548bce940a5cfa462db385d"
+        },
+        {
+          "url": "https://smb-pleven.com/wp-content/uploads/2024/09/Az_sam_balgarche_3_klas_2024.pdf#page=5",
+          "roles": [
+            "key",
+            "criteria"
+          ],
+          "pages": [
+            5
+          ],
+          "label": "Аз съм българче, 3. клас, №5, с. 5",
+          "documentId": "b995920cf5d24f34b55f7291427596a15c1c4e985548bce940a5cfa462db385d"
+        }
+      ],
+      "assessment": {
+        "basis": "official-key",
+        "mode": "human-assessment",
+        "answer": "книжка – ж. р., ед. ч.\nпукнатинка – ж. р., ед. ч.\nсеменцата – ср. р., мн. ч.",
+        "maxPoints": 5,
+        "images": [
+          "asb-2024-g3-k5.png"
+        ],
+        "criteria": [
+          {
+            "text": "3т. – за вярно извадено умалително",
+            "points": 3
+          },
+          {
+            "text": "2т – за правилно упределяне и на трите",
+            "points": 2
+          }
+        ]
+      }
+    },
+    {
+      "problemId": "ASB-2024-3-06",
+      "paperId": "ASB-2024-MAIN-3",
+      "position": "6",
+      "number": "6",
+      "primary": true,
+      "citations": [
+        {
+          "url": "https://smb-pleven.com/wp-content/uploads/2024/09/Az_sam_balgarche_3_klas_2024.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "pages": [
+            1
+          ],
+          "label": "Аз съм българче, 3. клас, №6, с. 1",
+          "documentId": "b995920cf5d24f34b55f7291427596a15c1c4e985548bce940a5cfa462db385d"
+        },
+        {
+          "url": "https://smb-pleven.com/wp-content/uploads/2024/09/Az_sam_balgarche_3_klas_2024.pdf#page=5",
+          "roles": [
+            "key",
+            "criteria"
+          ],
+          "pages": [
+            5
+          ],
+          "label": "Аз съм българче, 3. клас, №6, с. 5",
+          "documentId": "b995920cf5d24f34b55f7291427596a15c1c4e985548bce940a5cfa462db385d"
+        }
+      ],
+      "assessment": {
+        "basis": "official-key",
+        "mode": "direct",
+        "answer": "български, самостоятелна, бяла, българската, международния, детска",
+        "maxPoints": 6,
+        "images": [
+          "asb-2024-g3-k6.png"
+        ],
+        "criteria": [
+          {
+            "text": "за всяко прилагателно име по 1т."
+          }
+        ]
+      }
+    },
+    {
+      "problemId": "ASB-2024-3-07",
+      "paperId": "ASB-2024-MAIN-3",
+      "position": "7",
+      "number": "7",
+      "primary": true,
+      "citations": [
+        {
+          "url": "https://smb-pleven.com/wp-content/uploads/2024/09/Az_sam_balgarche_3_klas_2024.pdf#page=3",
+          "roles": [
+            "question"
+          ],
+          "pages": [
+            3
+          ],
+          "label": "Аз съм българче, 3. клас, №7, с. 3",
+          "documentId": "b995920cf5d24f34b55f7291427596a15c1c4e985548bce940a5cfa462db385d"
+        },
+        {
+          "url": "https://smb-pleven.com/wp-content/uploads/2024/09/Az_sam_balgarche_3_klas_2024.pdf#page=5",
+          "roles": [
+            "key",
+            "criteria"
+          ],
+          "pages": [
+            5
+          ],
+          "label": "Аз съм българче, 3. клас, №7, с. 5",
+          "documentId": "b995920cf5d24f34b55f7291427596a15c1c4e985548bce940a5cfa462db385d"
+        }
+      ],
+      "assessment": {
+        "basis": "official-key",
+        "mode": "direct",
+        "answer": "метеорологът и еленчето",
+        "maxPoints": 2,
+        "images": [
+          "asb-2024-g3-k7.png"
+        ],
+        "criteria": [
+          {
+            "text": "по 1т. за герой"
+          }
+        ]
+      }
+    },
+    {
+      "problemId": "ASB-2024-3-08",
+      "paperId": "ASB-2024-MAIN-3",
+      "position": "8",
+      "number": "8",
+      "primary": true,
+      "citations": [
+        {
+          "url": "https://smb-pleven.com/wp-content/uploads/2024/09/Az_sam_balgarche_3_klas_2024.pdf#page=3",
+          "roles": [
+            "question"
+          ],
+          "pages": [
+            3
+          ],
+          "label": "Аз съм българче, 3. клас, №8, с. 3",
+          "documentId": "b995920cf5d24f34b55f7291427596a15c1c4e985548bce940a5cfa462db385d"
+        },
+        {
+          "url": "https://smb-pleven.com/wp-content/uploads/2024/09/Az_sam_balgarche_3_klas_2024.pdf#page=5",
+          "roles": [
+            "key"
+          ],
+          "pages": [
+            5
+          ],
+          "label": "Аз съм българче, 3. клас, №8, с. 5",
+          "documentId": "b995920cf5d24f34b55f7291427596a15c1c4e985548bce940a5cfa462db385d"
+        }
+      ],
+      "assessment": {
+        "basis": "official-key",
+        "mode": "direct",
+        "answer": "А)",
+        "maxPoints": 1,
+        "correctChoice": "а",
+        "images": [
+          "asb-2024-g3-k8.png"
+        ],
+        "note": "The options use lowercase labels. The key prints the same letter in uppercase."
+      }
+    },
+    {
+      "problemId": "ASB-2024-3-09",
+      "paperId": "ASB-2024-MAIN-3",
+      "position": "9",
+      "number": "9",
+      "primary": true,
+      "citations": [
+        {
+          "url": "https://smb-pleven.com/wp-content/uploads/2024/09/Az_sam_balgarche_3_klas_2024.pdf#page=3",
+          "roles": [
+            "question"
+          ],
+          "pages": [
+            3
+          ],
+          "label": "Аз съм българче, 3. клас, №9, с. 3",
+          "documentId": "b995920cf5d24f34b55f7291427596a15c1c4e985548bce940a5cfa462db385d"
+        },
+        {
+          "url": "https://smb-pleven.com/wp-content/uploads/2024/09/Az_sam_balgarche_3_klas_2024.pdf#page=5",
+          "roles": [
+            "key",
+            "criteria"
+          ],
+          "pages": [
+            5
+          ],
+          "label": "Аз съм българче, 3. клас, №9, с. 5",
+          "documentId": "b995920cf5d24f34b55f7291427596a15c1c4e985548bce940a5cfa462db385d"
+        }
+      ],
+      "assessment": {
+        "basis": "official-key",
+        "mode": "direct",
+        "answer": "игли-мъгли;\nели-вали;\nден-освен;\nелен-мен.",
+        "maxPoints": 4,
+        "images": [
+          "asb-2024-g3-k9.png"
+        ],
+        "criteria": [
+          {
+            "text": "по 1т. за всяка двойка римувани думи"
+          }
+        ]
+      }
+    },
+    {
+      "problemId": "ASB-2024-3-10",
+      "paperId": "ASB-2024-MAIN-3",
+      "position": "10",
+      "number": "10",
+      "primary": true,
+      "citations": [
+        {
+          "url": "https://smb-pleven.com/wp-content/uploads/2024/09/Az_sam_balgarche_3_klas_2024.pdf#page=3",
+          "roles": [
+            "question"
+          ],
+          "pages": [
+            3
+          ],
+          "label": "Аз съм българче, 3. клас, №10, с. 3",
+          "documentId": "b995920cf5d24f34b55f7291427596a15c1c4e985548bce940a5cfa462db385d"
+        },
+        {
+          "url": "https://smb-pleven.com/wp-content/uploads/2024/09/Az_sam_balgarche_3_klas_2024.pdf#page=5",
+          "roles": [
+            "key"
+          ],
+          "pages": [
+            5
+          ],
+          "label": "Аз съм българче, 3. клас, №10, с. 5",
+          "documentId": "b995920cf5d24f34b55f7291427596a15c1c4e985548bce940a5cfa462db385d"
+        }
+      ],
+      "assessment": {
+        "basis": "official-key",
+        "mode": "human-assessment",
+        "answer": "В)",
+        "maxPoints": 1,
+        "correctChoice": "в",
+        "images": [
+          "asb-2024-g3-k10.png"
+        ],
+        "conflict": "The poem starts „Над капчука в игли,“ but the keyed option в starts „над капчука игли,“ without „в“.",
+        "note": "The options use lowercase labels. The key prints the same letter in uppercase."
+      }
+    },
+    {
+      "problemId": "ASB-2024-3-11",
+      "paperId": "ASB-2024-MAIN-3",
+      "position": "11",
+      "number": "11",
+      "primary": true,
+      "citations": [
+        {
+          "url": "https://smb-pleven.com/wp-content/uploads/2024/09/Az_sam_balgarche_3_klas_2024.pdf#page=3",
+          "roles": [
+            "question"
+          ],
+          "pages": [
+            3
+          ],
+          "label": "Аз съм българче, 3. клас, №11, с. 3",
+          "documentId": "b995920cf5d24f34b55f7291427596a15c1c4e985548bce940a5cfa462db385d"
+        },
+        {
+          "url": "https://smb-pleven.com/wp-content/uploads/2024/09/Az_sam_balgarche_3_klas_2024.pdf#page=5",
+          "roles": [
+            "key",
+            "criteria"
+          ],
+          "pages": [
+            5
+          ],
+          "label": "Аз съм българче, 3. клас, №11, с. 5",
+          "documentId": "b995920cf5d24f34b55f7291427596a15c1c4e985548bce940a5cfa462db385d"
+        }
+      ],
+      "assessment": {
+        "basis": "official-key",
+        "mode": "direct",
+        "answer": "бялата, малка, стар, свободно, тихия /метеорологическа, метеорологическо/",
+        "maxPoints": 5,
+        "images": [
+          "asb-2024-g3-k11.png"
+        ],
+        "criteria": [
+          {
+            "text": "по 1т. за всеки епитет"
+          }
+        ],
+        "alternatives": [
+          "бялата",
+          "малка",
+          "стар",
+          "свободно",
+          "тихия",
+          "метеорологическа",
+          "метеорологическо"
+        ],
+        "requiredCount": 5
+      }
+    },
+    {
+      "problemId": "ASB-2024-3-12",
+      "paperId": "ASB-2024-MAIN-3",
+      "position": "12",
+      "number": "12",
+      "primary": true,
+      "citations": [
+        {
+          "url": "https://smb-pleven.com/wp-content/uploads/2024/09/Az_sam_balgarche_3_klas_2024.pdf#page=3",
+          "roles": [
+            "question"
+          ],
+          "pages": [
+            3
+          ],
+          "label": "Аз съм българче, 3. клас, №12, с. 3",
+          "documentId": "b995920cf5d24f34b55f7291427596a15c1c4e985548bce940a5cfa462db385d"
+        },
+        {
+          "url": "https://smb-pleven.com/wp-content/uploads/2024/09/Az_sam_balgarche_3_klas_2024.pdf#page=5",
+          "roles": [
+            "key"
+          ],
+          "pages": [
+            5
+          ],
+          "label": "Аз съм българче, 3. клас, №12, с. 5",
+          "documentId": "b995920cf5d24f34b55f7291427596a15c1c4e985548bce940a5cfa462db385d"
+        }
+      ],
+      "assessment": {
+        "basis": "official-key",
+        "mode": "direct",
+        "answer": "Тя",
+        "maxPoints": 1,
+        "images": [
+          "asb-2024-g3-k12.png"
+        ]
+      }
+    },
+    {
+      "problemId": "ASB-2024-3-13",
+      "paperId": "ASB-2024-MAIN-3",
+      "position": "13",
+      "number": "13",
+      "primary": true,
+      "citations": [
+        {
+          "url": "https://smb-pleven.com/wp-content/uploads/2024/09/Az_sam_balgarche_3_klas_2024.pdf#page=3",
+          "roles": [
+            "question"
+          ],
+          "pages": [
+            3
+          ],
+          "label": "Аз съм българче, 3. клас, №13, с. 3",
+          "documentId": "b995920cf5d24f34b55f7291427596a15c1c4e985548bce940a5cfa462db385d"
+        },
+        {
+          "url": "https://smb-pleven.com/wp-content/uploads/2024/09/Az_sam_balgarche_3_klas_2024.pdf#page=5",
+          "roles": [
+            "key",
+            "criteria"
+          ],
+          "pages": [
+            5
+          ],
+          "label": "Аз съм българче, 3. клас, №13, с. 5",
+          "documentId": "b995920cf5d24f34b55f7291427596a15c1c4e985548bce940a5cfa462db385d"
+        }
+      ],
+      "assessment": {
+        "basis": "official-key",
+        "mode": "human-assessment",
+        "answer": "ИЗлязъл; Очисти; ЗАтрупал; ОТворил; ПОгледнеш; ЗАпитало",
+        "maxPoints": 6,
+        "images": [
+          "asb-2024-g3-k13.png"
+        ],
+        "criteria": [
+          {
+            "text": "за всяка дума с вярно оградена представка по 1 т."
+          }
+        ]
+      }
+    },
+    {
+      "problemId": "ASB-2024-3-14",
+      "paperId": "ASB-2024-MAIN-3",
+      "position": "14",
+      "number": "14",
+      "primary": true,
+      "citations": [
+        {
+          "url": "https://smb-pleven.com/wp-content/uploads/2024/09/Az_sam_balgarche_3_klas_2024.pdf#page=3",
+          "roles": [
+            "question"
+          ],
+          "pages": [
+            3
+          ],
+          "label": "Аз съм българче, 3. клас, №14, с. 3",
+          "documentId": "b995920cf5d24f34b55f7291427596a15c1c4e985548bce940a5cfa462db385d"
+        },
+        {
+          "url": "https://smb-pleven.com/wp-content/uploads/2024/09/Az_sam_balgarche_3_klas_2024.pdf#page=5",
+          "roles": [
+            "key",
+            "criteria"
+          ],
+          "pages": [
+            5
+          ],
+          "label": "Аз съм българче, 3. клас, №14, с. 5",
+          "documentId": "b995920cf5d24f34b55f7291427596a15c1c4e985548bce940a5cfa462db385d"
+        }
+      ],
+      "assessment": {
+        "basis": "official-key",
+        "mode": "human-assessment",
+        "answer": "м.р.– метеорологът, уреди, /снега, термометъра/\nж.р. – ски, полянката\nср.р. – децата, училището, /сандъчето, еленчето/",
+        "maxPoints": 6,
+        "images": [
+          "asb-2024-g3-k14.png"
+        ],
+        "criteria": [
+          {
+            "text": "по 1т. за всяко вярно същ. име"
+          }
+        ],
+        "components": [
+          {
+            "label": "м.р.",
+            "answer": "метеорологът, уреди, /снега, термометъра/"
+          },
+          {
+            "label": "ж.р.",
+            "answer": "ски, полянката"
+          },
+          {
+            "label": "ср.р.",
+            "answer": "децата, училището, /сандъчето, еленчето/"
+          }
+        ]
+      }
+    },
+    {
+      "problemId": "ASB-2024-3-15",
+      "paperId": "ASB-2024-MAIN-3",
+      "position": "15",
+      "number": "15",
+      "primary": true,
+      "citations": [
+        {
+          "url": "https://smb-pleven.com/wp-content/uploads/2024/09/Az_sam_balgarche_3_klas_2024.pdf#page=3",
+          "roles": [
+            "question"
+          ],
+          "pages": [
+            3
+          ],
+          "label": "Аз съм българче, 3. клас, №15, с. 3",
+          "documentId": "b995920cf5d24f34b55f7291427596a15c1c4e985548bce940a5cfa462db385d"
+        },
+        {
+          "url": "https://smb-pleven.com/wp-content/uploads/2024/09/Az_sam_balgarche_3_klas_2024.pdf#page=5",
+          "roles": [
+            "key"
+          ],
+          "pages": [
+            5
+          ],
+          "label": "Аз съм българче, 3. клас, №15, с. 5",
+          "documentId": "b995920cf5d24f34b55f7291427596a15c1c4e985548bce940a5cfa462db385d"
+        }
+      ],
+      "assessment": {
+        "basis": "official-key",
+        "mode": "human-assessment",
+        "answer": "- Децата от училището са дошли на ски. Бягай на полянката! Много интересно ще бъде!\nили\n- А термометъра няма ли да погледнеш?",
+        "maxPoints": 1,
+        "images": [
+          "asb-2024-g3-k15.png"
+        ],
+        "alternatives": [
+          "- Децата от училището са дошли на ски. Бягай на полянката! Много интересно ще бъде!",
+          "- А термометъра няма ли да погледнеш?"
+        ],
+        "requiredCount": 1
+      }
+    },
+    {
+      "problemId": "ASB-2024-3-16",
+      "paperId": "ASB-2024-MAIN-3",
+      "position": "16",
+      "number": "16",
+      "primary": true,
+      "citations": [
+        {
+          "url": "https://smb-pleven.com/wp-content/uploads/2024/09/Az_sam_balgarche_3_klas_2024.pdf#page=3",
+          "roles": [
+            "question"
+          ],
+          "pages": [
+            3
+          ],
+          "label": "Аз съм българче, 3. клас, №16, с. 3",
+          "documentId": "b995920cf5d24f34b55f7291427596a15c1c4e985548bce940a5cfa462db385d"
+        },
+        {
+          "url": "https://smb-pleven.com/wp-content/uploads/2024/09/Az_sam_balgarche_3_klas_2024.pdf#page=6",
+          "roles": [
+            "key"
+          ],
+          "pages": [
+            6
+          ],
+          "label": "Аз съм българче, 3. клас, №16, с. 6",
+          "documentId": "b995920cf5d24f34b55f7291427596a15c1c4e985548bce940a5cfa462db385d"
+        }
+      ],
+      "assessment": {
+        "basis": "official-key",
+        "mode": "direct",
+        "answer": "В)",
+        "maxPoints": 1,
+        "correctChoice": "В"
+      }
+    },
+    {
+      "problemId": "ASB-2024-3-17",
+      "paperId": "ASB-2024-MAIN-3",
+      "position": "17",
+      "number": "17",
+      "primary": true,
+      "citations": [
+        {
+          "url": "https://smb-pleven.com/wp-content/uploads/2024/09/Az_sam_balgarche_3_klas_2024.pdf#page=4",
+          "roles": [
+            "question"
+          ],
+          "pages": [
+            4
+          ],
+          "label": "Аз съм българче, 3. клас, №17, с. 4",
+          "documentId": "b995920cf5d24f34b55f7291427596a15c1c4e985548bce940a5cfa462db385d"
+        },
+        {
+          "url": "https://smb-pleven.com/wp-content/uploads/2024/09/Az_sam_balgarche_3_klas_2024.pdf#page=6",
+          "roles": [
+            "key"
+          ],
+          "pages": [
+            6
+          ],
+          "label": "Аз съм българче, 3. клас, №17, с. 6",
+          "documentId": "b995920cf5d24f34b55f7291427596a15c1c4e985548bce940a5cfa462db385d"
+        }
+      ],
+      "assessment": {
+        "basis": "official-key",
+        "mode": "direct",
+        "answer": "Б)",
+        "maxPoints": 1,
+        "correctChoice": "Б"
+      }
+    },
+    {
+      "problemId": "ASB-2024-3-18",
+      "paperId": "ASB-2024-MAIN-3",
+      "position": "18",
+      "number": "18",
+      "primary": true,
+      "citations": [
+        {
+          "url": "https://smb-pleven.com/wp-content/uploads/2024/09/Az_sam_balgarche_3_klas_2024.pdf#page=4",
+          "roles": [
+            "question"
+          ],
+          "pages": [
+            4
+          ],
+          "label": "Аз съм българче, 3. клас, №18, с. 4",
+          "documentId": "b995920cf5d24f34b55f7291427596a15c1c4e985548bce940a5cfa462db385d"
+        },
+        {
+          "url": "https://smb-pleven.com/wp-content/uploads/2024/09/Az_sam_balgarche_3_klas_2024.pdf#page=6",
+          "roles": [
+            "key"
+          ],
+          "pages": [
+            6
+          ],
+          "label": "Аз съм българче, 3. клас, №18, с. 6",
+          "documentId": "b995920cf5d24f34b55f7291427596a15c1c4e985548bce940a5cfa462db385d"
+        }
+      ],
+      "assessment": {
+        "basis": "official-key",
+        "mode": "human-assessment",
+        "answer": "В)",
+        "maxPoints": 1,
+        "correctChoice": "В",
+        "images": [
+          "asb-2024-g3-k18.png"
+        ],
+        "conflict": "The key gives В. Choice Б also identifies „Рени“ as a proper noun and adds feminine singular. The question does not explicitly exclude a fuller analysis."
+      }
+    },
+    {
+      "problemId": "ASB-2024-3-19",
+      "paperId": "ASB-2024-MAIN-3",
+      "position": "19",
+      "number": "19",
+      "primary": true,
+      "citations": [
+        {
+          "url": "https://smb-pleven.com/wp-content/uploads/2024/09/Az_sam_balgarche_3_klas_2024.pdf#page=4",
+          "roles": [
+            "question"
+          ],
+          "pages": [
+            4
+          ],
+          "label": "Аз съм българче, 3. клас, №19, с. 4",
+          "documentId": "b995920cf5d24f34b55f7291427596a15c1c4e985548bce940a5cfa462db385d"
+        },
+        {
+          "url": "https://smb-pleven.com/wp-content/uploads/2024/09/Az_sam_balgarche_3_klas_2024.pdf#page=6",
+          "roles": [
+            "key"
+          ],
+          "pages": [
+            6
+          ],
+          "label": "Аз съм българче, 3. клас, №19, с. 6",
+          "documentId": "b995920cf5d24f34b55f7291427596a15c1c4e985548bce940a5cfa462db385d"
+        }
+      ],
+      "assessment": {
+        "basis": "official-key",
+        "mode": "direct",
+        "answer": "Б)",
+        "maxPoints": 1,
+        "correctChoice": "Б"
+      }
+    },
+    {
+      "problemId": "ASB-2024-3-20",
+      "paperId": "ASB-2024-MAIN-3",
+      "position": "20",
+      "number": "20",
+      "primary": true,
+      "citations": [
+        {
+          "url": "https://smb-pleven.com/wp-content/uploads/2024/09/Az_sam_balgarche_3_klas_2024.pdf#page=4",
+          "roles": [
+            "question"
+          ],
+          "pages": [
+            4
+          ],
+          "label": "Аз съм българче, 3. клас, №20, с. 4",
+          "documentId": "b995920cf5d24f34b55f7291427596a15c1c4e985548bce940a5cfa462db385d"
+        },
+        {
+          "url": "https://smb-pleven.com/wp-content/uploads/2024/09/Az_sam_balgarche_3_klas_2024.pdf#page=6",
+          "roles": [
+            "key"
+          ],
+          "pages": [
+            6
+          ],
+          "label": "Аз съм българче, 3. клас, №20, с. 6",
+          "documentId": "b995920cf5d24f34b55f7291427596a15c1c4e985548bce940a5cfa462db385d"
+        }
+      ],
+      "assessment": {
+        "basis": "official-key",
+        "mode": "direct",
+        "answer": "В)",
+        "maxPoints": 1,
+        "correctChoice": "В"
+      }
+    },
+    {
+      "problemId": "ASB-2024-3-21",
+      "paperId": "ASB-2024-MAIN-3",
+      "position": "21",
+      "number": "21",
+      "primary": true,
+      "citations": [
+        {
+          "url": "https://smb-pleven.com/wp-content/uploads/2024/09/Az_sam_balgarche_3_klas_2024.pdf#page=4",
+          "roles": [
+            "question"
+          ],
+          "pages": [
+            4
+          ],
+          "label": "Аз съм българче, 3. клас, №21, с. 4",
+          "documentId": "b995920cf5d24f34b55f7291427596a15c1c4e985548bce940a5cfa462db385d"
+        },
+        {
+          "url": "https://smb-pleven.com/wp-content/uploads/2024/09/Az_sam_balgarche_3_klas_2024.pdf#page=6",
+          "roles": [
+            "key"
+          ],
+          "pages": [
+            6
+          ],
+          "label": "Аз съм българче, 3. клас, №21, с. 6",
+          "documentId": "b995920cf5d24f34b55f7291427596a15c1c4e985548bce940a5cfa462db385d"
+        }
+      ],
+      "assessment": {
+        "basis": "official-key",
+        "mode": "direct",
+        "answer": "В)",
+        "maxPoints": 1,
+        "correctChoice": "В"
+      }
+    },
+    {
+      "problemId": "ASB-2024-3-22",
+      "paperId": "ASB-2024-MAIN-3",
+      "position": "22",
+      "number": "22",
+      "primary": true,
+      "citations": [
+        {
+          "url": "https://smb-pleven.com/wp-content/uploads/2024/09/Az_sam_balgarche_3_klas_2024.pdf#page=4",
+          "roles": [
+            "question"
+          ],
+          "pages": [
+            4
+          ],
+          "label": "Аз съм българче, 3. клас, №22, с. 4",
+          "documentId": "b995920cf5d24f34b55f7291427596a15c1c4e985548bce940a5cfa462db385d"
+        },
+        {
+          "url": "https://smb-pleven.com/wp-content/uploads/2024/09/Az_sam_balgarche_3_klas_2024.pdf#page=6",
+          "roles": [
+            "key"
+          ],
+          "pages": [
+            6
+          ],
+          "label": "Аз съм българче, 3. клас, №22, с. 6",
+          "documentId": "b995920cf5d24f34b55f7291427596a15c1c4e985548bce940a5cfa462db385d"
+        }
+      ],
+      "assessment": {
+        "basis": "official-key",
+        "mode": "direct",
+        "answer": "Б)",
+        "maxPoints": 1,
+        "correctChoice": "Б"
+      }
+    },
+    {
+      "problemId": "ASB-2024-3-23",
+      "paperId": "ASB-2024-MAIN-3",
+      "position": "23",
+      "number": "23",
+      "primary": true,
+      "citations": [
+        {
+          "url": "https://smb-pleven.com/wp-content/uploads/2024/09/Az_sam_balgarche_3_klas_2024.pdf#page=4",
+          "roles": [
+            "question"
+          ],
+          "pages": [
+            4
+          ],
+          "label": "Аз съм българче, 3. клас, №23, с. 4",
+          "documentId": "b995920cf5d24f34b55f7291427596a15c1c4e985548bce940a5cfa462db385d"
+        },
+        {
+          "url": "https://smb-pleven.com/wp-content/uploads/2024/09/Az_sam_balgarche_3_klas_2024.pdf#page=6",
+          "roles": [
+            "key"
+          ],
+          "pages": [
+            6
+          ],
+          "label": "Аз съм българче, 3. клас, №23, с. 6",
+          "documentId": "b995920cf5d24f34b55f7291427596a15c1c4e985548bce940a5cfa462db385d"
+        }
+      ],
+      "assessment": {
+        "basis": "official-key",
+        "mode": "direct",
+        "answer": "Б)",
+        "maxPoints": 1,
+        "correctChoice": "Б"
+      }
+    },
+    {
+      "problemId": "ASB-2024-3-24",
+      "paperId": "ASB-2024-MAIN-3",
+      "position": "24",
+      "number": "24",
+      "primary": true,
+      "citations": [
+        {
+          "url": "https://smb-pleven.com/wp-content/uploads/2024/09/Az_sam_balgarche_3_klas_2024.pdf#page=4",
+          "roles": [
+            "question"
+          ],
+          "pages": [
+            4
+          ],
+          "label": "Аз съм българче, 3. клас, №24, с. 4",
+          "documentId": "b995920cf5d24f34b55f7291427596a15c1c4e985548bce940a5cfa462db385d"
+        },
+        {
+          "url": "https://smb-pleven.com/wp-content/uploads/2024/09/Az_sam_balgarche_3_klas_2024.pdf#page=6",
+          "roles": [
+            "key",
+            "criteria"
+          ],
+          "pages": [
+            6
+          ],
+          "label": "Аз съм българче, 3. клас, №24, с. 6",
+          "documentId": "b995920cf5d24f34b55f7291427596a15c1c4e985548bce940a5cfa462db385d"
+        }
+      ],
+      "assessment": {
+        "basis": "official-key",
+        "mode": "human-assessment",
+        "answer": "аЗ, казАло, храсТчето, роГца, иззаД, птУближили, да се, пОдиграваш, не се, викаЙ",
+        "maxPoints": 10,
+        "images": [
+          "asb-2024-g3-k24.png"
+        ],
+        "criteria": [
+          {
+            "text": "по 1т. за всяка вярна поправка"
+          }
+        ],
+        "conflict": "The prompt has „преближило“. The sixth correction in the key reads „птУближили“, changing both the stem and the ending. Check the printed replacement with the organizer."
+      }
+    },
+    {
+      "problemId": "ASB-2024-4-01",
+      "paperId": "ASB-2024-MAIN-4",
+      "position": "1",
+      "number": "1",
+      "primary": true,
+      "citations": [
+        {
+          "url": "https://smb-pleven.com/wp-content/uploads/2024/09/Az_sam_bylgarche_4_klas_2024.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "pages": [
+            1
+          ],
+          "label": "Аз съм българче, 4. клас, №1, с. 1",
+          "documentId": "c50ec84b6055a3242171799015a90a24c4ffd28a7115d1c95e21af08f07201fd"
+        },
+        {
+          "url": "https://smb-pleven.com/wp-content/uploads/2024/09/Az_sam_bylgarche_4_klas_2024.pdf#page=5",
+          "roles": [
+            "key"
+          ],
+          "pages": [
+            5
+          ],
+          "label": "Аз съм българче, 4. клас, №1, с. 5",
+          "documentId": "c50ec84b6055a3242171799015a90a24c4ffd28a7115d1c95e21af08f07201fd"
+        }
+      ],
+      "assessment": {
+        "basis": "official-key",
+        "mode": "direct",
+        "answer": "Валери Петров е български поет и писател.",
+        "maxPoints": 1,
+        "images": [
+          "asb-2024-g4-k1.png"
+        ]
+      }
+    },
+    {
+      "problemId": "ASB-2024-4-02",
+      "paperId": "ASB-2024-MAIN-4",
+      "position": "2",
+      "number": "2",
+      "primary": true,
+      "citations": [
+        {
+          "url": "https://smb-pleven.com/wp-content/uploads/2024/09/Az_sam_bylgarche_4_klas_2024.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "pages": [
+            1
+          ],
+          "label": "Аз съм българче, 4. клас, №2, с. 1",
+          "documentId": "c50ec84b6055a3242171799015a90a24c4ffd28a7115d1c95e21af08f07201fd"
+        },
+        {
+          "url": "https://smb-pleven.com/wp-content/uploads/2024/09/Az_sam_bylgarche_4_klas_2024.pdf#page=5",
+          "roles": [
+            "key"
+          ],
+          "pages": [
+            5
+          ],
+          "label": "Аз съм българче, 4. клас, №2, с. 5",
+          "documentId": "c50ec84b6055a3242171799015a90a24c4ffd28a7115d1c95e21af08f07201fd"
+        }
+      ],
+      "assessment": {
+        "basis": "official-key",
+        "mode": "direct",
+        "answer": "През 1935г..",
+        "maxPoints": 1,
+        "images": [
+          "asb-2024-g4-k2.png"
+        ]
+      }
+    },
+    {
+      "problemId": "ASB-2024-4-03",
+      "paperId": "ASB-2024-MAIN-4",
+      "position": "3",
+      "number": "3",
+      "primary": true,
+      "citations": [
+        {
+          "url": "https://smb-pleven.com/wp-content/uploads/2024/09/Az_sam_bylgarche_4_klas_2024.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "pages": [
+            1
+          ],
+          "label": "Аз съм българче, 4. клас, №3, с. 1",
+          "documentId": "c50ec84b6055a3242171799015a90a24c4ffd28a7115d1c95e21af08f07201fd"
+        },
+        {
+          "url": "https://smb-pleven.com/wp-content/uploads/2024/09/Az_sam_bylgarche_4_klas_2024.pdf#page=5",
+          "roles": [
+            "key"
+          ],
+          "pages": [
+            5
+          ],
+          "label": "Аз съм българче, 4. клас, №3, с. 5",
+          "documentId": "c50ec84b6055a3242171799015a90a24c4ffd28a7115d1c95e21af08f07201fd"
+        }
+      ],
+      "assessment": {
+        "basis": "official-key",
+        "mode": "human-assessment",
+        "answer": "Поезията е царство на красотата, а красотата и добротата вървят ръка за ръка.",
+        "maxPoints": 1,
+        "images": [
+          "asb-2024-g4-k3.png"
+        ]
+      }
+    },
+    {
+      "problemId": "ASB-2024-4-04",
+      "paperId": "ASB-2024-MAIN-4",
+      "position": "4",
+      "number": "4",
+      "primary": true,
+      "citations": [
+        {
+          "url": "https://smb-pleven.com/wp-content/uploads/2024/09/Az_sam_bylgarche_4_klas_2024.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "pages": [
+            1
+          ],
+          "label": "Аз съм българче, 4. клас, №4, с. 1",
+          "documentId": "c50ec84b6055a3242171799015a90a24c4ffd28a7115d1c95e21af08f07201fd"
+        },
+        {
+          "url": "https://smb-pleven.com/wp-content/uploads/2024/09/Az_sam_bylgarche_4_klas_2024.pdf#page=5",
+          "roles": [
+            "key"
+          ],
+          "pages": [
+            5
+          ],
+          "label": "Аз съм българче, 4. клас, №4, с. 5",
+          "documentId": "c50ec84b6055a3242171799015a90a24c4ffd28a7115d1c95e21af08f07201fd"
+        }
+      ],
+      "assessment": {
+        "basis": "official-key",
+        "mode": "direct",
+        "answer": "Завършва медицина.",
+        "maxPoints": 1,
+        "images": [
+          "asb-2024-g4-k4.png"
+        ]
+      }
+    },
+    {
+      "problemId": "ASB-2024-4-05",
+      "paperId": "ASB-2024-MAIN-4",
+      "position": "5",
+      "number": "5",
+      "primary": true,
+      "citations": [
+        {
+          "url": "https://smb-pleven.com/wp-content/uploads/2024/09/Az_sam_bylgarche_4_klas_2024.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "pages": [
+            1
+          ],
+          "label": "Аз съм българче, 4. клас, №5, с. 1",
+          "documentId": "c50ec84b6055a3242171799015a90a24c4ffd28a7115d1c95e21af08f07201fd"
+        },
+        {
+          "url": "https://smb-pleven.com/wp-content/uploads/2024/09/Az_sam_bylgarche_4_klas_2024.pdf#page=5",
+          "roles": [
+            "key"
+          ],
+          "pages": [
+            5
+          ],
+          "label": "Аз съм българче, 4. клас, №5, с. 5",
+          "documentId": "c50ec84b6055a3242171799015a90a24c4ffd28a7115d1c95e21af08f07201fd"
+        }
+      ],
+      "assessment": {
+        "basis": "official-key",
+        "mode": "direct",
+        "answer": "Изречението е сложно по състав.\nподлози - мислите, чувствата\nсказуеми – намират, да пуснат",
+        "maxPoints": 5,
+        "images": [
+          "asb-2024-g4-k5.png"
+        ],
+        "components": [
+          {
+            "label": "вид по състав",
+            "answer": "Изречението е сложно по състав.",
+            "points": 1
+          },
+          {
+            "label": "подлози",
+            "answer": "мислите, чувствата",
+            "points": 2
+          },
+          {
+            "label": "сказуеми",
+            "answer": "намират, да пуснат",
+            "points": 2
+          }
+        ]
+      }
+    },
+    {
+      "problemId": "ASB-2024-4-06",
+      "paperId": "ASB-2024-MAIN-4",
+      "position": "6",
+      "number": "6",
+      "primary": true,
+      "citations": [
+        {
+          "url": "https://smb-pleven.com/wp-content/uploads/2024/09/Az_sam_bylgarche_4_klas_2024.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "pages": [
+            1
+          ],
+          "label": "Аз съм българче, 4. клас, №6, с. 1",
+          "documentId": "c50ec84b6055a3242171799015a90a24c4ffd28a7115d1c95e21af08f07201fd"
+        },
+        {
+          "url": "https://smb-pleven.com/wp-content/uploads/2024/09/Az_sam_bylgarche_4_klas_2024.pdf#page=5",
+          "roles": [
+            "key",
+            "criteria"
+          ],
+          "pages": [
+            5
+          ],
+          "label": "Аз съм българче, 4. клас, №6, с. 5",
+          "documentId": "c50ec84b6055a3242171799015a90a24c4ffd28a7115d1c95e21af08f07201fd"
+        }
+      ],
+      "assessment": {
+        "basis": "official-key",
+        "mode": "human-assessment",
+        "answer": "ж.р. – мислите, пукнатинка, душата\nср.р. – чувствата, семенцето, доброто",
+        "maxPoints": 6,
+        "images": [
+          "asb-2024-g4-k6.png"
+        ],
+        "criteria": [
+          {
+            "text": "за всяко съществително име по 1т."
+          }
+        ],
+        "conflict": "The emphasized sentence has „семенцата“ in the plural. The neuter list in the key has the singular „семенцето“.",
+        "components": [
+          {
+            "label": "ж.р.",
+            "answer": "мислите, пукнатинка, душата"
+          },
+          {
+            "label": "ср.р.",
+            "answer": "чувствата, семенцето, доброто"
+          }
+        ]
+      }
+    },
+    {
+      "problemId": "ASB-2024-4-07",
+      "paperId": "ASB-2024-MAIN-4",
+      "position": "7",
+      "number": "7",
+      "primary": true,
+      "citations": [
+        {
+          "url": "https://smb-pleven.com/wp-content/uploads/2024/09/Az_sam_bylgarche_4_klas_2024.pdf#page=3",
+          "roles": [
+            "question"
+          ],
+          "pages": [
+            3,
+            2
+          ],
+          "label": "Аз съм българче, 4. клас, №7, с. 3, 2",
+          "documentId": "c50ec84b6055a3242171799015a90a24c4ffd28a7115d1c95e21af08f07201fd"
+        },
+        {
+          "url": "https://smb-pleven.com/wp-content/uploads/2024/09/Az_sam_bylgarche_4_klas_2024.pdf#page=5",
+          "roles": [
+            "key",
+            "criteria"
+          ],
+          "pages": [
+            5
+          ],
+          "label": "Аз съм българче, 4. клас, №7, с. 5",
+          "documentId": "c50ec84b6055a3242171799015a90a24c4ffd28a7115d1c95e21af08f07201fd"
+        }
+      ],
+      "assessment": {
+        "basis": "official-key",
+        "mode": "direct",
+        "answer": "Откъсът е от „Бяла приказка“ на Валери Петров",
+        "maxPoints": 2,
+        "images": [
+          "asb-2024-g4-k7.png"
+        ],
+        "criteria": [
+          {
+            "text": "по 1т. за подчертаните думи"
+          }
+        ],
+        "components": [
+          {
+            "label": "произведение",
+            "answer": "„Бяла приказка“",
+            "points": 1
+          },
+          {
+            "label": "автор",
+            "answer": "Валери Петров",
+            "points": 1
+          }
+        ]
+      }
+    },
+    {
+      "problemId": "ASB-2024-4-08",
+      "paperId": "ASB-2024-MAIN-4",
+      "position": "8",
+      "number": "8",
+      "primary": true,
+      "citations": [
+        {
+          "url": "https://smb-pleven.com/wp-content/uploads/2024/09/Az_sam_bylgarche_4_klas_2024.pdf#page=3",
+          "roles": [
+            "question"
+          ],
+          "pages": [
+            3,
+            2
+          ],
+          "label": "Аз съм българче, 4. клас, №8, с. 3, 2",
+          "documentId": "c50ec84b6055a3242171799015a90a24c4ffd28a7115d1c95e21af08f07201fd"
+        },
+        {
+          "url": "https://smb-pleven.com/wp-content/uploads/2024/09/Az_sam_bylgarche_4_klas_2024.pdf#page=5",
+          "roles": [
+            "key"
+          ],
+          "pages": [
+            5
+          ],
+          "label": "Аз съм българче, 4. клас, №8, с. 5",
+          "documentId": "c50ec84b6055a3242171799015a90a24c4ffd28a7115d1c95e21af08f07201fd"
+        }
+      ],
+      "assessment": {
+        "basis": "official-key",
+        "mode": "direct",
+        "answer": "А)",
+        "maxPoints": 1,
+        "correctChoice": "а",
+        "images": [
+          "asb-2024-g4-k8.png"
+        ],
+        "note": "The options use lowercase labels. The key prints the same letter in uppercase."
+      }
+    },
+    {
+      "problemId": "ASB-2024-4-09",
+      "paperId": "ASB-2024-MAIN-4",
+      "position": "9",
+      "number": "9",
+      "primary": true,
+      "citations": [
+        {
+          "url": "https://smb-pleven.com/wp-content/uploads/2024/09/Az_sam_bylgarche_4_klas_2024.pdf#page=3",
+          "roles": [
+            "question"
+          ],
+          "pages": [
+            3,
+            2
+          ],
+          "label": "Аз съм българче, 4. клас, №9, с. 3, 2",
+          "documentId": "c50ec84b6055a3242171799015a90a24c4ffd28a7115d1c95e21af08f07201fd"
+        },
+        {
+          "url": "https://smb-pleven.com/wp-content/uploads/2024/09/Az_sam_bylgarche_4_klas_2024.pdf#page=5",
+          "roles": [
+            "key",
+            "criteria"
+          ],
+          "pages": [
+            5
+          ],
+          "label": "Аз съм българче, 4. клас, №9, с. 5",
+          "documentId": "c50ec84b6055a3242171799015a90a24c4ffd28a7115d1c95e21af08f07201fd"
+        }
+      ],
+      "assessment": {
+        "basis": "official-key",
+        "mode": "human-assessment",
+        "answer": "над, след, по, през, от",
+        "maxPoints": 5,
+        "images": [
+          "asb-2024-g4-k9.png"
+        ],
+        "criteria": [
+          {
+            "text": "по 1т. за всеки предлог"
+          }
+        ],
+        "conflict": "The poem prints „Над капчука в игли,“ and „сред парцали мъгли,“. The key lists „след“ instead of „сред“ and omits „в“."
+      }
+    },
+    {
+      "problemId": "ASB-2024-4-10",
+      "paperId": "ASB-2024-MAIN-4",
+      "position": "10",
+      "number": "10",
+      "primary": true,
+      "citations": [
+        {
+          "url": "https://smb-pleven.com/wp-content/uploads/2024/09/Az_sam_bylgarche_4_klas_2024.pdf#page=3",
+          "roles": [
+            "question"
+          ],
+          "pages": [
+            3,
+            2
+          ],
+          "label": "Аз съм българче, 4. клас, №10, с. 3, 2",
+          "documentId": "c50ec84b6055a3242171799015a90a24c4ffd28a7115d1c95e21af08f07201fd"
+        },
+        {
+          "url": "https://smb-pleven.com/wp-content/uploads/2024/09/Az_sam_bylgarche_4_klas_2024.pdf#page=5",
+          "roles": [
+            "key",
+            "criteria"
+          ],
+          "pages": [
+            5
+          ],
+          "label": "Аз съм българче, 4. клас, №10, с. 5",
+          "documentId": "c50ec84b6055a3242171799015a90a24c4ffd28a7115d1c95e21af08f07201fd"
+        }
+      ],
+      "assessment": {
+        "basis": "official-key",
+        "mode": "direct",
+        "answer": "заспали, малък",
+        "maxPoints": 2,
+        "images": [
+          "asb-2024-g4-k10.png"
+        ],
+        "criteria": [
+          {
+            "text": "1т. за всеки епитет"
+          }
+        ]
+      }
+    },
+    {
+      "problemId": "ASB-2024-4-11",
+      "paperId": "ASB-2024-MAIN-4",
+      "position": "11",
+      "number": "11",
+      "primary": true,
+      "citations": [
+        {
+          "url": "https://smb-pleven.com/wp-content/uploads/2024/09/Az_sam_bylgarche_4_klas_2024.pdf#page=3",
+          "roles": [
+            "question"
+          ],
+          "pages": [
+            3,
+            2
+          ],
+          "label": "Аз съм българче, 4. клас, №11, с. 3, 2",
+          "documentId": "c50ec84b6055a3242171799015a90a24c4ffd28a7115d1c95e21af08f07201fd"
+        },
+        {
+          "url": "https://smb-pleven.com/wp-content/uploads/2024/09/Az_sam_bylgarche_4_klas_2024.pdf#page=5",
+          "roles": [
+            "key",
+            "criteria"
+          ],
+          "pages": [
+            5
+          ],
+          "label": "Аз съм българче, 4. клас, №11, с. 5",
+          "documentId": "c50ec84b6055a3242171799015a90a24c4ffd28a7115d1c95e21af08f07201fd"
+        }
+      ],
+      "assessment": {
+        "basis": "official-key",
+        "mode": "human-assessment",
+        "answer": "излязъл – влязъл;\nда очисти – да оцапа; затрупал – оттрупал",
+        "maxPoints": 3,
+        "images": [
+          "asb-2024-g4-k11.png"
+        ],
+        "criteria": [
+          {
+            "text": "за всяка двойка по 1 т."
+          }
+        ]
+      }
+    },
+    {
+      "problemId": "ASB-2024-3-12",
+      "paperId": "ASB-2024-MAIN-4",
+      "position": "12",
+      "number": "12",
+      "primary": false,
+      "citations": [
+        {
+          "url": "https://smb-pleven.com/wp-content/uploads/2024/09/Az_sam_bylgarche_4_klas_2024.pdf#page=3",
+          "roles": [
+            "question"
+          ],
+          "pages": [
+            3,
+            2
+          ],
+          "label": "Аз съм българче, 4. клас, №12, с. 3, 2",
+          "documentId": "c50ec84b6055a3242171799015a90a24c4ffd28a7115d1c95e21af08f07201fd"
+        },
+        {
+          "url": "https://smb-pleven.com/wp-content/uploads/2024/09/Az_sam_bylgarche_4_klas_2024.pdf#page=5",
+          "roles": [
+            "key"
+          ],
+          "pages": [
+            5
+          ],
+          "label": "Аз съм българче, 4. клас, №12, с. 5",
+          "documentId": "c50ec84b6055a3242171799015a90a24c4ffd28a7115d1c95e21af08f07201fd"
+        }
+      ],
+      "assessment": {
+        "basis": "official-key",
+        "mode": "direct",
+        "answer": "Тя",
+        "maxPoints": 1,
+        "images": [
+          "asb-2024-g4-k12.png"
+        ]
+      },
+      "presentation": {
+        "statement": "Кое лично местоимение от ед. ч. е пропуснато в текста.",
+        "responseType": "short",
+        "materialIds": [
+          "ASB-2024-MAIN-4-story-form",
+          "ASB-2024-MAIN-3-white-story"
+        ],
+        "images": [
+          "asb-2024-g4-q12.png"
+        ]
+      }
+    },
+    {
+      "problemId": "ASB-2024-4-13",
+      "paperId": "ASB-2024-MAIN-4",
+      "position": "13",
+      "number": "13",
+      "primary": true,
+      "citations": [
+        {
+          "url": "https://smb-pleven.com/wp-content/uploads/2024/09/Az_sam_bylgarche_4_klas_2024.pdf#page=3",
+          "roles": [
+            "question"
+          ],
+          "pages": [
+            3,
+            2
+          ],
+          "label": "Аз съм българче, 4. клас, №13, с. 3, 2",
+          "documentId": "c50ec84b6055a3242171799015a90a24c4ffd28a7115d1c95e21af08f07201fd"
+        },
+        {
+          "url": "https://smb-pleven.com/wp-content/uploads/2024/09/Az_sam_bylgarche_4_klas_2024.pdf#page=5",
+          "roles": [
+            "key",
+            "criteria"
+          ],
+          "pages": [
+            5
+          ],
+          "label": "Аз съм българче, 4. клас, №13, с. 5",
+          "documentId": "c50ec84b6055a3242171799015a90a24c4ffd28a7115d1c95e21af08f07201fd"
+        }
+      ],
+      "assessment": {
+        "basis": "official-key",
+        "mode": "human-assessment",
+        "answer": "оставало- о-став;\nнамислил – на-сисл;\nзапочнало – за-поч.",
+        "maxPoints": 6,
+        "images": [
+          "asb-2024-g4-k13.png"
+        ],
+        "criteria": [
+          {
+            "text": "за всяка представка по 1т. и за всеки корен по 1т."
+          }
+        ],
+        "conflict": "The root „сисл“ printed for „намислил“ does not occur in that word. The shaded paragraph uses „започвало“, while the key gives „започнало“."
+      }
+    },
+    {
+      "problemId": "ASB-2024-4-14",
+      "paperId": "ASB-2024-MAIN-4",
+      "position": "14",
+      "number": "14",
+      "primary": true,
+      "citations": [
+        {
+          "url": "https://smb-pleven.com/wp-content/uploads/2024/09/Az_sam_bylgarche_4_klas_2024.pdf#page=3",
+          "roles": [
+            "question"
+          ],
+          "pages": [
+            3,
+            2
+          ],
+          "label": "Аз съм българче, 4. клас, №14, с. 3, 2",
+          "documentId": "c50ec84b6055a3242171799015a90a24c4ffd28a7115d1c95e21af08f07201fd"
+        },
+        {
+          "url": "https://smb-pleven.com/wp-content/uploads/2024/09/Az_sam_bylgarche_4_klas_2024.pdf#page=5",
+          "roles": [
+            "key",
+            "criteria"
+          ],
+          "pages": [
+            5
+          ],
+          "label": "Аз съм българче, 4. клас, №14, с. 5",
+          "documentId": "c50ec84b6055a3242171799015a90a24c4ffd28a7115d1c95e21af08f07201fd"
+        }
+      ],
+      "assessment": {
+        "basis": "official-key",
+        "mode": "human-assessment",
+        "answer": "м.р.– стар, тихия\nж.р. – бялата, метеорологическа\nср.р. – свободно, метеоролигическо",
+        "maxPoints": 6,
+        "images": [
+          "asb-2024-g4-k14.png"
+        ],
+        "criteria": [
+          {
+            "text": "по 1т. за всяко вярно прилагателно"
+          }
+        ],
+        "conflict": "The shaded paragraph has „метеорологическо“. The neuter list in the key prints „метеоролигическо“.",
+        "components": [
+          {
+            "label": "м.р.",
+            "answer": "стар, тихия"
+          },
+          {
+            "label": "ж.р.",
+            "answer": "бялата, метеорологическа"
+          },
+          {
+            "label": "ср.р.",
+            "answer": "свободно, метеоролигическо"
+          }
+        ]
+      }
+    },
+    {
+      "problemId": "ASB-2024-4-15",
+      "paperId": "ASB-2024-MAIN-4",
+      "position": "15",
+      "number": "15",
+      "primary": true,
+      "citations": [
+        {
+          "url": "https://smb-pleven.com/wp-content/uploads/2024/09/Az_sam_bylgarche_4_klas_2024.pdf#page=3",
+          "roles": [
+            "question"
+          ],
+          "pages": [
+            3,
+            2
+          ],
+          "label": "Аз съм българче, 4. клас, №15, с. 3, 2",
+          "documentId": "c50ec84b6055a3242171799015a90a24c4ffd28a7115d1c95e21af08f07201fd"
+        },
+        {
+          "url": "https://smb-pleven.com/wp-content/uploads/2024/09/Az_sam_bylgarche_4_klas_2024.pdf#page=5",
+          "roles": [
+            "key"
+          ],
+          "pages": [
+            5
+          ],
+          "label": "Аз съм българче, 4. клас, №15, с. 5",
+          "documentId": "c50ec84b6055a3242171799015a90a24c4ffd28a7115d1c95e21af08f07201fd"
+        }
+      ],
+      "assessment": {
+        "basis": "official-key",
+        "mode": "direct",
+        "answer": "Сложните изречения са 4.",
+        "maxPoints": 1,
+        "images": [
+          "asb-2024-g4-k15.png"
+        ]
+      }
+    },
+    {
+      "problemId": "ASB-2024-4-16",
+      "paperId": "ASB-2024-MAIN-4",
+      "position": "16",
+      "number": "16",
+      "primary": true,
+      "citations": [
+        {
+          "url": "https://smb-pleven.com/wp-content/uploads/2024/09/Az_sam_bylgarche_4_klas_2024.pdf#page=3",
+          "roles": [
+            "question"
+          ],
+          "pages": [
+            3
+          ],
+          "label": "Аз съм българче, 4. клас, №16, с. 3",
+          "documentId": "c50ec84b6055a3242171799015a90a24c4ffd28a7115d1c95e21af08f07201fd"
+        },
+        {
+          "url": "https://smb-pleven.com/wp-content/uploads/2024/09/Az_sam_bylgarche_4_klas_2024.pdf#page=5",
+          "roles": [
+            "key"
+          ],
+          "pages": [
+            5
+          ],
+          "label": "Аз съм българче, 4. клас, №16, с. 5",
+          "documentId": "c50ec84b6055a3242171799015a90a24c4ffd28a7115d1c95e21af08f07201fd"
+        }
+      ],
+      "assessment": {
+        "basis": "official-key",
+        "mode": "direct",
+        "answer": "В)",
+        "maxPoints": 1,
+        "correctChoice": "В"
+      }
+    },
+    {
+      "problemId": "ASB-2024-4-17",
+      "paperId": "ASB-2024-MAIN-4",
+      "position": "17",
+      "number": "17",
+      "primary": true,
+      "citations": [
+        {
+          "url": "https://smb-pleven.com/wp-content/uploads/2024/09/Az_sam_bylgarche_4_klas_2024.pdf#page=4",
+          "roles": [
+            "question"
+          ],
+          "pages": [
+            4
+          ],
+          "label": "Аз съм българче, 4. клас, №17, с. 4",
+          "documentId": "c50ec84b6055a3242171799015a90a24c4ffd28a7115d1c95e21af08f07201fd"
+        },
+        {
+          "url": "https://smb-pleven.com/wp-content/uploads/2024/09/Az_sam_bylgarche_4_klas_2024.pdf#page=6",
+          "roles": [
+            "key"
+          ],
+          "pages": [
+            6
+          ],
+          "label": "Аз съм българче, 4. клас, №17, с. 6",
+          "documentId": "c50ec84b6055a3242171799015a90a24c4ffd28a7115d1c95e21af08f07201fd"
+        }
+      ],
+      "assessment": {
+        "basis": "official-key",
+        "mode": "direct",
+        "answer": "В)",
+        "maxPoints": 1,
+        "correctChoice": "В"
+      }
+    },
+    {
+      "problemId": "ASB-2024-4-18",
+      "paperId": "ASB-2024-MAIN-4",
+      "position": "18",
+      "number": "18",
+      "primary": true,
+      "citations": [
+        {
+          "url": "https://smb-pleven.com/wp-content/uploads/2024/09/Az_sam_bylgarche_4_klas_2024.pdf#page=4",
+          "roles": [
+            "question"
+          ],
+          "pages": [
+            4
+          ],
+          "label": "Аз съм българче, 4. клас, №18, с. 4",
+          "documentId": "c50ec84b6055a3242171799015a90a24c4ffd28a7115d1c95e21af08f07201fd"
+        },
+        {
+          "url": "https://smb-pleven.com/wp-content/uploads/2024/09/Az_sam_bylgarche_4_klas_2024.pdf#page=6",
+          "roles": [
+            "key"
+          ],
+          "pages": [
+            6
+          ],
+          "label": "Аз съм българче, 4. клас, №18, с. 6",
+          "documentId": "c50ec84b6055a3242171799015a90a24c4ffd28a7115d1c95e21af08f07201fd"
+        }
+      ],
+      "assessment": {
+        "basis": "official-key",
+        "mode": "direct",
+        "answer": "А)",
+        "maxPoints": 1,
+        "correctChoice": "А"
+      }
+    },
+    {
+      "problemId": "ASB-2024-4-19",
+      "paperId": "ASB-2024-MAIN-4",
+      "position": "19",
+      "number": "19",
+      "primary": true,
+      "citations": [
+        {
+          "url": "https://smb-pleven.com/wp-content/uploads/2024/09/Az_sam_bylgarche_4_klas_2024.pdf#page=4",
+          "roles": [
+            "question"
+          ],
+          "pages": [
+            4
+          ],
+          "label": "Аз съм българче, 4. клас, №19, с. 4",
+          "documentId": "c50ec84b6055a3242171799015a90a24c4ffd28a7115d1c95e21af08f07201fd"
+        },
+        {
+          "url": "https://smb-pleven.com/wp-content/uploads/2024/09/Az_sam_bylgarche_4_klas_2024.pdf#page=6",
+          "roles": [
+            "key"
+          ],
+          "pages": [
+            6
+          ],
+          "label": "Аз съм българче, 4. клас, №19, с. 6",
+          "documentId": "c50ec84b6055a3242171799015a90a24c4ffd28a7115d1c95e21af08f07201fd"
+        }
+      ],
+      "assessment": {
+        "basis": "official-key",
+        "mode": "direct",
+        "answer": "Б)",
+        "maxPoints": 1,
+        "correctChoice": "Б"
+      }
+    },
+    {
+      "problemId": "ASB-2024-4-20",
+      "paperId": "ASB-2024-MAIN-4",
+      "position": "20",
+      "number": "20",
+      "primary": true,
+      "citations": [
+        {
+          "url": "https://smb-pleven.com/wp-content/uploads/2024/09/Az_sam_bylgarche_4_klas_2024.pdf#page=4",
+          "roles": [
+            "question"
+          ],
+          "pages": [
+            4
+          ],
+          "label": "Аз съм българче, 4. клас, №20, с. 4",
+          "documentId": "c50ec84b6055a3242171799015a90a24c4ffd28a7115d1c95e21af08f07201fd"
+        },
+        {
+          "url": "https://smb-pleven.com/wp-content/uploads/2024/09/Az_sam_bylgarche_4_klas_2024.pdf#page=6",
+          "roles": [
+            "key"
+          ],
+          "pages": [
+            6
+          ],
+          "label": "Аз съм българче, 4. клас, №20, с. 6",
+          "documentId": "c50ec84b6055a3242171799015a90a24c4ffd28a7115d1c95e21af08f07201fd"
+        }
+      ],
+      "assessment": {
+        "basis": "official-key",
+        "mode": "direct",
+        "answer": "А)",
+        "maxPoints": 1,
+        "correctChoice": "А",
+        "note": "The dashes with spaces in the spelling options follow the typography of the paper."
+      }
+    },
+    {
+      "problemId": "ASB-2024-4-21",
+      "paperId": "ASB-2024-MAIN-4",
+      "position": "21",
+      "number": "21",
+      "primary": true,
+      "citations": [
+        {
+          "url": "https://smb-pleven.com/wp-content/uploads/2024/09/Az_sam_bylgarche_4_klas_2024.pdf#page=4",
+          "roles": [
+            "question"
+          ],
+          "pages": [
+            4
+          ],
+          "label": "Аз съм българче, 4. клас, №21, с. 4",
+          "documentId": "c50ec84b6055a3242171799015a90a24c4ffd28a7115d1c95e21af08f07201fd"
+        },
+        {
+          "url": "https://smb-pleven.com/wp-content/uploads/2024/09/Az_sam_bylgarche_4_klas_2024.pdf#page=6",
+          "roles": [
+            "key"
+          ],
+          "pages": [
+            6
+          ],
+          "label": "Аз съм българче, 4. клас, №21, с. 6",
+          "documentId": "c50ec84b6055a3242171799015a90a24c4ffd28a7115d1c95e21af08f07201fd"
+        }
+      ],
+      "assessment": {
+        "basis": "official-key",
+        "mode": "direct",
+        "answer": "В)",
+        "maxPoints": 1,
+        "correctChoice": "В"
+      }
+    },
+    {
+      "problemId": "ASB-2024-4-22",
+      "paperId": "ASB-2024-MAIN-4",
+      "position": "22",
+      "number": "22",
+      "primary": true,
+      "citations": [
+        {
+          "url": "https://smb-pleven.com/wp-content/uploads/2024/09/Az_sam_bylgarche_4_klas_2024.pdf#page=4",
+          "roles": [
+            "question"
+          ],
+          "pages": [
+            4
+          ],
+          "label": "Аз съм българче, 4. клас, №22, с. 4",
+          "documentId": "c50ec84b6055a3242171799015a90a24c4ffd28a7115d1c95e21af08f07201fd"
+        },
+        {
+          "url": "https://smb-pleven.com/wp-content/uploads/2024/09/Az_sam_bylgarche_4_klas_2024.pdf#page=6",
+          "roles": [
+            "key"
+          ],
+          "pages": [
+            6
+          ],
+          "label": "Аз съм българче, 4. клас, №22, с. 6",
+          "documentId": "c50ec84b6055a3242171799015a90a24c4ffd28a7115d1c95e21af08f07201fd"
+        }
+      ],
+      "assessment": {
+        "basis": "official-key",
+        "mode": "direct",
+        "answer": "В)",
+        "maxPoints": 1,
+        "correctChoice": "В"
+      }
+    },
+    {
+      "problemId": "ASB-2024-4-23",
+      "paperId": "ASB-2024-MAIN-4",
+      "position": "23",
+      "number": "23",
+      "primary": true,
+      "citations": [
+        {
+          "url": "https://smb-pleven.com/wp-content/uploads/2024/09/Az_sam_bylgarche_4_klas_2024.pdf#page=4",
+          "roles": [
+            "question"
+          ],
+          "pages": [
+            4
+          ],
+          "label": "Аз съм българче, 4. клас, №23, с. 4",
+          "documentId": "c50ec84b6055a3242171799015a90a24c4ffd28a7115d1c95e21af08f07201fd"
+        },
+        {
+          "url": "https://smb-pleven.com/wp-content/uploads/2024/09/Az_sam_bylgarche_4_klas_2024.pdf#page=6",
+          "roles": [
+            "key"
+          ],
+          "pages": [
+            6
+          ],
+          "label": "Аз съм българче, 4. клас, №23, с. 6",
+          "documentId": "c50ec84b6055a3242171799015a90a24c4ffd28a7115d1c95e21af08f07201fd"
+        }
+      ],
+      "assessment": {
+        "basis": "official-key",
+        "mode": "direct",
+        "answer": "Б)",
+        "maxPoints": 1,
+        "correctChoice": "Б"
+      }
+    },
+    {
+      "problemId": "ASB-2024-4-24",
+      "paperId": "ASB-2024-MAIN-4",
+      "position": "24",
+      "number": "24",
+      "primary": true,
+      "citations": [
+        {
+          "url": "https://smb-pleven.com/wp-content/uploads/2024/09/Az_sam_bylgarche_4_klas_2024.pdf#page=4",
+          "roles": [
+            "question"
+          ],
+          "pages": [
+            4
+          ],
+          "label": "Аз съм българче, 4. клас, №24, с. 4",
+          "documentId": "c50ec84b6055a3242171799015a90a24c4ffd28a7115d1c95e21af08f07201fd"
+        },
+        {
+          "url": "https://smb-pleven.com/wp-content/uploads/2024/09/Az_sam_bylgarche_4_klas_2024.pdf#page=6",
+          "roles": [
+            "key",
+            "criteria"
+          ],
+          "pages": [
+            6
+          ],
+          "label": "Аз съм българче, 4. клас, №24, с. 6",
+          "documentId": "c50ec84b6055a3242171799015a90a24c4ffd28a7115d1c95e21af08f07201fd"
+        }
+      ],
+      "assessment": {
+        "basis": "official-key",
+        "mode": "human-assessment",
+        "answer": "нагОворили, глАви, издЪржи, казАло, метеОрОлогът, издържиМ, Оставил, да гледа, слеД",
+        "maxPoints": 10,
+        "images": [
+          "asb-2024-g4-k24.png"
+        ],
+        "criteria": [
+          {
+            "text": "по 1т. за всяка вярна поправка"
+          }
+        ],
+        "conflict": "The plural „уставили“ appears as „Оставил“ in the key. It lists nine groups for ten points, with two highlighted letters in „метеОрОлогът“. Confirm the intended correction and scoring with the organizer."
+      }
+    }
+  ]
+}

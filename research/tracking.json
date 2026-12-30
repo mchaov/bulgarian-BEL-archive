@@ -47,13 +47,13 @@
         "date": "2026-12-30",
         "status": "checked",
         "lastSuccess": "2026-12-30",
-        "sha256": "482fe0da41f3ce65f48abf9ac4dd42cf4ecd28a267bef6213ed1b5e2b3550bf2"
+        "sha256": "4821cb54d4627520df671f8bc75115bd60d12d440fe3fec0c616dc43300f687e"
       },
       "https://elinpelin-burgas.com/състезателни-теми-и-отговори-на-обича-2/": {
         "date": "2026-12-30",
         "status": "checked",
         "lastSuccess": "2026-12-30",
-        "sha256": "8f928540ec7e207018efc74a76f5c0b028b4666fcd9ed523900290fb36e32e46"
+        "sha256": "835b66f024bdd746f4419974b0eeec081148a722e630974040edfc77329e3b24"
       }
     },
     "AB": {
@@ -115,19 +115,19 @@
     "ASB": {
       "series": "ASB",
       "url": "https://smb-pleven.com/?page_id=421",
-      "note": "Keep the blank grade 3 reading subtotal for 2026 and the calculated 30 points. Compare grade 4 tasks 12 and 24 with any corrections. Check the editing keys for both 2024 papers and the repeated row 5 in the 2023 grade 3 key.",
+      "note": "Seek corrections for the conflicts in the published papers, including the repeated row 5 and the 59 versus 65 points in grade 3 for 2023, both editing keys in 2024, grade 3 task 14 in 2025 and grade 4 tasks 12 and 24 in 2026. Review the archived 2023 grade 4 paper and key.",
       "nextCheck": "2027-01-04"
     },
     "LYUB": {
       "series": "LYUB",
       "url": "https://lyuboslovie2011.wixsite.com/sustezanie/blank-1",
-      "note": "Reviewed grades 2, 7 and 11. Check the other nine grades. Seek clarification of grade 2 tasks 13 and 15 and grade 11 task 11. Look for writing criteria for grades 5–12, including grade 7 and 11 task 21.",
+      "note": "All 12 grades for 10 February 2026 are reviewed. Compare the flagged key entries with any official amendments. Check the editing marks at grade 6 and 9 task 20 and the incomplete answer at grade 12 task 15. Seek writing criteria for grades 5–12. Review the 19 older sets by grade, preserving the different sitting dates in 2021. Recheck the April 2013 pair when readable.",
       "nextCheck": "2027-01-04"
     },
     "OBR": {
       "series": "OBR",
       "url": "https://elinpelin-burgas.com/състезателни-теми-и-отговори-на-обича/",
-      "note": "Seek a correction for grade 1 tasks 8 and 9 and verify key row 9 separately. Inspect the linked main papers for grades 2–6 and retry the deferred grade 6 key. Check grade 3 writing criteria, grade 7 image captions and the separate grade 5 and 7 retelling rubrics.",
+      "note": "Review the 2019 papers for grades 2–5 against their archived keys. The grade 6 key is available. Retry the grade 6 paper when public access allows. Seek a correction for grade 1 tasks 8 and 9 and verify key row 9. Check grade 3 writing criteria and the separate grade 5 and 7 retelling rubrics.",
       "nextCheck": "2027-01-05"
     },
     "OBEL": {
@@ -139,13 +139,13 @@
     "AB": {
       "series": "AB",
       "url": "https://www.sbnu.org/testove/",
-      "note": "Seek the March 2024 grade 3 key for tasks 1–12, especially the recipe at 7 and the link from 9 to 8. Find the March 2025 grade 1 key for tasks 1–11, including colouring and word building.",
+      "note": "Both March papers have complete prompts. Seek the grade 3 key for 2024 tasks 1–12, especially 7–9, and the grade 1 key for 2025 tasks 1–11.",
       "nextCheck": "2027-01-06"
     },
     "SN": {
       "series": "SN",
       "url": "https://www.edu.10knigi.org/bel/testove-i-temi-bel",
-      "note": "Confirm dates and keys for the 2025 grade 5 first round and the 2026 grade 7, 9 and 11 finals. Verify the 25 printed grade 7 tasks against the rules for this edition. Check the second-round writing groups and criteria separately.",
+      "note": "Seek the key and exact date for the 20 grade 5 first-round tasks in autumn 2025 and the 2026 grade 7, 9 and 11 finals. Verify the 25 printed grade 7 tasks against the rules for this edition. Check the second-round writing groups and criteria separately. The viewer could not display 15 Word files in the 2019/20 listing. Inspect them before assigning grades or dates.",
       "nextCheck": "2027-01-07"
     }
   },
@@ -224,60 +224,6 @@
       "positions": [],
       "mirrorAnswerUrl": "https://www.regalia6.com/olimpiads/olimpiads_files/bel/2012/oblasten/otg_7kl_2012bel_oblasten.pdf"
     },
-    "AB-2024-MAIN-3": {
-      "paperId": "AB-2024-MAIN-3",
-      "series": "AB",
-      "round": "MAIN",
-      "collectionIds": [
-        3
-      ],
-      "period": "March 2024",
-      "url": "https://www.sbnu.org/wp-content/uploads/2021/11/3.-AB-23-24.pdf",
-      "status": "incomplete",
-      "reason": "The grade 3 PDF has no embedded answer key. The two linked tasks below are the known follow-ups, with the remaining numbering still to review.",
-      "next": "Seek the 2023/24 grade 3 key from СБНУ and check the whole paper, including the recipe.",
-      "pending": [
-        "8",
-        "9"
-      ],
-      "positions": [
-        {
-          "position": "8",
-          "status": "missing-key",
-          "reason": "The grade 3 PDF supplies the task but no key for the phrase the pupil produces.",
-          "next": "Locate the organizer’s key or criteria for acceptable phrases and preserve the link to task 9.",
-          "checkedUrls": [
-            "https://www.sbnu.org/wp-content/uploads/2021/11/3.-AB-23-24.pdf"
-          ],
-          "questionUrl": "https://www.sbnu.org/wp-content/uploads/2021/11/3.-AB-23-24.pdf"
-        },
-        {
-          "position": "9",
-          "status": "missing-key",
-          "reason": "The task reuses the pupil’s phrase from 8. The PDF supplies no grading rule for that dependency.",
-          "next": "Find the grade 3 marking guidance for the linked pair and verify whether alternative phrases are allowed.",
-          "checkedUrls": [
-            "https://www.sbnu.org/wp-content/uploads/2021/11/3.-AB-23-24.pdf"
-          ],
-          "questionUrl": "https://www.sbnu.org/wp-content/uploads/2021/11/3.-AB-23-24.pdf"
-        }
-      ]
-    },
-    "AB-2025-MAIN-1": {
-      "paperId": "AB-2025-MAIN-1",
-      "series": "AB",
-      "round": "MAIN",
-      "collectionIds": [
-        1
-      ],
-      "period": "March 2025",
-      "url": "https://www.sbnu.org/wp-content/uploads/2025/06/1.-Az-i-bukvite-24-2025.pdf",
-      "status": "incomplete",
-      "reason": "The grade 1 paper contains colouring and word building. Its PDF includes no key and the full numbering has yet to be recorded.",
-      "next": "Check the 2024/25 grade 1 archive for a separate answer sheet. Verify all numbers and the original illustrations.",
-      "pending": [],
-      "positions": []
-    },
     "SN-2026-FINAL-11": {
       "paperId": "SN-2026-FINAL-11",
       "series": "SN",
@@ -296,391 +242,6 @@
   },
   "closedAliases": {},
   "unreviewed": [
-    {
-      "series": "ASB",
-      "url": "https://smb-pleven.com/",
-      "referrer": "https://smb-pleven.com/?page_id=421",
-      "discovered": "2026-12-30",
-      "kind": "paper"
-    },
-    {
-      "series": "ASB",
-      "url": "http://www.math.bas.bg/~smb/",
-      "referrer": "https://smb-pleven.com/?page_id=421",
-      "discovered": "2026-12-30",
-      "kind": "paper"
-    },
-    {
-      "series": "LYUB",
-      "url": "https://12eb4234-485a-f966-005b-9883c552e5bf.filesusr.com/ugd/817b84_22d73f8dceaa48b7a58b31db31793eee.pdf",
-      "referrer": "https://lyuboslovie2011.wixsite.com/sustezanie/blank-1",
-      "discovered": "2026-12-30",
-      "kind": "paper"
-    },
-    {
-      "series": "LYUB",
-      "url": "https://12eb4234-485a-f966-005b-9883c552e5bf.filesusr.com/ugd/817b84_09cf88ca34394a949114f89814ed77be.pdf",
-      "referrer": "https://lyuboslovie2011.wixsite.com/sustezanie/blank-1",
-      "discovered": "2026-12-30",
-      "kind": "paper"
-    },
-    {
-      "series": "LYUB",
-      "url": "https://12eb4234-485a-f966-005b-9883c552e5bf.filesusr.com/ugd/817b84_ac14aea915ef46528a50957ea7a8964e.pdf",
-      "referrer": "https://lyuboslovie2011.wixsite.com/sustezanie/blank-1",
-      "discovered": "2026-12-30",
-      "kind": "paper"
-    },
-    {
-      "series": "LYUB",
-      "url": "https://12eb4234-485a-f966-005b-9883c552e5bf.filesusr.com/ugd/817b84_be4987dc956645459aa7ed163d9ede31.pdf",
-      "referrer": "https://lyuboslovie2011.wixsite.com/sustezanie/blank-1",
-      "discovered": "2026-12-30",
-      "kind": "paper"
-    },
-    {
-      "series": "LYUB",
-      "url": "https://12eb4234-485a-f966-005b-9883c552e5bf.filesusr.com/ugd/817b84_62e6bf54d82241d0bd8c543413ba56ce.pdf",
-      "referrer": "https://lyuboslovie2011.wixsite.com/sustezanie/blank-1",
-      "discovered": "2026-12-30",
-      "kind": "paper"
-    },
-    {
-      "series": "LYUB",
-      "url": "https://12eb4234-485a-f966-005b-9883c552e5bf.filesusr.com/ugd/817b84_b04284a4b9be4e40868c1e5a4fbb8ef5.pdf",
-      "referrer": "https://lyuboslovie2011.wixsite.com/sustezanie/blank-1",
-      "discovered": "2026-12-30",
-      "kind": "paper"
-    },
-    {
-      "series": "LYUB",
-      "url": "https://12eb4234-485a-f966-005b-9883c552e5bf.filesusr.com/ugd/817b84_795c0b8442e2451fa3360713fe6e5fa9.pdf",
-      "referrer": "https://lyuboslovie2011.wixsite.com/sustezanie/blank-1",
-      "discovered": "2026-12-30",
-      "kind": "paper"
-    },
-    {
-      "series": "LYUB",
-      "url": "https://12eb4234-485a-f966-005b-9883c552e5bf.filesusr.com/ugd/817b84_9e073ef3dbdf44949c3cd883d6acb570.pdf",
-      "referrer": "https://lyuboslovie2011.wixsite.com/sustezanie/blank-1",
-      "discovered": "2026-12-30",
-      "kind": "paper"
-    },
-    {
-      "series": "LYUB",
-      "url": "https://12eb4234-485a-f966-005b-9883c552e5bf.filesusr.com/ugd/817b84_1b1800208e404e4880f40107ac4d1027.pdf",
-      "referrer": "https://lyuboslovie2011.wixsite.com/sustezanie/blank-1",
-      "discovered": "2026-12-30",
-      "kind": "paper"
-    },
-    {
-      "series": "LYUB",
-      "url": "https://12eb4234-485a-f966-005b-9883c552e5bf.filesusr.com/ugd/817b84_b237b0d3b0824f27ab3e78383e7b8ec7.pdf",
-      "referrer": "https://lyuboslovie2011.wixsite.com/sustezanie/blank-1",
-      "discovered": "2026-12-30",
-      "kind": "paper"
-    },
-    {
-      "series": "LYUB",
-      "url": "https://12eb4234-485a-f966-005b-9883c552e5bf.filesusr.com/ugd/817b84_ff7d5d74ad5a4d348acde81103465603.pdf",
-      "referrer": "https://lyuboslovie2011.wixsite.com/sustezanie/blank-1",
-      "discovered": "2026-12-30",
-      "kind": "paper"
-    },
-    {
-      "series": "LYUB",
-      "url": "https://12eb4234-485a-f966-005b-9883c552e5bf.filesusr.com/ugd/817b84_1f759b12012e45bf9da076212f1f4489.pdf",
-      "referrer": "https://lyuboslovie2011.wixsite.com/sustezanie/blank-1",
-      "discovered": "2026-12-30",
-      "kind": "paper"
-    },
-    {
-      "series": "LYUB",
-      "url": "https://12eb4234-485a-f966-005b-9883c552e5bf.filesusr.com/ugd/817b84_5cc04289ed92489f8d460d47e2148283.pdf",
-      "referrer": "https://lyuboslovie2011.wixsite.com/sustezanie/blank-1",
-      "discovered": "2026-12-30",
-      "kind": "paper"
-    },
-    {
-      "series": "LYUB",
-      "url": "https://12eb4234-485a-f966-005b-9883c552e5bf.filesusr.com/ugd/817b84_a430b247227c4388b2839632a0c3e131.pdf",
-      "referrer": "https://lyuboslovie2011.wixsite.com/sustezanie/blank-1",
-      "discovered": "2026-12-30",
-      "kind": "paper"
-    },
-    {
-      "series": "LYUB",
-      "url": "https://12eb4234-485a-f966-005b-9883c552e5bf.filesusr.com/ugd/817b84_4791019b9d23433b95df2d0bbce55489.pdf",
-      "referrer": "https://lyuboslovie2011.wixsite.com/sustezanie/blank-1",
-      "discovered": "2026-12-30",
-      "kind": "paper"
-    },
-    {
-      "series": "LYUB",
-      "url": "https://12eb4234-485a-f966-005b-9883c552e5bf.filesusr.com/ugd/817b84_d2fd5fc20bd540e7a9e25b10e2ca7f80.pdf",
-      "referrer": "https://lyuboslovie2011.wixsite.com/sustezanie/blank-1",
-      "discovered": "2026-12-30",
-      "kind": "paper"
-    },
-    {
-      "series": "LYUB",
-      "url": "https://12eb4234-485a-f966-005b-9883c552e5bf.filesusr.com/ugd/817b84_384e4b122a3d49df8935f98aaf4f19c2.pdf",
-      "referrer": "https://lyuboslovie2011.wixsite.com/sustezanie/blank-1",
-      "discovered": "2026-12-30",
-      "kind": "paper"
-    },
-    {
-      "series": "LYUB",
-      "url": "https://12eb4234-485a-f966-005b-9883c552e5bf.filesusr.com/ugd/817b84_ae3687d292574ba0b9a7563adee0b6a1.pdf",
-      "referrer": "https://lyuboslovie2011.wixsite.com/sustezanie/blank-1",
-      "discovered": "2026-12-30",
-      "kind": "paper"
-    },
-    {
-      "series": "LYUB",
-      "url": "https://12eb4234-485a-f966-005b-9883c552e5bf.filesusr.com/ugd/817b84_3eff0fd6d54a4b01aaa141aa49c1c1d9.pdf",
-      "referrer": "https://lyuboslovie2011.wixsite.com/sustezanie/blank-1",
-      "discovered": "2026-12-30",
-      "kind": "paper"
-    },
-    {
-      "series": "LYUB",
-      "url": "https://12eb4234-485a-f966-005b-9883c552e5bf.filesusr.com/ugd/817b84_6278e49da11a487793ab96d31cef5af3.pdf",
-      "referrer": "https://lyuboslovie2011.wixsite.com/sustezanie/blank-1",
-      "discovered": "2026-12-30",
-      "kind": "paper"
-    },
-    {
-      "series": "LYUB",
-      "url": "https://12eb4234-485a-f966-005b-9883c552e5bf.filesusr.com/ugd/817b84_64d45dbd68834b7e8e13459f669c7b4a.pdf",
-      "referrer": "https://lyuboslovie2011.wixsite.com/sustezanie/blank-1",
-      "discovered": "2026-12-30",
-      "kind": "key"
-    },
-    {
-      "series": "LYUB",
-      "url": "https://12eb4234-485a-f966-005b-9883c552e5bf.filesusr.com/ugd/817b84_10e5145e4167437db8e7343edd816905.pdf",
-      "referrer": "https://lyuboslovie2011.wixsite.com/sustezanie/blank-1",
-      "discovered": "2026-12-30",
-      "kind": "key"
-    },
-    {
-      "series": "LYUB",
-      "url": "https://12eb4234-485a-f966-005b-9883c552e5bf.filesusr.com/ugd/817b84_3b6a5cf085834016a79a14b0753da711.pdf",
-      "referrer": "https://lyuboslovie2011.wixsite.com/sustezanie/blank-1",
-      "discovered": "2026-12-30",
-      "kind": "key"
-    },
-    {
-      "series": "LYUB",
-      "url": "https://12eb4234-485a-f966-005b-9883c552e5bf.filesusr.com/ugd/817b84_9c49dc9b82a3428cb02e6565d97496d8.pdf",
-      "referrer": "https://lyuboslovie2011.wixsite.com/sustezanie/blank-1",
-      "discovered": "2026-12-30",
-      "kind": "key"
-    },
-    {
-      "series": "LYUB",
-      "url": "https://12eb4234-485a-f966-005b-9883c552e5bf.filesusr.com/ugd/817b84_6aa648e3637e481abc325fcf05c5814f.pdf",
-      "referrer": "https://lyuboslovie2011.wixsite.com/sustezanie/blank-1",
-      "discovered": "2026-12-30",
-      "kind": "key"
-    },
-    {
-      "series": "LYUB",
-      "url": "https://12eb4234-485a-f966-005b-9883c552e5bf.filesusr.com/ugd/817b84_1bbc2fd731314c19bea49c979f6585bd.pdf",
-      "referrer": "https://lyuboslovie2011.wixsite.com/sustezanie/blank-1",
-      "discovered": "2026-12-30",
-      "kind": "key"
-    },
-    {
-      "series": "LYUB",
-      "url": "https://12eb4234-485a-f966-005b-9883c552e5bf.filesusr.com/ugd/817b84_c3c66f427f554351a2695ef974c0509f.pdf",
-      "referrer": "https://lyuboslovie2011.wixsite.com/sustezanie/blank-1",
-      "discovered": "2026-12-30",
-      "kind": "key"
-    },
-    {
-      "series": "LYUB",
-      "url": "https://12eb4234-485a-f966-005b-9883c552e5bf.filesusr.com/ugd/817b84_b835d590ded446b991a7138cfb1bc928.pdf",
-      "referrer": "https://lyuboslovie2011.wixsite.com/sustezanie/blank-1",
-      "discovered": "2026-12-30",
-      "kind": "key"
-    },
-    {
-      "series": "LYUB",
-      "url": "https://12eb4234-485a-f966-005b-9883c552e5bf.filesusr.com/ugd/817b84_7f023facc3a34b73995c2d4cec67ddf7.pdf",
-      "referrer": "https://lyuboslovie2011.wixsite.com/sustezanie/blank-1",
-      "discovered": "2026-12-30",
-      "kind": "key"
-    },
-    {
-      "series": "LYUB",
-      "url": "https://12eb4234-485a-f966-005b-9883c552e5bf.filesusr.com/ugd/817b84_f49a5e223b58415bacecfdeb56e6c8c5.pdf",
-      "referrer": "https://lyuboslovie2011.wixsite.com/sustezanie/blank-1",
-      "discovered": "2026-12-30",
-      "kind": "key"
-    },
-    {
-      "series": "LYUB",
-      "url": "https://12eb4234-485a-f966-005b-9883c552e5bf.filesusr.com/ugd/817b84_aa9ae9e0085d46dc8a0a3c43b8846e3a.pdf",
-      "referrer": "https://lyuboslovie2011.wixsite.com/sustezanie/blank-1",
-      "discovered": "2026-12-30",
-      "kind": "key"
-    },
-    {
-      "series": "LYUB",
-      "url": "https://12eb4234-485a-f966-005b-9883c552e5bf.filesusr.com/ugd/817b84_aaa472c7ac7f43b986bf65f234254461.pdf",
-      "referrer": "https://lyuboslovie2011.wixsite.com/sustezanie/blank-1",
-      "discovered": "2026-12-30",
-      "kind": "key"
-    },
-    {
-      "series": "LYUB",
-      "url": "https://12eb4234-485a-f966-005b-9883c552e5bf.filesusr.com/ugd/817b84_f75bebfd62014ee8bb590c929684ff6d.pdf",
-      "referrer": "https://lyuboslovie2011.wixsite.com/sustezanie/blank-1",
-      "discovered": "2026-12-30",
-      "kind": "key"
-    },
-    {
-      "series": "LYUB",
-      "url": "https://12eb4234-485a-f966-005b-9883c552e5bf.filesusr.com/ugd/817b84_bb4c4977b18c4922b844eccd8d59f16e.pdf",
-      "referrer": "https://lyuboslovie2011.wixsite.com/sustezanie/blank-1",
-      "discovered": "2026-12-30",
-      "kind": "key"
-    },
-    {
-      "series": "LYUB",
-      "url": "https://12eb4234-485a-f966-005b-9883c552e5bf.filesusr.com/ugd/817b84_60a66ca4b08d4c078d1cd2eff134f527.pdf",
-      "referrer": "https://lyuboslovie2011.wixsite.com/sustezanie/blank-1",
-      "discovered": "2026-12-30",
-      "kind": "key"
-    },
-    {
-      "series": "LYUB",
-      "url": "https://12eb4234-485a-f966-005b-9883c552e5bf.filesusr.com/ugd/817b84_469fea2fa2c14deba22f86e4fd710136.pdf",
-      "referrer": "https://lyuboslovie2011.wixsite.com/sustezanie/blank-1",
-      "discovered": "2026-12-30",
-      "kind": "key"
-    },
-    {
-      "series": "LYUB",
-      "url": "https://12eb4234-485a-f966-005b-9883c552e5bf.filesusr.com/ugd/817b84_a5a32943fc3b4dc98937885cdd9bb18c.pdf",
-      "referrer": "https://lyuboslovie2011.wixsite.com/sustezanie/blank-1",
-      "discovered": "2026-12-30",
-      "kind": "key"
-    },
-    {
-      "series": "LYUB",
-      "url": "https://12eb4234-485a-f966-005b-9883c552e5bf.filesusr.com/ugd/817b84_e3f10756adcd4e8a9cd1f9c9c43f55d9.pdf",
-      "referrer": "https://lyuboslovie2011.wixsite.com/sustezanie/blank-1",
-      "discovered": "2026-12-30",
-      "kind": "key"
-    },
-    {
-      "series": "LYUB",
-      "url": "https://12eb4234-485a-f966-005b-9883c552e5bf.filesusr.com/ugd/817b84_4873518025054c1f9a3f0329727de8cf.pdf",
-      "referrer": "https://lyuboslovie2011.wixsite.com/sustezanie/blank-1",
-      "discovered": "2026-12-30",
-      "kind": "key"
-    },
-    {
-      "series": "LYUB",
-      "url": "https://12eb4234-485a-f966-005b-9883c552e5bf.filesusr.com/ugd/817b84_f9c48c0d6cac4921a1060cdea791fb9f.pdf",
-      "referrer": "https://lyuboslovie2011.wixsite.com/sustezanie/blank-1",
-      "discovered": "2026-12-30",
-      "kind": "key"
-    },
-    {
-      "series": "OBR",
-      "url": "https://elinpelin-burgas.com/profil-na-kupuvacha/%d0%b0%d1%80%d1%85%d0%b8%d0%b2/",
-      "referrer": "https://elinpelin-burgas.com/състезателни-теми-и-отговори-на-обича/",
-      "discovered": "2026-12-30",
-      "kind": "index"
-    },
-    {
-      "series": "OBR",
-      "url": "https://elinpelin-burgas.com/%d0%ba%d0%be%d0%bd%d0%ba%d1%83%d1%80%d1%81%d0%b8/",
-      "referrer": "https://elinpelin-burgas.com/състезателни-теми-и-отговори-на-обича/",
-      "discovered": "2026-12-30",
-      "kind": "announcement"
-    },
-    {
-      "series": "OBR",
-      "url": "https://elinpelin-burgas.com/olimpiadi/",
-      "referrer": "https://elinpelin-burgas.com/състезателни-теми-и-отговори-на-обича/",
-      "discovered": "2026-12-30",
-      "kind": "announcement"
-    },
-    {
-      "series": "OBR",
-      "url": "https://elinpelin-burgas.com/sites/default/files/documents/2%20%D0%BA%D0%BB%D0%B0%D1%81%202019.pdf",
-      "referrer": "https://elinpelin-burgas.com/състезателни-теми-и-отговори-на-обича/",
-      "discovered": "2026-12-30",
-      "kind": "paper"
-    },
-    {
-      "series": "OBR",
-      "url": "https://elinpelin-burgas.com/sites/default/files/documents/3%20%D0%BA%D0%BB%D0%B0%D1%81%202019.pdf",
-      "referrer": "https://elinpelin-burgas.com/състезателни-теми-и-отговори-на-обича/",
-      "discovered": "2026-12-30",
-      "kind": "paper"
-    },
-    {
-      "series": "OBR",
-      "url": "https://elinpelin-burgas.com/sites/default/files/documents/4%20%D0%BA%D0%BB%D0%B0%D1%81%202019.pdf",
-      "referrer": "https://elinpelin-burgas.com/състезателни-теми-и-отговори-на-обича/",
-      "discovered": "2026-12-30",
-      "kind": "paper"
-    },
-    {
-      "series": "OBR",
-      "url": "https://elinpelin-burgas.com/%d0%bf%d1%80%d0%b0%d0%b7%d0%bd%d0%b8%d1%87%d0%b5%d0%bd-%d1%81%d0%bf%d0%be%d1%80%d1%82%d0%b5%d0%bd-%d0%b4%d1%83%d1%85-%d0%bf%d1%80%d0%be%d0%b2%d0%b5%d0%b4%d0%b5-%d1%81%d0%b5-%d1%82%d1%80%d0%b0%d0%b4/",
-      "referrer": "https://elinpelin-burgas.com/състезателни-теми-и-отговори-на-обича/",
-      "discovered": "2026-12-30",
-      "kind": "announcement"
-    },
-    {
-      "series": "OBR",
-      "url": "https://elinpelin-burgas.com/%d0%ba%d0%be%d0%bb%d0%b5%d0%b4%d0%b5%d0%bd-%d1%82%d1%83%d1%80%d0%bd%d0%b8%d1%80-%d0%bd%d0%b0-%d0%bf%d1%80%d0%b8%d1%8f%d1%82%d0%b5%d0%bb%d1%81%d1%82%d0%b2%d0%be%d1%82%d0%be-%d1%82%d0%be%d0%bf/",
-      "referrer": "https://elinpelin-burgas.com/състезателни-теми-и-отговори-на-обича/",
-      "discovered": "2026-12-30",
-      "kind": "announcement"
-    },
-    {
-      "series": "OBR",
-      "url": "https://elinpelin-burgas.com/sites/default/files/documents/5%D0%BA%D0%BB%D0%B0%D1%81%202019%20.pdf",
-      "referrer": "https://elinpelin-burgas.com/състезателни-теми-и-отговори-на-обича-2/",
-      "discovered": "2026-12-30",
-      "kind": "paper"
-    },
-    {
-      "series": "OBR",
-      "url": "https://elinpelin-burgas.com/sites/default/files/documents/6%D0%BA%D0%BB%D0%B0%D1%812019.pdf",
-      "referrer": "https://elinpelin-burgas.com/състезателни-теми-и-отговори-на-обича-2/",
-      "discovered": "2026-12-30",
-      "kind": "paper"
-    },
-    {
-      "series": "AB",
-      "url": "https://www.sbnu.org/category/uchiteli-roditeli-kategoria/sastezania-za-znania/",
-      "referrer": "https://www.sbnu.org/testove/",
-      "discovered": "2026-12-30",
-      "kind": "announcement"
-    },
-    {
-      "series": "AB",
-      "url": "https://www.sbnu.org/natsionalno-finalno-sastezanie/",
-      "referrer": "https://www.sbnu.org/testove/",
-      "discovered": "2026-12-30",
-      "kind": "announcement"
-    },
-    {
-      "series": "SN",
-      "url": "https://www.edu.10knigi.org/bel/reglament-bel",
-      "referrer": "https://www.edu.10knigi.org/bel/testove-i-temi-bel",
-      "discovered": "2026-12-30",
-      "kind": "announcement"
-    },
     {
       "series": "SN",
       "url": "https://www.edu.10knigi.org/testove-i-temi-2019-2010/5%20%D0%BA%D0%BB%D0%B0%D1%81.docx",
@@ -783,20 +344,6 @@
       "series": "SN",
       "url": "https://www.edu.10knigi.org/testove-i-temi-2019-2010/%D0%A2%D0%B5%D0%BC%D0%B0%2012%20%D0%BA%D0%BB%D0%B0%D1%81.docx",
       "referrer": "https://www.edu.10knigi.org/bel/testove-i-temi-bel",
-      "discovered": "2026-12-30",
-      "kind": "paper"
-    },
-    {
-      "series": "SN",
-      "url": "https://edu.10knigi.org/bel/grafik-bel",
-      "referrer": "https://edu.10knigi.org/bel/reglament-bel",
-      "discovered": "2026-12-30",
-      "kind": "announcement"
-    },
-    {
-      "series": "SN",
-      "url": "https://edu.10knigi.org/bel/testove-i-temi-bel",
-      "referrer": "https://edu.10knigi.org/bel/reglament-bel",
       "discovered": "2026-12-30",
       "kind": "paper"
     }
@@ -945,6 +492,270 @@
       "url": "https://www.edu.10knigi.org/testove-i-temi-BEL-2025-2026/final/11-klas-2026.pdf",
       "date": "2026-12-30",
       "sha256": "cda02342e4059902f4bf8faf88f7ed987a1634382a358e12ebdb1a908f731ac1"
+    },
+    {
+      "series": "ASB",
+      "url": "https://smb-pleven.com/wp-content/uploads/2024/09/Az_sam_balgarche_4_klas_2023.pdf",
+      "date": "2026-12-30",
+      "sha256": "e493c84b7bf40b10cac4607d6a540a748c5402a3b01eae035dee3559fdb951fd"
+    },
+    {
+      "series": "LYUB",
+      "url": "https://12eb4234-485a-f966-005b-9883c552e5bf.filesusr.com/ugd/817b84_09cf88ca34394a949114f89814ed77be.pdf",
+      "date": "2026-12-30",
+      "sha256": "98f45a04d43d2446d50f09eff03041a0031a2682b2fd536df521f81086697c1a"
+    },
+    {
+      "series": "LYUB",
+      "url": "https://12eb4234-485a-f966-005b-9883c552e5bf.filesusr.com/ugd/817b84_10e5145e4167437db8e7343edd816905.pdf",
+      "date": "2026-12-30",
+      "sha256": "52b99fa24bd7c641d075519885f12f671f40e3493a7d1481c620d8e6c5c3170f"
+    },
+    {
+      "series": "LYUB",
+      "url": "https://12eb4234-485a-f966-005b-9883c552e5bf.filesusr.com/ugd/817b84_ac14aea915ef46528a50957ea7a8964e.pdf",
+      "date": "2026-12-30",
+      "sha256": "be39d325c17f01e1b69bf6f39a3d8e3e623a75483fb9f2555a16864c268773c3"
+    },
+    {
+      "series": "LYUB",
+      "url": "https://12eb4234-485a-f966-005b-9883c552e5bf.filesusr.com/ugd/817b84_3b6a5cf085834016a79a14b0753da711.pdf",
+      "date": "2026-12-30",
+      "sha256": "8cf33422172d0b3b43a62b9e4b7443bfb287738034c3236294191cef25b33b46"
+    },
+    {
+      "series": "LYUB",
+      "url": "https://12eb4234-485a-f966-005b-9883c552e5bf.filesusr.com/ugd/817b84_be4987dc956645459aa7ed163d9ede31.pdf",
+      "date": "2026-12-30",
+      "sha256": "711d76369caab0a4d134db3ae1ecb36cc1a3e542e2edade961dbbbb8682486db"
+    },
+    {
+      "series": "LYUB",
+      "url": "https://12eb4234-485a-f966-005b-9883c552e5bf.filesusr.com/ugd/817b84_9c49dc9b82a3428cb02e6565d97496d8.pdf",
+      "date": "2026-12-30",
+      "sha256": "2f104494f30c6b52ac48b9080f14d56bb33e344dda5ec91a62d903b1b1e183a4"
+    },
+    {
+      "series": "LYUB",
+      "url": "https://12eb4234-485a-f966-005b-9883c552e5bf.filesusr.com/ugd/817b84_62e6bf54d82241d0bd8c543413ba56ce.pdf",
+      "date": "2026-12-30",
+      "sha256": "cfd323ed59f352b22859d780daa57284876b2f30dfcda11e274c1db1b6034f99"
+    },
+    {
+      "series": "LYUB",
+      "url": "https://12eb4234-485a-f966-005b-9883c552e5bf.filesusr.com/ugd/817b84_6aa648e3637e481abc325fcf05c5814f.pdf",
+      "date": "2026-12-30",
+      "sha256": "858d33c87809fc6c086103908b1101653048400b2ff8b702ac6290808f287b36"
+    },
+    {
+      "series": "LYUB",
+      "url": "https://12eb4234-485a-f966-005b-9883c552e5bf.filesusr.com/ugd/817b84_b04284a4b9be4e40868c1e5a4fbb8ef5.pdf",
+      "date": "2026-12-30",
+      "sha256": "5188f99048950678135bf76f2d20a7675a219e31bdd43efe23c026e022311efe"
+    },
+    {
+      "series": "LYUB",
+      "url": "https://12eb4234-485a-f966-005b-9883c552e5bf.filesusr.com/ugd/817b84_1bbc2fd731314c19bea49c979f6585bd.pdf",
+      "date": "2026-12-30",
+      "sha256": "3ed25c8111af3aff9e12c21f8aa374ac1fa43cf7efbb33d5377a4fd1f6893f44"
+    },
+    {
+      "series": "LYUB",
+      "url": "https://12eb4234-485a-f966-005b-9883c552e5bf.filesusr.com/ugd/817b84_795c0b8442e2451fa3360713fe6e5fa9.pdf",
+      "date": "2026-12-30",
+      "sha256": "964f52ee95eb3cdb44c8787c874a84b4dd4ddca22ad5384491b2869d51c9a111"
+    },
+    {
+      "series": "LYUB",
+      "url": "https://12eb4234-485a-f966-005b-9883c552e5bf.filesusr.com/ugd/817b84_c3c66f427f554351a2695ef974c0509f.pdf",
+      "date": "2026-12-30",
+      "sha256": "2a44de474b83e7bd5d89d453a4c6732d8c0a942172a25a3825ec52ca2b560297"
+    },
+    {
+      "series": "LYUB",
+      "url": "https://12eb4234-485a-f966-005b-9883c552e5bf.filesusr.com/ugd/817b84_9e073ef3dbdf44949c3cd883d6acb570.pdf",
+      "date": "2026-12-30",
+      "sha256": "f77b69a8768a54627318fddb510bd7c842a20b847db2fa557ccc0ed9a894cb5b"
+    },
+    {
+      "series": "LYUB",
+      "url": "https://12eb4234-485a-f966-005b-9883c552e5bf.filesusr.com/ugd/817b84_b835d590ded446b991a7138cfb1bc928.pdf",
+      "date": "2026-12-30",
+      "sha256": "f044af135c510db4bb504e21e8a3f2bc247efdf73a84b339101283d48f287f6f"
+    },
+    {
+      "series": "LYUB",
+      "url": "https://12eb4234-485a-f966-005b-9883c552e5bf.filesusr.com/ugd/817b84_1b1800208e404e4880f40107ac4d1027.pdf",
+      "date": "2026-12-30",
+      "sha256": "7acc237dbac5236b00c425ab6e10c64f21f8b23920d938a87487d5e89758ceb6"
+    },
+    {
+      "series": "LYUB",
+      "url": "https://12eb4234-485a-f966-005b-9883c552e5bf.filesusr.com/ugd/817b84_7f023facc3a34b73995c2d4cec67ddf7.pdf",
+      "date": "2026-12-30",
+      "sha256": "7013d0fe88c44769095a0de3269f4871ba4fbbb8975018ed7f770af2f888bbfe"
+    },
+    {
+      "series": "LYUB",
+      "url": "https://12eb4234-485a-f966-005b-9883c552e5bf.filesusr.com/ugd/817b84_b237b0d3b0824f27ab3e78383e7b8ec7.pdf",
+      "date": "2026-12-30",
+      "sha256": "cfc8c00d61212deb75b02c5ac7f6282873046e5bb0c456aca8d021680faf6485"
+    },
+    {
+      "series": "LYUB",
+      "url": "https://12eb4234-485a-f966-005b-9883c552e5bf.filesusr.com/ugd/817b84_f49a5e223b58415bacecfdeb56e6c8c5.pdf",
+      "date": "2026-12-30",
+      "sha256": "4da6172492f137d77d050482411d72edb0cd59551f8d9b0d4bfd9289c10cce61"
+    },
+    {
+      "series": "LYUB",
+      "url": "https://12eb4234-485a-f966-005b-9883c552e5bf.filesusr.com/ugd/817b84_ff7d5d74ad5a4d348acde81103465603.pdf",
+      "date": "2026-12-30",
+      "sha256": "8c74b43f256549649d00fc22d2ddcb5fdb74865340677ded602ce8ed6727bc98"
+    },
+    {
+      "series": "LYUB",
+      "url": "https://12eb4234-485a-f966-005b-9883c552e5bf.filesusr.com/ugd/817b84_aa9ae9e0085d46dc8a0a3c43b8846e3a.pdf",
+      "date": "2026-12-30",
+      "sha256": "0fac3dfe024bbd25140158f320bb2579d96f4297834cb459f9aaadb4894d121b"
+    },
+    {
+      "series": "LYUB",
+      "url": "https://12eb4234-485a-f966-005b-9883c552e5bf.filesusr.com/ugd/817b84_1f759b12012e45bf9da076212f1f4489.pdf",
+      "date": "2026-12-30",
+      "sha256": "97599f40b31e0f9d5b4501c6190b4b010306d9026acbe222b7c5761803883977"
+    },
+    {
+      "series": "LYUB",
+      "url": "https://12eb4234-485a-f966-005b-9883c552e5bf.filesusr.com/ugd/817b84_aaa472c7ac7f43b986bf65f234254461.pdf",
+      "date": "2026-12-30",
+      "sha256": "ace75725b1414b1b1b14643b3b73f3fa30a4905e23a8e710ed8a5758b9e6e1fc"
+    },
+    {
+      "series": "LYUB",
+      "url": "https://12eb4234-485a-f966-005b-9883c552e5bf.filesusr.com/ugd/817b84_5cc04289ed92489f8d460d47e2148283.pdf",
+      "date": "2026-12-30",
+      "sha256": "76303c5067ae0ce481dbd090f502d2717e1c37991bb1044c85cf6d4ac3cd4631"
+    },
+    {
+      "series": "LYUB",
+      "url": "https://12eb4234-485a-f966-005b-9883c552e5bf.filesusr.com/ugd/817b84_f75bebfd62014ee8bb590c929684ff6d.pdf",
+      "date": "2026-12-30",
+      "sha256": "0b67676207cb88e187be0fb0ed409d73f02f027c417a48d815afa5deebb7cb39"
+    },
+    {
+      "series": "LYUB",
+      "url": "https://12eb4234-485a-f966-005b-9883c552e5bf.filesusr.com/ugd/817b84_a430b247227c4388b2839632a0c3e131.pdf",
+      "date": "2026-12-30",
+      "sha256": "009329681c193baf51132b15577c769c33bbd594dd99ff21f5656df81d645cc8"
+    },
+    {
+      "series": "LYUB",
+      "url": "https://12eb4234-485a-f966-005b-9883c552e5bf.filesusr.com/ugd/817b84_bb4c4977b18c4922b844eccd8d59f16e.pdf",
+      "date": "2026-12-30",
+      "sha256": "77cbcebf6f900f3c70b2168cbde91f639a9ec26811043a10e0b856c04d361900"
+    },
+    {
+      "series": "LYUB",
+      "url": "https://12eb4234-485a-f966-005b-9883c552e5bf.filesusr.com/ugd/817b84_4791019b9d23433b95df2d0bbce55489.pdf",
+      "date": "2026-12-30",
+      "sha256": "40482eb4411f3d5f569ed00faba577df09b7983c3fa87770c83d0305e67081f2"
+    },
+    {
+      "series": "LYUB",
+      "url": "https://12eb4234-485a-f966-005b-9883c552e5bf.filesusr.com/ugd/817b84_60a66ca4b08d4c078d1cd2eff134f527.pdf",
+      "date": "2026-12-30",
+      "sha256": "cf71faadc4fd9d7987814f889505c781247902ad8063739317686f150ff3f5bc"
+    },
+    {
+      "series": "LYUB",
+      "url": "https://12eb4234-485a-f966-005b-9883c552e5bf.filesusr.com/ugd/817b84_d2fd5fc20bd540e7a9e25b10e2ca7f80.pdf",
+      "date": "2026-12-30",
+      "sha256": "17970be6b8bdbbeb345523081e9e9809d5d7fe52fb7e6752d8a50e22fc5dce86"
+    },
+    {
+      "series": "LYUB",
+      "url": "https://12eb4234-485a-f966-005b-9883c552e5bf.filesusr.com/ugd/817b84_469fea2fa2c14deba22f86e4fd710136.pdf",
+      "date": "2026-12-30",
+      "sha256": "0b94492a12d92ccd1566567d4b64255eed546eb9dbe7d9a4aa43688f888af730"
+    },
+    {
+      "series": "LYUB",
+      "url": "https://12eb4234-485a-f966-005b-9883c552e5bf.filesusr.com/ugd/817b84_384e4b122a3d49df8935f98aaf4f19c2.pdf",
+      "date": "2026-12-30",
+      "sha256": "bd91ce9be8d599560476cc59c5f0adaa6cbe89aa62e6418b26d6575fdbf044d7"
+    },
+    {
+      "series": "LYUB",
+      "url": "https://12eb4234-485a-f966-005b-9883c552e5bf.filesusr.com/ugd/817b84_a5a32943fc3b4dc98937885cdd9bb18c.pdf",
+      "date": "2026-12-30",
+      "sha256": "8bc64fda5b82c1d422f784a4277162ab16976feeccf7752cc9fc34ae9484a6e1"
+    },
+    {
+      "series": "LYUB",
+      "url": "https://12eb4234-485a-f966-005b-9883c552e5bf.filesusr.com/ugd/817b84_ae3687d292574ba0b9a7563adee0b6a1.pdf",
+      "date": "2026-12-30",
+      "sha256": "9a8f38f9f57da5e2a6dc695ff573655cf89ef8c8d4a45b591f137d7a2aa3038e"
+    },
+    {
+      "series": "LYUB",
+      "url": "https://12eb4234-485a-f966-005b-9883c552e5bf.filesusr.com/ugd/817b84_e3f10756adcd4e8a9cd1f9c9c43f55d9.pdf",
+      "date": "2026-12-30",
+      "sha256": "7ac48576dec12ac75d1e80f3e9be37ef7803d4878f21118d8d20e929b06ce8a6"
+    },
+    {
+      "series": "LYUB",
+      "url": "https://12eb4234-485a-f966-005b-9883c552e5bf.filesusr.com/ugd/817b84_3eff0fd6d54a4b01aaa141aa49c1c1d9.pdf",
+      "date": "2026-12-30",
+      "sha256": "ac4996832352b962356debee225e7d9404b52e4de543259ee2fbb259a50540b6"
+    },
+    {
+      "series": "LYUB",
+      "url": "https://12eb4234-485a-f966-005b-9883c552e5bf.filesusr.com/ugd/817b84_4873518025054c1f9a3f0329727de8cf.pdf",
+      "date": "2026-12-30",
+      "sha256": "66ea5b630f05d9f67b08f5666022bce47e9049015dfc487f50509ab54dbe559e"
+    },
+    {
+      "series": "LYUB",
+      "url": "https://12eb4234-485a-f966-005b-9883c552e5bf.filesusr.com/ugd/817b84_6278e49da11a487793ab96d31cef5af3.pdf",
+      "date": "2026-12-30",
+      "sha256": "30d2830164b3c7a901ed41d005775654dddbe24b0ec7e18e264013d0350dd71a"
+    },
+    {
+      "series": "LYUB",
+      "url": "https://12eb4234-485a-f966-005b-9883c552e5bf.filesusr.com/ugd/817b84_f9c48c0d6cac4921a1060cdea791fb9f.pdf",
+      "date": "2026-12-30",
+      "sha256": "80e0d1cfd8688f9088b9357d5443db5b32c60a71415f00069f41c977f31fe5a1"
+    },
+    {
+      "series": "OBR",
+      "url": "https://elinpelin-burgas.com/sites/default/files/documents/2%20%D0%BA%D0%BB%D0%B0%D1%81%202019.pdf",
+      "date": "2026-12-30",
+      "sha256": "9224ded2d05bd1f9a1db5edac3cc8e2481e8b5da5aa56b4d244b3ef11579ab26"
+    },
+    {
+      "series": "OBR",
+      "url": "https://elinpelin-burgas.com/sites/default/files/documents/3%20%D0%BA%D0%BB%D0%B0%D1%81%202019.pdf",
+      "date": "2026-12-30",
+      "sha256": "4494f15e6ad500a58019166394301a070086e6b38e206b42545afb1a6a7fa4f0"
+    },
+    {
+      "series": "OBR",
+      "url": "https://elinpelin-burgas.com/sites/default/files/documents/4%20%D0%BA%D0%BB%D0%B0%D1%81%202019.pdf",
+      "date": "2026-12-30",
+      "sha256": "ddc281cb6b3b7fdde5a942e82ef46ccdeaa18277c52a1f449321b990cf71b03a"
+    },
+    {
+      "series": "OBR",
+      "url": "https://elinpelin-burgas.com/sites/default/files/documents/5%D0%BA%D0%BB%D0%B0%D1%81%202019%20.pdf",
+      "date": "2026-12-30",
+      "sha256": "fed9885dd14137df8b43b772eb076ccc8e89f1a4f8c91e95e8a5c5d156453ecf"
+    },
+    {
+      "series": "OBR",
+      "url": "https://elinpelin-burgas.com/sites/default/files/documents/%D0%BE%D1%82%D0%B3%D0%BE%D0%B2%D0%BE%D1%80%D0%B8%20-%206%20%D0%BA%D0%BB%D0%B0%D1%81.pdf",
+      "date": "2026-12-30",
+      "sha256": "f500be03604105e10cd61311d24a05dab18dcec98e802521a8405fd2fb563ec8"
     }
   ]
 }

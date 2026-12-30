@@ -535,6 +535,2516 @@
       "relatedIds": [
         "LYUB-2026-11-20"
       ]
+    },
+    {
+      "id": "asb-2026-g4-story.png",
+      "path": "assets/ASB/2026/asb-2026-g4-story.png",
+      "sha256": "31e125519ca334ac520d0b8e2a29e802b8cecce3bf1012c7dc35e593def59900",
+      "size": 485015,
+      "width": 1424,
+      "height": 1376,
+      "alt": "Легендата „Седемте рилски езера“ с пояснение на думата „руини“.",
+      "usage": "published"
+    },
+    {
+      "id": "asb-2026-g4-key6.png",
+      "path": "assets/ASB/2026/asb-2026-g4-key6.png",
+      "sha256": "b26d7311b1f532511e54a9989553acf1ba889760a8f80ad963ea736a6a1bbd42",
+      "size": 48342,
+      "width": 1322,
+      "height": 213,
+      "alt": "Насоки и точки за отговора на задача №6 към „Седемте рилски езера“.",
+      "usage": "published"
+    },
+    {
+      "id": "asb-2026-g4-key7.png",
+      "path": "assets/ASB/2026/asb-2026-g4-key7.png",
+      "sha256": "9361d110b1fcc700ede6d29a8c7e6dfc54831369bb78a677382c67bd7ad1bbb0",
+      "size": 21323,
+      "width": 1322,
+      "height": 123,
+      "alt": "Насоки и точки за отговора на задача №7 към „Седемте рилски езера“.",
+      "usage": "published"
+    },
+    {
+      "id": "asb-2026-g4-key8.png",
+      "path": "assets/ASB/2026/asb-2026-g4-key8.png",
+      "sha256": "e8fc0e3f2992cc4c586e1409f1d5ae4de501035ae7d30d6b2817ca1b6f5031c8",
+      "size": 44596,
+      "width": 1322,
+      "height": 227,
+      "alt": "Насоки и точки за отговора на задача №8 към „Седемте рилски езера“.",
+      "usage": "published"
+    },
+    {
+      "id": "asb-2026-g4-key9.png",
+      "path": "assets/ASB/2026/asb-2026-g4-key9.png",
+      "sha256": "0ca6ac5bc94d202073dfda28f12d9a17d7e6cea5814fd292dadb2bfed87b2fbf",
+      "size": 35890,
+      "width": 1322,
+      "height": 167,
+      "alt": "Насоки и точки за отговора на задача №9 към „Седемте рилски езера“.",
+      "usage": "published"
+    },
+    {
+      "id": "asb-2026-g4-key10.png",
+      "path": "assets/ASB/2026/asb-2026-g4-key10.png",
+      "sha256": "1f83000d5e4a4688179d0144f27b4826c434f3210f7759d1b03824f915de6c3e",
+      "size": 35015,
+      "width": 1322,
+      "height": 169,
+      "alt": "Насоки и точки за отговора на задача №10 към „Седемте рилски езера“.",
+      "usage": "published"
+    },
+    {
+      "id": "asb-2026-g4-key11.png",
+      "path": "assets/ASB/2026/asb-2026-g4-key11.png",
+      "sha256": "11123bc3b92d6c87bb5686abe46633f2d64200d56165895695ab6aab99f3fbb9",
+      "size": 63493,
+      "width": 1322,
+      "height": 391,
+      "alt": "Насоки и точки за отговора на задача №11 към „Седемте рилски езера“.",
+      "usage": "published"
+    },
+    {
+      "id": "asb-2026-g4-q12.png",
+      "path": "assets/ASB/2026/asb-2026-g4-q12.png",
+      "sha256": "34f0b02051639a570017310d758ed99493775aeae11a3203ff61ea7f18829f89",
+      "size": 40627,
+      "width": 1132,
+      "height": 267,
+      "alt": "Изречението „Не трябва да го правим.“ и трите отговора с отпечатаното „подпудително“ при А).",
+      "usage": "published"
+    },
+    {
+      "id": "asb-2026-g4-q16.png",
+      "path": "assets/ASB/2026/asb-2026-g4-q16.png",
+      "sha256": "66969bf70a46f2aad11c1a244365adf64841a9042e86974533ddc896bb9aa74e",
+      "size": 57792,
+      "width": 1374,
+      "height": 258,
+      "alt": "Подчертаната дума „Горделивият“ в изречението за пауна и редовете с възможни антоними.",
+      "usage": "published"
+    },
+    {
+      "id": "asb-2026-g4-key24.png",
+      "path": "assets/ASB/2026/asb-2026-g4-key24.png",
+      "sha256": "0097de7589aa502774f61d4f5dc4c24dc471e0c9eb07248b940014d3b87ddd43",
+      "size": 65868,
+      "width": 1391,
+      "height": 344,
+      "alt": "Дванадесетте поправки със запазени главни букви и зачертано „със“ пред „с“. Четвъртата е „карЙ“.",
+      "usage": "published"
+    },
+    {
+      "id": "asb-2026-g4-q24.png",
+      "path": "assets/ASB/2026/asb-2026-g4-q24.png",
+      "sha256": "4075dedd12376ea9893c427b52c986a22df925b6dfe4c6c4b477261a9e52bcce",
+      "size": 165531,
+      "width": 1382,
+      "height": 702,
+      "alt": "Текстът „Водопада и кладенчето“ с грешките за редактиране.",
+      "usage": "published"
+    },
+    {
+      "id": "asb-2026-g4-key25.png",
+      "path": "assets/ASB/2026/asb-2026-g4-key25.png",
+      "sha256": "280969d57b9d02ff514903fe0616edf66bb40a61c6ebd2d971d6fc56a4cc4ac6",
+      "size": 187211,
+      "width": 1393,
+      "height": 1030,
+      "alt": "Девет критерия за оценяване на съчинението по картини с общо 24 точки.",
+      "usage": "published"
+    },
+    {
+      "id": "asb-2026-g4-pictures.png",
+      "path": "assets/ASB/2026/asb-2026-g4-pictures.png",
+      "sha256": "fd9ea6c5b1ef937b562ea96e84b6c6cf9c12d90505fffa3e3ad2158c7513668c",
+      "size": 502371,
+      "width": 1386,
+      "height": 493,
+      "alt": "Четири картини. Момиче кара велосипед, куче пресича пътя му, момичето пада и плаче, а кучето го близва по лицето.",
+      "usage": "published"
+    },
+    {
+      "id": "asb-2026-g4-support.png",
+      "path": "assets/ASB/2026/asb-2026-g4-support.png",
+      "sha256": "602aaa110c301be2c75535a6f34a9b6c007fa39028c4465dda439aa1b26f7b1a",
+      "size": 39730,
+      "width": 906,
+      "height": 266,
+      "alt": "Трите опорни въпроса и четирите думи „велосипед“, „приятел“, „усмивка“ и „сълзи“.",
+      "usage": "published"
+    },
+    {
+      "id": "lyub-2026-g1-rain.png",
+      "path": "assets/LYUB/2026/lyub-2026-g1-rain.png",
+      "sha256": "b0f382caeed849c9f34aad381a08e4936eef51c21ab2c36d75eed20873beb6e7",
+      "size": 518360,
+      "width": 678,
+      "height": 578,
+      "alt": "Пъстри бонбони падат от облак до дъга.",
+      "usage": "published"
+    },
+    {
+      "id": "lyub-2026-g1-models.png",
+      "path": "assets/LYUB/2026/lyub-2026-g1-models.png",
+      "sha256": "33e48187fd9ac74e821e9c57de600330d6686d21bfceb1c31efb404deb45ec40",
+      "size": 240365,
+      "width": 1478,
+      "height": 520,
+      "alt": "Сирене, вълк, стрела и коте. Под тях има четири звукови модела с 4, 6, 6 и 4 квадратчета и различни разделителни черти.",
+      "usage": "published"
+    },
+    {
+      "id": "lyub-2026-g1-letters.png",
+      "path": "assets/LYUB/2026/lyub-2026-g1-letters.png",
+      "sha256": "b928d5bd50d1a8759e2b4d33795d10a5b068276d573ee0c524326a527820e0cf",
+      "size": 11116,
+      "width": 1282,
+      "height": 244,
+      "alt": "Четири незавършени думи с по една буква над и под празното място.",
+      "usage": "published"
+    },
+    {
+      "id": "lyub-2026-g1-prepositions.png",
+      "path": "assets/LYUB/2026/lyub-2026-g1-prepositions.png",
+      "sha256": "41408e4c697970683979676b2323765a663b986dd34fe5de11846abb86b09954",
+      "size": 28348,
+      "width": 1446,
+      "height": 246,
+      "alt": "Две колони с по две изречения за попълване на предлози.",
+      "usage": "published"
+    },
+    {
+      "id": "lyub-2026-g1-key9.png",
+      "path": "assets/LYUB/2026/lyub-2026-g1-key9.png",
+      "sha256": "a271ab7f3727d5b2828b91814a34c64e9ea841fec12a659ffff27f7cdefbe363",
+      "size": 19941,
+      "width": 1054,
+      "height": 108,
+      "alt": "Попълнените предлози са изписани с получер шрифт.",
+      "usage": "published"
+    },
+    {
+      "id": "lyub-2026-g1-syllables.png",
+      "path": "assets/LYUB/2026/lyub-2026-g1-syllables.png",
+      "sha256": "c3dafe8c079571a7c9f0deee04205facd34d7443ce5e20260fe1cff47e94ce68",
+      "size": 12742,
+      "width": 1496,
+      "height": 246,
+      "alt": "Думите за преобразуване са в две колони с празни редове след тях.",
+      "usage": "published"
+    },
+    {
+      "id": "lyub-2026-g1-riddle.png",
+      "path": "assets/LYUB/2026/lyub-2026-g1-riddle.png",
+      "sha256": "54195d448b985321788753e40aec4f7cecb250e511281fb612c3706e639fbfde",
+      "size": 138446,
+      "width": 1490,
+      "height": 622,
+      "alt": "Редицата от букви и редовете за писане са над три картинки с означения А) дърво, Б) ягода и В) кокиче.",
+      "usage": "published"
+    },
+    {
+      "id": "lyub-2026-g1-words.png",
+      "path": "assets/LYUB/2026/lyub-2026-g1-words.png",
+      "sha256": "24cdf03e277d453031868a8d9862a1053d76174c87e033e5b4795b04de937cba",
+      "size": 17486,
+      "width": 1450,
+      "height": 210,
+      "alt": "Над и под всяко празно място са предложени две думи.",
+      "usage": "published"
+    },
+    {
+      "id": "lyub-2026-g1-grid.png",
+      "path": "assets/LYUB/2026/lyub-2026-g1-grid.png",
+      "sha256": "c1baf40020be47b1ebc60f50f5fce939bd20be909a2b19b11ec5c17f74502122",
+      "size": 17352,
+      "width": 444,
+      "height": 276,
+      "alt": "Буквена мрежа с пет реда и шест колони за ограждане на думи.",
+      "usage": "published"
+    },
+    {
+      "id": "lyub-2026-g1-symbols.png",
+      "path": "assets/LYUB/2026/lyub-2026-g1-symbols.png",
+      "sha256": "cdd2f87e6c8cc3cd2b46aeece5d82578bc6dbb3e60af65a1d9656bcb2fd6cd8f",
+      "size": 31135,
+      "width": 1536,
+      "height": 416,
+      "alt": "Азбука със заменени букви, редица от фигури и букви и поле за името на героя.",
+      "usage": "published"
+    },
+    {
+      "id": "lyub-2026-g3-roses.png",
+      "path": "assets/LYUB/2026/lyub-2026-g3-roses.png",
+      "sha256": "8f3adb0f8b21b12d5e4291707171653e5f666ec025c0672c0c221a0a2f777ae0",
+      "size": 86609,
+      "width": 1538,
+      "height": 388,
+      "alt": "Подчертани са двата абзаца за розобера, празничното шествие и гостите на Казанлък.",
+      "usage": "published"
+    },
+    {
+      "id": "lyub-2026-g3-key8.png",
+      "path": "assets/LYUB/2026/lyub-2026-g3-key8.png",
+      "sha256": "ac142b21b5a38fdf585d8a3a6b47581e95171b95025fba555d11de0ce5ee483b",
+      "size": 16119,
+      "width": 1042,
+      "height": 86,
+      "alt": "В ключа е изписано „на-големият износител“ с получер шрифт.",
+      "usage": "published"
+    },
+    {
+      "id": "lyub-2026-g3-key12.png",
+      "path": "assets/LYUB/2026/lyub-2026-g3-key12.png",
+      "sha256": "42918732caae0eb056e9edbe567be8dc0841b92c6f7147e651fceeeba04db59f",
+      "size": 3964,
+      "width": 328,
+      "height": 38,
+      "alt": "Изтъкнати са буквите В и Д в думите от отговора.",
+      "usage": "published"
+    },
+    {
+      "id": "lyub-2026-g3-nouns.png",
+      "path": "assets/LYUB/2026/lyub-2026-g3-nouns.png",
+      "sha256": "a847acf5cbe0368f38d77a123d32fc9fb582469f4fc205e6ff03349c67cfa741",
+      "size": 10398,
+      "width": 860,
+      "height": 160,
+      "alt": "Полетата за род и число на съществителните имена в два реда.",
+      "usage": "published"
+    },
+    {
+      "id": "lyub-2026-g3-key17.png",
+      "path": "assets/LYUB/2026/lyub-2026-g3-key17.png",
+      "sha256": "5e3840da84d6dd7f61d3b9122f659981f3f3d7662646a0a3d9a14847449d8bb4",
+      "size": 13168,
+      "width": 1040,
+      "height": 82,
+      "alt": "На втория ред в ключа „Съдия“ е преди „езера“.",
+      "usage": "published"
+    },
+    {
+      "id": "lyub-2026-g3-checks.png",
+      "path": "assets/LYUB/2026/lyub-2026-g3-checks.png",
+      "sha256": "5ea29e041453a8dc1fec134f74ffe915d33b375e44e74ccb2a3a3c77443fc25c",
+      "size": 12559,
+      "width": 1152,
+      "height": 236,
+      "alt": "Шест думи в две колони с място за проверочна дума след всяка.",
+      "usage": "published"
+    },
+    {
+      "id": "lyub-2026-g3-key18.png",
+      "path": "assets/LYUB/2026/lyub-2026-g3-key18.png",
+      "sha256": "756487efaba970ec926146e4d9d3c0c306bf203e0bf5b240bb4b74761e85c656",
+      "size": 18626,
+      "width": 1032,
+      "height": 122,
+      "alt": "Липсващите букви са изписани като главни в думите за проверка.",
+      "usage": "published"
+    },
+    {
+      "id": "lyub-2026-g3-key19.png",
+      "path": "assets/LYUB/2026/lyub-2026-g3-key19.png",
+      "sha256": "325f2bbf47153f40421b305d25909eed1d3e853964ac1933b97d7fb6e40ecec5",
+      "size": 13985,
+      "width": 1028,
+      "height": 120,
+      "alt": "Думите с главни букви за ТБ и ТГ и точката в първата дума.",
+      "usage": "published"
+    },
+    {
+      "id": "lyub-2026-g3-table.png",
+      "path": "assets/LYUB/2026/lyub-2026-g3-table.png",
+      "sha256": "dcc43a072ce60292f691df41b2a6bbb0740b0285956320e8990836d0d8c0a2ca",
+      "size": 12192,
+      "width": 1476,
+      "height": 172,
+      "alt": "Три реда за частите на речта и три празни колони за сродните думи.",
+      "usage": "published"
+    },
+    {
+      "id": "lyub-2026-g3-key20.png",
+      "path": "assets/LYUB/2026/lyub-2026-g3-key20.png",
+      "sha256": "a5563c07a74b524e6e17fae653a0d36d85d4ebd43f3a71fef3e309b334629529",
+      "size": 41384,
+      "width": 1048,
+      "height": 230,
+      "alt": "Сродните думи в ключа са подредени в три колони, а частите на речта по редове.",
+      "usage": "published"
+    },
+    {
+      "id": "lyub-2026-g3-key21.png",
+      "path": "assets/LYUB/2026/lyub-2026-g3-key21.png",
+      "sha256": "d2c8e61d9710dba674aa7efdf5e9d348444673a2d73a1f2fbcb61e1b0f766ab4",
+      "size": 97536,
+      "width": 1052,
+      "height": 482,
+      "alt": "„Сбогом, Лисо“ с поправките в червено, включително буквата ф в „сдъфка“.",
+      "usage": "published"
+    },
+    {
+      "id": "lyub-2026-g4-piuk.png",
+      "path": "assets/LYUB/2026/lyub-2026-g4-piuk.png",
+      "sha256": "6ca82ff4a951ffc77181c5ed516b5b765a4fa681ddaf23e8302ba33f79bf8da9",
+      "size": 79991,
+      "width": 1494,
+      "height": 348,
+      "alt": "Подчертаният първи абзац на „Тананик“ завършва с изречението за по-дългия път.",
+      "usage": "published"
+    },
+    {
+      "id": "lyub-2026-g4-key4.png",
+      "path": "assets/LYUB/2026/lyub-2026-g4-key4.png",
+      "sha256": "52d05c53b869f6b2cae33fb147c49ce330518ab1f4a181a97fb6b98928e121c8",
+      "size": 16316,
+      "width": 1300,
+      "height": 90,
+      "alt": "Три твърдения за песента. Първият ред прекъсва вдясно след „хвърчи ил“.",
+      "usage": "published"
+    },
+    {
+      "id": "lyub-2026-g4-song-table.png",
+      "path": "assets/LYUB/2026/lyub-2026-g4-song-table.png",
+      "sha256": "4f026656d7c2e0292a8eba6990086674969b3e4feb6dbb7dd3f93b5410bc1b60",
+      "size": 10848,
+      "width": 1390,
+      "height": 208,
+      "alt": "Таблица с три реда и две колони за пеенето на славея и тананикането на врабчетата.",
+      "usage": "published"
+    },
+    {
+      "id": "lyub-2026-g4-key7.png",
+      "path": "assets/LYUB/2026/lyub-2026-g4-key7.png",
+      "sha256": "08da03da52da3808c0caecf0e875b0f12db5f512b5b4b91b8a57594051a14ec6",
+      "size": 35171,
+      "width": 1138,
+      "height": 232,
+      "alt": "Трите реда за сравнение на песните са попълнени в ключа.",
+      "usage": "published"
+    },
+    {
+      "id": "lyub-2026-g4-key9.png",
+      "path": "assets/LYUB/2026/lyub-2026-g4-key9.png",
+      "sha256": "2a3f6f30f2470f28233780b8d15385c745d75dcdb0d1281e56b4616112bda1b8",
+      "size": 9769,
+      "width": 1270,
+      "height": 44,
+      "alt": "Преобразуваното изречение за песните е с получер шрифт.",
+      "usage": "published"
+    },
+    {
+      "id": "lyub-2026-g4-key11.png",
+      "path": "assets/LYUB/2026/lyub-2026-g4-key11.png",
+      "sha256": "186b21379b4ffee0b0bd0e502e6527b5a90302d09554537087889502b6580305",
+      "size": 7661,
+      "width": 764,
+      "height": 44,
+      "alt": "В ключа са откроени подлогът „Пуик“ и сказуемото „даде“.",
+      "usage": "published"
+    },
+    {
+      "id": "lyub-2026-g4-subject.png",
+      "path": "assets/LYUB/2026/lyub-2026-g4-subject.png",
+      "sha256": "5d1da84af2b17f698b22fbfce899f42e47f495b174f011f08afa53a4f2a62d52",
+      "size": 16783,
+      "width": 1428,
+      "height": 132,
+      "alt": "Изречението с името Пиук за подчертаване на подлог и сказуемо.",
+      "usage": "published"
+    },
+    {
+      "id": "lyub-2026-g4-prefixes.png",
+      "path": "assets/LYUB/2026/lyub-2026-g4-prefixes.png",
+      "sha256": "2fb3ad070d2584553c90ffe87613a55a5d70fc6be9169eb0418af44e619fde0a",
+      "size": 7513,
+      "width": 908,
+      "height": 208,
+      "alt": "За всеки от трите глагола има две полета за сродни думи.",
+      "usage": "published"
+    },
+    {
+      "id": "lyub-2026-g4-key21.png",
+      "path": "assets/LYUB/2026/lyub-2026-g4-key21.png",
+      "sha256": "572f1fd0122ff68b008028fe4da3f691ef1494cfd65888ec9182db82c786bf14",
+      "size": 12420,
+      "width": 1274,
+      "height": 82,
+      "alt": "Антонимите „тръгна“ и „долетя“ са откроени в ключа.",
+      "usage": "published"
+    },
+    {
+      "id": "lyub-2026-g4-key23.png",
+      "path": "assets/LYUB/2026/lyub-2026-g4-key23.png",
+      "sha256": "959bfe9c6eeefb4d116a348b6d8e0b77439f39bd74492a7e9018c60703d9d6ff",
+      "size": 157535,
+      "width": 1300,
+      "height": 762,
+      "alt": "Поправките в текста за чудното влакче са отбелязани в червено. Част от текста вдясно е отрязана в ключа.",
+      "usage": "published"
+    },
+    {
+      "id": "lyub-2026-g4-zoo.png",
+      "path": "assets/LYUB/2026/lyub-2026-g4-zoo.png",
+      "sha256": "5cd3f2c75f8e2bd571186daff0eda9d3109f55aa0e098b1399f57faee13aad48",
+      "size": 802223,
+      "width": 958,
+      "height": 616,
+      "alt": "Деца пред ограда в слънчев ден. Зад оградата са зебра, слон, два жирафа, панда, елен, лъв, маймуна, катерица и птица.",
+      "usage": "published"
+    },
+    {
+      "id": "lyub-2026-g4-key24.png",
+      "path": "assets/LYUB/2026/lyub-2026-g4-key24.png",
+      "sha256": "193c7ee5d0191d1c10648817302f47828dbf8dd6a7a73b763c207f058a2c5e4e",
+      "size": 37098,
+      "width": 1276,
+      "height": 176,
+      "alt": "Критериите за съчинението са изписани в четири реда без точкови тежести.",
+      "usage": "published"
+    },
+    {
+      "id": "lyub-2026-g5-kingdom.png",
+      "path": "assets/LYUB/2026/lyub-2026-g5-kingdom.png",
+      "sha256": "ab48206f2538d1e01a66753b2d2921a796bf7e5a0b07ed00892ce4b2f199974f",
+      "size": 923967,
+      "width": 1454,
+      "height": 660,
+      "alt": "Първите два абзаца на „Кралството на Щастието“ с подчертани „пееш“, „рисуваш“, „твориш“ и „направиш“. Вдясно има езеро, планини и розови цветове на лунна светлина.",
+      "usage": "published"
+    },
+    {
+      "id": "lyub-2026-g5-heart.png",
+      "path": "assets/LYUB/2026/lyub-2026-g5-heart.png",
+      "sha256": "eaf58cef972972ff174bdcf357486984669da20b2b30697e8dccebe39937b002",
+      "size": 11111,
+      "width": 1270,
+      "height": 60,
+      "alt": "В условието е подчертана думата „сърце“.",
+      "usage": "published"
+    },
+    {
+      "id": "lyub-2026-g5-gods.png",
+      "path": "assets/LYUB/2026/lyub-2026-g5-gods.png",
+      "sha256": "de2c7c0e91ba49653167b98a8325facc7c4b2d0034e1ecfb445114e22b48d893",
+      "size": 19596,
+      "width": 1348,
+      "height": 274,
+      "alt": "Две колони и четири реда. В първите два реда се допълват имена на божества, в останалите два – какво покровителстват Арес и Хадес.",
+      "usage": "published"
+    },
+    {
+      "id": "lyub-2026-g5-models.png",
+      "path": "assets/LYUB/2026/lyub-2026-g5-models.png",
+      "sha256": "46094ccdbd9fef854c02f104289d719669776733213844025bd9b3085280ba10",
+      "size": 60560,
+      "width": 1272,
+      "height": 498,
+      "alt": "Думите и морфемните им модели са в два последователни списъка със съответни означения от А до Г.",
+      "usage": "published"
+    },
+    {
+      "id": "lyub-2026-g5-morphemes.png",
+      "path": "assets/LYUB/2026/lyub-2026-g5-morphemes.png",
+      "sha256": "5e6086d3014d29d2f5735662d64232e7cfedb7eb7e801de4eeda0e733ab69bf2",
+      "size": 34216,
+      "width": 1420,
+      "height": 330,
+      "alt": "Подчертани са „подробната“ и „спестявам“. Под тях е таблица с пет колони и два празни реда.",
+      "usage": "published"
+    },
+    {
+      "id": "lyub-2026-g5-key15.png",
+      "path": "assets/LYUB/2026/lyub-2026-g5-key15.png",
+      "sha256": "f66061ce3866556392fbd531f22393df265d03939e55c4e3f2bb9e0d271c9eef",
+      "size": 19565,
+      "width": 1274,
+      "height": 104,
+      "alt": "Морфемите на двете думи са дадени последователно за всяка от петте колони.",
+      "usage": "published"
+    },
+    {
+      "id": "lyub-2026-g5-synonyms.png",
+      "path": "assets/LYUB/2026/lyub-2026-g5-synonyms.png",
+      "sha256": "2fe6af9a58fc2332741a0ca620415d979a7096b4a15bb018332b0360408afaa8",
+      "size": 10736,
+      "width": 1116,
+      "height": 60,
+      "alt": "В условието е подчертано прилагателното „хубави“.",
+      "usage": "published"
+    },
+    {
+      "id": "lyub-2026-g5-pronouns.png",
+      "path": "assets/LYUB/2026/lyub-2026-g5-pronouns.png",
+      "sha256": "c270bbcee2975e199a139a9734d59aa8370108894279d86af802ee672aa4823d",
+      "size": 26112,
+      "width": 1310,
+      "height": 158,
+      "alt": "В изречението последователно са подчертани „Тя“, „тях“, „им“ и „си“.",
+      "usage": "published"
+    },
+    {
+      "id": "lyub-2026-g5-key20.png",
+      "path": "assets/LYUB/2026/lyub-2026-g5-key20.png",
+      "sha256": "5d139a9b01e4eeb8946b4140317f8889e383f50ab6113ab69e0190df3c6c0c9d",
+      "size": 62230,
+      "width": 1284,
+      "height": 340,
+      "alt": "Поправките в текста за рождения ден на Боян са подчертани в червено.",
+      "usage": "published"
+    },
+    {
+      "id": "lyub-2026-g6-kingdom.png",
+      "path": "assets/LYUB/2026/lyub-2026-g6-kingdom.png",
+      "sha256": "ab61e5180f51d83249d1219bbc6ff2173bbea9d0847658d4b9626e7647800dcd",
+      "size": 575451,
+      "width": 1446,
+      "height": 486,
+      "alt": "Заглавие и първи абзац на „Кралството на Нещастието“. Подчертани са първите две изречения. Вдясно има мрачна гора с голи дървета и мъгла.",
+      "usage": "published"
+    },
+    {
+      "id": "lyub-2026-g6-cage.png",
+      "path": "assets/LYUB/2026/lyub-2026-g6-cage.png",
+      "sha256": "469090796df32ad921c9a4f0746caca2006a31909ab85fdf57f6059ec8c39822",
+      "size": 10084,
+      "width": 904,
+      "height": 58,
+      "alt": "В условието думата „клетка“ е изписана в курсив.",
+      "usage": "published"
+    },
+    {
+      "id": "lyub-2026-g6-prison.png",
+      "path": "assets/LYUB/2026/lyub-2026-g6-prison.png",
+      "sha256": "50d2503ad33c05d9ff188ed449427026e65883936c4baec5914dcfd17a1bc62e",
+      "size": 22565,
+      "width": 1380,
+      "height": 114,
+      "alt": "В изречението за децата е подчертан изразът „като в затвор“.",
+      "usage": "published"
+    },
+    {
+      "id": "lyub-2026-g6-key10.png",
+      "path": "assets/LYUB/2026/lyub-2026-g6-key10.png",
+      "sha256": "0165738ffc795d20582e97378560a54eceb957a993bd842161c44f2acdf3b7e1",
+      "size": 27857,
+      "width": 704,
+      "height": 282,
+      "alt": "Петте местоимения са подчертани, след всяко е посочен видът му.",
+      "usage": "published"
+    },
+    {
+      "id": "lyub-2026-g6-key11.png",
+      "path": "assets/LYUB/2026/lyub-2026-g6-key11.png",
+      "sha256": "c25d6f447b1daa6ddf6e898067c83a15eda4cb6f1b411df7d3efc72abc3a4813",
+      "size": 5464,
+      "width": 604,
+      "height": 56,
+      "alt": "В отговора е подчертано личното местоимение „то“.",
+      "usage": "published"
+    },
+    {
+      "id": "lyub-2026-g6-quotations.png",
+      "path": "assets/LYUB/2026/lyub-2026-g6-quotations.png",
+      "sha256": "de794b1ee0781c712d86f2890aae5763727b5055881e31e85e23700441730a28",
+      "size": 71637,
+      "width": 1628,
+      "height": 474,
+      "alt": "Таблица от четири цитата и празни колони за произведение и художествен образ или герой.",
+      "usage": "published"
+    },
+    {
+      "id": "lyub-2026-g6-key14.png",
+      "path": "assets/LYUB/2026/lyub-2026-g6-key14.png",
+      "sha256": "8731bc85c8e1e659719a368837e68ba10a702a3cf50e823e841b9a55184bc62f",
+      "size": 36291,
+      "width": 1176,
+      "height": 200,
+      "alt": "Ключът съдържа четири двойки от заглавие и образ или герой. Във второто заглавие има удивителен знак.",
+      "usage": "published"
+    },
+    {
+      "id": "lyub-2026-g6-key20.png",
+      "path": "assets/LYUB/2026/lyub-2026-g6-key20.png",
+      "sha256": "710af5433c3956c9132f741f38e45f6ccfb914b87ca1b1f12ed889f9bd0a4d39",
+      "size": 65428,
+      "width": 1328,
+      "height": 298,
+      "alt": "Поправките в текста за принц Отчаяние са в червено. Между „кафез“ и „който“ стои червен знак V.",
+      "usage": "published"
+    },
+    {
+      "id": "lyub-2026-g8-olympus.png",
+      "path": "assets/LYUB/2026/lyub-2026-g8-olympus.png",
+      "sha256": "4b12aaf3204412a7fa938ae0c01abe3055e6b98039ee2b08bccf42c68b44bd94",
+      "size": 215255,
+      "width": 519,
+      "height": 391,
+      "alt": "Скалистият хребет на Олимп под облачно небе. Над снимката е отпечатано „Поглед към Олимп: Любомир Петров“.",
+      "usage": "published"
+    },
+    {
+      "id": "lyub-2026-g8-key-3.png",
+      "path": "assets/LYUB/2026/lyub-2026-g8-key-3.png",
+      "sha256": "0be0ee953ec05ea01fb91fb3c1e95cdd54156bfdd0df1f54988726f94abde7b8",
+      "size": 40332,
+      "width": 1353,
+      "height": 159,
+      "alt": "Ключови думи и изрази за оценяване на отговора по задача 3.",
+      "usage": "published"
+    },
+    {
+      "id": "lyub-2026-g8-key-5.png",
+      "path": "assets/LYUB/2026/lyub-2026-g8-key-5.png",
+      "sha256": "b1593339bc65c86d8b1f128a769d198213e83a5ce2b2361438b353f0bf8d4609",
+      "size": 63034,
+      "width": 1353,
+      "height": 256,
+      "alt": "Ключови думи и изрази за оценяване на отговора по задача 5.",
+      "usage": "published"
+    },
+    {
+      "id": "lyub-2026-g8-7.png",
+      "path": "assets/LYUB/2026/lyub-2026-g8-7.png",
+      "sha256": "5ca0b63c4ff5ca195a8903b94c4ff33dbe51b8574b7d849ec7bb62e66c0025ee",
+      "size": 80573,
+      "width": 1199,
+      "height": 482,
+      "alt": "Четири групи характерни черти и четири реда от А) до Г) за имената на героите.",
+      "usage": "published"
+    },
+    {
+      "id": "lyub-2026-g8-14.png",
+      "path": "assets/LYUB/2026/lyub-2026-g8-14.png",
+      "sha256": "e66d8e1645fe664f2c0650d4e7fbf8bf68f069e2882761c4cc929dd350d51b3a",
+      "size": 117295,
+      "width": 1416,
+      "height": 399,
+      "alt": "Варианти за отговор с изписването на сложните думи и преноса в ред В).",
+      "usage": "published"
+    },
+    {
+      "id": "lyub-2026-g8-key-20.png",
+      "path": "assets/LYUB/2026/lyub-2026-g8-key-20.png",
+      "sha256": "a9a53f03780390f0489d6d6a55402a9411493edc3a5556e643e328ef5116b165",
+      "size": 148882,
+      "width": 1353,
+      "height": 514,
+      "alt": "Редактираният текст с означените от съставителите поправки.",
+      "usage": "published"
+    },
+    {
+      "id": "lyub-2026-g9-notebook.png",
+      "path": "assets/LYUB/2026/lyub-2026-g9-notebook.png",
+      "sha256": "d9276ed8e159146ada62deab68a0fea6d963a8b0a20ff0dbbdb297f56205722d",
+      "size": 54568,
+      "width": 461,
+      "height": 270,
+      "alt": "Разтворена тетрадка с химикалка до началото на текста.",
+      "usage": "published"
+    },
+    {
+      "id": "lyub-2026-g9-key-1.png",
+      "path": "assets/LYUB/2026/lyub-2026-g9-key-1.png",
+      "sha256": "c740c28bc5c90c1f003c5d3b002b9938ca8062470fb11742669111ee624d54e1",
+      "size": 40263,
+      "width": 1394,
+      "height": 161,
+      "alt": "Ключови думи и изрази за оценяване на отговора по задача 1.",
+      "usage": "published"
+    },
+    {
+      "id": "lyub-2026-g9-key-6.png",
+      "path": "assets/LYUB/2026/lyub-2026-g9-key-6.png",
+      "sha256": "8527429b09954e0cf84d9864b22b409632f16f72b6521981220e75c22e615446",
+      "size": 37408,
+      "width": 1394,
+      "height": 105,
+      "alt": "Ключови думи и изрази за оценяване на отговора по задача 6.",
+      "usage": "published"
+    },
+    {
+      "id": "lyub-2026-g9-7.png",
+      "path": "assets/LYUB/2026/lyub-2026-g9-7.png",
+      "sha256": "aa722c321ea63277bda529abcb07a171331b708609ed5b864c8ac83bd6f082a9",
+      "size": 57236,
+      "width": 1479,
+      "height": 401,
+      "alt": "Таблица с три колони за епохата, периода и държавата на възникване. Петте празни клетки са разпределени между четирите реда.",
+      "usage": "published"
+    },
+    {
+      "id": "lyub-2026-g9-key-7.png",
+      "path": "assets/LYUB/2026/lyub-2026-g9-key-7.png",
+      "sha256": "5ac3717566cf13dc88082e7f0586ff51f564ddc689505c9ea309c4d78d228df7",
+      "size": 40314,
+      "width": 1394,
+      "height": 201,
+      "alt": "Четири реда отговори по реда на епохите в таблицата.",
+      "usage": "published"
+    },
+    {
+      "id": "lyub-2026-g9-12.png",
+      "path": "assets/LYUB/2026/lyub-2026-g9-12.png",
+      "sha256": "d6b74dc4c886d8ab8cbd6686e6e238c6880c402911ce2b80c52a8e6424551219",
+      "size": 134169,
+      "width": 1077,
+      "height": 1023,
+      "alt": "Откъс от сонет 76 с подчертани изрази, номера от 1 до 4 над редовете и четири места за отговор.",
+      "usage": "published"
+    },
+    {
+      "id": "lyub-2026-g9-key-20.png",
+      "path": "assets/LYUB/2026/lyub-2026-g9-key-20.png",
+      "sha256": "cab4fb663fadbcb652cd3d9d87459ab51932e8be9e7801a4c8a2c025e7e2b68a",
+      "size": 159124,
+      "width": 1394,
+      "height": 510,
+      "alt": "Редактираният текст с означените от съставителите поправки.",
+      "usage": "published"
+    },
+    {
+      "id": "lyub-2026-g10-text-1.png",
+      "path": "assets/LYUB/2026/lyub-2026-g10-text-1.png",
+      "sha256": "397e84ca281927c97ebb1d488cfcdc3c0b3c725f15ffc4ae2d7987028906ea92",
+      "size": 320939,
+      "width": 1469,
+      "height": 982,
+      "alt": "Списък с деветнадесет предимства на електронната книга. Вдясно има цветен знак с разтворена книга.",
+      "usage": "published"
+    },
+    {
+      "id": "lyub-2026-g10-text-2.png",
+      "path": "assets/LYUB/2026/lyub-2026-g10-text-2.png",
+      "sha256": "a22bd797ac664b233acdaa1144701fb27cde490caee2611b963b15bc6b52ac2d",
+      "size": 222621,
+      "width": 1460,
+      "height": 639,
+      "alt": "Списък с девет недостатъка на електронната книга. Вдясно има цветен знак с разтворена книга.",
+      "usage": "published"
+    },
+    {
+      "id": "lyub-2026-g10-diagram.png",
+      "path": "assets/LYUB/2026/lyub-2026-g10-diagram.png",
+      "sha256": "61df6d39fe0434bc79b09442503a04c9ea8d33a34b09c7e65cf53e6c4d32b6a3",
+      "size": 219272,
+      "width": 1579,
+      "height": 770,
+      "alt": "Електронен четец и отворена хартиена книга между репликите на Ученик 1 горе и Ученик 2 долу.",
+      "usage": "published"
+    },
+    {
+      "id": "lyub-2026-g10-key-2.png",
+      "path": "assets/LYUB/2026/lyub-2026-g10-key-2.png",
+      "sha256": "931b469740d782cb72dd1a067bcac0751164345a03a50b9300c1e90112f32006",
+      "size": 60219,
+      "width": 1442,
+      "height": 348,
+      "alt": "Ключови думи и изрази за оценяване на отговора по задача 2.",
+      "usage": "published"
+    },
+    {
+      "id": "lyub-2026-g10-key-4.png",
+      "path": "assets/LYUB/2026/lyub-2026-g10-key-4.png",
+      "sha256": "9149913c25ab5b491aa86538c06e221221f76f2ad208943bd8d6cf2ca5c19080",
+      "size": 66850,
+      "width": 1442,
+      "height": 349,
+      "alt": "Примерни аргументи за потвърждаване и оборване на тезите.",
+      "usage": "published"
+    },
+    {
+      "id": "lyub-2026-g10-key-6.png",
+      "path": "assets/LYUB/2026/lyub-2026-g10-key-6.png",
+      "sha256": "b1b041790f649d0f15a2effc08f4e636f171a8f68adeb1e2f1682baf2e693c19",
+      "size": 155631,
+      "width": 1442,
+      "height": 495,
+      "alt": "Примерно резюме на Текст 3 в два абзаца.",
+      "usage": "published"
+    },
+    {
+      "id": "lyub-2026-g10-9.png",
+      "path": "assets/LYUB/2026/lyub-2026-g10-9.png",
+      "sha256": "6a1bae4b04d2f6d156b901fbe3678ed0372de1ca677251e8737770fcfa83c441",
+      "size": 44835,
+      "width": 1494,
+      "height": 242,
+      "alt": "Таблица с три колони за автор, произведение и жанр и по една празна клетка на всеки от четирите реда.",
+      "usage": "published"
+    },
+    {
+      "id": "lyub-2026-g10-10.png",
+      "path": "assets/LYUB/2026/lyub-2026-g10-10.png",
+      "sha256": "f7efa9c4af0a74640ec0b4a93e8e8cee1068699f93d1675519f182c9e314f3c3",
+      "size": 119600,
+      "width": 1289,
+      "height": 590,
+      "alt": "Четири реплики от А) до Г), места за отговор и списък с номерирани от 1 до 4 герои.",
+      "usage": "published"
+    },
+    {
+      "id": "lyub-2026-g10-19.png",
+      "path": "assets/LYUB/2026/lyub-2026-g10-19.png",
+      "sha256": "c7f03798c12d579fc6afc997219bd83c4741bf0bc94e96f4176b68b424c2a643",
+      "size": 199032,
+      "width": 1394,
+      "height": 1061,
+      "alt": "Стихотворението „Поет“ от Петя Дубарова с подчертани изрази, номера от 1 до 5 над редовете и пет места за отговор.",
+      "usage": "published"
+    },
+    {
+      "id": "lyub-2026-g10-key-20.png",
+      "path": "assets/LYUB/2026/lyub-2026-g10-key-20.png",
+      "sha256": "c28a6c124371cdcb676bfcd3f7293ebb2e9ce9c073b693b896de5d1dbd8dc7e0",
+      "size": 144898,
+      "width": 1442,
+      "height": 511,
+      "alt": "Редактираният текст с означените от съставителите поправки.",
+      "usage": "published"
+    },
+    {
+      "id": "lyub-2026-g12-words.png",
+      "path": "assets/LYUB/2026/lyub-2026-g12-words.png",
+      "sha256": "b1ec833cc6b32668eec54c17a166d9620b5a88490331abbf249bc2e0b6e557a3",
+      "size": 1306900,
+      "width": 1730,
+      "height": 1387,
+      "alt": "Откъсът от „За думите и Мария“ е отпечатан върху разтворена книга с дървено сърце с розова сърцевина в долния десен ъгъл.",
+      "usage": "published"
+    },
+    {
+      "id": "lyub-2026-g12-key-3.png",
+      "path": "assets/LYUB/2026/lyub-2026-g12-key-3.png",
+      "sha256": "f9639ab613fd62ce74d63555543eef1e416547c183857311602c9ac475cac7de",
+      "size": 38649,
+      "width": 1326,
+      "height": 156,
+      "alt": "Ключови думи и изрази за оценяване на отговора по задача 3.",
+      "usage": "published"
+    },
+    {
+      "id": "lyub-2026-g12-4.png",
+      "path": "assets/LYUB/2026/lyub-2026-g12-4.png",
+      "sha256": "89715b75ffc83622cf143907e209aeaedd93a861017838c9a9cba7c9fd6a416d",
+      "size": 152122,
+      "width": 1486,
+      "height": 695,
+      "alt": "Четири цитата в курсив. Под всеки е набрано получерно заглавие на произведение.",
+      "usage": "published"
+    },
+    {
+      "id": "lyub-2026-g12-key-8.png",
+      "path": "assets/LYUB/2026/lyub-2026-g12-key-8.png",
+      "sha256": "0aa034090016b80edee759423996f2b9bc32c060a121d05cf53336c93f40010e",
+      "size": 25126,
+      "width": 1326,
+      "height": 109,
+      "alt": "Ключови думи и изрази за оценяване на отговора по задача 8.",
+      "usage": "published"
+    },
+    {
+      "id": "lyub-2026-g12-key-9.png",
+      "path": "assets/LYUB/2026/lyub-2026-g12-key-9.png",
+      "sha256": "a3758c4c44bbabdf805fa9d53689771368c74b803c5ff84d66657e18d085fa90",
+      "size": 52603,
+      "width": 1326,
+      "height": 201,
+      "alt": "Ключови думи и изрази за оценяване на отговора по задача 9.",
+      "usage": "published"
+    },
+    {
+      "id": "lyub-2026-g12-key-10.png",
+      "path": "assets/LYUB/2026/lyub-2026-g12-key-10.png",
+      "sha256": "83680ca4f34eff3bbe7139ebe06be950b2a6ca429781eff2397b786fcfb08220",
+      "size": 40662,
+      "width": 1326,
+      "height": 152,
+      "alt": "Ключови думи и изрази за оценяване на отговора по задача 10.",
+      "usage": "published"
+    },
+    {
+      "id": "lyub-2026-g12-11.png",
+      "path": "assets/LYUB/2026/lyub-2026-g12-11.png",
+      "sha256": "10442d6ac7b68dcc5fcb91cd16b07c502efdf9ce0e4672f3091f0da8869dfab5",
+      "size": 237560,
+      "width": 1608,
+      "height": 959,
+      "alt": "Стихотворението „Къщата“ на Ат. Далчев с номера от 1 до 4, подчертаване при 1, 2 и 4 и четири места за отговор вдясно.",
+      "usage": "published"
+    },
+    {
+      "id": "lyub-2026-g12-12.png",
+      "path": "assets/LYUB/2026/lyub-2026-g12-12.png",
+      "sha256": "28a714ddd3d3432fc9ebd2061350ea30148aea396c01841fd98886110c73c9c6",
+      "size": 132212,
+      "width": 1490,
+      "height": 493,
+      "alt": "Откъс с четири празни места, означени с букви от А) до Г), и по три думи за избор за всяко място.",
+      "usage": "published"
+    },
+    {
+      "id": "lyub-2026-g12-15.png",
+      "path": "assets/LYUB/2026/lyub-2026-g12-15.png",
+      "sha256": "6cd21d806d80cdfb9fcc6a969556a1a5565f669b337e5a493f254ea884195032",
+      "size": 46008,
+      "width": 1221,
+      "height": 302,
+      "alt": "Четири думи от А) до Г) и отделен ред за изписване на поправената дума.",
+      "usage": "published"
+    },
+    {
+      "id": "lyub-2026-g12-key-15.png",
+      "path": "assets/LYUB/2026/lyub-2026-g12-key-15.png",
+      "sha256": "33c9251ca2ba17dacd7d96cc80e1e49f39116436463611368ae8e8d95408d980",
+      "size": 2974,
+      "width": 1326,
+      "height": 62,
+      "alt": "Ключът за задача 15 съдържа само буквата А.",
+      "usage": "published"
+    },
+    {
+      "id": "lyub-2026-g12-20.png",
+      "path": "assets/LYUB/2026/lyub-2026-g12-20.png",
+      "sha256": "3df684f0a5a66bc664f9f6836abf724f85cb1c1405004a96e9dc663cd9fffdd7",
+      "size": 153087,
+      "width": 1492,
+      "height": 444,
+      "alt": "Първоначалният текст за културата на България с думите за редактиране.",
+      "usage": "published"
+    },
+    {
+      "id": "lyub-2026-g12-key-20.png",
+      "path": "assets/LYUB/2026/lyub-2026-g12-key-20.png",
+      "sha256": "e9db28ac2a383657bac216e753bcefa281a4f11ccca948ed080836ac3c6638c5",
+      "size": 170172,
+      "width": 1326,
+      "height": 566,
+      "alt": "Редактираният текст с означените от съставителите поправки.",
+      "usage": "published"
+    },
+    {
+      "id": "asb-2023-g3-story.png",
+      "path": "assets/ASB/2023/asb-2023-g3-story.png",
+      "sha256": "f5c36f4693a703b438b348f6590441c7e400ec14169ad008ddb61e466bfc7a94",
+      "size": 393847,
+      "width": 1604,
+      "height": 1314,
+      "alt": "Текстът за Лиско и Марийка. Подчертан е абзацът от „Марийка закрещя.“ до „тупна пред краката им.“ Удебеляването е от „Марийка се смееше“ до „ще хване въздуха“.",
+      "usage": "published"
+    },
+    {
+      "id": "asb-2023-g3-instruction.png",
+      "path": "assets/ASB/2023/asb-2023-g3-instruction.png",
+      "sha256": "115ff22d1b2ba7c5e855fbdd5b4b6314ae3fe984d64c5cd9f6c432ca1a0b1ad1",
+      "size": 13734,
+      "width": 656,
+      "height": 73,
+      "alt": "Подчертаното указание за ограждане на буква пред верния отговор.",
+      "usage": "published"
+    },
+    {
+      "id": "asb-2023-g3-q1.png",
+      "path": "assets/ASB/2023/asb-2023-g3-q1.png",
+      "sha256": "19865e3a130f942a3aaf13edcad1a9720f825f0137cc51fe7a6a120fa417ae30",
+      "size": 11182,
+      "width": 1528,
+      "height": 101,
+      "alt": "Задача 1 с разположението на местата за писане в оригинала.",
+      "usage": "published"
+    },
+    {
+      "id": "asb-2023-g3-k1.png",
+      "path": "assets/ASB/2023/asb-2023-g3-k1.png",
+      "sha256": "cc07e8a2886570757890332977e4f36fb972e889995ea07d762c877b16da7d97",
+      "size": 22161,
+      "width": 1526,
+      "height": 143,
+      "alt": "Ред 1 от ключа с официален отговор и оценяване.",
+      "usage": "published"
+    },
+    {
+      "id": "asb-2023-g3-q5.png",
+      "path": "assets/ASB/2023/asb-2023-g3-q5.png",
+      "sha256": "4aa35ca187f71898de7b2e1fce6975b89ae3a81b58614a75be1db7b041c4f14d",
+      "size": 12305,
+      "width": 1528,
+      "height": 106,
+      "alt": "Задача 5 с разположението на местата за писане в оригинала.",
+      "usage": "published"
+    },
+    {
+      "id": "asb-2023-g3-k5.png",
+      "path": "assets/ASB/2023/asb-2023-g3-k5.png",
+      "sha256": "8461e5f730abd281c69f60a0f899aa3295b27c801b741ea0bda64af9832e85d6",
+      "size": 21642,
+      "width": 1526,
+      "height": 143,
+      "alt": "Първият от двата реда с номер 5 съдържа епитетите и оценката им.",
+      "usage": "published"
+    },
+    {
+      "id": "asb-2023-g3-q6.png",
+      "path": "assets/ASB/2023/asb-2023-g3-q6.png",
+      "sha256": "a78b6f3331b0c346a2fb75997d4d14dcf8507a5bfc047d4e7fcdd0aec29bfbdb",
+      "size": 12376,
+      "width": 1528,
+      "height": 191,
+      "alt": "Задача 6 с разположението на местата за писане в оригинала.",
+      "usage": "published"
+    },
+    {
+      "id": "asb-2023-g3-k6.png",
+      "path": "assets/ASB/2023/asb-2023-g3-k6.png",
+      "sha256": "ac30b6dd61dc2fd4b56793d96ebd42697bd3b3a1d7e9d3e8135f8980d871b95c",
+      "size": 36917,
+      "width": 1526,
+      "height": 186,
+      "alt": "Вторият ред с номер 5 съдържа сравненията от текста и точките за тях.",
+      "usage": "published"
+    },
+    {
+      "id": "asb-2023-g3-q14.png",
+      "path": "assets/ASB/2023/asb-2023-g3-q14.png",
+      "sha256": "238de8f38125c9308cf87e281b2632c654d2fbabe535acfa94df646fe6ff76b9",
+      "size": 32399,
+      "width": 1528,
+      "height": 169,
+      "alt": "Задача 14 с разположението на местата за писане в оригинала.",
+      "usage": "published"
+    },
+    {
+      "id": "asb-2023-g3-k14.png",
+      "path": "assets/ASB/2023/asb-2023-g3-k14.png",
+      "sha256": "641063b56834de08dc5eb210cef9c27e03d975691a6f35812d7c318bc509ff2b",
+      "size": 23153,
+      "width": 1526,
+      "height": 142,
+      "alt": "Ред 14 от ключа с официален отговор и оценяване.",
+      "usage": "published"
+    },
+    {
+      "id": "asb-2023-g3-q16.png",
+      "path": "assets/ASB/2023/asb-2023-g3-q16.png",
+      "sha256": "670452539ab6a4ee54f39a5b3f60b8b4bddc1f6d13df7cee26f3274b2f4b7ae2",
+      "size": 32132,
+      "width": 1528,
+      "height": 236,
+      "alt": "Задача 16 с разположението на местата за писане в оригинала.",
+      "usage": "published"
+    },
+    {
+      "id": "asb-2023-g3-k16.png",
+      "path": "assets/ASB/2023/asb-2023-g3-k16.png",
+      "sha256": "fa2d50040b0671445f5276a2ce8fe9e500687ea943bb3f765716fd12bed1fa0c",
+      "size": 35688,
+      "width": 1526,
+      "height": 211,
+      "alt": "Ред 16 от ключа с официален отговор и оценяване.",
+      "usage": "published"
+    },
+    {
+      "id": "asb-2023-g3-q17.png",
+      "path": "assets/ASB/2023/asb-2023-g3-q17.png",
+      "sha256": "101d1498175d033f15a623b1e56065106c9834c258ff32e04a15a43bcb3a627b",
+      "size": 61807,
+      "width": 1528,
+      "height": 419,
+      "alt": "Четири празни реда с колони за дума с представка, корен, представка и сродна дума.",
+      "usage": "published"
+    },
+    {
+      "id": "asb-2023-g3-k17.png",
+      "path": "assets/ASB/2023/asb-2023-g3-k17.png",
+      "sha256": "9a1f2a1ac288c60949978e5d14c0cfc22e31d604fcd4e42ba5a3ebf4b963b5e6",
+      "size": 141330,
+      "width": 1526,
+      "height": 616,
+      "alt": "Попълнената таблица с корени, представки, примери за сродни думи и правилата за точкуване.",
+      "usage": "published"
+    },
+    {
+      "id": "asb-2023-g3-q18.png",
+      "path": "assets/ASB/2023/asb-2023-g3-q18.png",
+      "sha256": "11a79f5cbe397863bc674d35b433e1427d492b7c4365249d0746460a4159260f",
+      "size": 124722,
+      "width": 1528,
+      "height": 889,
+      "alt": "„Кален Калчо“ в две колони и четири подусловия с полета за отговор.",
+      "usage": "published"
+    },
+    {
+      "id": "asb-2023-g3-k18.png",
+      "path": "assets/ASB/2023/asb-2023-g3-k18.png",
+      "sha256": "b5f2eddb2d93e1a8f197f7d38e7dd1f99a5ceddb8887e3bd70696e9a0b3ea349",
+      "size": 98877,
+      "width": 1526,
+      "height": 621,
+      "alt": "Четири отговора по стихотворението с критерии и точките за всяка част.",
+      "usage": "published"
+    },
+    {
+      "id": "asb-2023-g3-q19.png",
+      "path": "assets/ASB/2023/asb-2023-g3-q19.png",
+      "sha256": "bdb3663b288c22baeef62d00d67e4ea957e0290e6b09c1ff33615406aec0e7d3",
+      "size": 54612,
+      "width": 1528,
+      "height": 198,
+      "alt": "Три скороговорки на отделни редове за подчертаване.",
+      "usage": "published"
+    },
+    {
+      "id": "asb-2023-g3-k19.png",
+      "path": "assets/ASB/2023/asb-2023-g3-k19.png",
+      "sha256": "821cedf1c40af0cbe2fdcba1139c4547820a2e3763db5e1a74d42b12014e38a4",
+      "size": 14488,
+      "width": 1526,
+      "height": 143,
+      "alt": "Ред 19 от ключа с официален отговор и оценяване.",
+      "usage": "published"
+    },
+    {
+      "id": "asb-2023-g3-q20.png",
+      "path": "assets/ASB/2023/asb-2023-g3-q20.png",
+      "sha256": "5675e9554f79675a945911524290b26de09918cdbcbab1185d211d60fd018877",
+      "size": 78516,
+      "width": 1528,
+      "height": 414,
+      "alt": "Задача 20 с разположението на местата за писане в оригинала.",
+      "usage": "published"
+    },
+    {
+      "id": "asb-2023-g3-k20.png",
+      "path": "assets/ASB/2023/asb-2023-g3-k20.png",
+      "sha256": "00925268d814cae9da3ecac43397a8423f731673dacd50ebed48d02c5411b422",
+      "size": 39235,
+      "width": 1526,
+      "height": 209,
+      "alt": "Ред 20 от ключа с официален отговор и оценяване.",
+      "usage": "published"
+    },
+    {
+      "id": "asb-2023-g3-q21.png",
+      "path": "assets/ASB/2023/asb-2023-g3-q21.png",
+      "sha256": "3a195da1c074b6e451207d7c9b482d99279745dba17ae6fcf989a8d99b08e978",
+      "size": 16833,
+      "width": 1528,
+      "height": 148,
+      "alt": "Задача 21 с разположението на местата за писане в оригинала.",
+      "usage": "published"
+    },
+    {
+      "id": "asb-2023-g3-k21.png",
+      "path": "assets/ASB/2023/asb-2023-g3-k21.png",
+      "sha256": "9d236057d85776d2e170573527653b3b8bd6f8306933af81e0f8c65fc74419d3",
+      "size": 26265,
+      "width": 1526,
+      "height": 186,
+      "alt": "Ред 21 от ключа с официален отговор и оценяване.",
+      "usage": "published"
+    },
+    {
+      "id": "asb-2023-g3-q22.png",
+      "path": "assets/ASB/2023/asb-2023-g3-q22.png",
+      "sha256": "d71340a1f855719091f19bb23a84d6e5cc1ebe1d05332ce48183e81df574d484",
+      "size": 100317,
+      "width": 1528,
+      "height": 509,
+      "alt": "Задача 22 с разположението на местата за писане в оригинала.",
+      "usage": "published"
+    },
+    {
+      "id": "asb-2023-g3-k22a.png",
+      "path": "assets/ASB/2023/asb-2023-g3-k22a.png",
+      "sha256": "1dec5c17e81f799de9e7816fc1b6ab76bc4692b76ff8d177c2aa40abd2c0eaef",
+      "size": 25985,
+      "width": 1526,
+      "height": 118,
+      "alt": "Началото на отговора за задача 22 с първото изречение и точките за всяко вярно изречение.",
+      "usage": "published"
+    },
+    {
+      "id": "asb-2023-g3-k22b.png",
+      "path": "assets/ASB/2023/asb-2023-g3-k22b.png",
+      "sha256": "07704e9e1c288fc84141bdd9bb9411b777ea366bfe53a26297acc18ea9a1dbdf",
+      "size": 61529,
+      "width": 1526,
+      "height": 301,
+      "alt": "Продължение на отговора за задача 22 с още три изречения и общия брой точки.",
+      "usage": "published"
+    },
+    {
+      "id": "asb-2023-g3-q23.png",
+      "path": "assets/ASB/2023/asb-2023-g3-q23.png",
+      "sha256": "93abbd2846f5d6a6a94a66e7d17fa39ee1c2966794894dbe69d466ac55fd2d58",
+      "size": 109827,
+      "width": 1528,
+      "height": 866,
+      "alt": "Текст за правописна поправка с дванадесет реда за сгрешените думи и техните поправки.",
+      "usage": "published"
+    },
+    {
+      "id": "asb-2023-g3-k23.png",
+      "path": "assets/ASB/2023/asb-2023-g3-k23.png",
+      "sha256": "0cdfc90a5f46bd9d059d5973effaacfdf8521eca71a202ef1eed2f6c4f14ccb7",
+      "size": 93446,
+      "width": 1526,
+      "height": 691,
+      "alt": "Десет реда с поправки и означенията на точките, включително „-05т.“ при „капина“.",
+      "usage": "published"
+    },
+    {
+      "id": "asb-2024-g3-biography.png",
+      "path": "assets/ASB/2024/asb-2024-g3-biography.png",
+      "sha256": "8474e57e150973d08a86fd2376579e5a7f51a41052cec07b13fb337160263d83",
+      "size": 167288,
+      "width": 1559,
+      "height": 473,
+      "alt": "Сведения за Валери Петров в условието за трети клас, без маркиране на изречения.",
+      "usage": "published"
+    },
+    {
+      "id": "asb-2024-g3-story.png",
+      "path": "assets/ASB/2024/asb-2024-g3-story.png",
+      "sha256": "944a406cb1dce4c1b8658af1ed8ea4b840140569f90ae1581a87b3b7a00208e5",
+      "size": 564866,
+      "width": 1529,
+      "height": 2255,
+      "alt": "„Бяла приказка“ от Валери Петров. Стиховете са в две колони. В сиво е откъсът от „Децата от училището“ до „То още не било тръгнало.“",
+      "usage": "published"
+    },
+    {
+      "id": "asb-2024-g3-q1.png",
+      "path": "assets/ASB/2024/asb-2024-g3-q1.png",
+      "sha256": "2fadf2bf2ad609bd82e2c653cf274a04d6947ed6b6cf203384f6a10235151117",
+      "size": 11830,
+      "width": 1596,
+      "height": 139,
+      "alt": "Задача 1 с разположението на местата за писане в оригинала.",
+      "usage": "published"
+    },
+    {
+      "id": "asb-2024-g3-k1.png",
+      "path": "assets/ASB/2024/asb-2024-g3-k1.png",
+      "sha256": "52bf49bd77660b33dd65942d1a31c3ad69b8b1ace13b0f87e9c4964d99752e4b",
+      "size": 11861,
+      "width": 1412,
+      "height": 86,
+      "alt": "Ред 1 от ключа с официален отговор и оценяване.",
+      "usage": "published"
+    },
+    {
+      "id": "asb-2024-g3-q2.png",
+      "path": "assets/ASB/2024/asb-2024-g3-q2.png",
+      "sha256": "1a6418945c395323300349164aaa19cebc2cbd6c9ae33c187bbd7fe108efcf00",
+      "size": 23289,
+      "width": 1596,
+      "height": 157,
+      "alt": "Задача 2 с разположението на местата за писане в оригинала.",
+      "usage": "published"
+    },
+    {
+      "id": "asb-2024-g3-k2.png",
+      "path": "assets/ASB/2024/asb-2024-g3-k2.png",
+      "sha256": "1463b0691f8ff21083dae254186b17b6a92822e5ce283291e8b61a9f04f78eeb",
+      "size": 12197,
+      "width": 1412,
+      "height": 87,
+      "alt": "Ред 2 от ключа с официален отговор и оценяване.",
+      "usage": "published"
+    },
+    {
+      "id": "asb-2024-g3-q3.png",
+      "path": "assets/ASB/2024/asb-2024-g3-q3.png",
+      "sha256": "97740f61e8073ea823aa2e89f2c7eaef2a006f48d1cb2d654c7327c6d2739974",
+      "size": 13085,
+      "width": 1596,
+      "height": 110,
+      "alt": "Задача 3 с разположението на местата за писане в оригинала.",
+      "usage": "published"
+    },
+    {
+      "id": "asb-2024-g3-k3.png",
+      "path": "assets/ASB/2024/asb-2024-g3-k3.png",
+      "sha256": "bf6fd7709f20e21ab68c96f2bf85552658ad1d6c3a135b763f091e4cb0d21a50",
+      "size": 10399,
+      "width": 1412,
+      "height": 46,
+      "alt": "Ред 3 от ключа с официален отговор и оценяване.",
+      "usage": "published"
+    },
+    {
+      "id": "asb-2024-g3-q4.png",
+      "path": "assets/ASB/2024/asb-2024-g3-q4.png",
+      "sha256": "9234fad050db611271bd822387b9fa9b6287072e1b73ffec9411ca3f41026470",
+      "size": 14478,
+      "width": 1596,
+      "height": 133,
+      "alt": "Задача 4 с разположението на местата за писане в оригинала.",
+      "usage": "published"
+    },
+    {
+      "id": "asb-2024-g3-k4.png",
+      "path": "assets/ASB/2024/asb-2024-g3-k4.png",
+      "sha256": "e4b4ca97c7b0122044a79750b3e42ae4644c9214aefc63f0b5aaeba29db23632",
+      "size": 11803,
+      "width": 1412,
+      "height": 46,
+      "alt": "Ред 4 от ключа с официален отговор и оценяване.",
+      "usage": "published"
+    },
+    {
+      "id": "asb-2024-g3-q5.png",
+      "path": "assets/ASB/2024/asb-2024-g3-q5.png",
+      "sha256": "b75f357351624f1d9430185f66fad9d5ef0b6e3711b40a1a11acb22360d1e0c3",
+      "size": 21294,
+      "width": 1596,
+      "height": 246,
+      "alt": "Задача 5 с разположението на местата за писане в оригинала.",
+      "usage": "published"
+    },
+    {
+      "id": "asb-2024-g3-k5.png",
+      "path": "assets/ASB/2024/asb-2024-g3-k5.png",
+      "sha256": "467be493f1e84e7ad712fa847e53808b8e2c21842ddf4e5df20cd2f09641ad55",
+      "size": 39269,
+      "width": 1412,
+      "height": 170,
+      "alt": "Ред 5 от ключа с официален отговор и оценяване.",
+      "usage": "published"
+    },
+    {
+      "id": "asb-2024-g3-q6.png",
+      "path": "assets/ASB/2024/asb-2024-g3-q6.png",
+      "sha256": "861ac31fb12bf93f89c6095916c3cd0232156034647c064c36342823c2e5ceac",
+      "size": 12750,
+      "width": 1596,
+      "height": 193,
+      "alt": "Задача 6 с разположението на местата за писане в оригинала.",
+      "usage": "published"
+    },
+    {
+      "id": "asb-2024-g3-k6.png",
+      "path": "assets/ASB/2024/asb-2024-g3-k6.png",
+      "sha256": "bdef120d982c7e0db491cc75219a3e49f0400fdbe4d581ba0aef15af3cc04c13",
+      "size": 30438,
+      "width": 1412,
+      "height": 128,
+      "alt": "Ред 6 от ключа с официален отговор и оценяване.",
+      "usage": "published"
+    },
+    {
+      "id": "asb-2024-g3-q7.png",
+      "path": "assets/ASB/2024/asb-2024-g3-q7.png",
+      "sha256": "a42677c710d5b5f552ede52f74db30fe30f98e62d1f667b5c1c4f766b3b85166",
+      "size": 7869,
+      "width": 1596,
+      "height": 133,
+      "alt": "Задача 7 с разположението на местата за писане в оригинала.",
+      "usage": "published"
+    },
+    {
+      "id": "asb-2024-g3-k7.png",
+      "path": "assets/ASB/2024/asb-2024-g3-k7.png",
+      "sha256": "7179abab526f6ab7bb4872e7ce203de0387ffabd3dd3deb479d39a5225252e07",
+      "size": 11657,
+      "width": 1412,
+      "height": 46,
+      "alt": "Ред 7 от ключа с официален отговор и оценяване.",
+      "usage": "published"
+    },
+    {
+      "id": "asb-2024-g3-k8.png",
+      "path": "assets/ASB/2024/asb-2024-g3-k8.png",
+      "sha256": "694a6e24c81c8d3ba214c99c00137bad03fb23f46f1da78c17b5b00e1598fac2",
+      "size": 4163,
+      "width": 1412,
+      "height": 86,
+      "alt": "Ред 8 от ключа с официален отговор и оценяване.",
+      "usage": "published"
+    },
+    {
+      "id": "asb-2024-g3-q9.png",
+      "path": "assets/ASB/2024/asb-2024-g3-q9.png",
+      "sha256": "48647240f461860943c0692eccbb7b8820338b992d8d64ed3c7d30321fe8803f",
+      "size": 20371,
+      "width": 1596,
+      "height": 185,
+      "alt": "Задача 9 с разположението на местата за писане в оригинала.",
+      "usage": "published"
+    },
+    {
+      "id": "asb-2024-g3-k9.png",
+      "path": "assets/ASB/2024/asb-2024-g3-k9.png",
+      "sha256": "0d43849ac5a3a26c2e17e7c3303d8e014bd7bf6f0dfbc51ee93ab800914c2efb",
+      "size": 26297,
+      "width": 1412,
+      "height": 170,
+      "alt": "Ред 9 от ключа с официален отговор и оценяване.",
+      "usage": "published"
+    },
+    {
+      "id": "asb-2024-g3-q10.png",
+      "path": "assets/ASB/2024/asb-2024-g3-q10.png",
+      "sha256": "05c4336af581b0f202f4aac1c1dc7c437da71c8c9957c4f748e9441b91de55b6",
+      "size": 55560,
+      "width": 1374,
+      "height": 241,
+      "alt": "Отговорите към задача 10 са подредени в три колони по три стиха.",
+      "usage": "published"
+    },
+    {
+      "id": "asb-2024-g3-k10.png",
+      "path": "assets/ASB/2024/asb-2024-g3-k10.png",
+      "sha256": "3332b4f5b69fa107bb817b0c0b734a3cf0b7b496a31d362998fb60a3a20af32b",
+      "size": 4120,
+      "width": 1412,
+      "height": 86,
+      "alt": "Ред 10 от ключа с официален отговор и оценяване.",
+      "usage": "published"
+    },
+    {
+      "id": "asb-2024-g3-q11.png",
+      "path": "assets/ASB/2024/asb-2024-g3-q11.png",
+      "sha256": "feedecf7f21a8f35f4e558344a2a3eecd4f9848754ab2f308f293791a10475a5",
+      "size": 14064,
+      "width": 1596,
+      "height": 206,
+      "alt": "Задача 11 с разположението на местата за писане в оригинала.",
+      "usage": "published"
+    },
+    {
+      "id": "asb-2024-g3-k11.png",
+      "path": "assets/ASB/2024/asb-2024-g3-k11.png",
+      "sha256": "22ab7fd7dbe0c605b4249cac4d01626ef96c6f143482af618ccd5e363cca23bd",
+      "size": 28411,
+      "width": 1412,
+      "height": 129,
+      "alt": "Ред 11 от ключа с официален отговор и оценяване.",
+      "usage": "published"
+    },
+    {
+      "id": "asb-2024-g3-q12.png",
+      "path": "assets/ASB/2024/asb-2024-g3-q12.png",
+      "sha256": "b1bc252ebafe8f84dd36a56a2a649671767607835ca147e457f7a4fe7af4be29",
+      "size": 15743,
+      "width": 1596,
+      "height": 144,
+      "alt": "Задача 12 с разположението на местата за писане в оригинала.",
+      "usage": "published"
+    },
+    {
+      "id": "asb-2024-g3-k12.png",
+      "path": "assets/ASB/2024/asb-2024-g3-k12.png",
+      "sha256": "02d0b8c3334b39d4726fc3d5a4d0c11495a5b8078ea1dcf3c23af5a5e78b7716",
+      "size": 3357,
+      "width": 1412,
+      "height": 86,
+      "alt": "Ред 12 от ключа с официален отговор и оценяване.",
+      "usage": "published"
+    },
+    {
+      "id": "asb-2024-g3-q13.png",
+      "path": "assets/ASB/2024/asb-2024-g3-q13.png",
+      "sha256": "dcb87e76200b0e5bd9caf9088caac6fe679c092f7ff8c5e922617bea105a9c5c",
+      "size": 16561,
+      "width": 1596,
+      "height": 215,
+      "alt": "Задача 13 с разположението на местата за писане в оригинала.",
+      "usage": "published"
+    },
+    {
+      "id": "asb-2024-g3-k13.png",
+      "path": "assets/ASB/2024/asb-2024-g3-k13.png",
+      "sha256": "f06f31ecca9039fde6d4784a3171dff6ebda49ff369cb984cfc6f899547d6b6c",
+      "size": 33192,
+      "width": 1412,
+      "height": 88,
+      "alt": "Ред 13 от ключа с официален отговор и оценяване.",
+      "usage": "published"
+    },
+    {
+      "id": "asb-2024-g3-q14.png",
+      "path": "assets/ASB/2024/asb-2024-g3-q14.png",
+      "sha256": "683bac79dc42d34c4953da8cd5e87b90f4d80f5b90181b012965946cf26da6b1",
+      "size": 20019,
+      "width": 1464,
+      "height": 271,
+      "alt": "Три колони за мъжки, женски и среден род с по две празни места във всяка.",
+      "usage": "published"
+    },
+    {
+      "id": "asb-2024-g3-k14.png",
+      "path": "assets/ASB/2024/asb-2024-g3-k14.png",
+      "sha256": "90b263a0efd4b8563d3961b52a74483474487c4e4b9d1b408fae949376addfbd",
+      "size": 45629,
+      "width": 1412,
+      "height": 253,
+      "alt": "Ред 14 от ключа с официален отговор и оценяване.",
+      "usage": "published"
+    },
+    {
+      "id": "asb-2024-g3-q15.png",
+      "path": "assets/ASB/2024/asb-2024-g3-q15.png",
+      "sha256": "da0cdc52e4c38a86e9f0a1aae644a2782dacb5d0a4c8bcb49100f81b3e945fc1",
+      "size": 15420,
+      "width": 1596,
+      "height": 208,
+      "alt": "Задача 15 с разположението на местата за писане в оригинала.",
+      "usage": "published"
+    },
+    {
+      "id": "asb-2024-g3-k15.png",
+      "path": "assets/ASB/2024/asb-2024-g3-k15.png",
+      "sha256": "7dc5e79c24779c63d118aad05a1e72b33a9b5785454fa8a3a016f1a314769f96",
+      "size": 42190,
+      "width": 1412,
+      "height": 294,
+      "alt": "Ред 15 от ключа с официален отговор и оценяване.",
+      "usage": "published"
+    },
+    {
+      "id": "asb-2024-g3-k18.png",
+      "path": "assets/ASB/2024/asb-2024-g3-k18.png",
+      "sha256": "c1c89d0cfdc0c614812be02089975bda61b5814e4609d611430d30ca5e09e2b5",
+      "size": 4235,
+      "width": 1412,
+      "height": 87,
+      "alt": "Ред 18 от ключа с официален отговор и оценяване.",
+      "usage": "published"
+    },
+    {
+      "id": "asb-2024-g3-q24.png",
+      "path": "assets/ASB/2024/asb-2024-g3-q24.png",
+      "sha256": "754c3db521e4b2cb6491276c58530bfedb170fe647bca26b84a25a3296c8e3ac",
+      "size": 88004,
+      "width": 1506,
+      "height": 655,
+      "alt": "Разговорът на еленчето и котето със сгрешените думи и четири реда за поправките.",
+      "usage": "published"
+    },
+    {
+      "id": "asb-2024-g3-k24.png",
+      "path": "assets/ASB/2024/asb-2024-g3-k24.png",
+      "sha256": "48c09f271fb65fc3725c9362512fb6b06a5b204f476d8cae351b68eda542697a",
+      "size": 34846,
+      "width": 1412,
+      "height": 129,
+      "alt": "Ред 24 от ключа с официален отговор и оценяване.",
+      "usage": "published"
+    },
+    {
+      "id": "asb-2024-g4-biography.png",
+      "path": "assets/ASB/2024/asb-2024-g4-biography.png",
+      "sha256": "65f4038b2a2ab6f124dfbdbdf8973cc5f24548e10469e610eebf43f351429c97",
+      "size": 177668,
+      "width": 1581,
+      "height": 473,
+      "alt": "Сведения за Валери Петров в условието за четвърти клас. Изречението от „Мислите и чувствата“ до „в нея“ е с удебелен наклонен шрифт.",
+      "usage": "published"
+    },
+    {
+      "id": "asb-2024-g4-story.png",
+      "path": "assets/ASB/2024/asb-2024-g4-story.png",
+      "sha256": "5cecdb29919b6909e4bf94194a44c2806aac2ca0c288bdf800a537bc6ff069c7",
+      "size": 572645,
+      "width": 1529,
+      "height": 2255,
+      "alt": "„Бяла приказка“ от Валери Петров. В сиво е първият абзац от „Високо в бялата планина“ до „започвало така:“. Следват стихове в две колони и разговорът с еленчето.",
+      "usage": "published"
+    },
+    {
+      "id": "asb-2024-g4-q1.png",
+      "path": "assets/ASB/2024/asb-2024-g4-q1.png",
+      "sha256": "3f2cb709a0ffe93a125ee9b55885dd881e1f18071dc4147441a8abd7722f7bae",
+      "size": 8715,
+      "width": 1596,
+      "height": 139,
+      "alt": "Задача 1 с разположението на местата за писане в оригинала.",
+      "usage": "published"
+    },
+    {
+      "id": "asb-2024-g4-k1.png",
+      "path": "assets/ASB/2024/asb-2024-g4-k1.png",
+      "sha256": "ffc4811f128db11573656d1ee2b1dc040982766e3899ae7c0f0ff814d7c38b59",
+      "size": 15327,
+      "width": 1503,
+      "height": 129,
+      "alt": "Ред 1 от ключа с официален отговор и оценяване.",
+      "usage": "published"
+    },
+    {
+      "id": "asb-2024-g4-q2.png",
+      "path": "assets/ASB/2024/asb-2024-g4-q2.png",
+      "sha256": "dcacc04783ddbfeb35f216ca31c0a11fb0898234287706f2005889373e6ed86e",
+      "size": 16457,
+      "width": 1596,
+      "height": 112,
+      "alt": "Задача 2 с разположението на местата за писане в оригинала.",
+      "usage": "published"
+    },
+    {
+      "id": "asb-2024-g4-k2.png",
+      "path": "assets/ASB/2024/asb-2024-g4-k2.png",
+      "sha256": "c585aec6fb4e95e39e1f27c49e96165c540e59420771d532ef5bcd3f9ae247ff",
+      "size": 6816,
+      "width": 1503,
+      "height": 46,
+      "alt": "Ред 2 от ключа с официален отговор и оценяване.",
+      "usage": "published"
+    },
+    {
+      "id": "asb-2024-g4-q3.png",
+      "path": "assets/ASB/2024/asb-2024-g4-q3.png",
+      "sha256": "e37261cf10d7062e0d046df0ee3176e85697b92a14642ba21e435f7bdbb1fa64",
+      "size": 13061,
+      "width": 1596,
+      "height": 176,
+      "alt": "Задача 3 с разположението на местата за писане в оригинала.",
+      "usage": "published"
+    },
+    {
+      "id": "asb-2024-g4-k3.png",
+      "path": "assets/ASB/2024/asb-2024-g4-k3.png",
+      "sha256": "b1fe1ef0c44057e6bbc839540bf6c9b6e344035719b9262fa36b91b90b72c169",
+      "size": 24572,
+      "width": 1503,
+      "height": 128,
+      "alt": "Ред 3 от ключа с официален отговор и оценяване.",
+      "usage": "published"
+    },
+    {
+      "id": "asb-2024-g4-q4.png",
+      "path": "assets/ASB/2024/asb-2024-g4-q4.png",
+      "sha256": "02c8648611593c0d550d3dd0254bd48d8cbd3632cbc34cea7de146b8c393d924",
+      "size": 13978,
+      "width": 1596,
+      "height": 114,
+      "alt": "Задача 4 с разположението на местата за писане в оригинала.",
+      "usage": "published"
+    },
+    {
+      "id": "asb-2024-g4-k4.png",
+      "path": "assets/ASB/2024/asb-2024-g4-k4.png",
+      "sha256": "ea9f815699d0306e861c7ede265d2fc722cb909284b79a972721a33a867d219b",
+      "size": 9322,
+      "width": 1503,
+      "height": 86,
+      "alt": "Ред 4 от ключа с официален отговор и оценяване.",
+      "usage": "published"
+    },
+    {
+      "id": "asb-2024-g4-q5.png",
+      "path": "assets/ASB/2024/asb-2024-g4-q5.png",
+      "sha256": "1fe70a0e770334e6b6bf59adbdade27c4096381e16ca1dfe5c50a20569cdf099",
+      "size": 21139,
+      "width": 1596,
+      "height": 237,
+      "alt": "Задача 5 с разположението на местата за писане в оригинала.",
+      "usage": "published"
+    },
+    {
+      "id": "asb-2024-g4-k5.png",
+      "path": "assets/ASB/2024/asb-2024-g4-k5.png",
+      "sha256": "294f48ebf4776264242f83a58fa193bde165500aedf09e927addca440397414f",
+      "size": 33815,
+      "width": 1503,
+      "height": 211,
+      "alt": "Ред 5 от ключа с официален отговор и оценяване.",
+      "usage": "published"
+    },
+    {
+      "id": "asb-2024-g4-q6.png",
+      "path": "assets/ASB/2024/asb-2024-g4-q6.png",
+      "sha256": "d9b66328d822e2a0395c58262b6fe2b3fe19658611d5e79f3b2e6cd9f17aff8b",
+      "size": 20348,
+      "width": 1208,
+      "height": 317,
+      "alt": "Две колони за женски и среден род с по три реда във всяка.",
+      "usage": "published"
+    },
+    {
+      "id": "asb-2024-g4-k6.png",
+      "path": "assets/ASB/2024/asb-2024-g4-k6.png",
+      "sha256": "fc345987375a9c35e9311da3415953fc81b1b0b9826e177082da3f50a00dd95e",
+      "size": 31233,
+      "width": 1503,
+      "height": 129,
+      "alt": "Ред 6 от ключа с официален отговор и оценяване.",
+      "usage": "published"
+    },
+    {
+      "id": "asb-2024-g4-q7.png",
+      "path": "assets/ASB/2024/asb-2024-g4-q7.png",
+      "sha256": "5c103d6c16b9c9414b644003f6072c18cea4212b43db092d366cc02c0853f8a1",
+      "size": 14130,
+      "width": 1596,
+      "height": 133,
+      "alt": "Задача 7 с разположението на местата за писане в оригинала.",
+      "usage": "published"
+    },
+    {
+      "id": "asb-2024-g4-k7.png",
+      "path": "assets/ASB/2024/asb-2024-g4-k7.png",
+      "sha256": "a7d2e5a6397f50d2ea936bb51dce9d3bce1ed4566f39edc034ed84a2639f3e9f",
+      "size": 21699,
+      "width": 1503,
+      "height": 86,
+      "alt": "Ред 7 от ключа с официален отговор и оценяване.",
+      "usage": "published"
+    },
+    {
+      "id": "asb-2024-g4-k8.png",
+      "path": "assets/ASB/2024/asb-2024-g4-k8.png",
+      "sha256": "fa161861dee704f059a905ea48e2886924a61186e2d691f4509577f813d2e642",
+      "size": 4592,
+      "width": 1503,
+      "height": 88,
+      "alt": "Ред 8 от ключа с официален отговор и оценяване.",
+      "usage": "published"
+    },
+    {
+      "id": "asb-2024-g4-q9.png",
+      "path": "assets/ASB/2024/asb-2024-g4-q9.png",
+      "sha256": "cf8da14cdc7acb07e8cfaed3f2795bbf8ede591f2c85ee3fd905e05cb8b0324a",
+      "size": 13526,
+      "width": 1596,
+      "height": 136,
+      "alt": "Задача 9 с разположението на местата за писане в оригинала.",
+      "usage": "published"
+    },
+    {
+      "id": "asb-2024-g4-k9.png",
+      "path": "assets/ASB/2024/asb-2024-g4-k9.png",
+      "sha256": "c7b6f745b1a40da5fdd1801516fb28ec53d51f7b26b40b9a1b44763843eb78f6",
+      "size": 13343,
+      "width": 1503,
+      "height": 46,
+      "alt": "Ред 9 от ключа с официален отговор и оценяване.",
+      "usage": "published"
+    },
+    {
+      "id": "asb-2024-g4-q10.png",
+      "path": "assets/ASB/2024/asb-2024-g4-q10.png",
+      "sha256": "3e52f7d31198ae64d2724a8f5abfc1e511d69fbbb6b2a99b70ec1938461e7b1b",
+      "size": 12126,
+      "width": 1596,
+      "height": 118,
+      "alt": "Задача 10 с разположението на местата за писане в оригинала.",
+      "usage": "published"
+    },
+    {
+      "id": "asb-2024-g4-k10.png",
+      "path": "assets/ASB/2024/asb-2024-g4-k10.png",
+      "sha256": "296b30f3ef3967b8a6fb9585d7bf00346e1aea7b0598ee5f234a609f9c24bd43",
+      "size": 10726,
+      "width": 1503,
+      "height": 86,
+      "alt": "Ред 10 от ключа с официален отговор и оценяване.",
+      "usage": "published"
+    },
+    {
+      "id": "asb-2024-g4-q11.png",
+      "path": "assets/ASB/2024/asb-2024-g4-q11.png",
+      "sha256": "5c525507313b298952eb97f830d69ae59a276143a78086a749639ca95643948e",
+      "size": 41160,
+      "width": 1596,
+      "height": 292,
+      "alt": "Задача 11 с разположението на местата за писане в оригинала.",
+      "usage": "published"
+    },
+    {
+      "id": "asb-2024-g4-k11.png",
+      "path": "assets/ASB/2024/asb-2024-g4-k11.png",
+      "sha256": "b9fbee05d0885924d9701f90172aeb29fc4f78ef8c781a78a7d13a3cb7aac176",
+      "size": 25442,
+      "width": 1503,
+      "height": 129,
+      "alt": "Ред 11 от ключа с официален отговор и оценяване.",
+      "usage": "published"
+    },
+    {
+      "id": "asb-2024-g4-q12.png",
+      "path": "assets/ASB/2024/asb-2024-g4-q12.png",
+      "sha256": "b07733a03427fc2f287f65074b74553528705029f5d107537a4040059315aad7",
+      "size": 15730,
+      "width": 1596,
+      "height": 143,
+      "alt": "Задача 12 с разположението на местата за писане в оригинала.",
+      "usage": "published"
+    },
+    {
+      "id": "asb-2024-g4-k12.png",
+      "path": "assets/ASB/2024/asb-2024-g4-k12.png",
+      "sha256": "0052475813213421bb51fd4745bf2cb6fd657384579966ced9155410f80d062f",
+      "size": 3711,
+      "width": 1503,
+      "height": 86,
+      "alt": "Ред 12 от ключа с официален отговор и оценяване.",
+      "usage": "published"
+    },
+    {
+      "id": "asb-2024-g4-q13.png",
+      "path": "assets/ASB/2024/asb-2024-g4-q13.png",
+      "sha256": "a7621018b992553db75c5c92eeff70f1f29a3fc611d864b284528a2ec7c53ebc",
+      "size": 29457,
+      "width": 1470,
+      "height": 383,
+      "alt": "Таблица с три празни реда и колони „дума“, „представка“ и „корен“.",
+      "usage": "published"
+    },
+    {
+      "id": "asb-2024-g4-k13.png",
+      "path": "assets/ASB/2024/asb-2024-g4-k13.png",
+      "sha256": "5ca7ed67e273d0e75dd889afbd41011d0291cb48c9bbb16412914c0d9e47cab2",
+      "size": 29726,
+      "width": 1503,
+      "height": 171,
+      "alt": "Ред 13 от ключа с официален отговор и оценяване.",
+      "usage": "published"
+    },
+    {
+      "id": "asb-2024-g4-q14.png",
+      "path": "assets/ASB/2024/asb-2024-g4-q14.png",
+      "sha256": "756c0135cae016ca4a1c88940a3c86f34f6929c99e2d922d8f4196dc5a167ec1",
+      "size": 18738,
+      "width": 1478,
+      "height": 261,
+      "alt": "Три колони за мъжки, женски и среден род с по две празни места във всяка.",
+      "usage": "published"
+    },
+    {
+      "id": "asb-2024-g4-k14.png",
+      "path": "assets/ASB/2024/asb-2024-g4-k14.png",
+      "sha256": "3b228cf029b0c13e4a1fb02d365a830a43d70b9c14585e8a1880560765b20337",
+      "size": 35376,
+      "width": 1503,
+      "height": 170,
+      "alt": "Ред 14 от ключа с официален отговор и оценяване.",
+      "usage": "published"
+    },
+    {
+      "id": "asb-2024-g4-q15.png",
+      "path": "assets/ASB/2024/asb-2024-g4-q15.png",
+      "sha256": "2dece37855fddd55f512d36d28fc3057ea3bc637b560e6a165af4866bb0cb300",
+      "size": 14714,
+      "width": 1596,
+      "height": 138,
+      "alt": "Задача 15 с разположението на местата за писане в оригинала.",
+      "usage": "published"
+    },
+    {
+      "id": "asb-2024-g4-k15.png",
+      "path": "assets/ASB/2024/asb-2024-g4-k15.png",
+      "sha256": "13eb91ee30b846f5b13ec45a68d1b355a77c08525e965df38b56f37f408cbfd5",
+      "size": 11537,
+      "width": 1503,
+      "height": 86,
+      "alt": "Ред 15 от ключа с официален отговор и оценяване.",
+      "usage": "published"
+    },
+    {
+      "id": "asb-2024-g4-q20.png",
+      "path": "assets/ASB/2024/asb-2024-g4-q20.png",
+      "sha256": "e3af1fe78663db5a6ea66eeece377141f373f7c1d974e764bbb2e9cff0ceab08",
+      "size": 55198,
+      "width": 1034,
+      "height": 219,
+      "alt": "Три реда сложни думи с отпечатаните интервали и тирета.",
+      "usage": "published"
+    },
+    {
+      "id": "asb-2024-g4-q24.png",
+      "path": "assets/ASB/2024/asb-2024-g4-q24.png",
+      "sha256": "24d153f62d58551c0355e7218063bae873c4b07e3f0bc62a92a73460fa331d6d",
+      "size": 87200,
+      "width": 1481,
+      "height": 561,
+      "alt": "Текст със сгрешените думи и три реда за поправките.",
+      "usage": "published"
+    },
+    {
+      "id": "asb-2024-g4-k24.png",
+      "path": "assets/ASB/2024/asb-2024-g4-k24.png",
+      "sha256": "e59096ddda81c75ef7f22c3d69496da371cc7677ce10cd6b402d40e77e816520",
+      "size": 38514,
+      "width": 1503,
+      "height": 130,
+      "alt": "Ред 24 от ключа с официален отговор и оценяване.",
+      "usage": "published"
+    },
+    {
+      "id": "asb-2025-g3-form2-13.png",
+      "path": "assets/ASB/2025/asb-2025-g3-form2-13.png",
+      "sha256": "15e177e3ab609d1828c9f17a33fbe8635eeac2c81d0da69509a1dd8ddf2b7528",
+      "size": 161312,
+      "width": 1351,
+      "height": 514,
+      "alt": "Бланка за задачи от 2. до 13. с три колони от номерирани редове и кръгчета А, Б и В.",
+      "usage": "published"
+    },
+    {
+      "id": "asb-2025-g3-form14-17.png",
+      "path": "assets/ASB/2025/asb-2025-g3-form14-17.png",
+      "sha256": "a2eb617876072fdc345cbb9777008c24f5d757358ca6a5acdec66cb68289ab35",
+      "size": 70909,
+      "width": 1463,
+      "height": 164,
+      "alt": "Полета за отбелязване на отговорите по текста за задачи от 14. до 17.",
+      "usage": "published"
+    },
+    {
+      "id": "asb-2025-g3-story-a.png",
+      "path": "assets/ASB/2025/asb-2025-g3-story-a.png",
+      "sha256": "eda4ffbfb38dd5c9bda72b504800e656079503ddfa7182ed38aa7fc0d8577a74",
+      "size": 146689,
+      "width": 1555,
+      "height": 541,
+      "alt": "„Магарешки съвет“ – начало с удебелен наклонен първи абзац и разговор между вола и магарето.",
+      "usage": "published"
+    },
+    {
+      "id": "asb-2025-g3-story-b.png",
+      "path": "assets/ASB/2025/asb-2025-g3-story-b.png",
+      "sha256": "2734567615c1640530733dff2e3fc68ea44a6805d4eef58103d381f1f71d8e43",
+      "size": 282530,
+      "width": 1482,
+      "height": 1005,
+      "alt": "Продължение на „Магарешки съвет“ с разговора за съвета, постъпката на стопанина и развръзката.",
+      "usage": "published"
+    },
+    {
+      "id": "asb-2025-g3-form18-20.png",
+      "path": "assets/ASB/2025/asb-2025-g3-form18-20.png",
+      "sha256": "0207841d7331e1264960014d69ea63350a82c52a0f6b27b11b631b8277e88351",
+      "size": 37250,
+      "width": 1479,
+      "height": 691,
+      "alt": "Бланка за свободни отговори на задачи 18, 19 и начало на 20.",
+      "usage": "published"
+    },
+    {
+      "id": "asb-2025-g3-form20-24.png",
+      "path": "assets/ASB/2025/asb-2025-g3-form20-24.png",
+      "sha256": "4f7493d37b63fea3b682e4eab8ae35ab43ed004a3d50c182affa895f97c77b4f",
+      "size": 30248,
+      "width": 1406,
+      "height": 1329,
+      "alt": "Продължение на полето за задача 20 и места за отговорите от 21 до 24.",
+      "usage": "published"
+    },
+    {
+      "id": "asb-2025-g3-q1.png",
+      "path": "assets/ASB/2025/asb-2025-g3-q1.png",
+      "sha256": "16e4ef49066d1c5c2d697d94e9a86cc762a558627afc2ef98dc883bc307c3f72",
+      "size": 117218,
+      "width": 1570,
+      "height": 518,
+      "alt": "Текстът „Къртината“ от бланката за отговори със сгрешените думи и оригиналното разделяне на абзаци.",
+      "usage": "published"
+    },
+    {
+      "id": "asb-2025-g3-k1.png",
+      "path": "assets/ASB/2025/asb-2025-g3-k1.png",
+      "sha256": "8a0b0f197a3016d85070e4bf1e5570ce3cdaa721a0d1d539461e04b10675b123",
+      "size": 130162,
+      "width": 1234,
+      "height": 629,
+      "alt": "Правилен текст „Картината“ и указанието за отнемане на една точка при всяка грешка.",
+      "usage": "published"
+    },
+    {
+      "id": "asb-2025-g3-k18.png",
+      "path": "assets/ASB/2025/asb-2025-g3-k18.png",
+      "sha256": "9f76734bc3e0399b5d5f4b3a71cc68e65422088d9a13d0d578e71b654d005671",
+      "size": 14962,
+      "width": 1186,
+      "height": 57,
+      "alt": "Ред 18 от ключа към „Магарешки съвет“ с отговор и максимален брой точки.",
+      "usage": "published"
+    },
+    {
+      "id": "asb-2025-g3-k19.png",
+      "path": "assets/ASB/2025/asb-2025-g3-k19.png",
+      "sha256": "d58cd1a654b40e46ce15a85d8d8f62c8b740d60f9bf4bf976cd1aa083bda95cd",
+      "size": 12463,
+      "width": 1186,
+      "height": 59,
+      "alt": "Ред 19 от ключа към „Магарешки съвет“ с отговор и максимален брой точки.",
+      "usage": "published"
+    },
+    {
+      "id": "asb-2025-g3-k20.png",
+      "path": "assets/ASB/2025/asb-2025-g3-k20.png",
+      "sha256": "556086405154d874d4dfe827b46b88504f667c68ec40c5ae535b1e103dd91b59",
+      "size": 29740,
+      "width": 1186,
+      "height": 58,
+      "alt": "Ред 20 от ключа към „Магарешки съвет“ с отговор и максимален брой точки.",
+      "usage": "published"
+    },
+    {
+      "id": "asb-2025-g3-k21.png",
+      "path": "assets/ASB/2025/asb-2025-g3-k21.png",
+      "sha256": "258afb1cda37a1891cf348d93a82456bd77d7556321efc183c42c232294ecafa",
+      "size": 61803,
+      "width": 1186,
+      "height": 130,
+      "alt": "Ред 21 от ключа към „Магарешки съвет“ с отговор и максимален брой точки.",
+      "usage": "published"
+    },
+    {
+      "id": "asb-2025-g3-k22.png",
+      "path": "assets/ASB/2025/asb-2025-g3-k22.png",
+      "sha256": "81766017d927f3804406b66c982616866fa5afb53eddc0390aed82b44fb89d60",
+      "size": 14055,
+      "width": 1186,
+      "height": 58,
+      "alt": "Ред 22 от ключа към „Магарешки съвет“ с отговор и максимален брой точки.",
+      "usage": "published"
+    },
+    {
+      "id": "asb-2025-g3-k23.png",
+      "path": "assets/ASB/2025/asb-2025-g3-k23.png",
+      "sha256": "97aadcf60c17604986e0b9470cd1ac423f9f0a5fca5926ae5d3e0cd3b6bef51f",
+      "size": 20675,
+      "width": 1186,
+      "height": 58,
+      "alt": "Ред 23 от ключа към „Магарешки съвет“ с отговор и максимален брой точки.",
+      "usage": "published"
+    },
+    {
+      "id": "asb-2025-g3-k24.png",
+      "path": "assets/ASB/2025/asb-2025-g3-k24.png",
+      "sha256": "3d44204b523998a9a593beba4f589246e874fe2c20c1d2d00ca85b583f2ef309",
+      "size": 26423,
+      "width": 1186,
+      "height": 61,
+      "alt": "Ред 24 от ключа към „Магарешки съвет“ с отговор и максимален брой точки.",
+      "usage": "published"
+    },
+    {
+      "id": "asb-2025-g3-pool.png",
+      "path": "assets/ASB/2025/asb-2025-g3-pool.png",
+      "sha256": "cefe4f84aef6b503d963760051efdfeb25c6266b64f10053d11983fa22ee1dbf",
+      "size": 292070,
+      "width": 724,
+      "height": 838,
+      "alt": "Три деца плуват в басейн, едно скача от трамплин, а друго стои край водата.",
+      "usage": "published"
+    },
+    {
+      "id": "asb-2025-g3-support.png",
+      "path": "assets/ASB/2025/asb-2025-g3-support.png",
+      "sha256": "25d5b519e6cca9eae2c542c20a82f5de2a388a0b04bfce2a7430aeb6743514a4",
+      "size": 63984,
+      "width": 658,
+      "height": 459,
+      "alt": "Пет опорни думи и четири въпроса към картинката с басейна.",
+      "usage": "published"
+    },
+    {
+      "id": "asb-2025-g3-form25.png",
+      "path": "assets/ASB/2025/asb-2025-g3-form25.png",
+      "sha256": "9950f43594d40addd2a84468d0c69284c8375e64cb14e0e472349740fc86762e",
+      "size": 30597,
+      "width": 1408,
+      "height": 1023,
+      "alt": "Място за записване на съчинението в бланката за отговори.",
+      "usage": "published"
+    },
+    {
+      "id": "asb-2025-g3-k25.png",
+      "path": "assets/ASB/2025/asb-2025-g3-k25.png",
+      "sha256": "26e76ff5bd538af2eba3aef5b916bd1f6625bc4b8d174681dd745749ef96427e",
+      "size": 582910,
+      "width": 1563,
+      "height": 662,
+      "alt": "Осем критерия за оценяване на съчинението по картинка с максимален сбор 24 точки.",
+      "usage": "published"
+    },
+    {
+      "id": "asb-2025-g4-form2-13.png",
+      "path": "assets/ASB/2025/asb-2025-g4-form2-13.png",
+      "sha256": "3c4a5e55f2c66ba047112445874a1c6931f1bc751c5ae6ab2689cb479fd03d2e",
+      "size": 165644,
+      "width": 1339,
+      "height": 557,
+      "alt": "Бланка за задачи от 2. до 13. с три колони от номерирани редове и кръгчета А, Б и В.",
+      "usage": "published"
+    },
+    {
+      "id": "asb-2025-g4-form14-17.png",
+      "path": "assets/ASB/2025/asb-2025-g4-form14-17.png",
+      "sha256": "215f5400a30415184ff0762a3507016cb12a0f79394bcf889da8f28dfb528b2f",
+      "size": 68600,
+      "width": 1419,
+      "height": 200,
+      "alt": "Полета за отбелязване на отговорите по текста за задачи от 14. до 17.",
+      "usage": "published"
+    },
+    {
+      "id": "asb-2025-g4-europe.png",
+      "path": "assets/ASB/2025/asb-2025-g4-europe.png",
+      "sha256": "f53dde79f8991c69cb0f149231c49c98f7d4421c527b1340ccee04201a374ee2",
+      "size": 249333,
+      "width": 1557,
+      "height": 714,
+      "alt": "„Европа“ – три абзаца с означено в курсив име на острова.",
+      "usage": "published"
+    },
+    {
+      "id": "asb-2025-g4-form18-20.png",
+      "path": "assets/ASB/2025/asb-2025-g4-form18-20.png",
+      "sha256": "357344419cd22578575357f08b6a9abdd53f6e0a815e2fe0d97266daedbfc18c",
+      "size": 37162,
+      "width": 1536,
+      "height": 693,
+      "alt": "Бланка за свободни отговори на задачи 18, 19 и начало на 20.",
+      "usage": "published"
+    },
+    {
+      "id": "asb-2025-g4-form20-24.png",
+      "path": "assets/ASB/2025/asb-2025-g4-form20-24.png",
+      "sha256": "f48b33b13f7f92699a25f49190b57fbf476a54829890b8159215221961a6fe85",
+      "size": 33983,
+      "width": 1479,
+      "height": 1287,
+      "alt": "Продължение на полето за задача 20 и места за отговорите от 21 до 24, включително за северна и южна част на Европа.",
+      "usage": "published"
+    },
+    {
+      "id": "asb-2025-g4-q1.png",
+      "path": "assets/ASB/2025/asb-2025-g4-q1.png",
+      "sha256": "5e58c139f351c74af55173ad527d74ecaae8fe09dc6b5f40c49d4b9237cbbfa7",
+      "size": 125067,
+      "width": 1554,
+      "height": 572,
+      "alt": "Текстът „Най-хубавата земя“ от бланката за отговори със сгрешените думи.",
+      "usage": "published"
+    },
+    {
+      "id": "asb-2025-g4-k1.png",
+      "path": "assets/ASB/2025/asb-2025-g4-k1.png",
+      "sha256": "b523250fbeca2921fcd9220b8cf3865238ce54d68a67fac0e6850238ed283614",
+      "size": 152485,
+      "width": 1183,
+      "height": 631,
+      "alt": "Поправките в „Най-хубавата земя“ с удебелени думи и указанието за отнемане на една точка при всяка грешка.",
+      "usage": "published"
+    },
+    {
+      "id": "asb-2025-g4-k18.png",
+      "path": "assets/ASB/2025/asb-2025-g4-k18.png",
+      "sha256": "5b8df767fc2d72586eca2714513072af4b61381116885c6eedbe6bb26312e480",
+      "size": 41030,
+      "width": 1171,
+      "height": 58,
+      "alt": "Ред 18 от ключа към „Европа“ с отговор и максимален брой точки.",
+      "usage": "published"
+    },
+    {
+      "id": "asb-2025-g4-k19.png",
+      "path": "assets/ASB/2025/asb-2025-g4-k19.png",
+      "sha256": "971ff46bfee1929f36f530a0d5d97e8595a9f800282e84efde051818c0d49f58",
+      "size": 71097,
+      "width": 1171,
+      "height": 81,
+      "alt": "Ред 19 от ключа към „Европа“ с отговор и максимален брой точки.",
+      "usage": "published"
+    },
+    {
+      "id": "asb-2025-g4-k20.png",
+      "path": "assets/ASB/2025/asb-2025-g4-k20.png",
+      "sha256": "fc93c14b71be6f1d2ab4b47ed97bb001045114fcb6c75115382f88638164bd73",
+      "size": 56578,
+      "width": 1171,
+      "height": 57,
+      "alt": "Ред 20 от ключа към „Европа“ с отговор и максимален брой точки.",
+      "usage": "published"
+    },
+    {
+      "id": "asb-2025-g4-k21.png",
+      "path": "assets/ASB/2025/asb-2025-g4-k21.png",
+      "sha256": "c50aba0a548f32384ce27e360ce4a1ee3ef6cf6e73b2bc35c0b127f63b25a273",
+      "size": 64114,
+      "width": 1171,
+      "height": 81,
+      "alt": "Ред 21 от ключа към „Европа“ с отговор и максимален брой точки.",
+      "usage": "published"
+    },
+    {
+      "id": "asb-2025-g4-k22.png",
+      "path": "assets/ASB/2025/asb-2025-g4-k22.png",
+      "sha256": "a2b779fdc3e78acf7de2fcce00c13a26dbf08b21a21171481b8dd6d630a45616",
+      "size": 26036,
+      "width": 1171,
+      "height": 53,
+      "alt": "Ред 22 от ключа към „Европа“ с отговор и максимален брой точки.",
+      "usage": "published"
+    },
+    {
+      "id": "asb-2025-g4-k23.png",
+      "path": "assets/ASB/2025/asb-2025-g4-k23.png",
+      "sha256": "7db3b584c8f6bf087f64d61f0421d3a337de78b4aec4ad04bbdce426145c0d79",
+      "size": 86567,
+      "width": 1171,
+      "height": 83,
+      "alt": "Ред 23 от ключа към „Европа“ с отговор и максимален брой точки.",
+      "usage": "published"
+    },
+    {
+      "id": "asb-2025-g4-k24.png",
+      "path": "assets/ASB/2025/asb-2025-g4-k24.png",
+      "sha256": "de2a6abe88d4ca82b0c558107ff659d893b4545f60cca1beee90d98d43f39a74",
+      "size": 31641,
+      "width": 1171,
+      "height": 54,
+      "alt": "Ред 24 от ключа към „Европа“ с отговор и максимален брой точки.",
+      "usage": "published"
+    },
+    {
+      "id": "asb-2025-g4-parrot.png",
+      "path": "assets/ASB/2025/asb-2025-g4-parrot.png",
+      "sha256": "9c6fdb8a3b86b075a4797a4a690987103de497c8faa9b5e385d5a1d0a5eafd45",
+      "size": 559090,
+      "width": 777,
+      "height": 950,
+      "alt": "Две деца показват рисунка на папагал. Над тях има жив папагал на люлка, а на масата има бои и четки.",
+      "usage": "published"
+    },
+    {
+      "id": "asb-2025-g4-support.png",
+      "path": "assets/ASB/2025/asb-2025-g4-support.png",
+      "sha256": "2d898406e18e0d0784fbed07434590fdc7a875e9dafec1dd8461ec26d171e912",
+      "size": 60664,
+      "width": 726,
+      "height": 446,
+      "alt": "Пет опорни думи и четири въпроса към картинката с папагала.",
+      "usage": "published"
+    },
+    {
+      "id": "asb-2025-g4-form25.png",
+      "path": "assets/ASB/2025/asb-2025-g4-form25.png",
+      "sha256": "99ee68d7d3c0658d35083272ef44f9ae4a5b1a7edc4975307825a3c5d74c2021",
+      "size": 30965,
+      "width": 1477,
+      "height": 1027,
+      "alt": "Място за записване на съчинението в бланката за отговори.",
+      "usage": "published"
+    },
+    {
+      "id": "asb-2025-g4-k25.png",
+      "path": "assets/ASB/2025/asb-2025-g4-k25.png",
+      "sha256": "560d2c7c96967e31cbbcdeda16f12d8be269d8ae1df119d4ebce9ee9ffd315da",
+      "size": 583541,
+      "width": 1573,
+      "height": 671,
+      "alt": "Осем критерия за оценяване на съчинението по картинка с максимален сбор 24 точки.",
+      "usage": "published"
+    },
+    {
+      "id": "ab-2024-g3-ant.png",
+      "path": "assets/AB/2024/ab-2024-g3-ant.png",
+      "sha256": "58b2f2c9b48b7a344376818578288d6e32538f90b8c6bacd5baf6206eb49e6e6",
+      "size": 136089,
+      "width": 665,
+      "height": 361,
+      "alt": "Два въпроса с отделни списъци от по три отговора. До тях е нарисувано водно конче върху дънер сред листа и камъчета.",
+      "usage": "published"
+    },
+    {
+      "id": "ab-2024-g3-birds.png",
+      "path": "assets/AB/2024/ab-2024-g3-birds.png",
+      "sha256": "fff2203e91a82e8cca48c444b7f4a9b15e53e6169345767915ba0adbafd090e4",
+      "size": 57708,
+      "width": 669,
+      "height": 229,
+      "alt": "Пет птици върху две клончета. Под птиците в отделни фигури са написани отляво надясно „раз“, „из“, „е“, „сме“ и „ли“.",
+      "usage": "published"
+    },
+    {
+      "id": "ab-2024-g3-bird.png",
+      "path": "assets/AB/2024/ab-2024-g3-bird.png",
+      "sha256": "eb53de5a9ea062a6b7674f60eab8783dfacc93ebbb5512fb6848b777efd8260e",
+      "size": 14851,
+      "width": 297,
+      "height": 125,
+      "alt": "Птиче е кацнало на клонче с листа.",
+      "usage": "published"
+    },
+    {
+      "id": "ab-2024-g3-pronouns.png",
+      "path": "assets/AB/2024/ab-2024-g3-pronouns.png",
+      "sha256": "d73c42bfe71c8bc4afc3f78c82eb29633b8357514544b131f7a77b63f1f78d4b",
+      "size": 96681,
+      "width": 653,
+      "height": 254,
+      "alt": "Под момиче с микрофон, три тичащи деца и мъж с четки има полета за местоимения пред „пее“, „се гонят“ и „рисува“.",
+      "usage": "published"
+    },
+    {
+      "id": "ab-2024-g3-recipe.png",
+      "path": "assets/AB/2024/ab-2024-g3-recipe.png",
+      "sha256": "30fb1c156800fa22b5bb5c90f078fb3a60f318d0f1f373e05fc42bceb88c62fc",
+      "size": 68727,
+      "width": 669,
+      "height": 351,
+      "alt": "Условието над рецептата на Иван, текстът за редактиране със заглавие „Рицепта за приятели“ и четири реда за препис.",
+      "usage": "published"
+    },
+    {
+      "id": "ab-2024-g3-animals.png",
+      "path": "assets/AB/2024/ab-2024-g3-animals.png",
+      "sha256": "7733bc591da7fde55d1a20f1817b9676301ba543a7bd8291c55e5c3b6282d038",
+      "size": 69740,
+      "width": 656,
+      "height": 203,
+      "alt": "Куче, лисица и заек с празни места пред имената им за прилагателни.",
+      "usage": "published"
+    },
+    {
+      "id": "ab-2024-g3-odd-word.png",
+      "path": "assets/AB/2024/ab-2024-g3-odd-word.png",
+      "sha256": "4a901753c26cffbb81c83353524cbf591edb1a0f4df89a9cc6da1c11877e5caa",
+      "size": 5978,
+      "width": 610,
+      "height": 73,
+      "alt": "Девет думи в обща рамка за ограждане на една от тях.",
+      "usage": "published"
+    },
+    {
+      "id": "ab-2024-g3-running-child.png",
+      "path": "assets/AB/2024/ab-2024-g3-running-child.png",
+      "sha256": "936cfa56ebef733225df8b9e7e701469949d0b56ffdf02cb55bbf004d64a1eb2",
+      "size": 63798,
+      "width": 245,
+      "height": 245,
+      "alt": "Усмихнато момче с раница тича по пътека сред птици.",
+      "usage": "published"
+    },
+    {
+      "id": "ab-2025-g1-letters.png",
+      "path": "assets/AB/2025/ab-2025-g1-letters.png",
+      "sha256": "340dac4e942638f8661c2ecaebc147f4d288216b836d3800caf8810dbccdae00",
+      "size": 10236,
+      "width": 487,
+      "height": 62,
+      "alt": "Три полета с липсваща втора буква в „т__пка“, „М__рия“ и „д__рво“.",
+      "usage": "published"
+    },
+    {
+      "id": "ab-2025-g1-riddle.png",
+      "path": "assets/AB/2025/ab-2025-g1-riddle.png",
+      "sha256": "e1b6262d9d6b202a811a0236ef163158edb4505e7c4f6b93afd73ef9b0a1b281",
+      "size": 21811,
+      "width": 486,
+      "height": 146,
+      "alt": "Три контурни рисунки за оцветяване, отляво надясно чушка, круша и морков.",
+      "usage": "published"
+    },
+    {
+      "id": "ab-2025-g1-syllables.png",
+      "path": "assets/AB/2025/ab-2025-g1-syllables.png",
+      "sha256": "948a397fd2cadfcb62c37b1a17806868ed19fd2aaad1667d0f294496c31c90f9",
+      "size": 26080,
+      "width": 556,
+      "height": 133,
+      "alt": "От всяка от думите „сладолед“, „балон“, „папагал“ и „петел“ стрелка води към празно квадратче.",
+      "usage": "published"
+    },
+    {
+      "id": "ab-2025-g1-animal-chain.png",
+      "path": "assets/AB/2025/ab-2025-g1-animal-chain.png",
+      "sha256": "fc5e7dc20107ebf04a43407d0f131aa09b8d514df68efcc093f3491b16d2cab7",
+      "size": 99845,
+      "width": 667,
+      "height": 520,
+      "alt": "Стрелки свързват последната с първата клетка под жаба, агне, елен, носорог и гарван. Първите четири реда са празни, а в последния е изписано „гарван“.",
+      "usage": "published"
+    },
+    {
+      "id": "ab-2025-g1-first-letter.png",
+      "path": "assets/AB/2025/ab-2025-g1-first-letter.png",
+      "sha256": "2ca86ad453916a8a7688619eb335480951614fe3f32f49781502df542798ee11",
+      "size": 18799,
+      "width": 319,
+      "height": 291,
+      "alt": "От „том“, „вар“ и „жал“ стрелки сочат към редове за изписване на нови думи.",
+      "usage": "published"
+    },
+    {
+      "id": "ab-2025-g1-drawing.png",
+      "path": "assets/AB/2025/ab-2025-g1-drawing.png",
+      "sha256": "bf9f1ec88fd33581a1e0bef4417a1d52936a9ffdcaa076ecb874190dc7d65a12",
+      "size": 12747,
+      "width": 252,
+      "height": 288,
+      "alt": "Думата „РИСУНКА“ е в рамка над два номерирани реда за писане.",
+      "usage": "published"
+    },
+    {
+      "id": "ab-2025-g1-spring.png",
+      "path": "assets/AB/2025/ab-2025-g1-spring.png",
+      "sha256": "4ffccfc09e8dc4036a147895e29fba706ff8cbd6a722a052c09aba42596d98ed",
+      "size": 138660,
+      "width": 666,
+      "height": 470,
+      "alt": "Текст в рамка, две момчета с топка и три въпроса, всеки с по три отговора. Два от въпросите са разположени един до друг.",
+      "usage": "published"
+    },
+    {
+      "id": "ab-2025-g1-word-count.png",
+      "path": "assets/AB/2025/ab-2025-g1-word-count.png",
+      "sha256": "f1d733542f66d35d356416016229aed375b2246c3ef62aa3d35b351634848317",
+      "size": 104082,
+      "width": 671,
+      "height": 342,
+      "alt": "Четири изречения с по три числа отляво. В първия ред за пример е оградено 5. Отдясно е нарисувано момиче с лейка сред саксии с цветя.",
+      "usage": "published"
+    },
+    {
+      "id": "ab-2025-g1-sentences.png",
+      "path": "assets/AB/2025/ab-2025-g1-sentences.png",
+      "sha256": "8b434e67368d1fd0adc4ccd3058dae3b372721997b1a460544820c8036312619",
+      "size": 45117,
+      "width": 556,
+      "height": 476,
+      "alt": "Три отделни групи от думи. Под всяка група има ред за писане на изречение.",
+      "usage": "published"
+    },
+    {
+      "id": "ab-2025-g1-last-letter.png",
+      "path": "assets/AB/2025/ab-2025-g1-last-letter.png",
+      "sha256": "f3acf06f03e0a31ffeec9dc339d093a9edd3d6bb219a84bee9a8aad43fd36781",
+      "size": 19881,
+      "width": 629,
+      "height": 97,
+      "alt": "В четири рамки до „шокола“, „вла“, „мармала“ и „лъ“ са поставени една над друга съответно буквите т и д, к и г, т и д, в и ф.",
+      "usage": "published"
+    },
+    {
+      "id": "ab-2025-g1-question-mark.png",
+      "path": "assets/AB/2025/ab-2025-g1-question-mark.png",
+      "sha256": "b8cda666efc11a83f43c12fa06ca8f530f8de6dd0fa04e7187f869cb248532e2",
+      "size": 5719,
+      "width": 86,
+      "height": 88,
+      "alt": "Замислено лице с въпросителен знак.",
+      "usage": "published"
+    },
+    {
+      "id": "sn-2025-g5-first-20.png",
+      "path": "assets/SN/2025/sn-2025-g5-first-20.png",
+      "sha256": "7c1d219771367d5eb5433a56c26c65e1e07cd2f8bdefcc72fde25646ddf1983f",
+      "size": 113729,
+      "width": 988,
+      "height": 416,
+      "alt": "Въпрос за автора на „Обичам те, Родино“, четиристишие в курсив и три имена за избор.",
+      "usage": "published"
     }
   ]
 }

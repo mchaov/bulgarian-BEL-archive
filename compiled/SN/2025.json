@@ -1,0 +1,1118 @@
+{
+  "$schema": "../../schemas/edition.schema.json",
+  "version": 1,
+  "language": "bg",
+  "competitionId": "SN",
+  "year": 2025,
+  "materials": [],
+  "problems": [
+    {
+      "id": "SN-2025-FIRST-5-01",
+      "title": "Изречение без правописна грешка",
+      "statement": "В кое изречение НЕ е допусната правописна грешка?",
+      "skills": [
+        "spelling"
+      ],
+      "responseType": "choice",
+      "choices": [
+        {
+          "label": "А",
+          "text": "В началото на учебната година планирам да се запиша на тренировачна програма по тенис."
+        },
+        {
+          "label": "Б",
+          "text": "Разпилях купичката с фастъци по пода и се наложи да пусна прахосмукачка."
+        },
+        {
+          "label": "В",
+          "text": "Останах озадачен от финала на сериала, който гледах това лято."
+        }
+      ]
+    },
+    {
+      "id": "SN-2025-FIRST-5-02",
+      "title": "Правилна пунктуация на сложно изречение",
+      "statement": "В кое изречение пунктуационните знаци са поставени правилно?",
+      "skills": [
+        "punctuation"
+      ],
+      "responseType": "choice",
+      "choices": [
+        {
+          "label": "А",
+          "text": "Сънувах че, се разхождам по брега на морето и съзерцавам лунната пътека."
+        },
+        {
+          "label": "Б",
+          "text": "Сънувах, че се разхождам по брега на морето и съзерцавам лунната пътека."
+        },
+        {
+          "label": "В",
+          "text": "Сънувах, че се разхождам по брега на морето, и съзерцавам лунната пътека."
+        }
+      ]
+    },
+    {
+      "id": "SN-2025-FIRST-5-03",
+      "title": "Числително редно име",
+      "statement": "В кой ред е използвано числително редно име?",
+      "skills": [
+        "morphology"
+      ],
+      "responseType": "choice",
+      "choices": [
+        {
+          "label": "А",
+          "text": "Наложи се да повторя за четвърти път поръчката по телефона."
+        },
+        {
+          "label": "Б",
+          "text": "Поръчах четири тетрадки и две химикалки от онлайн книжарницата."
+        },
+        {
+          "label": "В",
+          "text": "Доставиха по погрешка два еднакви учебника и се наложи да върна единия."
+        }
+      ]
+    },
+    {
+      "id": "SN-2025-FIRST-5-04",
+      "title": "Грешка при членуването",
+      "statement": "В кое изречение е допусната грешка при членуването?",
+      "skills": [
+        "morphology",
+        "syntax"
+      ],
+      "responseType": "choice",
+      "choices": [
+        {
+          "label": "А",
+          "text": "Концертът ще започне по график на стадион „Васил Левски“."
+        },
+        {
+          "label": "Б",
+          "text": "На концерта се събра многобройна публика."
+        },
+        {
+          "label": "В",
+          "text": "Въпреки проливния дъжд концерта се проведе докрай."
+        }
+      ]
+    },
+    {
+      "id": "SN-2025-FIRST-5-05",
+      "title": "Правилно изписани глаголни форми",
+      "statement": "В кой ред всички глаголи са записани вярно?",
+      "skills": [
+        "morphology",
+        "spelling"
+      ],
+      "responseType": "choice",
+      "choices": [
+        {
+          "label": "А",
+          "text": "смятаме, общуваме, пазаруваме"
+        },
+        {
+          "label": "Б",
+          "text": "купиме, носиме, подреждаме"
+        },
+        {
+          "label": "В",
+          "text": "играеме, пътуваме, вървиме"
+        }
+      ]
+    },
+    {
+      "id": "SN-2025-FIRST-5-06",
+      "title": "Изречение без глагол",
+      "statement": "В кое изречение НЯМА глагол?",
+      "skills": [
+        "morphology"
+      ],
+      "responseType": "choice",
+      "choices": [
+        {
+          "label": "А",
+          "text": "Ясно слънце грее над нивите."
+        },
+        {
+          "label": "Б",
+          "text": "Пред очите ѝ малка варосана къщица."
+        },
+        {
+          "label": "В",
+          "text": "Случиха се усилни и тежки години."
+        }
+      ]
+    },
+    {
+      "id": "SN-2025-FIRST-5-07",
+      "title": "Правопис на сложни прилагателни имена",
+      "statement": "В кой ред е допусната грешка?",
+      "skills": [
+        "spelling"
+      ],
+      "responseType": "choice",
+      "choices": [
+        {
+          "label": "А",
+          "text": "звуково-буквен"
+        },
+        {
+          "label": "Б",
+          "text": "лесно-преносим"
+        },
+        {
+          "label": "В",
+          "text": "аудио-визуален"
+        }
+      ]
+    },
+    {
+      "id": "SN-2025-FIRST-5-08",
+      "title": "Прилагателно име в изречение",
+      "statement": "В кое изречение има прилагателно име?",
+      "skills": [
+        "morphology"
+      ],
+      "responseType": "choice",
+      "choices": [
+        {
+          "label": "А",
+          "text": "Ремонтът на апартамента отне няколко месеца."
+        },
+        {
+          "label": "Б",
+          "text": "Майсторът успя да завърши боядисването на стаите в срок."
+        },
+        {
+          "label": "В",
+          "text": "По време на ремонта се получи неочакван теч в банята."
+        }
+      ]
+    },
+    {
+      "id": "SN-2025-FIRST-5-09",
+      "title": "Време на глаголите в изречение",
+      "statement": "В кое глаголно време са глаголите в изречението *„Майското слънце свети празнично на чистото лазурно небе и към него се повдигат зелените върхове на Стара планина.“*?",
+      "skills": [
+        "morphology"
+      ],
+      "responseType": "choice",
+      "choices": [
+        {
+          "label": "А",
+          "text": "минало време"
+        },
+        {
+          "label": "Б",
+          "text": "сегашно време"
+        },
+        {
+          "label": "В",
+          "text": "бъдеще време"
+        }
+      ]
+    },
+    {
+      "id": "SN-2025-FIRST-5-10",
+      "title": "Сродни думи",
+      "statement": "Коя двойка думи НЕ са сродни?",
+      "skills": [
+        "word-formation"
+      ],
+      "responseType": "choice",
+      "choices": [
+        {
+          "label": "А",
+          "text": "съд – съдружие"
+        },
+        {
+          "label": "Б",
+          "text": "съд – съдилище"
+        },
+        {
+          "label": "В",
+          "text": "съд – съдебен"
+        }
+      ]
+    },
+    {
+      "id": "SN-2025-FIRST-5-11",
+      "title": "Подлог и сказуемо в изречение",
+      "statement": "Кои думи са подлог и сказуемо в изречението „Чиновникът току-що тръгна за офиса.“?",
+      "skills": [
+        "syntax"
+      ],
+      "responseType": "choice",
+      "choices": [
+        {
+          "label": "А",
+          "text": "тръгна, офиса"
+        },
+        {
+          "label": "Б",
+          "text": "чиновникът, офиса"
+        },
+        {
+          "label": "В",
+          "text": "чиновникът, тръгна"
+        }
+      ]
+    },
+    {
+      "id": "SN-2025-FIRST-5-12",
+      "title": "Думи с представка",
+      "statement": "В кой ред всички думи имат представка?",
+      "skills": [
+        "word-formation"
+      ],
+      "responseType": "choice",
+      "choices": [
+        {
+          "label": "А",
+          "text": "принцеса, принципен"
+        },
+        {
+          "label": "Б",
+          "text": "призовка, приказка"
+        },
+        {
+          "label": "В",
+          "text": "примка, присмех"
+        }
+      ]
+    },
+    {
+      "id": "SN-2025-FIRST-5-13",
+      "title": "Числителни бройни имена",
+      "statement": "В коя редица от думи има само числителни бройни имена?",
+      "skills": [
+        "morphology"
+      ],
+      "responseType": "choice",
+      "choices": [
+        {
+          "label": "А",
+          "text": "осем, дванадесет, двадесет"
+        },
+        {
+          "label": "Б",
+          "text": "втори, десети, стотен"
+        },
+        {
+          "label": "В",
+          "text": "първи, пети, петдесет"
+        }
+      ]
+    },
+    {
+      "id": "SN-2025-FIRST-5-14",
+      "title": "Правопис на думи в изречение",
+      "statement": "В кое изречение НЯМА допусната правописна грешка?",
+      "skills": [
+        "spelling"
+      ],
+      "responseType": "choice",
+      "choices": [
+        {
+          "label": "А",
+          "text": "Приносът на учения за откритието остана неопоменат."
+        },
+        {
+          "label": "Б",
+          "text": "Молбата на ученика беше удобрена от учителя."
+        },
+        {
+          "label": "В",
+          "text": "Обзе го въодушевление при новината за предстоящото пътуване."
+        }
+      ]
+    },
+    {
+      "id": "SN-2025-FIRST-5-15",
+      "title": "Двойка думи, които не са антоними",
+      "statement": "В кой ред думите НЕ са антоними?",
+      "skills": [
+        "vocabulary"
+      ],
+      "responseType": "choice",
+      "choices": [
+        {
+          "label": "А",
+          "text": "наивен – прозорлив"
+        },
+        {
+          "label": "Б",
+          "text": "приветлив – дружелюбен"
+        },
+        {
+          "label": "В",
+          "text": "честен – непочтен"
+        }
+      ]
+    },
+    {
+      "id": "SN-2025-FIRST-5-16",
+      "title": "Съдържание на откъс за Павел Блаженият",
+      "statement": "Какво съдържа този откъс?\n\n„Павел Блаженият беше мъж здрав, хубав, с тъмно лице, с коса голяма, накъдрена на сребърни пръстени, и съвсем побеляла над ушите.“",
+      "skills": [
+        "reading",
+        "characters"
+      ],
+      "responseType": "choice",
+      "choices": [
+        {
+          "label": "А",
+          "text": "разсъждение"
+        },
+        {
+          "label": "Б",
+          "text": "описание на обстановка"
+        },
+        {
+          "label": "В",
+          "text": "описание на герой"
+        }
+      ]
+    },
+    {
+      "id": "SN-2025-FIRST-5-17",
+      "title": "Характерни особености на легендата",
+      "statement": "Кое от следните твърдения е характерно за легендата?",
+      "skills": [
+        "genres"
+      ],
+      "responseType": "choice",
+      "choices": [
+        {
+          "label": "А",
+          "text": "лирически текст, в който присъстват фантастични и приказни елементи"
+        },
+        {
+          "label": "Б",
+          "text": "кратък белетристичен текст, който съдържа поучителна мъдрост"
+        },
+        {
+          "label": "В",
+          "text": "прозаически текст, в който се смесват исторически, фолклорни и фантастични елементи"
+        }
+      ]
+    },
+    {
+      "id": "SN-2025-FIRST-5-18",
+      "title": "Разпознаване на сравнение",
+      "statement": "В кой ред НЯМА сравнение?",
+      "skills": [
+        "devices"
+      ],
+      "responseType": "choice",
+      "choices": [
+        {
+          "label": "А",
+          "text": "вниманието му беше изострено като игла"
+        },
+        {
+          "label": "Б",
+          "text": "винаги проличава, като започне да лъже"
+        },
+        {
+          "label": "В",
+          "text": "имаше кротки очи като на агънце"
+        }
+      ]
+    },
+    {
+      "id": "SN-2025-FIRST-5-19",
+      "title": "Български автори",
+      "statement": "В кой ред са написани имената само на български автори?",
+      "skills": [
+        "literature"
+      ],
+      "responseType": "choice",
+      "choices": [
+        {
+          "label": "А",
+          "text": "Ангел Каралийчев, Шарл Перо"
+        },
+        {
+          "label": "Б",
+          "text": "Джани Родари, Астрид Линдгрен"
+        },
+        {
+          "label": "В",
+          "text": "Елин Пелин, Емилиян Станев"
+        }
+      ]
+    },
+    {
+      "id": "SN-2025-FIRST-5-20",
+      "title": "Автор на „Обичам те, Родино“",
+      "statement": "Кой е авторът на стихотворението „Обичам те, Родино“?\n\n*Обичам те, родино, пролет\nпод накита зелен\nи с първите цветя наболи\nпрез първи слънчев ден.*",
+      "skills": [
+        "literature"
+      ],
+      "responseType": "choice",
+      "images": [
+        "sn-2025-g5-first-20.png"
+      ],
+      "choices": [
+        {
+          "label": "А",
+          "text": "Иван Вазов"
+        },
+        {
+          "label": "Б",
+          "text": "Елисавета Багряна"
+        },
+        {
+          "label": "В",
+          "text": "Леда Милева"
+        }
+      ]
+    }
+  ],
+  "appearances": [
+    {
+      "problemId": "SN-2025-FIRST-5-01",
+      "paperId": "SN-2025-FIRST-5",
+      "position": "1",
+      "number": "1",
+      "primary": true,
+      "citations": [
+        {
+          "url": "https://www.edu.10knigi.org/testove-i-temi-BEL-2025-2026/1-krag/5-klas-esen-2025_F.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "pages": [
+            1
+          ],
+          "label": "Стъпала на знанието. Български език и литература, 5. клас, №1, с. 1",
+          "documentId": "852d02c26d281e6f305ae292b116294598ef761e8689b2c6640fbe8bb4c91b1b"
+        }
+      ],
+      "assessment": {
+        "basis": "unavailable",
+        "mode": "human-assessment",
+        "note": "The first-round grade 5 paper contains no grading evidence. A matching organizer key has not been verified.",
+        "checkedUrls": [
+          "https://www.edu.10knigi.org/testove-i-temi-BEL-2025-2026/1-krag/5-klas-esen-2025_F.pdf",
+          "https://www.edu.10knigi.org/bel/testove-i-temi-bel",
+          "https://edu.10knigi.org/bel/reglament-bel",
+          "https://www.edu.10knigi.org/bel/grafik-bel"
+        ],
+        "missingEvidence": "Official answers or marking criteria for the autumn 2025 grade 5 first round."
+      }
+    },
+    {
+      "problemId": "SN-2025-FIRST-5-02",
+      "paperId": "SN-2025-FIRST-5",
+      "position": "2",
+      "number": "2",
+      "primary": true,
+      "citations": [
+        {
+          "url": "https://www.edu.10knigi.org/testove-i-temi-BEL-2025-2026/1-krag/5-klas-esen-2025_F.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "pages": [
+            1
+          ],
+          "label": "Стъпала на знанието. Български език и литература, 5. клас, №2, с. 1",
+          "documentId": "852d02c26d281e6f305ae292b116294598ef761e8689b2c6640fbe8bb4c91b1b"
+        }
+      ],
+      "assessment": {
+        "basis": "unavailable",
+        "mode": "human-assessment",
+        "note": "The first-round grade 5 paper contains no grading evidence. A matching organizer key has not been verified.",
+        "checkedUrls": [
+          "https://www.edu.10knigi.org/testove-i-temi-BEL-2025-2026/1-krag/5-klas-esen-2025_F.pdf",
+          "https://www.edu.10knigi.org/bel/testove-i-temi-bel",
+          "https://edu.10knigi.org/bel/reglament-bel",
+          "https://www.edu.10knigi.org/bel/grafik-bel"
+        ],
+        "missingEvidence": "Official answers or marking criteria for the autumn 2025 grade 5 first round."
+      }
+    },
+    {
+      "problemId": "SN-2025-FIRST-5-03",
+      "paperId": "SN-2025-FIRST-5",
+      "position": "3",
+      "number": "3",
+      "primary": true,
+      "citations": [
+        {
+          "url": "https://www.edu.10knigi.org/testove-i-temi-BEL-2025-2026/1-krag/5-klas-esen-2025_F.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "pages": [
+            1
+          ],
+          "label": "Стъпала на знанието. Български език и литература, 5. клас, №3, с. 1",
+          "documentId": "852d02c26d281e6f305ae292b116294598ef761e8689b2c6640fbe8bb4c91b1b"
+        }
+      ],
+      "assessment": {
+        "basis": "unavailable",
+        "mode": "human-assessment",
+        "note": "The first-round grade 5 paper contains no grading evidence. A matching organizer key has not been verified.",
+        "checkedUrls": [
+          "https://www.edu.10knigi.org/testove-i-temi-BEL-2025-2026/1-krag/5-klas-esen-2025_F.pdf",
+          "https://www.edu.10knigi.org/bel/testove-i-temi-bel",
+          "https://edu.10knigi.org/bel/reglament-bel",
+          "https://www.edu.10knigi.org/bel/grafik-bel"
+        ],
+        "missingEvidence": "Official answers or marking criteria for the autumn 2025 grade 5 first round."
+      }
+    },
+    {
+      "problemId": "SN-2025-FIRST-5-04",
+      "paperId": "SN-2025-FIRST-5",
+      "position": "4",
+      "number": "4",
+      "primary": true,
+      "citations": [
+        {
+          "url": "https://www.edu.10knigi.org/testove-i-temi-BEL-2025-2026/1-krag/5-klas-esen-2025_F.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "pages": [
+            1
+          ],
+          "label": "Стъпала на знанието. Български език и литература, 5. клас, №4, с. 1",
+          "documentId": "852d02c26d281e6f305ae292b116294598ef761e8689b2c6640fbe8bb4c91b1b"
+        }
+      ],
+      "assessment": {
+        "basis": "unavailable",
+        "mode": "human-assessment",
+        "note": "The first-round grade 5 paper contains no grading evidence. A matching organizer key has not been verified.",
+        "checkedUrls": [
+          "https://www.edu.10knigi.org/testove-i-temi-BEL-2025-2026/1-krag/5-klas-esen-2025_F.pdf",
+          "https://www.edu.10knigi.org/bel/testove-i-temi-bel",
+          "https://edu.10knigi.org/bel/reglament-bel",
+          "https://www.edu.10knigi.org/bel/grafik-bel"
+        ],
+        "missingEvidence": "Official answers or marking criteria for the autumn 2025 grade 5 first round."
+      }
+    },
+    {
+      "problemId": "SN-2025-FIRST-5-05",
+      "paperId": "SN-2025-FIRST-5",
+      "position": "5",
+      "number": "5",
+      "primary": true,
+      "citations": [
+        {
+          "url": "https://www.edu.10knigi.org/testove-i-temi-BEL-2025-2026/1-krag/5-klas-esen-2025_F.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "pages": [
+            1
+          ],
+          "label": "Стъпала на знанието. Български език и литература, 5. клас, №5, с. 1",
+          "documentId": "852d02c26d281e6f305ae292b116294598ef761e8689b2c6640fbe8bb4c91b1b"
+        }
+      ],
+      "assessment": {
+        "basis": "unavailable",
+        "mode": "human-assessment",
+        "note": "The first-round grade 5 paper contains no grading evidence. A matching organizer key has not been verified.",
+        "checkedUrls": [
+          "https://www.edu.10knigi.org/testove-i-temi-BEL-2025-2026/1-krag/5-klas-esen-2025_F.pdf",
+          "https://www.edu.10knigi.org/bel/testove-i-temi-bel",
+          "https://edu.10knigi.org/bel/reglament-bel",
+          "https://www.edu.10knigi.org/bel/grafik-bel"
+        ],
+        "missingEvidence": "Official answers or marking criteria for the autumn 2025 grade 5 first round."
+      }
+    },
+    {
+      "problemId": "SN-2025-FIRST-5-06",
+      "paperId": "SN-2025-FIRST-5",
+      "position": "6",
+      "number": "6",
+      "primary": true,
+      "citations": [
+        {
+          "url": "https://www.edu.10knigi.org/testove-i-temi-BEL-2025-2026/1-krag/5-klas-esen-2025_F.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "pages": [
+            1
+          ],
+          "label": "Стъпала на знанието. Български език и литература, 5. клас, №6, с. 1",
+          "documentId": "852d02c26d281e6f305ae292b116294598ef761e8689b2c6640fbe8bb4c91b1b"
+        }
+      ],
+      "assessment": {
+        "basis": "unavailable",
+        "mode": "human-assessment",
+        "note": "The first-round grade 5 paper contains no grading evidence. A matching organizer key has not been verified.",
+        "checkedUrls": [
+          "https://www.edu.10knigi.org/testove-i-temi-BEL-2025-2026/1-krag/5-klas-esen-2025_F.pdf",
+          "https://www.edu.10knigi.org/bel/testove-i-temi-bel",
+          "https://edu.10knigi.org/bel/reglament-bel",
+          "https://www.edu.10knigi.org/bel/grafik-bel"
+        ],
+        "missingEvidence": "Official answers or marking criteria for the autumn 2025 grade 5 first round."
+      }
+    },
+    {
+      "problemId": "SN-2025-FIRST-5-07",
+      "paperId": "SN-2025-FIRST-5",
+      "position": "7",
+      "number": "7",
+      "primary": true,
+      "citations": [
+        {
+          "url": "https://www.edu.10knigi.org/testove-i-temi-BEL-2025-2026/1-krag/5-klas-esen-2025_F.pdf#page=2",
+          "roles": [
+            "question"
+          ],
+          "pages": [
+            2
+          ],
+          "label": "Стъпала на знанието. Български език и литература, 5. клас, №7, с. 2",
+          "documentId": "852d02c26d281e6f305ae292b116294598ef761e8689b2c6640fbe8bb4c91b1b"
+        }
+      ],
+      "assessment": {
+        "basis": "unavailable",
+        "mode": "human-assessment",
+        "note": "The first-round grade 5 paper contains no grading evidence. A matching organizer key has not been verified.",
+        "checkedUrls": [
+          "https://www.edu.10knigi.org/testove-i-temi-BEL-2025-2026/1-krag/5-klas-esen-2025_F.pdf",
+          "https://www.edu.10knigi.org/bel/testove-i-temi-bel",
+          "https://edu.10knigi.org/bel/reglament-bel",
+          "https://www.edu.10knigi.org/bel/grafik-bel"
+        ],
+        "missingEvidence": "Official answers or marking criteria for the autumn 2025 grade 5 first round."
+      }
+    },
+    {
+      "problemId": "SN-2025-FIRST-5-08",
+      "paperId": "SN-2025-FIRST-5",
+      "position": "8",
+      "number": "8",
+      "primary": true,
+      "citations": [
+        {
+          "url": "https://www.edu.10knigi.org/testove-i-temi-BEL-2025-2026/1-krag/5-klas-esen-2025_F.pdf#page=2",
+          "roles": [
+            "question"
+          ],
+          "pages": [
+            2
+          ],
+          "label": "Стъпала на знанието. Български език и литература, 5. клас, №8, с. 2",
+          "documentId": "852d02c26d281e6f305ae292b116294598ef761e8689b2c6640fbe8bb4c91b1b"
+        }
+      ],
+      "assessment": {
+        "basis": "unavailable",
+        "mode": "human-assessment",
+        "note": "The first-round grade 5 paper contains no grading evidence. A matching organizer key has not been verified.",
+        "checkedUrls": [
+          "https://www.edu.10knigi.org/testove-i-temi-BEL-2025-2026/1-krag/5-klas-esen-2025_F.pdf",
+          "https://www.edu.10knigi.org/bel/testove-i-temi-bel",
+          "https://edu.10knigi.org/bel/reglament-bel",
+          "https://www.edu.10knigi.org/bel/grafik-bel"
+        ],
+        "missingEvidence": "Official answers or marking criteria for the autumn 2025 grade 5 first round."
+      }
+    },
+    {
+      "problemId": "SN-2025-FIRST-5-09",
+      "paperId": "SN-2025-FIRST-5",
+      "position": "9",
+      "number": "9",
+      "primary": true,
+      "citations": [
+        {
+          "url": "https://www.edu.10knigi.org/testove-i-temi-BEL-2025-2026/1-krag/5-klas-esen-2025_F.pdf#page=2",
+          "roles": [
+            "question"
+          ],
+          "pages": [
+            2
+          ],
+          "label": "Стъпала на знанието. Български език и литература, 5. клас, №9, с. 2",
+          "documentId": "852d02c26d281e6f305ae292b116294598ef761e8689b2c6640fbe8bb4c91b1b"
+        }
+      ],
+      "assessment": {
+        "basis": "unavailable",
+        "mode": "human-assessment",
+        "note": "The first-round grade 5 paper contains no grading evidence. A matching organizer key has not been verified.",
+        "checkedUrls": [
+          "https://www.edu.10knigi.org/testove-i-temi-BEL-2025-2026/1-krag/5-klas-esen-2025_F.pdf",
+          "https://www.edu.10knigi.org/bel/testove-i-temi-bel",
+          "https://edu.10knigi.org/bel/reglament-bel",
+          "https://www.edu.10knigi.org/bel/grafik-bel"
+        ],
+        "missingEvidence": "Official answers or marking criteria for the autumn 2025 grade 5 first round."
+      }
+    },
+    {
+      "problemId": "SN-2025-FIRST-5-10",
+      "paperId": "SN-2025-FIRST-5",
+      "position": "10",
+      "number": "10",
+      "primary": true,
+      "citations": [
+        {
+          "url": "https://www.edu.10knigi.org/testove-i-temi-BEL-2025-2026/1-krag/5-klas-esen-2025_F.pdf#page=2",
+          "roles": [
+            "question"
+          ],
+          "pages": [
+            2
+          ],
+          "label": "Стъпала на знанието. Български език и литература, 5. клас, №10, с. 2",
+          "documentId": "852d02c26d281e6f305ae292b116294598ef761e8689b2c6640fbe8bb4c91b1b"
+        }
+      ],
+      "assessment": {
+        "basis": "unavailable",
+        "mode": "human-assessment",
+        "note": "The first-round grade 5 paper contains no grading evidence. A matching organizer key has not been verified.",
+        "checkedUrls": [
+          "https://www.edu.10knigi.org/testove-i-temi-BEL-2025-2026/1-krag/5-klas-esen-2025_F.pdf",
+          "https://www.edu.10knigi.org/bel/testove-i-temi-bel",
+          "https://edu.10knigi.org/bel/reglament-bel",
+          "https://www.edu.10knigi.org/bel/grafik-bel"
+        ],
+        "missingEvidence": "Official answers or marking criteria for the autumn 2025 grade 5 first round."
+      }
+    },
+    {
+      "problemId": "SN-2025-FIRST-5-11",
+      "paperId": "SN-2025-FIRST-5",
+      "position": "11",
+      "number": "11",
+      "primary": true,
+      "citations": [
+        {
+          "url": "https://www.edu.10knigi.org/testove-i-temi-BEL-2025-2026/1-krag/5-klas-esen-2025_F.pdf#page=2",
+          "roles": [
+            "question"
+          ],
+          "pages": [
+            2
+          ],
+          "label": "Стъпала на знанието. Български език и литература, 5. клас, №11, с. 2",
+          "documentId": "852d02c26d281e6f305ae292b116294598ef761e8689b2c6640fbe8bb4c91b1b"
+        }
+      ],
+      "assessment": {
+        "basis": "unavailable",
+        "mode": "human-assessment",
+        "note": "The first-round grade 5 paper contains no grading evidence. A matching organizer key has not been verified.",
+        "checkedUrls": [
+          "https://www.edu.10knigi.org/testove-i-temi-BEL-2025-2026/1-krag/5-klas-esen-2025_F.pdf",
+          "https://www.edu.10knigi.org/bel/testove-i-temi-bel",
+          "https://edu.10knigi.org/bel/reglament-bel",
+          "https://www.edu.10knigi.org/bel/grafik-bel"
+        ],
+        "missingEvidence": "Official answers or marking criteria for the autumn 2025 grade 5 first round."
+      }
+    },
+    {
+      "problemId": "SN-2025-FIRST-5-12",
+      "paperId": "SN-2025-FIRST-5",
+      "position": "12",
+      "number": "12",
+      "primary": true,
+      "citations": [
+        {
+          "url": "https://www.edu.10knigi.org/testove-i-temi-BEL-2025-2026/1-krag/5-klas-esen-2025_F.pdf#page=2",
+          "roles": [
+            "question"
+          ],
+          "pages": [
+            2
+          ],
+          "label": "Стъпала на знанието. Български език и литература, 5. клас, №12, с. 2",
+          "documentId": "852d02c26d281e6f305ae292b116294598ef761e8689b2c6640fbe8bb4c91b1b"
+        }
+      ],
+      "assessment": {
+        "basis": "unavailable",
+        "mode": "human-assessment",
+        "note": "The first-round grade 5 paper contains no grading evidence. A matching organizer key has not been verified.",
+        "checkedUrls": [
+          "https://www.edu.10knigi.org/testove-i-temi-BEL-2025-2026/1-krag/5-klas-esen-2025_F.pdf",
+          "https://www.edu.10knigi.org/bel/testove-i-temi-bel",
+          "https://edu.10knigi.org/bel/reglament-bel",
+          "https://www.edu.10knigi.org/bel/grafik-bel"
+        ],
+        "missingEvidence": "Official answers or marking criteria for the autumn 2025 grade 5 first round."
+      }
+    },
+    {
+      "problemId": "SN-2025-FIRST-5-13",
+      "paperId": "SN-2025-FIRST-5",
+      "position": "13",
+      "number": "13",
+      "primary": true,
+      "citations": [
+        {
+          "url": "https://www.edu.10knigi.org/testove-i-temi-BEL-2025-2026/1-krag/5-klas-esen-2025_F.pdf#page=2",
+          "roles": [
+            "question"
+          ],
+          "pages": [
+            2
+          ],
+          "label": "Стъпала на знанието. Български език и литература, 5. клас, №13, с. 2",
+          "documentId": "852d02c26d281e6f305ae292b116294598ef761e8689b2c6640fbe8bb4c91b1b"
+        }
+      ],
+      "assessment": {
+        "basis": "unavailable",
+        "mode": "human-assessment",
+        "note": "The first-round grade 5 paper contains no grading evidence. A matching organizer key has not been verified.",
+        "checkedUrls": [
+          "https://www.edu.10knigi.org/testove-i-temi-BEL-2025-2026/1-krag/5-klas-esen-2025_F.pdf",
+          "https://www.edu.10knigi.org/bel/testove-i-temi-bel",
+          "https://edu.10knigi.org/bel/reglament-bel",
+          "https://www.edu.10knigi.org/bel/grafik-bel"
+        ],
+        "missingEvidence": "Official answers or marking criteria for the autumn 2025 grade 5 first round."
+      }
+    },
+    {
+      "problemId": "SN-2025-FIRST-5-14",
+      "paperId": "SN-2025-FIRST-5",
+      "position": "14",
+      "number": "14",
+      "primary": true,
+      "citations": [
+        {
+          "url": "https://www.edu.10knigi.org/testove-i-temi-BEL-2025-2026/1-krag/5-klas-esen-2025_F.pdf#page=2",
+          "roles": [
+            "question"
+          ],
+          "pages": [
+            2
+          ],
+          "label": "Стъпала на знанието. Български език и литература, 5. клас, №14, с. 2",
+          "documentId": "852d02c26d281e6f305ae292b116294598ef761e8689b2c6640fbe8bb4c91b1b"
+        }
+      ],
+      "assessment": {
+        "basis": "unavailable",
+        "mode": "human-assessment",
+        "note": "The first-round grade 5 paper contains no grading evidence. A matching organizer key has not been verified.",
+        "checkedUrls": [
+          "https://www.edu.10knigi.org/testove-i-temi-BEL-2025-2026/1-krag/5-klas-esen-2025_F.pdf",
+          "https://www.edu.10knigi.org/bel/testove-i-temi-bel",
+          "https://edu.10knigi.org/bel/reglament-bel",
+          "https://www.edu.10knigi.org/bel/grafik-bel"
+        ],
+        "missingEvidence": "Official answers or marking criteria for the autumn 2025 grade 5 first round."
+      }
+    },
+    {
+      "problemId": "SN-2025-FIRST-5-15",
+      "paperId": "SN-2025-FIRST-5",
+      "position": "15",
+      "number": "15",
+      "primary": true,
+      "citations": [
+        {
+          "url": "https://www.edu.10knigi.org/testove-i-temi-BEL-2025-2026/1-krag/5-klas-esen-2025_F.pdf#page=2",
+          "roles": [
+            "question"
+          ],
+          "pages": [
+            2
+          ],
+          "label": "Стъпала на знанието. Български език и литература, 5. клас, №15, с. 2",
+          "documentId": "852d02c26d281e6f305ae292b116294598ef761e8689b2c6640fbe8bb4c91b1b"
+        }
+      ],
+      "assessment": {
+        "basis": "unavailable",
+        "mode": "human-assessment",
+        "note": "The first-round grade 5 paper contains no grading evidence. A matching organizer key has not been verified.",
+        "checkedUrls": [
+          "https://www.edu.10knigi.org/testove-i-temi-BEL-2025-2026/1-krag/5-klas-esen-2025_F.pdf",
+          "https://www.edu.10knigi.org/bel/testove-i-temi-bel",
+          "https://edu.10knigi.org/bel/reglament-bel",
+          "https://www.edu.10knigi.org/bel/grafik-bel"
+        ],
+        "missingEvidence": "Official answers or marking criteria for the autumn 2025 grade 5 first round."
+      }
+    },
+    {
+      "problemId": "SN-2025-FIRST-5-16",
+      "paperId": "SN-2025-FIRST-5",
+      "position": "16",
+      "number": "16",
+      "primary": true,
+      "citations": [
+        {
+          "url": "https://www.edu.10knigi.org/testove-i-temi-BEL-2025-2026/1-krag/5-klas-esen-2025_F.pdf#page=3",
+          "roles": [
+            "question"
+          ],
+          "pages": [
+            3
+          ],
+          "label": "Стъпала на знанието. Български език и литература, 5. клас, №16, с. 3",
+          "documentId": "852d02c26d281e6f305ae292b116294598ef761e8689b2c6640fbe8bb4c91b1b"
+        }
+      ],
+      "assessment": {
+        "basis": "unavailable",
+        "mode": "human-assessment",
+        "note": "The first-round grade 5 paper contains no grading evidence. A matching organizer key has not been verified.",
+        "checkedUrls": [
+          "https://www.edu.10knigi.org/testove-i-temi-BEL-2025-2026/1-krag/5-klas-esen-2025_F.pdf",
+          "https://www.edu.10knigi.org/bel/testove-i-temi-bel",
+          "https://edu.10knigi.org/bel/reglament-bel",
+          "https://www.edu.10knigi.org/bel/grafik-bel"
+        ],
+        "missingEvidence": "Official answers or marking criteria for the autumn 2025 grade 5 first round."
+      }
+    },
+    {
+      "problemId": "SN-2025-FIRST-5-17",
+      "paperId": "SN-2025-FIRST-5",
+      "position": "17",
+      "number": "17",
+      "primary": true,
+      "citations": [
+        {
+          "url": "https://www.edu.10knigi.org/testove-i-temi-BEL-2025-2026/1-krag/5-klas-esen-2025_F.pdf#page=3",
+          "roles": [
+            "question"
+          ],
+          "pages": [
+            3
+          ],
+          "label": "Стъпала на знанието. Български език и литература, 5. клас, №17, с. 3",
+          "documentId": "852d02c26d281e6f305ae292b116294598ef761e8689b2c6640fbe8bb4c91b1b"
+        }
+      ],
+      "assessment": {
+        "basis": "unavailable",
+        "mode": "human-assessment",
+        "note": "The first-round grade 5 paper contains no grading evidence. A matching organizer key has not been verified.",
+        "checkedUrls": [
+          "https://www.edu.10knigi.org/testove-i-temi-BEL-2025-2026/1-krag/5-klas-esen-2025_F.pdf",
+          "https://www.edu.10knigi.org/bel/testove-i-temi-bel",
+          "https://edu.10knigi.org/bel/reglament-bel",
+          "https://www.edu.10knigi.org/bel/grafik-bel"
+        ],
+        "missingEvidence": "Official answers or marking criteria for the autumn 2025 grade 5 first round."
+      }
+    },
+    {
+      "problemId": "SN-2025-FIRST-5-18",
+      "paperId": "SN-2025-FIRST-5",
+      "position": "18",
+      "number": "18",
+      "primary": true,
+      "citations": [
+        {
+          "url": "https://www.edu.10knigi.org/testove-i-temi-BEL-2025-2026/1-krag/5-klas-esen-2025_F.pdf#page=3",
+          "roles": [
+            "question"
+          ],
+          "pages": [
+            3
+          ],
+          "label": "Стъпала на знанието. Български език и литература, 5. клас, №18, с. 3",
+          "documentId": "852d02c26d281e6f305ae292b116294598ef761e8689b2c6640fbe8bb4c91b1b"
+        }
+      ],
+      "assessment": {
+        "basis": "unavailable",
+        "mode": "human-assessment",
+        "note": "The first-round grade 5 paper contains no grading evidence. A matching organizer key has not been verified.",
+        "checkedUrls": [
+          "https://www.edu.10knigi.org/testove-i-temi-BEL-2025-2026/1-krag/5-klas-esen-2025_F.pdf",
+          "https://www.edu.10knigi.org/bel/testove-i-temi-bel",
+          "https://edu.10knigi.org/bel/reglament-bel",
+          "https://www.edu.10knigi.org/bel/grafik-bel"
+        ],
+        "missingEvidence": "Official answers or marking criteria for the autumn 2025 grade 5 first round."
+      }
+    },
+    {
+      "problemId": "SN-2025-FIRST-5-19",
+      "paperId": "SN-2025-FIRST-5",
+      "position": "19",
+      "number": "19",
+      "primary": true,
+      "citations": [
+        {
+          "url": "https://www.edu.10knigi.org/testove-i-temi-BEL-2025-2026/1-krag/5-klas-esen-2025_F.pdf#page=3",
+          "roles": [
+            "question"
+          ],
+          "pages": [
+            3
+          ],
+          "label": "Стъпала на знанието. Български език и литература, 5. клас, №19, с. 3",
+          "documentId": "852d02c26d281e6f305ae292b116294598ef761e8689b2c6640fbe8bb4c91b1b"
+        }
+      ],
+      "assessment": {
+        "basis": "unavailable",
+        "mode": "human-assessment",
+        "note": "The first-round grade 5 paper contains no grading evidence. A matching organizer key has not been verified.",
+        "checkedUrls": [
+          "https://www.edu.10knigi.org/testove-i-temi-BEL-2025-2026/1-krag/5-klas-esen-2025_F.pdf",
+          "https://www.edu.10knigi.org/bel/testove-i-temi-bel",
+          "https://edu.10knigi.org/bel/reglament-bel",
+          "https://www.edu.10knigi.org/bel/grafik-bel"
+        ],
+        "missingEvidence": "Official answers or marking criteria for the autumn 2025 grade 5 first round."
+      }
+    },
+    {
+      "problemId": "SN-2025-FIRST-5-20",
+      "paperId": "SN-2025-FIRST-5",
+      "position": "20",
+      "number": "20",
+      "primary": true,
+      "citations": [
+        {
+          "url": "https://www.edu.10knigi.org/testove-i-temi-BEL-2025-2026/1-krag/5-klas-esen-2025_F.pdf#page=3",
+          "roles": [
+            "question"
+          ],
+          "pages": [
+            3
+          ],
+          "label": "Стъпала на знанието. Български език и литература, 5. клас, №20, с. 3",
+          "documentId": "852d02c26d281e6f305ae292b116294598ef761e8689b2c6640fbe8bb4c91b1b"
+        }
+      ],
+      "assessment": {
+        "basis": "unavailable",
+        "mode": "human-assessment",
+        "note": "The first-round grade 5 paper contains no grading evidence. A matching organizer key has not been verified.",
+        "checkedUrls": [
+          "https://www.edu.10knigi.org/testove-i-temi-BEL-2025-2026/1-krag/5-klas-esen-2025_F.pdf",
+          "https://www.edu.10knigi.org/bel/testove-i-temi-bel",
+          "https://edu.10knigi.org/bel/reglament-bel",
+          "https://www.edu.10knigi.org/bel/grafik-bel"
+        ],
+        "missingEvidence": "Official answers or marking criteria for the autumn 2025 grade 5 first round."
+      }
+    }
+  ]
+}

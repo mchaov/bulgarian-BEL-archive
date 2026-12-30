@@ -771,6 +771,1443 @@
       "sourceNotes": [
         "Grade 11 final, 2026. Pages 1–3 contain tasks 1–7, 8–17 and 18–25 respectively. Task 15 matches works to genres and task 25 matches authors to works. Preserve all four verse lines at 23. No exact date or key is printed."
       ]
+    },
+    {
+      "id": "e493c84b7bf40b10cac4607d6a540a748c5402a3b01eae035dee3559fdb951fd",
+      "path": "raw/ASB/2023/grade-4-paper-and-key.pdf",
+      "sha256": "e493c84b7bf40b10cac4607d6a540a748c5402a3b01eae035dee3559fdb951fd",
+      "size": 500375,
+      "mediaType": "application/pdf",
+      "pageCount": 6,
+      "originalNames": [
+        "Az_sam_balgarche_4_klas_2023.pdf"
+      ],
+      "urls": [
+        "https://smb-pleven.com/wp-content/uploads/2024/09/Az_sam_balgarche_4_klas_2023.pdf"
+      ],
+      "referrers": [
+        "https://smb-pleven.com/?page_id=421"
+      ],
+      "series": [
+        "ASB"
+      ],
+      "roles": [
+        "question",
+        "key",
+        "criteria"
+      ],
+      "rights": {
+        "status": "undocumented"
+      },
+      "publisher": "СМБ – секция Плевен",
+      "sourceNotes": [
+        "Grade 4, 12 March 2023. The file was uploaded under 2024. Pages 1–4 contain tasks 1–21, including „Цар Иван Асен II“ on page 2 and the kitten picture, supporting words and four guiding questions on page 4. Page 5 gives 28 points for tasks 1–14 and 12 for 15–20. Page 6 gives eight criteria worth 25 points for task 21. The total is 65."
+      ]
+    },
+    {
+      "id": "98f45a04d43d2446d50f09eff03041a0031a2682b2fd536df521f81086697c1a",
+      "path": "raw/LYUB/2013/grades-1-12-first-papers.pdf",
+      "sha256": "98f45a04d43d2446d50f09eff03041a0031a2682b2fd536df521f81086697c1a",
+      "size": 4425805,
+      "mediaType": "application/pdf",
+      "pageCount": 53,
+      "originalNames": [
+        "817b84_09cf88ca34394a949114f89814ed77be.pdf"
+      ],
+      "urls": [
+        "https://12eb4234-485a-f966-005b-9883c552e5bf.filesusr.com/ugd/817b84_09cf88ca34394a949114f89814ed77be.pdf"
+      ],
+      "referrers": [
+        "https://lyuboslovie2011.wixsite.com/sustezanie/blank-1"
+      ],
+      "series": [
+        "LYUB"
+      ],
+      "roles": [
+        "question"
+      ],
+      "rights": {
+        "status": "undocumented"
+      },
+      "publisher": "Сдружение на учителите филолози „Любословие“",
+      "sourceNotes": [
+        "The first round matches the paper dated 20 November 2013. Grade 1 starts on page 1. The grade 12 section occupies pages 48–53 and reaches task 21.",
+        "The sections for grades 1–12 begin on PDF pages 1, 3, 6, 9, 13, 18, 23, 28, 33, 38, 43, 48, respectively."
+      ]
+    },
+    {
+      "id": "52b99fa24bd7c641d075519885f12f671f40e3493a7d1481c620d8e6c5c3170f",
+      "path": "raw/LYUB/2013/grades-1-12-first-keys.pdf",
+      "sha256": "52b99fa24bd7c641d075519885f12f671f40e3493a7d1481c620d8e6c5c3170f",
+      "size": 883472,
+      "mediaType": "application/pdf",
+      "pageCount": 13,
+      "originalNames": [
+        "817b84_10e5145e4167437db8e7343edd816905.pdf"
+      ],
+      "urls": [
+        "https://12eb4234-485a-f966-005b-9883c552e5bf.filesusr.com/ugd/817b84_10e5145e4167437db8e7343edd816905.pdf"
+      ],
+      "referrers": [
+        "https://lyuboslovie2011.wixsite.com/sustezanie/blank-1"
+      ],
+      "series": [
+        "LYUB"
+      ],
+      "roles": [
+        "key",
+        "example",
+        "criteria",
+        "guidance"
+      ],
+      "rights": {
+        "status": "undocumented"
+      },
+      "publisher": "Сдружение на учителите филолози „Любословие“",
+      "sourceNotes": [
+        "The organizer pairs this 13-page key with the first round (20 November 2013). It opens with grade 1 and covers grade 12 on page 13. Row 21 labels a writing task.",
+        "The sections for grades 1–12 begin on PDF pages 1, 2, 3, 4, 6, 7, 8, 9, 10, 11, 12, 13, respectively.",
+        "Page 2 task 12 accepts the idea of reflection. Page 3 task 14 gives example edits and requires replacing two of three repetitions."
+      ]
+    },
+    {
+      "id": "be39d325c17f01e1b69bf6f39a3d8e3e623a75483fb9f2555a16864c268773c3",
+      "path": "raw/LYUB/2014/grades-1-12-second-papers.pdf",
+      "sha256": "be39d325c17f01e1b69bf6f39a3d8e3e623a75483fb9f2555a16864c268773c3",
+      "size": 2715056,
+      "mediaType": "application/pdf",
+      "pageCount": 51,
+      "originalNames": [
+        "817b84_ac14aea915ef46528a50957ea7a8964e.pdf"
+      ],
+      "urls": [
+        "https://12eb4234-485a-f966-005b-9883c552e5bf.filesusr.com/ugd/817b84_ac14aea915ef46528a50957ea7a8964e.pdf"
+      ],
+      "referrers": [
+        "https://lyuboslovie2011.wixsite.com/sustezanie/blank-1"
+      ],
+      "series": [
+        "LYUB"
+      ],
+      "roles": [
+        "question"
+      ],
+      "rights": {
+        "status": "undocumented"
+      },
+      "publisher": "Сдружение на учителите филолози „Любословие“",
+      "sourceNotes": [
+        "The second round matches the paper dated 26 February 2014. Grade 1 starts on page 1. The grade 12 section occupies pages 46–51 and reaches task 21.",
+        "The sections for grades 1–12 begin on PDF pages 1, 4, 7, 10, 14, 19, 24, 28, 33, 37, 41, 46, respectively."
+      ]
+    },
+    {
+      "id": "8cf33422172d0b3b43a62b9e4b7443bfb287738034c3236294191cef25b33b46",
+      "path": "raw/LYUB/2014/grades-1-12-second-keys.pdf",
+      "sha256": "8cf33422172d0b3b43a62b9e4b7443bfb287738034c3236294191cef25b33b46",
+      "size": 1253414,
+      "mediaType": "application/pdf",
+      "pageCount": 12,
+      "originalNames": [
+        "817b84_3b6a5cf085834016a79a14b0753da711.pdf"
+      ],
+      "urls": [
+        "https://12eb4234-485a-f966-005b-9883c552e5bf.filesusr.com/ugd/817b84_3b6a5cf085834016a79a14b0753da711.pdf"
+      ],
+      "referrers": [
+        "https://lyuboslovie2011.wixsite.com/sustezanie/blank-1"
+      ],
+      "series": [
+        "LYUB"
+      ],
+      "roles": [
+        "key",
+        "example",
+        "criteria",
+        "guidance"
+      ],
+      "rights": {
+        "status": "undocumented"
+      },
+      "publisher": "Сдружение на учителите филолози „Любословие“",
+      "sourceNotes": [
+        "The organizer pairs this 12-page key with the second round (26 February 2014). It opens with grade 1 and covers grade 12 on page 12. Row 21 labels a writing task.",
+        "The sections for grades 1–12 begin on PDF pages 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, respectively.",
+        "Page 1 task 12 models two solutions and permits other sensible ideas. Page 4 tasks 3 and 4 specify required ideas or keywords. Compare the unnumbered block between 17 and 19 on page 5 with task 18 on paper page 17."
+      ]
+    },
+    {
+      "id": "711d76369caab0a4d134db3ae1ecb36cc1a3e542e2edade961dbbbb8682486db",
+      "path": "raw/LYUB/2014/grades-1-12-first-papers.pdf",
+      "sha256": "711d76369caab0a4d134db3ae1ecb36cc1a3e542e2edade961dbbbb8682486db",
+      "size": 4205855,
+      "mediaType": "application/pdf",
+      "pageCount": 55,
+      "originalNames": [
+        "817b84_be4987dc956645459aa7ed163d9ede31.pdf"
+      ],
+      "urls": [
+        "https://12eb4234-485a-f966-005b-9883c552e5bf.filesusr.com/ugd/817b84_be4987dc956645459aa7ed163d9ede31.pdf"
+      ],
+      "referrers": [
+        "https://lyuboslovie2011.wixsite.com/sustezanie/blank-1"
+      ],
+      "series": [
+        "LYUB"
+      ],
+      "roles": [
+        "question"
+      ],
+      "rights": {
+        "status": "undocumented"
+      },
+      "publisher": "Сдружение на учителите филолози „Любословие“",
+      "sourceNotes": [
+        "The first round matches the paper dated 26 November 2014. Grade 1 starts on page 1. The grade 12 section occupies pages 49–55 and reaches task 21.",
+        "The sections for grades 1–12 begin on PDF pages 1, 4, 7, 11, 15, 19, 24, 29, 34, 39, 44, 49, respectively."
+      ]
+    },
+    {
+      "id": "2f104494f30c6b52ac48b9080f14d56bb33e344dda5ec91a62d903b1b1e183a4",
+      "path": "raw/LYUB/2014/grades-1-12-first-keys.pdf",
+      "sha256": "2f104494f30c6b52ac48b9080f14d56bb33e344dda5ec91a62d903b1b1e183a4",
+      "size": 1608050,
+      "mediaType": "application/pdf",
+      "pageCount": 12,
+      "originalNames": [
+        "817b84_9c49dc9b82a3428cb02e6565d97496d8.pdf"
+      ],
+      "urls": [
+        "https://12eb4234-485a-f966-005b-9883c552e5bf.filesusr.com/ugd/817b84_9c49dc9b82a3428cb02e6565d97496d8.pdf"
+      ],
+      "referrers": [
+        "https://lyuboslovie2011.wixsite.com/sustezanie/blank-1"
+      ],
+      "series": [
+        "LYUB"
+      ],
+      "roles": [
+        "key",
+        "example",
+        "criteria",
+        "guidance",
+        "correction"
+      ],
+      "rights": {
+        "status": "undocumented"
+      },
+      "publisher": "Сдружение на учителите филолози „Любословие“",
+      "sourceNotes": [
+        "The organizer pairs this 12-page key with the first round (26 November 2014). It opens with grade 1 and covers grade 12 on page 12. Row 21 labels a writing task.",
+        "The sections for grades 1–12 begin on PDF pages 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, respectively.",
+        "Page 4 task 11 models dialogue and permits alternative narrator placement. The key on page 11 accepts every answer for grade 11 task 12 because of a technical error."
+      ]
+    },
+    {
+      "id": "cfd323ed59f352b22859d780daa57284876b2f30dfcda11e274c1db1b6034f99",
+      "path": "raw/LYUB/2015/grades-1-12-second-papers.pdf",
+      "sha256": "cfd323ed59f352b22859d780daa57284876b2f30dfcda11e274c1db1b6034f99",
+      "size": 1969380,
+      "mediaType": "application/pdf",
+      "pageCount": 55,
+      "originalNames": [
+        "817b84_62e6bf54d82241d0bd8c543413ba56ce.pdf"
+      ],
+      "urls": [
+        "https://12eb4234-485a-f966-005b-9883c552e5bf.filesusr.com/ugd/817b84_62e6bf54d82241d0bd8c543413ba56ce.pdf"
+      ],
+      "referrers": [
+        "https://lyuboslovie2011.wixsite.com/sustezanie/blank-1"
+      ],
+      "series": [
+        "LYUB"
+      ],
+      "roles": [
+        "question"
+      ],
+      "rights": {
+        "status": "undocumented"
+      },
+      "publisher": "Сдружение на учителите филолози „Любословие“",
+      "sourceNotes": [
+        "The second round matches the paper dated 25 February 2015. Grade 1 starts on page 1. The grade 12 section occupies pages 51–55 and reaches task 21.",
+        "The sections for grades 1–12 begin on PDF pages 1, 4, 8, 12, 17, 21, 26, 31, 36, 41, 46, 51, respectively."
+      ]
+    },
+    {
+      "id": "858d33c87809fc6c086103908b1101653048400b2ff8b702ac6290808f287b36",
+      "path": "raw/LYUB/2015/grades-1-12-second-keys.pdf",
+      "sha256": "858d33c87809fc6c086103908b1101653048400b2ff8b702ac6290808f287b36",
+      "size": 1052734,
+      "mediaType": "application/pdf",
+      "pageCount": 12,
+      "originalNames": [
+        "817b84_6aa648e3637e481abc325fcf05c5814f.pdf"
+      ],
+      "urls": [
+        "https://12eb4234-485a-f966-005b-9883c552e5bf.filesusr.com/ugd/817b84_6aa648e3637e481abc325fcf05c5814f.pdf"
+      ],
+      "referrers": [
+        "https://lyuboslovie2011.wixsite.com/sustezanie/blank-1"
+      ],
+      "series": [
+        "LYUB"
+      ],
+      "roles": [
+        "key",
+        "example",
+        "criteria",
+        "guidance"
+      ],
+      "rights": {
+        "status": "undocumented"
+      },
+      "publisher": "Сдружение на учителите филолози „Любословие“",
+      "sourceNotes": [
+        "The organizer pairs this 12-page key with the second round (25 February 2015). It opens with grade 1 and covers grade 12 on page 12. Row 21 labels a writing task.",
+        "The sections for grades 1–12 begin on PDF pages 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, respectively.",
+        "Page 1 task 11 allows equivalent wording for the example explanations. Page 2 task 12 gives sentence and organization criteria. Page 7 task 16 accepts А and В."
+      ]
+    },
+    {
+      "id": "5188f99048950678135bf76f2d20a7675a219e31bdd43efe23c026e022311efe",
+      "path": "raw/LYUB/2015/grades-1-12-first-papers.pdf",
+      "sha256": "5188f99048950678135bf76f2d20a7675a219e31bdd43efe23c026e022311efe",
+      "size": 3816481,
+      "mediaType": "application/pdf",
+      "pageCount": 54,
+      "originalNames": [
+        "817b84_b04284a4b9be4e40868c1e5a4fbb8ef5.pdf"
+      ],
+      "urls": [
+        "https://12eb4234-485a-f966-005b-9883c552e5bf.filesusr.com/ugd/817b84_b04284a4b9be4e40868c1e5a4fbb8ef5.pdf"
+      ],
+      "referrers": [
+        "https://lyuboslovie2011.wixsite.com/sustezanie/blank-1"
+      ],
+      "series": [
+        "LYUB"
+      ],
+      "roles": [
+        "question"
+      ],
+      "rights": {
+        "status": "undocumented"
+      },
+      "publisher": "Сдружение на учителите филолози „Любословие“",
+      "sourceNotes": [
+        "The first round matches the paper dated 25 November 2015. Grade 1 starts on page 1. The grade 12 section occupies pages 49–54 and reaches task 21.",
+        "The sections for grades 1–12 begin on PDF pages 1, 5, 8, 12, 17, 21, 25, 30, 34, 39, 44, 49, respectively."
+      ]
+    },
+    {
+      "id": "3ed25c8111af3aff9e12c21f8aa374ac1fa43cf7efbb33d5377a4fd1f6893f44",
+      "path": "raw/LYUB/2015/grades-1-12-first-keys.pdf",
+      "sha256": "3ed25c8111af3aff9e12c21f8aa374ac1fa43cf7efbb33d5377a4fd1f6893f44",
+      "size": 660243,
+      "mediaType": "application/pdf",
+      "pageCount": 13,
+      "originalNames": [
+        "817b84_1bbc2fd731314c19bea49c979f6585bd.pdf"
+      ],
+      "urls": [
+        "https://12eb4234-485a-f966-005b-9883c552e5bf.filesusr.com/ugd/817b84_1bbc2fd731314c19bea49c979f6585bd.pdf"
+      ],
+      "referrers": [
+        "https://lyuboslovie2011.wixsite.com/sustezanie/blank-1"
+      ],
+      "series": [
+        "LYUB"
+      ],
+      "roles": [
+        "key",
+        "example",
+        "criteria",
+        "guidance"
+      ],
+      "rights": {
+        "status": "undocumented"
+      },
+      "publisher": "Сдружение на учителите филолози „Любословие“",
+      "sourceNotes": [
+        "The organizer pairs this 13-page key with the first round (25 November 2015). It opens with grade 1 and covers grade 12 on page 13. Row 21 labels a writing task.",
+        "The sections for grades 1–12 begin on PDF pages 1, 2, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, respectively.",
+        "Page 4 task 5 models three sentence types and permits alternatives. Page 13 task 19 defines the accepted historical period. The grade 4 key on page 5 starts with task 2. Task 1 on paper page 12 is a reading instruction."
+      ]
+    },
+    {
+      "id": "964f52ee95eb3cdb44c8787c874a84b4dd4ddca22ad5384491b2869d51c9a111",
+      "path": "raw/LYUB/2016/grades-1-12-second-papers.pdf",
+      "sha256": "964f52ee95eb3cdb44c8787c874a84b4dd4ddca22ad5384491b2869d51c9a111",
+      "size": 2909933,
+      "mediaType": "application/pdf",
+      "pageCount": 54,
+      "originalNames": [
+        "817b84_795c0b8442e2451fa3360713fe6e5fa9.pdf"
+      ],
+      "urls": [
+        "https://12eb4234-485a-f966-005b-9883c552e5bf.filesusr.com/ugd/817b84_795c0b8442e2451fa3360713fe6e5fa9.pdf"
+      ],
+      "referrers": [
+        "https://lyuboslovie2011.wixsite.com/sustezanie/blank-1"
+      ],
+      "series": [
+        "LYUB"
+      ],
+      "roles": [
+        "question"
+      ],
+      "rights": {
+        "status": "undocumented"
+      },
+      "publisher": "Сдружение на учителите филолози „Любословие“",
+      "sourceNotes": [
+        "The second round matches the paper dated 24 February 2016. Grade 1 starts on page 1. The grade 12 section occupies pages 49–54 and reaches task 21.",
+        "The sections for grades 1–12 begin on PDF pages 1, 5, 9, 13, 17, 20, 24, 29, 34, 39, 44, 49, respectively."
+      ]
+    },
+    {
+      "id": "2a44de474b83e7bd5d89d453a4c6732d8c0a942172a25a3825ec52ca2b560297",
+      "path": "raw/LYUB/2016/grades-1-12-second-keys.pdf",
+      "sha256": "2a44de474b83e7bd5d89d453a4c6732d8c0a942172a25a3825ec52ca2b560297",
+      "size": 801918,
+      "mediaType": "application/pdf",
+      "pageCount": 12,
+      "originalNames": [
+        "817b84_c3c66f427f554351a2695ef974c0509f.pdf"
+      ],
+      "urls": [
+        "https://12eb4234-485a-f966-005b-9883c552e5bf.filesusr.com/ugd/817b84_c3c66f427f554351a2695ef974c0509f.pdf"
+      ],
+      "referrers": [
+        "https://lyuboslovie2011.wixsite.com/sustezanie/blank-1"
+      ],
+      "series": [
+        "LYUB"
+      ],
+      "roles": [
+        "key",
+        "example",
+        "criteria",
+        "guidance"
+      ],
+      "rights": {
+        "status": "undocumented"
+      },
+      "publisher": "Сдружение на учителите филолози „Любословие“",
+      "sourceNotes": [
+        "The organizer pairs this 12-page key with the second round (24 February 2016). It opens with grade 1 and covers grade 12 on page 12. Row 21 labels a writing task.",
+        "The sections for grades 1–12 begin on PDF pages 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, respectively.",
+        "Page 2 task 1Д accepts any well-argued opinion. Page 12 tasks 4 and 5 give examples of keywords."
+      ]
+    },
+    {
+      "id": "f77b69a8768a54627318fddb510bd7c842a20b847db2fa557ccc0ed9a894cb5b",
+      "path": "raw/LYUB/2016/grades-1-12-first-papers.pdf",
+      "sha256": "f77b69a8768a54627318fddb510bd7c842a20b847db2fa557ccc0ed9a894cb5b",
+      "size": 2828552,
+      "mediaType": "application/pdf",
+      "pageCount": 50,
+      "originalNames": [
+        "817b84_9e073ef3dbdf44949c3cd883d6acb570.pdf"
+      ],
+      "urls": [
+        "https://12eb4234-485a-f966-005b-9883c552e5bf.filesusr.com/ugd/817b84_9e073ef3dbdf44949c3cd883d6acb570.pdf"
+      ],
+      "referrers": [
+        "https://lyuboslovie2011.wixsite.com/sustezanie/blank-1"
+      ],
+      "series": [
+        "LYUB"
+      ],
+      "roles": [
+        "question"
+      ],
+      "rights": {
+        "status": "undocumented"
+      },
+      "publisher": "Сдружение на учителите филолози „Любословие“",
+      "sourceNotes": [
+        "The first round matches the paper dated 23 November 2016. Grade 1 starts on page 1. The grade 12 section occupies pages 47–50 and reaches task 20.",
+        "The sections for grades 1–12 begin on PDF pages 1, 5, 8, 11, 15, 19, 23, 28, 33, 37, 42, 47, respectively."
+      ]
+    },
+    {
+      "id": "f044af135c510db4bb504e21e8a3f2bc247efdf73a84b339101283d48f287f6f",
+      "path": "raw/LYUB/2016/grades-1-12-first-keys.pdf",
+      "sha256": "f044af135c510db4bb504e21e8a3f2bc247efdf73a84b339101283d48f287f6f",
+      "size": 2581539,
+      "mediaType": "application/pdf",
+      "pageCount": 12,
+      "originalNames": [
+        "817b84_b835d590ded446b991a7138cfb1bc928.pdf"
+      ],
+      "urls": [
+        "https://12eb4234-485a-f966-005b-9883c552e5bf.filesusr.com/ugd/817b84_b835d590ded446b991a7138cfb1bc928.pdf"
+      ],
+      "referrers": [
+        "https://lyuboslovie2011.wixsite.com/sustezanie/blank-1"
+      ],
+      "series": [
+        "LYUB"
+      ],
+      "roles": [
+        "key",
+        "example",
+        "criteria",
+        "guidance"
+      ],
+      "rights": {
+        "status": "undocumented"
+      },
+      "publisher": "Сдружение на учителите филолози „Любословие“",
+      "sourceNotes": [
+        "The organizer pairs this 12-page key with the first round (23 November 2016). It opens with grade 1 and covers grade 12 on page 12. Row 20 labels a writing task.",
+        "The sections for grades 1–12 begin on PDF pages 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, respectively.",
+        "Page 7 task 18 gives sample keywords. Page 8 task 20 describes a higher mark for essays about life in the home region. Page 5 has an unnumbered Б) after 4 and an empty row 5. Verify the alignment."
+      ]
+    },
+    {
+      "id": "7acc237dbac5236b00c425ab6e10c64f21f8b23920d938a87487d5e89758ceb6",
+      "path": "raw/LYUB/2017/grades-1-12-second-papers.pdf",
+      "sha256": "7acc237dbac5236b00c425ab6e10c64f21f8b23920d938a87487d5e89758ceb6",
+      "size": 5397200,
+      "mediaType": "application/pdf",
+      "pageCount": 53,
+      "originalNames": [
+        "817b84_1b1800208e404e4880f40107ac4d1027.pdf"
+      ],
+      "urls": [
+        "https://12eb4234-485a-f966-005b-9883c552e5bf.filesusr.com/ugd/817b84_1b1800208e404e4880f40107ac4d1027.pdf"
+      ],
+      "referrers": [
+        "https://lyuboslovie2011.wixsite.com/sustezanie/blank-1"
+      ],
+      "series": [
+        "LYUB"
+      ],
+      "roles": [
+        "question"
+      ],
+      "rights": {
+        "status": "undocumented"
+      },
+      "publisher": "Сдружение на учителите филолози „Любословие“",
+      "sourceNotes": [
+        "The second round matches the paper dated 22 February 2017. Grade 1 starts on page 1. The grade 12 section occupies pages 50–53 and reaches task 20.",
+        "The sections for grades 1–12 begin on PDF pages 1, 5, 9, 13, 17, 21, 25, 30, 35, 40, 45, 50, respectively."
+      ]
+    },
+    {
+      "id": "7013d0fe88c44769095a0de3269f4871ba4fbbb8975018ed7f770af2f888bbfe",
+      "path": "raw/LYUB/2017/grades-1-12-second-keys.pdf",
+      "sha256": "7013d0fe88c44769095a0de3269f4871ba4fbbb8975018ed7f770af2f888bbfe",
+      "size": 2943473,
+      "mediaType": "application/pdf",
+      "pageCount": 13,
+      "originalNames": [
+        "817b84_7f023facc3a34b73995c2d4cec67ddf7.pdf"
+      ],
+      "urls": [
+        "https://12eb4234-485a-f966-005b-9883c552e5bf.filesusr.com/ugd/817b84_7f023facc3a34b73995c2d4cec67ddf7.pdf"
+      ],
+      "referrers": [
+        "https://lyuboslovie2011.wixsite.com/sustezanie/blank-1"
+      ],
+      "series": [
+        "LYUB"
+      ],
+      "roles": [
+        "key",
+        "example",
+        "criteria",
+        "guidance"
+      ],
+      "rights": {
+        "status": "undocumented"
+      },
+      "publisher": "Сдружение на учителите филолози „Любословие“",
+      "sourceNotes": [
+        "The organizer pairs this 13-page key with the second round (22 February 2017). It opens with grade 1 and covers grade 12 on page 13. Row 20 labels a writing task.",
+        "The sections for grades 1–12 begin on PDF pages 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 13, respectively.",
+        "Page 1 task 15 gives two examples and requires a comprehensible statement of the lesson. Page 10 task 20 lists literary references for an essay. The prompt on paper page 44 explicitly rewards examples."
+      ]
+    },
+    {
+      "id": "cfc8c00d61212deb75b02c5ac7f6282873046e5bb0c456aca8d021680faf6485",
+      "path": "raw/LYUB/2017/grades-1-12-first-papers.pdf",
+      "sha256": "cfc8c00d61212deb75b02c5ac7f6282873046e5bb0c456aca8d021680faf6485",
+      "size": 4190622,
+      "mediaType": "application/pdf",
+      "pageCount": 55,
+      "originalNames": [
+        "817b84_b237b0d3b0824f27ab3e78383e7b8ec7.pdf"
+      ],
+      "urls": [
+        "https://12eb4234-485a-f966-005b-9883c552e5bf.filesusr.com/ugd/817b84_b237b0d3b0824f27ab3e78383e7b8ec7.pdf"
+      ],
+      "referrers": [
+        "https://lyuboslovie2011.wixsite.com/sustezanie/blank-1"
+      ],
+      "series": [
+        "LYUB"
+      ],
+      "roles": [
+        "question"
+      ],
+      "rights": {
+        "status": "undocumented"
+      },
+      "publisher": "Сдружение на учителите филолози „Любословие“",
+      "sourceNotes": [
+        "The first round matches the paper dated 29 November 2017. Grade 1 starts on page 1. The grade 12 section occupies pages 51–55 and reaches task 21.",
+        "The sections for grades 1–12 begin on PDF pages 1, 5, 8, 12, 16, 20, 24, 30, 35, 40, 46, 51, respectively."
+      ]
+    },
+    {
+      "id": "4da6172492f137d77d050482411d72edb0cd59551f8d9b0d4bfd9289c10cce61",
+      "path": "raw/LYUB/2017/grades-1-12-first-keys.pdf",
+      "sha256": "4da6172492f137d77d050482411d72edb0cd59551f8d9b0d4bfd9289c10cce61",
+      "size": 2916292,
+      "mediaType": "application/pdf",
+      "pageCount": 17,
+      "originalNames": [
+        "817b84_f49a5e223b58415bacecfdeb56e6c8c5.pdf"
+      ],
+      "urls": [
+        "https://12eb4234-485a-f966-005b-9883c552e5bf.filesusr.com/ugd/817b84_f49a5e223b58415bacecfdeb56e6c8c5.pdf"
+      ],
+      "referrers": [
+        "https://lyuboslovie2011.wixsite.com/sustezanie/blank-1"
+      ],
+      "series": [
+        "LYUB"
+      ],
+      "roles": [
+        "key",
+        "example",
+        "criteria",
+        "guidance"
+      ],
+      "rights": {
+        "status": "undocumented"
+      },
+      "publisher": "Сдружение на учителите филолози „Любословие“",
+      "sourceNotes": [
+        "The organizer pairs this 17-page key with the first round (29 November 2017). It opens with grade 1 and covers grade 12 on page 17. Row 21 labels a writing task.",
+        "The sections for grades 1–12 begin on PDF pages 1, 2, 3, 5, 7, 8, 9, 11, 12, 14, 16, 17, respectively.",
+        "Page 7 task 10 gives example words. Page 10 gives one point per quotation at 18 and examples at 19. The grade 6 key on page 8 jumps from 9 to 11. Task 10 appears on paper page 21."
+      ]
+    },
+    {
+      "id": "8c74b43f256549649d00fc22d2ddcb5fdb74865340677ded602ce8ed6727bc98",
+      "path": "raw/LYUB/2018/grades-1-12-second-papers.pdf",
+      "sha256": "8c74b43f256549649d00fc22d2ddcb5fdb74865340677ded602ce8ed6727bc98",
+      "size": 5722141,
+      "mediaType": "application/pdf",
+      "pageCount": 61,
+      "originalNames": [
+        "817b84_ff7d5d74ad5a4d348acde81103465603.pdf"
+      ],
+      "urls": [
+        "https://12eb4234-485a-f966-005b-9883c552e5bf.filesusr.com/ugd/817b84_ff7d5d74ad5a4d348acde81103465603.pdf"
+      ],
+      "referrers": [
+        "https://lyuboslovie2011.wixsite.com/sustezanie/blank-1"
+      ],
+      "series": [
+        "LYUB"
+      ],
+      "roles": [
+        "question"
+      ],
+      "rights": {
+        "status": "undocumented"
+      },
+      "publisher": "Сдружение на учителите филолози „Любословие“",
+      "sourceNotes": [
+        "The second round matches the paper dated 21 February 2018. Grade 1 starts on page 1. The grade 12 section occupies pages 55–61 and reaches task 21.",
+        "The sections for grades 1–12 begin on PDF pages 1, 5, 9, 13, 17, 22, 27, 32, 37, 43, 49, 55, respectively."
+      ]
+    },
+    {
+      "id": "0fac3dfe024bbd25140158f320bb2579d96f4297834cb459f9aaadb4894d121b",
+      "path": "raw/LYUB/2018/grades-1-12-second-keys.pdf",
+      "sha256": "0fac3dfe024bbd25140158f320bb2579d96f4297834cb459f9aaadb4894d121b",
+      "size": 3484461,
+      "mediaType": "application/pdf",
+      "pageCount": 14,
+      "originalNames": [
+        "817b84_aa9ae9e0085d46dc8a0a3c43b8846e3a.pdf"
+      ],
+      "urls": [
+        "https://12eb4234-485a-f966-005b-9883c552e5bf.filesusr.com/ugd/817b84_aa9ae9e0085d46dc8a0a3c43b8846e3a.pdf"
+      ],
+      "referrers": [
+        "https://lyuboslovie2011.wixsite.com/sustezanie/blank-1"
+      ],
+      "series": [
+        "LYUB"
+      ],
+      "roles": [
+        "key",
+        "example",
+        "criteria",
+        "guidance",
+        "correction"
+      ],
+      "rights": {
+        "status": "undocumented"
+      },
+      "publisher": "Сдружение на учителите филолози „Любословие“",
+      "sourceNotes": [
+        "The organizer pairs this 14-page key with the second round (21 February 2018). It opens with grade 1 and covers grade 12 on page 14. Row 21 labels a writing task. The grade 12 total is 70.",
+        "The sections for grades 1–12 begin on PDF pages 1, 2, 3, 4, 6, 7, 8, 10, 11, 12, 13, 14, respectively.",
+        "Page 1 gives a copying rule. Page 4 has examples at 7, 9 and 12 and a condition at 7. The key on page 8 accepts every answer for grade 7 task 8 because of a printing error."
+      ]
+    },
+    {
+      "id": "97599f40b31e0f9d5b4501c6190b4b010306d9026acbe222b7c5761803883977",
+      "path": "raw/LYUB/2018/grades-1-12-first-papers.pdf",
+      "sha256": "97599f40b31e0f9d5b4501c6190b4b010306d9026acbe222b7c5761803883977",
+      "size": 4453561,
+      "mediaType": "application/pdf",
+      "pageCount": 56,
+      "originalNames": [
+        "817b84_1f759b12012e45bf9da076212f1f4489.pdf"
+      ],
+      "urls": [
+        "https://12eb4234-485a-f966-005b-9883c552e5bf.filesusr.com/ugd/817b84_1f759b12012e45bf9da076212f1f4489.pdf"
+      ],
+      "referrers": [
+        "https://lyuboslovie2011.wixsite.com/sustezanie/blank-1"
+      ],
+      "series": [
+        "LYUB"
+      ],
+      "roles": [
+        "question"
+      ],
+      "rights": {
+        "status": "undocumented"
+      },
+      "publisher": "Сдружение на учителите филолози „Любословие“",
+      "sourceNotes": [
+        "The first round matches the paper dated 21 November 2018. Grade 1 starts on page 1. The grade 12 section occupies pages 52–56 and reaches task 21.",
+        "The sections for grades 1–12 begin on PDF pages 1, 5, 8, 11, 14, 20, 25, 31, 36, 41, 47, 52, respectively."
+      ]
+    },
+    {
+      "id": "ace75725b1414b1b1b14643b3b73f3fa30a4905e23a8e710ed8a5758b9e6e1fc",
+      "path": "raw/LYUB/2018/grades-1-12-first-keys.pdf",
+      "sha256": "ace75725b1414b1b1b14643b3b73f3fa30a4905e23a8e710ed8a5758b9e6e1fc",
+      "size": 2615592,
+      "mediaType": "application/pdf",
+      "pageCount": 14,
+      "originalNames": [
+        "817b84_aaa472c7ac7f43b986bf65f234254461.pdf"
+      ],
+      "urls": [
+        "https://12eb4234-485a-f966-005b-9883c552e5bf.filesusr.com/ugd/817b84_aaa472c7ac7f43b986bf65f234254461.pdf"
+      ],
+      "referrers": [
+        "https://lyuboslovie2011.wixsite.com/sustezanie/blank-1"
+      ],
+      "series": [
+        "LYUB"
+      ],
+      "roles": [
+        "key",
+        "example",
+        "criteria",
+        "guidance"
+      ],
+      "rights": {
+        "status": "undocumented"
+      },
+      "publisher": "Сдружение на учителите филолози „Любословие“",
+      "sourceNotes": [
+        "The organizer pairs this 14-page key with the first round (21 November 2018). It opens with grade 1 and covers grade 12 on page 14. Row 21 labels a writing task.",
+        "The sections for grades 1–12 begin on PDF pages 1, 2, 3, 4, 5, 7, 8, 10, 11, 12, 13, 14, respectively.",
+        "Page 7 tasks 17–19 and page 9 task 19 give examples. Page 8 task 15 allows other devices. The first two rows on page 2 are both numbered 1."
+      ]
+    },
+    {
+      "id": "76303c5067ae0ce481dbd090f502d2717e1c37991bb1044c85cf6d4ac3cd4631",
+      "path": "raw/LYUB/2019/grades-1-12-second-papers.pdf",
+      "sha256": "76303c5067ae0ce481dbd090f502d2717e1c37991bb1044c85cf6d4ac3cd4631",
+      "size": 5228959,
+      "mediaType": "application/pdf",
+      "pageCount": 56,
+      "originalNames": [
+        "817b84_5cc04289ed92489f8d460d47e2148283.pdf"
+      ],
+      "urls": [
+        "https://12eb4234-485a-f966-005b-9883c552e5bf.filesusr.com/ugd/817b84_5cc04289ed92489f8d460d47e2148283.pdf"
+      ],
+      "referrers": [
+        "https://lyuboslovie2011.wixsite.com/sustezanie/blank-1"
+      ],
+      "series": [
+        "LYUB"
+      ],
+      "roles": [
+        "question"
+      ],
+      "rights": {
+        "status": "undocumented"
+      },
+      "publisher": "Сдружение на учителите филолози „Любословие“",
+      "sourceNotes": [
+        "The second round matches the paper dated 27 February 2019. Grade 1 starts on page 1. The grade 12 section occupies pages 52–56 and reaches task 21.",
+        "The sections for grades 1–12 begin on PDF pages 1, 4, 7, 11, 15, 20, 26, 32, 37, 42, 47, 52, respectively."
+      ]
+    },
+    {
+      "id": "0b67676207cb88e187be0fb0ed409d73f02f027c417a48d815afa5deebb7cb39",
+      "path": "raw/LYUB/2019/grades-1-12-second-keys.pdf",
+      "sha256": "0b67676207cb88e187be0fb0ed409d73f02f027c417a48d815afa5deebb7cb39",
+      "size": 2974835,
+      "mediaType": "application/pdf",
+      "pageCount": 13,
+      "originalNames": [
+        "817b84_f75bebfd62014ee8bb590c929684ff6d.pdf"
+      ],
+      "urls": [
+        "https://12eb4234-485a-f966-005b-9883c552e5bf.filesusr.com/ugd/817b84_f75bebfd62014ee8bb590c929684ff6d.pdf"
+      ],
+      "referrers": [
+        "https://lyuboslovie2011.wixsite.com/sustezanie/blank-1"
+      ],
+      "series": [
+        "LYUB"
+      ],
+      "roles": [
+        "key",
+        "criteria",
+        "guidance"
+      ],
+      "rights": {
+        "status": "undocumented"
+      },
+      "publisher": "Сдружение на учителите филолози „Любословие“",
+      "sourceNotes": [
+        "The organizer pairs this 13-page key with the second round (27 February 2019). It opens with grade 1 and covers grade 12 on pages 12–13. Row 21 labels a writing task.",
+        "The sections for grades 1–12 begin on PDF pages 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, respectively.",
+        "Page 5 task 15 waives deductions for omitted cases. Grade 7 on page 7 prints 5 between 14 and 16. The literary examples at grade 11 task 13 answer the question itself."
+      ]
+    },
+    {
+      "id": "009329681c193baf51132b15577c769c33bbd594dd99ff21f5656df81d645cc8",
+      "path": "raw/LYUB/2019/grades-1-12-first-papers.pdf",
+      "sha256": "009329681c193baf51132b15577c769c33bbd594dd99ff21f5656df81d645cc8",
+      "size": 5035652,
+      "mediaType": "application/pdf",
+      "pageCount": 60,
+      "originalNames": [
+        "817b84_a430b247227c4388b2839632a0c3e131.pdf"
+      ],
+      "urls": [
+        "https://12eb4234-485a-f966-005b-9883c552e5bf.filesusr.com/ugd/817b84_a430b247227c4388b2839632a0c3e131.pdf"
+      ],
+      "referrers": [
+        "https://lyuboslovie2011.wixsite.com/sustezanie/blank-1"
+      ],
+      "series": [
+        "LYUB"
+      ],
+      "roles": [
+        "question"
+      ],
+      "rights": {
+        "status": "undocumented"
+      },
+      "publisher": "Сдружение на учителите филолози „Любословие“",
+      "sourceNotes": [
+        "The first round matches the paper dated 20 November 2019. Grade 1 starts on page 1. The grade 12 section occupies pages 56–60 and reaches task 21.",
+        "The sections for grades 1–12 begin on PDF pages 1, 5, 9, 13, 17, 23, 29, 36, 41, 46, 51, 56, respectively."
+      ]
+    },
+    {
+      "id": "77cbcebf6f900f3c70b2168cbde91f639a9ec26811043a10e0b856c04d361900",
+      "path": "raw/LYUB/2019/grades-1-12-first-keys.pdf",
+      "sha256": "77cbcebf6f900f3c70b2168cbde91f639a9ec26811043a10e0b856c04d361900",
+      "size": 2870538,
+      "mediaType": "application/pdf",
+      "pageCount": 15,
+      "originalNames": [
+        "817b84_bb4c4977b18c4922b844eccd8d59f16e.pdf"
+      ],
+      "urls": [
+        "https://12eb4234-485a-f966-005b-9883c552e5bf.filesusr.com/ugd/817b84_bb4c4977b18c4922b844eccd8d59f16e.pdf"
+      ],
+      "referrers": [
+        "https://lyuboslovie2011.wixsite.com/sustezanie/blank-1"
+      ],
+      "series": [
+        "LYUB"
+      ],
+      "roles": [
+        "key",
+        "example",
+        "criteria",
+        "guidance"
+      ],
+      "rights": {
+        "status": "undocumented"
+      },
+      "publisher": "Сдружение на учителите филолози „Любословие“",
+      "sourceNotes": [
+        "The organizer pairs this 15-page key with the first round (20 November 2019). It opens with grade 1 and covers grade 12 on page 15. Row 21 labels a writing task.",
+        "The sections for grades 1–12 begin on PDF pages 1, 2, 3, 4, 5, 7, 9, 11, 12, 13, 14, 15, respectively.",
+        "Page 8 task 18 gives an example. Page 9 task 15 allows other devices. Page 10 has only „Насоки:“ at task 19 and guidance at 20."
+      ]
+    },
+    {
+      "id": "40482eb4411f3d5f569ed00faba577df09b7983c3fa87770c83d0305e67081f2",
+      "path": "raw/LYUB/2020/grades-1-12-second-papers.pdf",
+      "sha256": "40482eb4411f3d5f569ed00faba577df09b7983c3fa87770c83d0305e67081f2",
+      "size": 5129155,
+      "mediaType": "application/pdf",
+      "pageCount": 58,
+      "originalNames": [
+        "817b84_4791019b9d23433b95df2d0bbce55489.pdf"
+      ],
+      "urls": [
+        "https://12eb4234-485a-f966-005b-9883c552e5bf.filesusr.com/ugd/817b84_4791019b9d23433b95df2d0bbce55489.pdf"
+      ],
+      "referrers": [
+        "https://lyuboslovie2011.wixsite.com/sustezanie/blank-1"
+      ],
+      "series": [
+        "LYUB"
+      ],
+      "roles": [
+        "question"
+      ],
+      "rights": {
+        "status": "undocumented"
+      },
+      "publisher": "Сдружение на учителите филолози „Любословие“",
+      "sourceNotes": [
+        "The second round matches the paper dated 26 February 2020. Grade 1 starts on page 1. The grade 12 section occupies pages 54–58 and reaches task 21.",
+        "The sections for grades 1–12 begin on PDF pages 1, 5, 8, 12, 16, 22, 27, 33, 38, 43, 48, 54, respectively."
+      ]
+    },
+    {
+      "id": "cf71faadc4fd9d7987814f889505c781247902ad8063739317686f150ff3f5bc",
+      "path": "raw/LYUB/2020/grades-1-12-second-keys.pdf",
+      "sha256": "cf71faadc4fd9d7987814f889505c781247902ad8063739317686f150ff3f5bc",
+      "size": 2233816,
+      "mediaType": "application/pdf",
+      "pageCount": 12,
+      "originalNames": [
+        "817b84_60a66ca4b08d4c078d1cd2eff134f527.pdf"
+      ],
+      "urls": [
+        "https://12eb4234-485a-f966-005b-9883c552e5bf.filesusr.com/ugd/817b84_60a66ca4b08d4c078d1cd2eff134f527.pdf"
+      ],
+      "referrers": [
+        "https://lyuboslovie2011.wixsite.com/sustezanie/blank-1"
+      ],
+      "series": [
+        "LYUB"
+      ],
+      "roles": [
+        "key",
+        "example",
+        "criteria",
+        "guidance"
+      ],
+      "rights": {
+        "status": "undocumented"
+      },
+      "publisher": "Сдружение на учителите филолози „Любословие“",
+      "sourceNotes": [
+        "The organizer pairs this 12-page key with the second round (26 February 2020). It opens with grade 1 and covers grade 12 on page 12. Row 21 labels a writing task. The grade 12 total is 70.",
+        "The sections for grades 1–12 begin on PDF pages 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, respectively.",
+        "Page 4 task 17 gives six conditions. Page 6 task 7 includes an example."
+      ]
+    },
+    {
+      "id": "17970be6b8bdbbeb345523081e9e9809d5d7fe52fb7e6752d8a50e22fc5dce86",
+      "path": "raw/LYUB/2021/grades-1-12-papers.pdf",
+      "sha256": "17970be6b8bdbbeb345523081e9e9809d5d7fe52fb7e6752d8a50e22fc5dce86",
+      "size": 5735536,
+      "mediaType": "application/pdf",
+      "pageCount": 61,
+      "originalNames": [
+        "817b84_d2fd5fc20bd540e7a9e25b10e2ca7f80.pdf"
+      ],
+      "urls": [
+        "https://12eb4234-485a-f966-005b-9883c552e5bf.filesusr.com/ugd/817b84_d2fd5fc20bd540e7a9e25b10e2ca7f80.pdf"
+      ],
+      "referrers": [
+        "https://lyuboslovie2011.wixsite.com/sustezanie/blank-1"
+      ],
+      "series": [
+        "LYUB"
+      ],
+      "roles": [
+        "question"
+      ],
+      "rights": {
+        "status": "undocumented"
+      },
+      "publisher": "Сдружение на учителите филолози „Любословие“",
+      "sourceNotes": [
+        "The 2021 bundle has several dates. Grades 1–4, 7, 8 and 12 print 17 February. Grades 5 and 10 print 24 February. Grade 11 prints „24 ФЕВРУРИ 2021 г.“ on page 52. Grades 6 and 9 print 8 March. Grade 12 covers pages 57–61 through task 21.",
+        "The sections for grades 1–12 begin on PDF pages 1, 6, 10, 14, 18, 24, 30, 36, 41, 46, 52, 57, respectively."
+      ]
+    },
+    {
+      "id": "0b94492a12d92ccd1566567d4b64255eed546eb9dbe7d9a4aa43688f888af730",
+      "path": "raw/LYUB/2021/grades-1-12-keys.pdf",
+      "sha256": "0b94492a12d92ccd1566567d4b64255eed546eb9dbe7d9a4aa43688f888af730",
+      "size": 2644959,
+      "mediaType": "application/pdf",
+      "pageCount": 13,
+      "originalNames": [
+        "817b84_469fea2fa2c14deba22f86e4fd710136.pdf"
+      ],
+      "urls": [
+        "https://12eb4234-485a-f966-005b-9883c552e5bf.filesusr.com/ugd/817b84_469fea2fa2c14deba22f86e4fd710136.pdf"
+      ],
+      "referrers": [
+        "https://lyuboslovie2011.wixsite.com/sustezanie/blank-1"
+      ],
+      "series": [
+        "LYUB"
+      ],
+      "roles": [
+        "key",
+        "example",
+        "criteria",
+        "guidance"
+      ],
+      "rights": {
+        "status": "undocumented"
+      },
+      "publisher": "Сдружение на учителите филолози „Любословие“",
+      "sourceNotes": [
+        "The organizer pairs this 13-page key with the 2021 bundle. Its grade 1 section starts on page 1 and grade 12 appears on page 13. The final row labels a writing task and the total for grade 12 is 70. The papers have different dates by grade.",
+        "The sections for grades 1–12 begin on PDF pages 1, 2, 3, 4, 5, 6, 8, 9, 10, 11, 12, 13, respectively.",
+        "Page 1 task 7 gives one point for one variant. Page 9 task 18 allows alternatives. Page 12 task 5 gives an example. The grade 2 section on page 2 returns to number 4 after 11."
+      ]
+    },
+    {
+      "id": "bd91ce9be8d599560476cc59c5f0adaa6cbe89aa62e6418b26d6575fdbf044d7",
+      "path": "raw/LYUB/2022/grades-1-12-papers.pdf",
+      "sha256": "bd91ce9be8d599560476cc59c5f0adaa6cbe89aa62e6418b26d6575fdbf044d7",
+      "size": 5780576,
+      "mediaType": "application/pdf",
+      "pageCount": 58,
+      "originalNames": [
+        "817b84_384e4b122a3d49df8935f98aaf4f19c2.pdf"
+      ],
+      "urls": [
+        "https://12eb4234-485a-f966-005b-9883c552e5bf.filesusr.com/ugd/817b84_384e4b122a3d49df8935f98aaf4f19c2.pdf"
+      ],
+      "referrers": [
+        "https://lyuboslovie2011.wixsite.com/sustezanie/blank-1"
+      ],
+      "series": [
+        "LYUB"
+      ],
+      "roles": [
+        "question"
+      ],
+      "rights": {
+        "status": "undocumented"
+      },
+      "publisher": "Сдружение на учителите филолози „Любословие“",
+      "sourceNotes": [
+        "The single sitting listed for 2022 matches the paper dated 28 February 2022. Grade 1 starts on page 1. The grade 12 section occupies pages 54–58 and reaches task 20.",
+        "The sections for grades 1–12 begin on PDF pages 1, 6, 10, 14, 18, 23, 28, 33, 39, 44, 49, 54, respectively."
+      ]
+    },
+    {
+      "id": "8bc64fda5b82c1d422f784a4277162ab16976feeccf7752cc9fc34ae9484a6e1",
+      "path": "raw/LYUB/2022/grades-1-12-keys.pdf",
+      "sha256": "8bc64fda5b82c1d422f784a4277162ab16976feeccf7752cc9fc34ae9484a6e1",
+      "size": 2215754,
+      "mediaType": "application/pdf",
+      "pageCount": 12,
+      "originalNames": [
+        "817b84_a5a32943fc3b4dc98937885cdd9bb18c.pdf"
+      ],
+      "urls": [
+        "https://12eb4234-485a-f966-005b-9883c552e5bf.filesusr.com/ugd/817b84_a5a32943fc3b4dc98937885cdd9bb18c.pdf"
+      ],
+      "referrers": [
+        "https://lyuboslovie2011.wixsite.com/sustezanie/blank-1"
+      ],
+      "series": [
+        "LYUB"
+      ],
+      "roles": [
+        "key",
+        "criteria",
+        "guidance"
+      ],
+      "rights": {
+        "status": "undocumented"
+      },
+      "publisher": "Сдружение на учителите филолози „Любословие“",
+      "sourceNotes": [
+        "The organizer pairs this 12-page key with the single sitting listed for 2022 (28 February 2022). It opens with grade 1 and covers grade 12 on page 12. The final row gives 15 points within a total of 50.",
+        "The sections for grades 1–12 begin on PDF pages 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, respectively.",
+        "Page 8 task 18 permits other devices. Pages 9–11 give essay marks. Page 8 row 6 and page 12 row 19 are blank. The heading on page 10 prints „Ключ тест 10.“."
+      ]
+    },
+    {
+      "id": "9a8f38f9f57da5e2a6dc695ff573655cf89ef8c8d4a45b591f137d7a2aa3038e",
+      "path": "raw/LYUB/2023/grades-1-12-papers.pdf",
+      "sha256": "9a8f38f9f57da5e2a6dc695ff573655cf89ef8c8d4a45b591f137d7a2aa3038e",
+      "size": 8306844,
+      "mediaType": "application/pdf",
+      "pageCount": 61,
+      "originalNames": [
+        "817b84_ae3687d292574ba0b9a7563adee0b6a1.pdf"
+      ],
+      "urls": [
+        "https://12eb4234-485a-f966-005b-9883c552e5bf.filesusr.com/ugd/817b84_ae3687d292574ba0b9a7563adee0b6a1.pdf"
+      ],
+      "referrers": [
+        "https://lyuboslovie2011.wixsite.com/sustezanie/blank-1"
+      ],
+      "series": [
+        "LYUB"
+      ],
+      "roles": [
+        "question"
+      ],
+      "rights": {
+        "status": "undocumented"
+      },
+      "publisher": "Сдружение на учителите филолози „Любословие“",
+      "sourceNotes": [
+        "The single sitting listed for 2023 matches the paper dated 14 February 2023. Grade 1 starts on page 1. The grade 12 section occupies pages 57–61 and reaches task 21.",
+        "The sections for grades 1–12 begin on PDF pages 1, 6, 10, 14, 19, 25, 30, 35, 40, 45, 51, 57, respectively."
+      ]
+    },
+    {
+      "id": "7ac48576dec12ac75d1e80f3e9be37ef7803d4878f21118d8d20e929b06ce8a6",
+      "path": "raw/LYUB/2023/grades-1-12-keys.pdf",
+      "sha256": "7ac48576dec12ac75d1e80f3e9be37ef7803d4878f21118d8d20e929b06ce8a6",
+      "size": 3763248,
+      "mediaType": "application/pdf",
+      "pageCount": 12,
+      "originalNames": [
+        "817b84_e3f10756adcd4e8a9cd1f9c9c43f55d9.pdf"
+      ],
+      "urls": [
+        "https://12eb4234-485a-f966-005b-9883c552e5bf.filesusr.com/ugd/817b84_e3f10756adcd4e8a9cd1f9c9c43f55d9.pdf"
+      ],
+      "referrers": [
+        "https://lyuboslovie2011.wixsite.com/sustezanie/blank-1"
+      ],
+      "series": [
+        "LYUB"
+      ],
+      "roles": [
+        "key",
+        "example",
+        "criteria",
+        "guidance"
+      ],
+      "rights": {
+        "status": "undocumented"
+      },
+      "publisher": "Сдружение на учителите филолози „Любословие“",
+      "sourceNotes": [
+        "The organizer pairs this 12-page key with the single sitting listed for 2023 (14 February 2023). It opens with grade 1 and covers grade 12 on page 12. The final key row is a bare number.",
+        "The sections for grades 1–12 begin on PDF pages 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, respectively.",
+        "Page 3 task 1.3 accepts a similar response. Page 4 task 9 gives four conditions. Page 10 task 15 specifies a written response only. Page 4 repeats 6 and skips 8. Page 12 row 21 is blank."
+      ]
+    },
+    {
+      "id": "ac4996832352b962356debee225e7d9404b52e4de543259ee2fbb259a50540b6",
+      "path": "raw/LYUB/2024/grades-1-12-papers.pdf",
+      "sha256": "ac4996832352b962356debee225e7d9404b52e4de543259ee2fbb259a50540b6",
+      "size": 9225227,
+      "mediaType": "application/pdf",
+      "pageCount": 65,
+      "originalNames": [
+        "817b84_3eff0fd6d54a4b01aaa141aa49c1c1d9.pdf"
+      ],
+      "urls": [
+        "https://12eb4234-485a-f966-005b-9883c552e5bf.filesusr.com/ugd/817b84_3eff0fd6d54a4b01aaa141aa49c1c1d9.pdf"
+      ],
+      "referrers": [
+        "https://lyuboslovie2011.wixsite.com/sustezanie/blank-1"
+      ],
+      "series": [
+        "LYUB"
+      ],
+      "roles": [
+        "question"
+      ],
+      "rights": {
+        "status": "undocumented"
+      },
+      "publisher": "Сдружение на учителите филолози „Любословие“",
+      "sourceNotes": [
+        "The single sitting listed for 2024 matches the paper dated 13 February 2024. Grade 1 starts on page 1. The grade 12 section occupies pages 59–65 and reaches task 21.",
+        "The sections for grades 1–12 begin on PDF pages 1, 6, 10, 14, 19, 25, 31, 36, 41, 46, 53, 59, respectively."
+      ]
+    },
+    {
+      "id": "66ea5b630f05d9f67b08f5666022bce47e9049015dfc487f50509ab54dbe559e",
+      "path": "raw/LYUB/2024/grades-1-12-keys.pdf",
+      "sha256": "66ea5b630f05d9f67b08f5666022bce47e9049015dfc487f50509ab54dbe559e",
+      "size": 3835831,
+      "mediaType": "application/pdf",
+      "pageCount": 14,
+      "originalNames": [
+        "817b84_4873518025054c1f9a3f0329727de8cf.pdf"
+      ],
+      "urls": [
+        "https://12eb4234-485a-f966-005b-9883c552e5bf.filesusr.com/ugd/817b84_4873518025054c1f9a3f0329727de8cf.pdf"
+      ],
+      "referrers": [
+        "https://lyuboslovie2011.wixsite.com/sustezanie/blank-1"
+      ],
+      "series": [
+        "LYUB"
+      ],
+      "roles": [
+        "key",
+        "example",
+        "criteria",
+        "guidance"
+      ],
+      "rights": {
+        "status": "undocumented"
+      },
+      "publisher": "Сдружение на учителите филолози „Любословие“",
+      "sourceNotes": [
+        "The organizer pairs this 14-page key with the single sitting listed for 2024 (13 February 2024). It opens with grade 1 and covers grade 12 on pages 13–14. Row 21 labels a writing task.",
+        "The sections for grades 1–12 begin on PDF pages 1, 2, 3, 4, 5, 6, 8, 9, 10, 11, 12, 13, respectively.",
+        "Page 4 task 24 requires five connected sentences. Page 7 task 20 gives an example. The first page opens with six unnumbered bullets."
+      ]
+    },
+    {
+      "id": "30d2830164b3c7a901ed41d005775654dddbe24b0ec7e18e264013d0350dd71a",
+      "path": "raw/LYUB/2025/grades-1-12-papers.pdf",
+      "sha256": "30d2830164b3c7a901ed41d005775654dddbe24b0ec7e18e264013d0350dd71a",
+      "size": 6782955,
+      "mediaType": "application/pdf",
+      "pageCount": 56,
+      "originalNames": [
+        "817b84_6278e49da11a487793ab96d31cef5af3.pdf"
+      ],
+      "urls": [
+        "https://12eb4234-485a-f966-005b-9883c552e5bf.filesusr.com/ugd/817b84_6278e49da11a487793ab96d31cef5af3.pdf"
+      ],
+      "referrers": [
+        "https://lyuboslovie2011.wixsite.com/sustezanie/blank-1"
+      ],
+      "series": [
+        "LYUB"
+      ],
+      "roles": [
+        "question"
+      ],
+      "rights": {
+        "status": "undocumented"
+      },
+      "publisher": "Сдружение на учителите филолози „Любословие“",
+      "sourceNotes": [
+        "The single sitting listed for 2025 matches the paper dated 11 February 2025. Grade 1 starts on page 1. The grade 12 section occupies pages 52–56 and reaches task 21.",
+        "The sections for grades 1–12 begin on PDF pages 1, 6, 10, 14, 19, 23, 28, 32, 37, 42, 47, 52, respectively."
+      ]
+    },
+    {
+      "id": "80e0d1cfd8688f9088b9357d5443db5b32c60a71415f00069f41c977f31fe5a1",
+      "path": "raw/LYUB/2025/grades-1-12-keys.pdf",
+      "sha256": "80e0d1cfd8688f9088b9357d5443db5b32c60a71415f00069f41c977f31fe5a1",
+      "size": 3647819,
+      "mediaType": "application/pdf",
+      "pageCount": 12,
+      "originalNames": [
+        "817b84_f9c48c0d6cac4921a1060cdea791fb9f.pdf"
+      ],
+      "urls": [
+        "https://12eb4234-485a-f966-005b-9883c552e5bf.filesusr.com/ugd/817b84_f9c48c0d6cac4921a1060cdea791fb9f.pdf"
+      ],
+      "referrers": [
+        "https://lyuboslovie2011.wixsite.com/sustezanie/blank-1"
+      ],
+      "series": [
+        "LYUB"
+      ],
+      "roles": [
+        "key",
+        "example",
+        "criteria",
+        "guidance"
+      ],
+      "rights": {
+        "status": "undocumented"
+      },
+      "publisher": "Сдружение на учителите филолози „Любословие“",
+      "sourceNotes": [
+        "The organizer pairs this 12-page key with the single sitting listed for 2025 (11 February 2025). It opens with grade 1 and covers grade 12 on page 12. Row 21 labels a writing task.",
+        "The sections for grades 1–12 begin on PDF pages 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, respectively.",
+        "Pages 8–12 include examples at task 3. Page 5 task 2 gives one point per correctly numbered entry. Page 4 task 22 accepts А, Б or both."
+      ]
+    },
+    {
+      "id": "9224ded2d05bd1f9a1db5edac3cc8e2481e8b5da5aa56b4d244b3ef11579ab26",
+      "path": "raw/OBR/2019/grade-2-paper.pdf",
+      "sha256": "9224ded2d05bd1f9a1db5edac3cc8e2481e8b5da5aa56b4d244b3ef11579ab26",
+      "size": 693183,
+      "mediaType": "application/pdf",
+      "pageCount": 5,
+      "originalNames": [
+        "2 клас 2019.pdf"
+      ],
+      "urls": [
+        "https://elinpelin-burgas.com/sites/default/files/documents/2%20%D0%BA%D0%BB%D0%B0%D1%81%202019.pdf"
+      ],
+      "referrers": [
+        "https://elinpelin-burgas.com/състезателни-теми-и-отговори-на-обича/"
+      ],
+      "series": [
+        "OBR"
+      ],
+      "roles": [
+        "question"
+      ],
+      "rights": {
+        "status": "undocumented"
+      },
+      "publisher": "ОУ „Елин Пелин“ – Бургас",
+      "sourceNotes": [
+        "Twentieth edition, 24 March 2019. The heading credits Училищното настоятелство към ОУ „Елин Пелин“ – Бургас. The grade 2 test opens with „Къщовница“ on page 2. Pages 2–4 contain tasks 1–15. Task 16 on page 5 calls for a titled story using a cat picture and two columns of verse."
+      ]
+    },
+    {
+      "id": "4494f15e6ad500a58019166394301a070086e6b38e206b42545afb1a6a7fa4f0",
+      "path": "raw/OBR/2019/grade-3-paper.pdf",
+      "sha256": "4494f15e6ad500a58019166394301a070086e6b38e206b42545afb1a6a7fa4f0",
+      "size": 577718,
+      "mediaType": "application/pdf",
+      "pageCount": 6,
+      "originalNames": [
+        "3 клас 2019.pdf"
+      ],
+      "urls": [
+        "https://elinpelin-burgas.com/sites/default/files/documents/3%20%D0%BA%D0%BB%D0%B0%D1%81%202019.pdf"
+      ],
+      "referrers": [
+        "https://elinpelin-burgas.com/състезателни-теми-и-отговори-на-обича/"
+      ],
+      "series": [
+        "OBR"
+      ],
+      "roles": [
+        "question"
+      ],
+      "rights": {
+        "status": "undocumented"
+      },
+      "publisher": "ОУ „Елин Пелин“ – Бургас",
+      "sourceNotes": [
+        "Twentieth edition, 24 March 2019. The heading credits Училищното настоятелство към ОУ „Елин Пелин“ – Бургас. Page 2 of the grade 3 test credits „Магьосникът и птиците“ to Ангел Каралийчев. Page 5 has editing task 20 and composition 21 „Малкият магьосник“ with supporting words. Answer lines continue on page 6."
+      ]
+    },
+    {
+      "id": "ddc281cb6b3b7fdde5a942e82ef46ccdeaa18277c52a1f449321b990cf71b03a",
+      "path": "raw/OBR/2019/grade-4-paper.pdf",
+      "sha256": "ddc281cb6b3b7fdde5a942e82ef46ccdeaa18277c52a1f449321b990cf71b03a",
+      "size": 839429,
+      "mediaType": "application/pdf",
+      "pageCount": 6,
+      "originalNames": [
+        "4 клас 2019.pdf"
+      ],
+      "urls": [
+        "https://elinpelin-burgas.com/sites/default/files/documents/4%20%D0%BA%D0%BB%D0%B0%D1%81%202019.pdf"
+      ],
+      "referrers": [
+        "https://elinpelin-burgas.com/състезателни-теми-и-отговори-на-обича/"
+      ],
+      "series": [
+        "OBR"
+      ],
+      "roles": [
+        "question"
+      ],
+      "rights": {
+        "status": "undocumented"
+      },
+      "publisher": "ОУ „Елин Пелин“ – Бургас",
+      "sourceNotes": [
+        "Twentieth edition, 24 March 2019. The heading credits Училищното настоятелство към ОУ „Елин Пелин“ – Бургас. The grade 4 test credits „Златната къщичка“ to Константин Константинов on page 2 and the task 20 excerpt to Йордан Радичков on page 4. Task 21 on page 5 calls for a detailed retelling from the crow’s viewpoint using „Най-хубавото птиче“ on page 6. Page 1 assigns ten points and requests a separate sheet."
+      ]
+    },
+    {
+      "id": "fed9885dd14137df8b43b772eb076ccc8e89f1a4f8c91e95e8a5c5d156453ecf",
+      "path": "raw/OBR/2019/grade-5-paper.pdf",
+      "sha256": "fed9885dd14137df8b43b772eb076ccc8e89f1a4f8c91e95e8a5c5d156453ecf",
+      "size": 728436,
+      "mediaType": "application/pdf",
+      "pageCount": 5,
+      "originalNames": [
+        "5клас 2019 .pdf"
+      ],
+      "urls": [
+        "https://elinpelin-burgas.com/sites/default/files/documents/5%D0%BA%D0%BB%D0%B0%D1%81%202019%20.pdf"
+      ],
+      "referrers": [
+        "https://elinpelin-burgas.com/състезателни-теми-и-отговори-на-обича-2/"
+      ],
+      "series": [
+        "OBR"
+      ],
+      "roles": [
+        "question"
+      ],
+      "rights": {
+        "status": "undocumented"
+      },
+      "publisher": "ОУ „Елин Пелин“ – Бургас",
+      "sourceNotes": [
+        "Twentieth edition, 24 March 2019. The heading credits Училищното настоятелство към ОУ „Елин Пелин“ – Бургас. The main grade 5 test covers tasks 1–25 on pages 2–5. Keep the Easter egg passage with its footnotes on page 2 and the matching table at 24 with the open task at 25 on page 5. The school lists the retelling separately."
+      ]
+    },
+    {
+      "id": "f500be03604105e10cd61311d24a05dab18dcec98e802521a8405fd2fb563ec8",
+      "path": "raw/OBR/2019/grade-6-key.pdf",
+      "sha256": "f500be03604105e10cd61311d24a05dab18dcec98e802521a8405fd2fb563ec8",
+      "size": 227587,
+      "mediaType": "application/pdf",
+      "pageCount": 2,
+      "originalNames": [
+        "отговори - 6 клас.pdf"
+      ],
+      "urls": [
+        "https://elinpelin-burgas.com/sites/default/files/documents/%D0%BE%D1%82%D0%B3%D0%BE%D0%B2%D0%BE%D1%80%D0%B8%20-%206%20%D0%BA%D0%BB%D0%B0%D1%81.pdf"
+      ],
+      "referrers": [
+        "https://elinpelin-burgas.com/състезателни-теми-и-отговори-на-обича-2/"
+      ],
+      "series": [
+        "OBR"
+      ],
+      "roles": [
+        "key",
+        "example"
+      ],
+      "rights": {
+        "status": "undocumented"
+      },
+      "publisher": "ОУ „Елин Пелин“ – Бургас",
+      "sourceNotes": [
+        "The grade 6 answer key prints 2018/2019. The school pairs it with the 2019 edition. Page 1 covers rows 1–18 with examples at 13 and 16. Page 2 covers rows 19–25. The example at 25 carries six points and the total is 65. The matching test remains unverified."
+      ]
     }
   ]
 }

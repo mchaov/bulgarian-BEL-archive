@@ -10,6 +10,10 @@ The [rules](https://edu.10knigi.org/bel/reglament-bel) describe three rounds for
 
 Use the [organizer’s archive](https://www.edu.10knigi.org/bel/testove-i-temi-bel) to check the school year and round. The survey left the matching key and writing guidance unverified. Confirm the grade 11 numbering from the paper before entering positions. The general question counts alone cannot establish the printed labels.
 
+## Grade 5, first round in 2025
+
+The [three-page paper](../../raw/SN/2025/grade-5-first-paper.pdf) prints the year on page 3. The [organizer’s filename](https://www.edu.10knigi.org/testove-i-temi-BEL-2025-2026/1-krag/5-klas-esen-2025_F.pdf) supplies the season. The [2025 edition](../../compiled/SN/2025.json) preserves all 20 tasks, including the verse at 20. The date within autumn 2025 and the official answer key remain unverified.
+
 [Source survey](../survey.md) · [Paper register](../../sources/papers/SN.json) · [Document inventory](../../sources/documents.json)
 
 [Source decisions](../../sources/scouting.json) · [Review queue](../tracking.json) · [Follow-up calendar](../events.json)

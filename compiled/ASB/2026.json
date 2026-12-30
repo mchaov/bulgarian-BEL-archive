@@ -32,6 +32,33 @@
       ],
       "text": "Прочети въпросите от 12. до 23. и в бланката напиши техните отговори.",
       "documentId": "c21c865ed459831dad1f6006402f56a7e8dbde86eecc910b25a3f602549561f4"
+    },
+    {
+      "id": "ASB-2026-MAIN-4-asb-story",
+      "pages": [
+        1
+      ],
+      "text": "Прочети внимателно текста и задачите към него.\n\n**Седемте рилски езера**\n\nСпоред легендата преди много, много хиляди години по тези места на Рила живеели мъж и жена великани. Те се обичали страшно много и боготворили красотата на своя дом. Украсявали го с дребни тревички и цветя, почиствали до блясък заострените скали и се радвали на живота си. Домът им бил толкова привлекателен, слънчев и уютен, че очаровал всяко живо същество, а на любовта им се радвали всички стихии и целият свят.\n\nЕдин ден зли сили преминали покрай дома им. Ядосали се, че съществува такова красиво място, завидели на семейното им щастие и решили да унищожат всичко, и да заличат любовта им. Започнали да пращат черни облаци и опустошителни ветрове. Страшни земетресения разтресли земята.\n\nМъжът великан бил готов на всичко, за да опази и отбранява земята си и своята съпруга. Защитавал яростно всяка тревичка, поточе или цвете, бранел своята любима и отбивал атаките на злите сили. Но за жалост тяхната злоба и жестокост нараствали със страшна сила. Решени били да свършат делото си докрай. В една тежка битка, младият великан паднал убит. Доволни от постижението си злите стихии си тръгнали, оставяйки след себе си много руини **/развалини/** и съсипана от скръб жена. Мъката на младата вдовица била толкова голяма, че сълзите й бликали безспирно и се стичали по хребетите право в долчините.\n\nОбразували се бистри езера, чистотата, на които поразявала всеки. Към мъката на младата жена били съпричастни всички живи твари, както и Слънцето, и Земята. Затова до ден днешен там слънцето грее ярко, а планината не спира да плаче. Затова от земята на Рила постоянно извират потоци…\n\nСкърбящата жена не се знае къде е, но казват, че и днес броди тъжна по тези места, неспособна да се радва на нищо. Тя доста често помрачава слънцето с гъсти мъгли. От време на време покрива тялото на обичния си съпруг с бяло покривало, което положила на място огряно от слънцето, така че всеки да може да го види. До ден днешен то е там и може да се забележи от много места в планината. Кръстили са го „спящият великан“, защото се вярва, че един ден той ще се събуди отново.\n\nЛегендата разказва, че ако погледнем от много високо, можем да видим жената, полегнала на една страна с отворени очи, едното от които е езерото „Окото“.",
+      "documentId": "666f18274e05a18fe1946fb4909cd1d98cbc58aa677859071aa589a8c60f9640",
+      "images": [
+        "asb-2026-g4-story.png"
+      ]
+    },
+    {
+      "id": "ASB-2026-MAIN-4-asb-open",
+      "pages": [
+        2
+      ],
+      "text": "Прочети въпросите от 6. до 11. и в бланката напиши техните отговори.",
+      "documentId": "666f18274e05a18fe1946fb4909cd1d98cbc58aa677859071aa589a8c60f9640"
+    },
+    {
+      "id": "ASB-2026-MAIN-4-asb-language",
+      "pages": [
+        2
+      ],
+      "text": "Прочети въпросите от 12. до 23. и в бланката напиши техните отговори.",
+      "documentId": "666f18274e05a18fe1946fb4909cd1d98cbc58aa677859071aa589a8c60f9640"
     }
   ],
   "problems": [
@@ -603,6 +630,571 @@
       "images": [
         "asb-pictures.png",
         "asb-support.png"
+      ]
+    },
+    {
+      "id": "ASB-2026-4-01",
+      "title": "Вид на текста „Седемте рилски езера“",
+      "statement": "Текстът е:",
+      "skills": [
+        "reading",
+        "genres"
+      ],
+      "responseType": "choice",
+      "materialIds": [
+        "ASB-2026-MAIN-4-asb-story"
+      ],
+      "choices": [
+        {
+          "label": "А",
+          "text": "приказка;"
+        },
+        {
+          "label": "Б",
+          "text": "разказ;"
+        },
+        {
+          "label": "В",
+          "text": "легенда."
+        }
+      ]
+    },
+    {
+      "id": "ASB-2026-4-02",
+      "title": "Обитателите на Рила",
+      "statement": "По тези места живеели:",
+      "skills": [
+        "reading",
+        "characters"
+      ],
+      "responseType": "choice",
+      "materialIds": [
+        "ASB-2026-MAIN-4-asb-story"
+      ],
+      "choices": [
+        {
+          "label": "А",
+          "text": "мъж и жена джуджета;"
+        },
+        {
+          "label": "Б",
+          "text": "мъж и жена великани;"
+        },
+        {
+          "label": "В",
+          "text": "мъж и жена тролове."
+        }
+      ]
+    },
+    {
+      "id": "ASB-2026-4-03",
+      "title": "Радостта от любовта на великаните",
+      "statement": "Кой се е радвал на тяхната любов?",
+      "skills": [
+        "reading"
+      ],
+      "responseType": "choice",
+      "materialIds": [
+        "ASB-2026-MAIN-4-asb-story"
+      ],
+      "choices": [
+        {
+          "label": "А",
+          "text": "всички стихии и целият свят;"
+        },
+        {
+          "label": "Б",
+          "text": "всички птици и животни;"
+        },
+        {
+          "label": "В",
+          "text": "всички насекоми и твари."
+        }
+      ]
+    },
+    {
+      "id": "ASB-2026-4-04",
+      "title": "Защитата на дома",
+      "statement": "Кое е вярно според текста?",
+      "skills": [
+        "reading",
+        "characters"
+      ],
+      "responseType": "choice",
+      "materialIds": [
+        "ASB-2026-MAIN-4-asb-story"
+      ],
+      "choices": [
+        {
+          "label": "А",
+          "text": "В планината Родопи живеели мъж и жена великани."
+        },
+        {
+          "label": "Б",
+          "text": "Мъжът великан не бил готов на всичко, за да опази и отбранява земята си и своята съпруга."
+        },
+        {
+          "label": "В",
+          "text": "Мъжът великан бил готов на всичко, за да опази и отбранява земята си и своята съпруга."
+        }
+      ]
+    },
+    {
+      "id": "ASB-2026-4-05",
+      "title": "Следите от злите стихии",
+      "statement": "Какво оставят след себе си злите стихии?",
+      "skills": [
+        "reading"
+      ],
+      "responseType": "choice",
+      "materialIds": [
+        "ASB-2026-MAIN-4-asb-story"
+      ],
+      "choices": [
+        {
+          "label": "А",
+          "text": "дребни тревички и цветя"
+        },
+        {
+          "label": "Б",
+          "text": "много руини и съсипана от скръб жена"
+        },
+        {
+          "label": "В",
+          "text": "много руини и спокойна жена"
+        }
+      ]
+    },
+    {
+      "id": "ASB-2026-4-06",
+      "title": "Красотата на дома на великаните",
+      "statement": "Посочи два довода, че домът им бил красив?",
+      "skills": [
+        "reading"
+      ],
+      "responseType": "short",
+      "materialIds": [
+        "ASB-2026-MAIN-4-asb-story",
+        "ASB-2026-MAIN-4-asb-open"
+      ]
+    },
+    {
+      "id": "ASB-2026-4-07",
+      "title": "Причините за гнева на злите сили",
+      "statement": "Защо злите сили се ядосали? Посочи две доказателства.",
+      "skills": [
+        "reading",
+        "characters"
+      ],
+      "responseType": "short",
+      "materialIds": [
+        "ASB-2026-MAIN-4-asb-story",
+        "ASB-2026-MAIN-4-asb-open"
+      ]
+    },
+    {
+      "id": "ASB-2026-4-08",
+      "title": "Произходът на рилските езера",
+      "statement": "От къде водят началото си бистрите рилски езера?",
+      "skills": [
+        "reading"
+      ],
+      "responseType": "short",
+      "materialIds": [
+        "ASB-2026-MAIN-4-asb-story",
+        "ASB-2026-MAIN-4-asb-open"
+      ]
+    },
+    {
+      "id": "ASB-2026-4-09",
+      "title": "Природата и скръбта на жената",
+      "statement": "Как се променя природата от скръбта на жената? Посочи два факта.",
+      "skills": [
+        "reading"
+      ],
+      "responseType": "short",
+      "materialIds": [
+        "ASB-2026-MAIN-4-asb-story",
+        "ASB-2026-MAIN-4-asb-open"
+      ]
+    },
+    {
+      "id": "ASB-2026-4-10",
+      "title": "Името на езерото „Окото“",
+      "statement": "Защо едно от езерата е наречено „Окото“?",
+      "skills": [
+        "reading"
+      ],
+      "responseType": "short",
+      "materialIds": [
+        "ASB-2026-MAIN-4-asb-story",
+        "ASB-2026-MAIN-4-asb-open"
+      ]
+    },
+    {
+      "id": "ASB-2026-4-11",
+      "title": "Значение на израза „неспособна да се радва на нищо“",
+      "statement": "Как тълкуваш израза „неспособна да се радва на нищо“?",
+      "skills": [
+        "reading",
+        "interpretation",
+        "vocabulary"
+      ],
+      "responseType": "short",
+      "materialIds": [
+        "ASB-2026-MAIN-4-asb-story",
+        "ASB-2026-MAIN-4-asb-open"
+      ]
+    },
+    {
+      "id": "ASB-2026-4-12",
+      "title": "Вид на изречението „Не трябва да го правим.“",
+      "statement": "Какво е по цел на изказване изречението:\n\n**Не трябва да го правим.**",
+      "skills": [
+        "syntax"
+      ],
+      "responseType": "choice",
+      "materialIds": [
+        "ASB-2026-MAIN-4-asb-language"
+      ],
+      "images": [
+        "asb-2026-g4-q12.png"
+      ],
+      "choices": [
+        {
+          "label": "А",
+          "text": "подпудително"
+        },
+        {
+          "label": "Б",
+          "text": "съобщително"
+        },
+        {
+          "label": "В",
+          "text": "въпросително"
+        }
+      ]
+    },
+    {
+      "id": "ASB-2026-4-13",
+      "title": "Вид на изречението по състав",
+      "statement": "Какво по състав е изречението?\n\n**Обикаляли около оградата и гонели вълците надалече.**",
+      "skills": [
+        "syntax"
+      ],
+      "responseType": "choice",
+      "materialIds": [
+        "ASB-2026-MAIN-4-asb-language"
+      ],
+      "choices": [
+        {
+          "label": "А",
+          "text": "просто"
+        },
+        {
+          "label": "Б",
+          "text": "сложно с три сказуеми"
+        },
+        {
+          "label": "В",
+          "text": "сложно без подлог"
+        }
+      ]
+    },
+    {
+      "id": "ASB-2026-4-14",
+      "title": "Дума с преносно значение",
+      "statement": "В кое изречение има дума с преносно значение?",
+      "skills": [
+        "vocabulary"
+      ],
+      "responseType": "choice",
+      "materialIds": [
+        "ASB-2026-MAIN-4-asb-language"
+      ],
+      "choices": [
+        {
+          "label": "А",
+          "text": "Спортистът тичаше бързо и спечели медала."
+        },
+        {
+          "label": "Б",
+          "text": "Поточето тича през гъстата гора."
+        },
+        {
+          "label": "В",
+          "text": "Тя тичаше към спирката на автобуса."
+        }
+      ]
+    },
+    {
+      "id": "ASB-2026-4-15",
+      "title": "Употреба на предлозите „с“ и „със“",
+      "statement": "В кое изречение е допусната грешка?",
+      "skills": [
+        "spelling",
+        "morphology"
+      ],
+      "responseType": "choice",
+      "materialIds": [
+        "ASB-2026-MAIN-4-asb-language"
+      ],
+      "choices": [
+        {
+          "label": "А",
+          "text": "Земята беше покрита със сняг."
+        },
+        {
+          "label": "Б",
+          "text": "Той заби топката с челен удар."
+        },
+        {
+          "label": "В",
+          "text": "Всяка сутрин пия чай с захар."
+        }
+      ]
+    },
+    {
+      "id": "ASB-2026-4-16",
+      "title": "Антоними на „горделивият“",
+      "statement": "На кой ред всички думи са антоними на подчертаната дума в изречението?\n\n**<u>Горделивият</u> паун носи ветрило.**",
+      "skills": [
+        "vocabulary"
+      ],
+      "responseType": "choice",
+      "materialIds": [
+        "ASB-2026-MAIN-4-asb-language"
+      ],
+      "images": [
+        "asb-2026-g4-q16.png"
+      ],
+      "choices": [
+        {
+          "label": "А",
+          "text": "стеснителен, срамежлив"
+        },
+        {
+          "label": "Б",
+          "text": "високомерен, надменен"
+        },
+        {
+          "label": "В",
+          "text": "наперен, неуверен"
+        }
+      ]
+    },
+    {
+      "id": "ASB-2026-4-17",
+      "title": "Думи с меки съгласни звукове",
+      "statement": "В кой ред всички думи имат меки съгласни звукове?",
+      "skills": [
+        "phonetics"
+      ],
+      "responseType": "choice",
+      "materialIds": [
+        "ASB-2026-MAIN-4-asb-language"
+      ],
+      "choices": [
+        {
+          "label": "А",
+          "text": "науча, юзда, пчела"
+        },
+        {
+          "label": "Б",
+          "text": "люк, пейка, място"
+        },
+        {
+          "label": "В",
+          "text": "грях, плява, кана"
+        }
+      ]
+    },
+    {
+      "id": "ASB-2026-4-18",
+      "title": "Правопис на думи",
+      "statement": "На кой ред всички думи са написани вярно?",
+      "skills": [
+        "spelling"
+      ],
+      "responseType": "choice",
+      "materialIds": [
+        "ASB-2026-MAIN-4-asb-language"
+      ],
+      "choices": [
+        {
+          "label": "А",
+          "text": "изстребител, теоретично, впечетление"
+        },
+        {
+          "label": "Б",
+          "text": "немарлив, фоайе, папийонка"
+        },
+        {
+          "label": "В",
+          "text": "въоражен, омърлушен, сапричастни"
+        }
+      ]
+    },
+    {
+      "id": "ASB-2026-4-19",
+      "title": "Синоним на „съпричастен“",
+      "statement": "На кой ред е написан синоним на **„СЪПРИЧАСТЕН“**?",
+      "skills": [
+        "vocabulary"
+      ],
+      "responseType": "choice",
+      "materialIds": [
+        "ASB-2026-MAIN-4-asb-language"
+      ],
+      "choices": [
+        {
+          "label": "А",
+          "text": "чувствителен"
+        },
+        {
+          "label": "Б",
+          "text": "заинтересован"
+        },
+        {
+          "label": "В",
+          "text": "съпричастност"
+        }
+      ]
+    },
+    {
+      "id": "ASB-2026-4-20",
+      "title": "Членуване на съществителни имена",
+      "statement": "На кой ред съществителните имена са членувани правилно?",
+      "skills": [
+        "morphology",
+        "spelling"
+      ],
+      "responseType": "choice",
+      "materialIds": [
+        "ASB-2026-MAIN-4-asb-language"
+      ],
+      "choices": [
+        {
+          "label": "А",
+          "text": "Моста над малката рекичка се срути."
+        },
+        {
+          "label": "Б",
+          "text": "Свеща бавно догаряше."
+        },
+        {
+          "label": "В",
+          "text": "На шкафа е компютърът."
+        }
+      ]
+    },
+    {
+      "id": "ASB-2026-4-21",
+      "title": "Степенуване и правопис",
+      "statement": "На кой ред НЕ е допусната грешка при степенуването?",
+      "skills": [
+        "morphology",
+        "spelling"
+      ],
+      "responseType": "choice",
+      "materialIds": [
+        "ASB-2026-MAIN-4-asb-language"
+      ],
+      "choices": [
+        {
+          "label": "А",
+          "text": "Вървя си по-пътя самичка."
+        },
+        {
+          "label": "Б",
+          "text": "Ставам все по-смел."
+        },
+        {
+          "label": "В",
+          "text": "Стигнах до парка по-дървения мост."
+        }
+      ]
+    },
+    {
+      "id": "ASB-2026-4-22",
+      "title": "Правопис на прилагателни имена",
+      "statement": "На кой ред всички прилагателни имена са написани правилно?",
+      "skills": [
+        "spelling",
+        "morphology"
+      ],
+      "responseType": "choice",
+      "materialIds": [
+        "ASB-2026-MAIN-4-asb-language"
+      ],
+      "choices": [
+        {
+          "label": "А",
+          "text": "бетонно, особена, фини"
+        },
+        {
+          "label": "Б",
+          "text": "именни, рожденна, странна"
+        },
+        {
+          "label": "В",
+          "text": "искренно, пустинна, законни"
+        }
+      ]
+    },
+    {
+      "id": "ASB-2026-4-23",
+      "title": "Правопис на сложни думи",
+      "statement": "На кой ред всички сложни думи са написани правилно?",
+      "skills": [
+        "spelling",
+        "word-formation"
+      ],
+      "responseType": "choice",
+      "materialIds": [
+        "ASB-2026-MAIN-4-asb-language"
+      ],
+      "choices": [
+        {
+          "label": "А",
+          "text": "снежно-бял, помощник-учител, Тополовград"
+        },
+        {
+          "label": "Б",
+          "text": "Момчилград, министърпредседател, бледовиолетов"
+        },
+        {
+          "label": "В",
+          "text": "синьо-зелен, Триград, заместник-директор"
+        }
+      ]
+    },
+    {
+      "id": "ASB-2026-4-24",
+      "title": "Редактиране на „Водопада и кладенчето“",
+      "statement": "Открий дванадесетте правописни грешки в текста. В листа за отговори запиши ВЯРНО само сгрешените думи.\n\n**Водопада и кладенчето**\n\nГръмливият екот на водопадът огласяше планината. Хиляди пръски от распенените му води блестяха на слънцето като златна мрежа, а по скалите краи него пълзеше тъмно-зелен брашлян. В ясни дни над водопада затрептяваше седемцветна дъга. О, колко щаслив беше водопадът, увенчан със короната на дъгата като приказен цар! Как весело, буйно разливаше водите си!\n\nУвчари и пътници се спираха пред водопада, ала несмееха да го доближът, че цели ще ги окъпе. Погледат го, погледат и поемат патечката към кладенчето да пият от водата му, дето има дъх на букови корени.",
+      "skills": [
+        "editing",
+        "spelling"
+      ],
+      "responseType": "correction",
+      "images": [
+        "asb-2026-g4-q24.png"
+      ]
+    },
+    {
+      "id": "ASB-2026-4-25",
+      "title": "Кратък текст по четири картини за момиче и куче",
+      "statement": "Състави кратък текст по серията картини, като си помагаш с опорните въпроси и думи. Постави заглавие.\n\n• Какво се случва?\n• Как се чувстват героите?\n• Как завършва случката?\n\nвелосипед\nприятел\nусмивка\nсълзи",
+      "skills": [
+        "writing",
+        "vocabulary",
+        "punctuation"
+      ],
+      "responseType": "extended",
+      "images": [
+        "asb-2026-g4-pictures.png",
+        "asb-2026-g4-support.png"
       ]
     }
   ],
@@ -1674,6 +2266,1041 @@
         ],
         "images": [
           "asb-key25.png"
+        ]
+      }
+    },
+    {
+      "problemId": "ASB-2026-4-01",
+      "paperId": "ASB-2026-MAIN-4",
+      "position": "1",
+      "number": "1",
+      "primary": true,
+      "citations": [
+        {
+          "url": "https://smb-pleven.com/wp-content/uploads/2026/03/Tema_4klas_2026_Az_sam_balgarche.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "pages": [
+            1
+          ],
+          "label": "Аз съм българче, 4. клас, №1, с. 1",
+          "documentId": "666f18274e05a18fe1946fb4909cd1d98cbc58aa677859071aa589a8c60f9640"
+        },
+        {
+          "url": "https://smb-pleven.com/wp-content/uploads/2026/03/Tema_4klas_2026_Az_sam_balgarche.pdf#page=5",
+          "roles": [
+            "key"
+          ],
+          "pages": [
+            5
+          ],
+          "label": "Аз съм българче, 4. клас, №1, с. 5",
+          "documentId": "666f18274e05a18fe1946fb4909cd1d98cbc58aa677859071aa589a8c60f9640"
+        }
+      ],
+      "assessment": {
+        "basis": "official-key",
+        "mode": "direct",
+        "answer": "В",
+        "correctChoice": "В",
+        "maxPoints": 2
+      }
+    },
+    {
+      "problemId": "ASB-2026-4-02",
+      "paperId": "ASB-2026-MAIN-4",
+      "position": "2",
+      "number": "2",
+      "primary": true,
+      "citations": [
+        {
+          "url": "https://smb-pleven.com/wp-content/uploads/2026/03/Tema_4klas_2026_Az_sam_balgarche.pdf#page=2",
+          "roles": [
+            "question"
+          ],
+          "pages": [
+            2
+          ],
+          "label": "Аз съм българче, 4. клас, №2, с. 2",
+          "documentId": "666f18274e05a18fe1946fb4909cd1d98cbc58aa677859071aa589a8c60f9640"
+        },
+        {
+          "url": "https://smb-pleven.com/wp-content/uploads/2026/03/Tema_4klas_2026_Az_sam_balgarche.pdf#page=5",
+          "roles": [
+            "key"
+          ],
+          "pages": [
+            5
+          ],
+          "label": "Аз съм българче, 4. клас, №2, с. 5",
+          "documentId": "666f18274e05a18fe1946fb4909cd1d98cbc58aa677859071aa589a8c60f9640"
+        }
+      ],
+      "assessment": {
+        "basis": "official-key",
+        "mode": "direct",
+        "answer": "Б",
+        "correctChoice": "Б",
+        "maxPoints": 2
+      }
+    },
+    {
+      "problemId": "ASB-2026-4-03",
+      "paperId": "ASB-2026-MAIN-4",
+      "position": "3",
+      "number": "3",
+      "primary": true,
+      "citations": [
+        {
+          "url": "https://smb-pleven.com/wp-content/uploads/2026/03/Tema_4klas_2026_Az_sam_balgarche.pdf#page=2",
+          "roles": [
+            "question"
+          ],
+          "pages": [
+            2
+          ],
+          "label": "Аз съм българче, 4. клас, №3, с. 2",
+          "documentId": "666f18274e05a18fe1946fb4909cd1d98cbc58aa677859071aa589a8c60f9640"
+        },
+        {
+          "url": "https://smb-pleven.com/wp-content/uploads/2026/03/Tema_4klas_2026_Az_sam_balgarche.pdf#page=5",
+          "roles": [
+            "key"
+          ],
+          "pages": [
+            5
+          ],
+          "label": "Аз съм българче, 4. клас, №3, с. 5",
+          "documentId": "666f18274e05a18fe1946fb4909cd1d98cbc58aa677859071aa589a8c60f9640"
+        }
+      ],
+      "assessment": {
+        "basis": "official-key",
+        "mode": "direct",
+        "answer": "А",
+        "correctChoice": "А",
+        "maxPoints": 2
+      }
+    },
+    {
+      "problemId": "ASB-2026-4-04",
+      "paperId": "ASB-2026-MAIN-4",
+      "position": "4",
+      "number": "4",
+      "primary": true,
+      "citations": [
+        {
+          "url": "https://smb-pleven.com/wp-content/uploads/2026/03/Tema_4klas_2026_Az_sam_balgarche.pdf#page=2",
+          "roles": [
+            "question"
+          ],
+          "pages": [
+            2
+          ],
+          "label": "Аз съм българче, 4. клас, №4, с. 2",
+          "documentId": "666f18274e05a18fe1946fb4909cd1d98cbc58aa677859071aa589a8c60f9640"
+        },
+        {
+          "url": "https://smb-pleven.com/wp-content/uploads/2026/03/Tema_4klas_2026_Az_sam_balgarche.pdf#page=5",
+          "roles": [
+            "key"
+          ],
+          "pages": [
+            5
+          ],
+          "label": "Аз съм българче, 4. клас, №4, с. 5",
+          "documentId": "666f18274e05a18fe1946fb4909cd1d98cbc58aa677859071aa589a8c60f9640"
+        }
+      ],
+      "assessment": {
+        "basis": "official-key",
+        "mode": "direct",
+        "answer": "В",
+        "correctChoice": "В",
+        "maxPoints": 2
+      }
+    },
+    {
+      "problemId": "ASB-2026-4-05",
+      "paperId": "ASB-2026-MAIN-4",
+      "position": "5",
+      "number": "5",
+      "primary": true,
+      "citations": [
+        {
+          "url": "https://smb-pleven.com/wp-content/uploads/2026/03/Tema_4klas_2026_Az_sam_balgarche.pdf#page=2",
+          "roles": [
+            "question"
+          ],
+          "pages": [
+            2
+          ],
+          "label": "Аз съм българче, 4. клас, №5, с. 2",
+          "documentId": "666f18274e05a18fe1946fb4909cd1d98cbc58aa677859071aa589a8c60f9640"
+        },
+        {
+          "url": "https://smb-pleven.com/wp-content/uploads/2026/03/Tema_4klas_2026_Az_sam_balgarche.pdf#page=5",
+          "roles": [
+            "key"
+          ],
+          "pages": [
+            5
+          ],
+          "label": "Аз съм българче, 4. клас, №5, с. 5",
+          "documentId": "666f18274e05a18fe1946fb4909cd1d98cbc58aa677859071aa589a8c60f9640"
+        }
+      ],
+      "assessment": {
+        "basis": "official-key",
+        "mode": "direct",
+        "answer": "Б",
+        "correctChoice": "Б",
+        "maxPoints": 2
+      }
+    },
+    {
+      "problemId": "ASB-2026-4-06",
+      "paperId": "ASB-2026-MAIN-4",
+      "position": "6",
+      "number": "6",
+      "primary": true,
+      "citations": [
+        {
+          "url": "https://smb-pleven.com/wp-content/uploads/2026/03/Tema_4klas_2026_Az_sam_balgarche.pdf#page=2",
+          "roles": [
+            "question"
+          ],
+          "pages": [
+            2
+          ],
+          "label": "Аз съм българче, 4. клас, №6, с. 2",
+          "documentId": "666f18274e05a18fe1946fb4909cd1d98cbc58aa677859071aa589a8c60f9640"
+        },
+        {
+          "url": "https://smb-pleven.com/wp-content/uploads/2026/03/Tema_4klas_2026_Az_sam_balgarche.pdf#page=5",
+          "roles": [
+            "criteria"
+          ],
+          "pages": [
+            5
+          ],
+          "label": "Аз съм българче, 4. клас, №6, с. 5",
+          "documentId": "666f18274e05a18fe1946fb4909cd1d98cbc58aa677859071aa589a8c60f9640"
+        }
+      ],
+      "assessment": {
+        "basis": "official-criteria",
+        "mode": "human-assessment",
+        "answer": "➢ Украсявали го с дребни тревички и цветя.\n➢ Почиствали до блясък заострените скали\n➢ Радвали се на живота си.\nДва от изброените варианта/",
+        "maxPoints": 2,
+        "images": [
+          "asb-2026-g4-key6.png"
+        ],
+        "alternatives": [
+          "Украсявали го с дребни тревички и цветя.",
+          "Почиствали до блясък заострените скали",
+          "Радвали се на живота си."
+        ],
+        "requiredCount": 2,
+        "criteria": [
+          {
+            "text": "Два от изброените варианта/"
+          }
+        ]
+      }
+    },
+    {
+      "problemId": "ASB-2026-4-07",
+      "paperId": "ASB-2026-MAIN-4",
+      "position": "7",
+      "number": "7",
+      "primary": true,
+      "citations": [
+        {
+          "url": "https://smb-pleven.com/wp-content/uploads/2026/03/Tema_4klas_2026_Az_sam_balgarche.pdf#page=2",
+          "roles": [
+            "question"
+          ],
+          "pages": [
+            2
+          ],
+          "label": "Аз съм българче, 4. клас, №7, с. 2",
+          "documentId": "666f18274e05a18fe1946fb4909cd1d98cbc58aa677859071aa589a8c60f9640"
+        },
+        {
+          "url": "https://smb-pleven.com/wp-content/uploads/2026/03/Tema_4klas_2026_Az_sam_balgarche.pdf#page=5",
+          "roles": [
+            "criteria"
+          ],
+          "pages": [
+            5
+          ],
+          "label": "Аз съм българче, 4. клас, №7, с. 5",
+          "documentId": "666f18274e05a18fe1946fb4909cd1d98cbc58aa677859071aa589a8c60f9640"
+        }
+      ],
+      "assessment": {
+        "basis": "official-criteria",
+        "mode": "human-assessment",
+        "answer": "✓ Че съществува такова място;\n✓ Завидели на семейното им щастие;",
+        "maxPoints": 4,
+        "images": [
+          "asb-2026-g4-key7.png"
+        ],
+        "alternatives": [
+          "Че съществува такова място;",
+          "Завидели на семейното им щастие;"
+        ],
+        "requiredCount": 2
+      }
+    },
+    {
+      "problemId": "ASB-2026-4-08",
+      "paperId": "ASB-2026-MAIN-4",
+      "position": "8",
+      "number": "8",
+      "primary": true,
+      "citations": [
+        {
+          "url": "https://smb-pleven.com/wp-content/uploads/2026/03/Tema_4klas_2026_Az_sam_balgarche.pdf#page=2",
+          "roles": [
+            "question"
+          ],
+          "pages": [
+            2
+          ],
+          "label": "Аз съм българче, 4. клас, №8, с. 2",
+          "documentId": "666f18274e05a18fe1946fb4909cd1d98cbc58aa677859071aa589a8c60f9640"
+        },
+        {
+          "url": "https://smb-pleven.com/wp-content/uploads/2026/03/Tema_4klas_2026_Az_sam_balgarche.pdf#page=5",
+          "roles": [
+            "criteria"
+          ],
+          "pages": [
+            5
+          ],
+          "label": "Аз съм българче, 4. клас, №8, с. 5",
+          "documentId": "666f18274e05a18fe1946fb4909cd1d98cbc58aa677859071aa589a8c60f9640"
+        }
+      ],
+      "assessment": {
+        "basis": "official-criteria",
+        "mode": "human-assessment",
+        "answer": "✓ Мъката на младата вдовица била толкова голяма, че сълзите й бликали безспирно и се стичали по хребетите право в долчините.\nОбразували се бистри езера.",
+        "maxPoints": 4,
+        "images": [
+          "asb-2026-g4-key8.png"
+        ]
+      }
+    },
+    {
+      "problemId": "ASB-2026-4-09",
+      "paperId": "ASB-2026-MAIN-4",
+      "position": "9",
+      "number": "9",
+      "primary": true,
+      "citations": [
+        {
+          "url": "https://smb-pleven.com/wp-content/uploads/2026/03/Tema_4klas_2026_Az_sam_balgarche.pdf#page=2",
+          "roles": [
+            "question"
+          ],
+          "pages": [
+            2
+          ],
+          "label": "Аз съм българче, 4. клас, №9, с. 2",
+          "documentId": "666f18274e05a18fe1946fb4909cd1d98cbc58aa677859071aa589a8c60f9640"
+        },
+        {
+          "url": "https://smb-pleven.com/wp-content/uploads/2026/03/Tema_4klas_2026_Az_sam_balgarche.pdf#page=5",
+          "roles": [
+            "criteria"
+          ],
+          "pages": [
+            5
+          ],
+          "label": "Аз съм българче, 4. клас, №9, с. 5",
+          "documentId": "666f18274e05a18fe1946fb4909cd1d98cbc58aa677859071aa589a8c60f9640"
+        }
+      ],
+      "assessment": {
+        "basis": "official-criteria",
+        "mode": "human-assessment",
+        "answer": "✓ често помрачава слънцето с гъсти мъгли;\n✓ от време на време покрива тялото на обичния си съпруг с бяло покривало,",
+        "maxPoints": 6,
+        "images": [
+          "asb-2026-g4-key9.png"
+        ],
+        "alternatives": [
+          "често помрачава слънцето с гъсти мъгли;",
+          "от време на време покрива тялото на обичния си съпруг с бяло покривало,"
+        ],
+        "requiredCount": 2
+      }
+    },
+    {
+      "problemId": "ASB-2026-4-10",
+      "paperId": "ASB-2026-MAIN-4",
+      "position": "10",
+      "number": "10",
+      "primary": true,
+      "citations": [
+        {
+          "url": "https://smb-pleven.com/wp-content/uploads/2026/03/Tema_4klas_2026_Az_sam_balgarche.pdf#page=2",
+          "roles": [
+            "question"
+          ],
+          "pages": [
+            2
+          ],
+          "label": "Аз съм българче, 4. клас, №10, с. 2",
+          "documentId": "666f18274e05a18fe1946fb4909cd1d98cbc58aa677859071aa589a8c60f9640"
+        },
+        {
+          "url": "https://smb-pleven.com/wp-content/uploads/2026/03/Tema_4klas_2026_Az_sam_balgarche.pdf#page=5",
+          "roles": [
+            "criteria"
+          ],
+          "pages": [
+            5
+          ],
+          "label": "Аз съм българче, 4. клас, №10, с. 5",
+          "documentId": "666f18274e05a18fe1946fb4909cd1d98cbc58aa677859071aa589a8c60f9640"
+        }
+      ],
+      "assessment": {
+        "basis": "official-criteria",
+        "mode": "human-assessment",
+        "answer": "Ако погледнем от много високо, можем да видим жената, полегнала на една страна с отворени очи, едното от които е езерото „Окото“.",
+        "maxPoints": 6,
+        "images": [
+          "asb-2026-g4-key10.png"
+        ]
+      }
+    },
+    {
+      "problemId": "ASB-2026-4-11",
+      "paperId": "ASB-2026-MAIN-4",
+      "position": "11",
+      "number": "11",
+      "primary": true,
+      "citations": [
+        {
+          "url": "https://smb-pleven.com/wp-content/uploads/2026/03/Tema_4klas_2026_Az_sam_balgarche.pdf#page=2",
+          "roles": [
+            "question"
+          ],
+          "pages": [
+            2
+          ],
+          "label": "Аз съм българче, 4. клас, №11, с. 2",
+          "documentId": "666f18274e05a18fe1946fb4909cd1d98cbc58aa677859071aa589a8c60f9640"
+        },
+        {
+          "url": "https://smb-pleven.com/wp-content/uploads/2026/03/Tema_4klas_2026_Az_sam_balgarche.pdf#page=5",
+          "roles": [
+            "example",
+            "criteria"
+          ],
+          "pages": [
+            5
+          ],
+          "label": "Аз съм българче, 4. клас, №11, с. 5",
+          "documentId": "666f18274e05a18fe1946fb4909cd1d98cbc58aa677859071aa589a8c60f9640"
+        }
+      ],
+      "assessment": {
+        "basis": "official-example",
+        "mode": "human-assessment",
+        "answer": "✓ тъжна;\n✓ скърбяща;\n✓ страдаща;\n✓ измъчваща се;\n✓ плачеща;\n✓ без желание за живот\n/Изразяване на лично мнение чрез отговор структуриран с думи в този контекст/",
+        "maxPoints": 8,
+        "images": [
+          "asb-2026-g4-key11.png"
+        ],
+        "criteria": [
+          {
+            "text": "/Изразяване на лично мнение чрез отговор структуриран с думи в този контекст/"
+          }
+        ]
+      }
+    },
+    {
+      "problemId": "ASB-2026-4-12",
+      "paperId": "ASB-2026-MAIN-4",
+      "position": "12",
+      "number": "12",
+      "primary": true,
+      "citations": [
+        {
+          "url": "https://smb-pleven.com/wp-content/uploads/2026/03/Tema_4klas_2026_Az_sam_balgarche.pdf#page=2",
+          "roles": [
+            "question"
+          ],
+          "pages": [
+            2
+          ],
+          "label": "Аз съм българче, 4. клас, №12, с. 2",
+          "documentId": "666f18274e05a18fe1946fb4909cd1d98cbc58aa677859071aa589a8c60f9640"
+        },
+        {
+          "url": "https://smb-pleven.com/wp-content/uploads/2026/03/Tema_4klas_2026_Az_sam_balgarche.pdf#page=5",
+          "roles": [
+            "key"
+          ],
+          "pages": [
+            5
+          ],
+          "label": "Аз съм българче, 4. клас, №12, с. 5",
+          "documentId": "666f18274e05a18fe1946fb4909cd1d98cbc58aa677859071aa589a8c60f9640"
+        }
+      ],
+      "assessment": {
+        "basis": "official-key",
+        "mode": "human-assessment",
+        "answer": "А",
+        "correctChoice": "А",
+        "maxPoints": 2,
+        "conflict": "The key selects А. The corresponding answer on page 2 is printed as „подпудително“. Confirm the intended wording before scoring."
+      }
+    },
+    {
+      "problemId": "ASB-2026-4-13",
+      "paperId": "ASB-2026-MAIN-4",
+      "position": "13",
+      "number": "13",
+      "primary": true,
+      "citations": [
+        {
+          "url": "https://smb-pleven.com/wp-content/uploads/2026/03/Tema_4klas_2026_Az_sam_balgarche.pdf#page=2",
+          "roles": [
+            "question"
+          ],
+          "pages": [
+            2
+          ],
+          "label": "Аз съм българче, 4. клас, №13, с. 2",
+          "documentId": "666f18274e05a18fe1946fb4909cd1d98cbc58aa677859071aa589a8c60f9640"
+        },
+        {
+          "url": "https://smb-pleven.com/wp-content/uploads/2026/03/Tema_4klas_2026_Az_sam_balgarche.pdf#page=5",
+          "roles": [
+            "key"
+          ],
+          "pages": [
+            5
+          ],
+          "label": "Аз съм българче, 4. клас, №13, с. 5",
+          "documentId": "666f18274e05a18fe1946fb4909cd1d98cbc58aa677859071aa589a8c60f9640"
+        }
+      ],
+      "assessment": {
+        "basis": "official-key",
+        "mode": "direct",
+        "answer": "В",
+        "correctChoice": "В",
+        "maxPoints": 2
+      }
+    },
+    {
+      "problemId": "ASB-2026-4-14",
+      "paperId": "ASB-2026-MAIN-4",
+      "position": "14",
+      "number": "14",
+      "primary": true,
+      "citations": [
+        {
+          "url": "https://smb-pleven.com/wp-content/uploads/2026/03/Tema_4klas_2026_Az_sam_balgarche.pdf#page=2",
+          "roles": [
+            "question"
+          ],
+          "pages": [
+            2
+          ],
+          "label": "Аз съм българче, 4. клас, №14, с. 2",
+          "documentId": "666f18274e05a18fe1946fb4909cd1d98cbc58aa677859071aa589a8c60f9640"
+        },
+        {
+          "url": "https://smb-pleven.com/wp-content/uploads/2026/03/Tema_4klas_2026_Az_sam_balgarche.pdf#page=5",
+          "roles": [
+            "key"
+          ],
+          "pages": [
+            5
+          ],
+          "label": "Аз съм българче, 4. клас, №14, с. 5",
+          "documentId": "666f18274e05a18fe1946fb4909cd1d98cbc58aa677859071aa589a8c60f9640"
+        }
+      ],
+      "assessment": {
+        "basis": "official-key",
+        "mode": "direct",
+        "answer": "Б",
+        "correctChoice": "Б",
+        "maxPoints": 2
+      }
+    },
+    {
+      "problemId": "ASB-2026-4-15",
+      "paperId": "ASB-2026-MAIN-4",
+      "position": "15",
+      "number": "15",
+      "primary": true,
+      "citations": [
+        {
+          "url": "https://smb-pleven.com/wp-content/uploads/2026/03/Tema_4klas_2026_Az_sam_balgarche.pdf#page=2",
+          "roles": [
+            "question"
+          ],
+          "pages": [
+            2
+          ],
+          "label": "Аз съм българче, 4. клас, №15, с. 2",
+          "documentId": "666f18274e05a18fe1946fb4909cd1d98cbc58aa677859071aa589a8c60f9640"
+        },
+        {
+          "url": "https://smb-pleven.com/wp-content/uploads/2026/03/Tema_4klas_2026_Az_sam_balgarche.pdf#page=6",
+          "roles": [
+            "key"
+          ],
+          "pages": [
+            6
+          ],
+          "label": "Аз съм българче, 4. клас, №15, с. 6",
+          "documentId": "666f18274e05a18fe1946fb4909cd1d98cbc58aa677859071aa589a8c60f9640"
+        }
+      ],
+      "assessment": {
+        "basis": "official-key",
+        "mode": "direct",
+        "answer": "В",
+        "correctChoice": "В",
+        "maxPoints": 2
+      }
+    },
+    {
+      "problemId": "ASB-2026-4-16",
+      "paperId": "ASB-2026-MAIN-4",
+      "position": "16",
+      "number": "16",
+      "primary": true,
+      "citations": [
+        {
+          "url": "https://smb-pleven.com/wp-content/uploads/2026/03/Tema_4klas_2026_Az_sam_balgarche.pdf#page=3",
+          "roles": [
+            "question"
+          ],
+          "pages": [
+            3
+          ],
+          "label": "Аз съм българче, 4. клас, №16, с. 3",
+          "documentId": "666f18274e05a18fe1946fb4909cd1d98cbc58aa677859071aa589a8c60f9640"
+        },
+        {
+          "url": "https://smb-pleven.com/wp-content/uploads/2026/03/Tema_4klas_2026_Az_sam_balgarche.pdf#page=6",
+          "roles": [
+            "key"
+          ],
+          "pages": [
+            6
+          ],
+          "label": "Аз съм българче, 4. клас, №16, с. 6",
+          "documentId": "666f18274e05a18fe1946fb4909cd1d98cbc58aa677859071aa589a8c60f9640"
+        }
+      ],
+      "assessment": {
+        "basis": "official-key",
+        "mode": "direct",
+        "answer": "А",
+        "correctChoice": "А",
+        "maxPoints": 2
+      }
+    },
+    {
+      "problemId": "ASB-2026-4-17",
+      "paperId": "ASB-2026-MAIN-4",
+      "position": "17",
+      "number": "17",
+      "primary": true,
+      "citations": [
+        {
+          "url": "https://smb-pleven.com/wp-content/uploads/2026/03/Tema_4klas_2026_Az_sam_balgarche.pdf#page=3",
+          "roles": [
+            "question"
+          ],
+          "pages": [
+            3
+          ],
+          "label": "Аз съм българче, 4. клас, №17, с. 3",
+          "documentId": "666f18274e05a18fe1946fb4909cd1d98cbc58aa677859071aa589a8c60f9640"
+        },
+        {
+          "url": "https://smb-pleven.com/wp-content/uploads/2026/03/Tema_4klas_2026_Az_sam_balgarche.pdf#page=6",
+          "roles": [
+            "key"
+          ],
+          "pages": [
+            6
+          ],
+          "label": "Аз съм българче, 4. клас, №17, с. 6",
+          "documentId": "666f18274e05a18fe1946fb4909cd1d98cbc58aa677859071aa589a8c60f9640"
+        }
+      ],
+      "assessment": {
+        "basis": "official-key",
+        "mode": "direct",
+        "answer": "Б",
+        "correctChoice": "Б",
+        "maxPoints": 2
+      }
+    },
+    {
+      "problemId": "ASB-2026-4-18",
+      "paperId": "ASB-2026-MAIN-4",
+      "position": "18",
+      "number": "18",
+      "primary": true,
+      "citations": [
+        {
+          "url": "https://smb-pleven.com/wp-content/uploads/2026/03/Tema_4klas_2026_Az_sam_balgarche.pdf#page=3",
+          "roles": [
+            "question"
+          ],
+          "pages": [
+            3
+          ],
+          "label": "Аз съм българче, 4. клас, №18, с. 3",
+          "documentId": "666f18274e05a18fe1946fb4909cd1d98cbc58aa677859071aa589a8c60f9640"
+        },
+        {
+          "url": "https://smb-pleven.com/wp-content/uploads/2026/03/Tema_4klas_2026_Az_sam_balgarche.pdf#page=6",
+          "roles": [
+            "key"
+          ],
+          "pages": [
+            6
+          ],
+          "label": "Аз съм българче, 4. клас, №18, с. 6",
+          "documentId": "666f18274e05a18fe1946fb4909cd1d98cbc58aa677859071aa589a8c60f9640"
+        }
+      ],
+      "assessment": {
+        "basis": "official-key",
+        "mode": "direct",
+        "answer": "Б",
+        "correctChoice": "Б",
+        "maxPoints": 2
+      }
+    },
+    {
+      "problemId": "ASB-2026-4-19",
+      "paperId": "ASB-2026-MAIN-4",
+      "position": "19",
+      "number": "19",
+      "primary": true,
+      "citations": [
+        {
+          "url": "https://smb-pleven.com/wp-content/uploads/2026/03/Tema_4klas_2026_Az_sam_balgarche.pdf#page=3",
+          "roles": [
+            "question"
+          ],
+          "pages": [
+            3
+          ],
+          "label": "Аз съм българче, 4. клас, №19, с. 3",
+          "documentId": "666f18274e05a18fe1946fb4909cd1d98cbc58aa677859071aa589a8c60f9640"
+        },
+        {
+          "url": "https://smb-pleven.com/wp-content/uploads/2026/03/Tema_4klas_2026_Az_sam_balgarche.pdf#page=6",
+          "roles": [
+            "key"
+          ],
+          "pages": [
+            6
+          ],
+          "label": "Аз съм българче, 4. клас, №19, с. 6",
+          "documentId": "666f18274e05a18fe1946fb4909cd1d98cbc58aa677859071aa589a8c60f9640"
+        }
+      ],
+      "assessment": {
+        "basis": "official-key",
+        "mode": "direct",
+        "answer": "Б",
+        "correctChoice": "Б",
+        "maxPoints": 2
+      }
+    },
+    {
+      "problemId": "ASB-2026-4-20",
+      "paperId": "ASB-2026-MAIN-4",
+      "position": "20",
+      "number": "20",
+      "primary": true,
+      "citations": [
+        {
+          "url": "https://smb-pleven.com/wp-content/uploads/2026/03/Tema_4klas_2026_Az_sam_balgarche.pdf#page=3",
+          "roles": [
+            "question"
+          ],
+          "pages": [
+            3
+          ],
+          "label": "Аз съм българче, 4. клас, №20, с. 3",
+          "documentId": "666f18274e05a18fe1946fb4909cd1d98cbc58aa677859071aa589a8c60f9640"
+        },
+        {
+          "url": "https://smb-pleven.com/wp-content/uploads/2026/03/Tema_4klas_2026_Az_sam_balgarche.pdf#page=6",
+          "roles": [
+            "key"
+          ],
+          "pages": [
+            6
+          ],
+          "label": "Аз съм българче, 4. клас, №20, с. 6",
+          "documentId": "666f18274e05a18fe1946fb4909cd1d98cbc58aa677859071aa589a8c60f9640"
+        }
+      ],
+      "assessment": {
+        "basis": "official-key",
+        "mode": "direct",
+        "answer": "В",
+        "correctChoice": "В",
+        "maxPoints": 2
+      }
+    },
+    {
+      "problemId": "ASB-2026-4-21",
+      "paperId": "ASB-2026-MAIN-4",
+      "position": "21",
+      "number": "21",
+      "primary": true,
+      "citations": [
+        {
+          "url": "https://smb-pleven.com/wp-content/uploads/2026/03/Tema_4klas_2026_Az_sam_balgarche.pdf#page=3",
+          "roles": [
+            "question"
+          ],
+          "pages": [
+            3
+          ],
+          "label": "Аз съм българче, 4. клас, №21, с. 3",
+          "documentId": "666f18274e05a18fe1946fb4909cd1d98cbc58aa677859071aa589a8c60f9640"
+        },
+        {
+          "url": "https://smb-pleven.com/wp-content/uploads/2026/03/Tema_4klas_2026_Az_sam_balgarche.pdf#page=6",
+          "roles": [
+            "key"
+          ],
+          "pages": [
+            6
+          ],
+          "label": "Аз съм българче, 4. клас, №21, с. 6",
+          "documentId": "666f18274e05a18fe1946fb4909cd1d98cbc58aa677859071aa589a8c60f9640"
+        }
+      ],
+      "assessment": {
+        "basis": "official-key",
+        "mode": "direct",
+        "answer": "Б",
+        "correctChoice": "Б",
+        "maxPoints": 2
+      }
+    },
+    {
+      "problemId": "ASB-2026-4-22",
+      "paperId": "ASB-2026-MAIN-4",
+      "position": "22",
+      "number": "22",
+      "primary": true,
+      "citations": [
+        {
+          "url": "https://smb-pleven.com/wp-content/uploads/2026/03/Tema_4klas_2026_Az_sam_balgarche.pdf#page=3",
+          "roles": [
+            "question"
+          ],
+          "pages": [
+            3
+          ],
+          "label": "Аз съм българче, 4. клас, №22, с. 3",
+          "documentId": "666f18274e05a18fe1946fb4909cd1d98cbc58aa677859071aa589a8c60f9640"
+        },
+        {
+          "url": "https://smb-pleven.com/wp-content/uploads/2026/03/Tema_4klas_2026_Az_sam_balgarche.pdf#page=6",
+          "roles": [
+            "key"
+          ],
+          "pages": [
+            6
+          ],
+          "label": "Аз съм българче, 4. клас, №22, с. 6",
+          "documentId": "666f18274e05a18fe1946fb4909cd1d98cbc58aa677859071aa589a8c60f9640"
+        }
+      ],
+      "assessment": {
+        "basis": "official-key",
+        "mode": "direct",
+        "answer": "А",
+        "correctChoice": "А",
+        "maxPoints": 2
+      }
+    },
+    {
+      "problemId": "ASB-2026-4-23",
+      "paperId": "ASB-2026-MAIN-4",
+      "position": "23",
+      "number": "23",
+      "primary": true,
+      "citations": [
+        {
+          "url": "https://smb-pleven.com/wp-content/uploads/2026/03/Tema_4klas_2026_Az_sam_balgarche.pdf#page=3",
+          "roles": [
+            "question"
+          ],
+          "pages": [
+            3
+          ],
+          "label": "Аз съм българче, 4. клас, №23, с. 3",
+          "documentId": "666f18274e05a18fe1946fb4909cd1d98cbc58aa677859071aa589a8c60f9640"
+        },
+        {
+          "url": "https://smb-pleven.com/wp-content/uploads/2026/03/Tema_4klas_2026_Az_sam_balgarche.pdf#page=6",
+          "roles": [
+            "key"
+          ],
+          "pages": [
+            6
+          ],
+          "label": "Аз съм българче, 4. клас, №23, с. 6",
+          "documentId": "666f18274e05a18fe1946fb4909cd1d98cbc58aa677859071aa589a8c60f9640"
+        }
+      ],
+      "assessment": {
+        "basis": "official-key",
+        "mode": "direct",
+        "answer": "В",
+        "correctChoice": "В",
+        "maxPoints": 2
+      }
+    },
+    {
+      "problemId": "ASB-2026-4-24",
+      "paperId": "ASB-2026-MAIN-4",
+      "position": "24",
+      "number": "24",
+      "primary": true,
+      "citations": [
+        {
+          "url": "https://smb-pleven.com/wp-content/uploads/2026/03/Tema_4klas_2026_Az_sam_balgarche.pdf#page=3",
+          "roles": [
+            "question"
+          ],
+          "pages": [
+            3
+          ],
+          "label": "Аз съм българче, 4. клас, №24, с. 3",
+          "documentId": "666f18274e05a18fe1946fb4909cd1d98cbc58aa677859071aa589a8c60f9640"
+        },
+        {
+          "url": "https://smb-pleven.com/wp-content/uploads/2026/03/Tema_4klas_2026_Az_sam_balgarche.pdf#page=6",
+          "roles": [
+            "key"
+          ],
+          "pages": [
+            6
+          ],
+          "label": "Аз съм българче, 4. клас, №24, с. 6",
+          "documentId": "666f18274e05a18fe1946fb4909cd1d98cbc58aa677859071aa589a8c60f9640"
+        }
+      ],
+      "assessment": {
+        "basis": "official-key",
+        "mode": "human-assessment",
+        "maxPoints": 12,
+        "requiredCount": 12,
+        "answer": "ВодопадЪТ, водопада, раЗпенените, карЙ, тъмнозелен,\nбрЪшлян, щасТлив, ~~със~~ / с, Овчари, не смееха,\nдоближАт, пЪтечката.",
+        "conflict": "The paper prints „краи“ on page 3. The fourth entry in the editing key on page 6 reads „карЙ“, reversing two letters. Preserve both forms pending an official correction.",
+        "note": "The key strikes through „със“ and supplies „с“. It gives a maximum of 12 points without a deduction rule.",
+        "images": [
+          "asb-2026-g4-key24.png"
+        ]
+      }
+    },
+    {
+      "problemId": "ASB-2026-4-25",
+      "paperId": "ASB-2026-MAIN-4",
+      "position": "25",
+      "number": "25",
+      "primary": true,
+      "citations": [
+        {
+          "url": "https://smb-pleven.com/wp-content/uploads/2026/03/Tema_4klas_2026_Az_sam_balgarche.pdf#page=4",
+          "roles": [
+            "question"
+          ],
+          "pages": [
+            4
+          ],
+          "label": "Аз съм българче, 4. клас, №25, с. 4",
+          "documentId": "666f18274e05a18fe1946fb4909cd1d98cbc58aa677859071aa589a8c60f9640"
+        },
+        {
+          "url": "https://smb-pleven.com/wp-content/uploads/2026/03/Tema_4klas_2026_Az_sam_balgarche.pdf#page=6",
+          "roles": [
+            "criteria"
+          ],
+          "pages": [
+            6
+          ],
+          "label": "Аз съм българче, 4. клас, №25, с. 6",
+          "documentId": "666f18274e05a18fe1946fb4909cd1d98cbc58aa677859071aa589a8c60f9640"
+        }
+      ],
+      "assessment": {
+        "basis": "official-criteria",
+        "mode": "human-assessment",
+        "answer": "1. Съответствие на създадения текст с картинките 2 т.\n2. Наличие на подходящо заглавие 2 т.\n3. Съответствие на създадения текст с предложените въпроси 4 т.\n4. Съответствие на създадения текст с опорните думи и изрази 4 т.\n5. Наличие на структуриран текст – начало, изложение и заключение 4 т.\n6. Наличие на логическа връзка между изреченията в създадения текст 2 т.\n7. Правилно определени граници на изреченията – главна буква в началото и подходящ препинателен знак в края 2 т.\n8. Уместна употреба на думите 2 т.\n9. Точност и яснота на изказа 2 т.",
+        "maxPoints": 24,
+        "criteria": [
+          {
+            "text": "Съответствие на създадения текст с картинките",
+            "points": 2
+          },
+          {
+            "text": "Наличие на подходящо заглавие",
+            "points": 2
+          },
+          {
+            "text": "Съответствие на създадения текст с предложените въпроси",
+            "points": 4
+          },
+          {
+            "text": "Съответствие на създадения текст с опорните думи и изрази",
+            "points": 4
+          },
+          {
+            "text": "Наличие на структуриран текст – начало, изложение и заключение",
+            "points": 4
+          },
+          {
+            "text": "Наличие на логическа връзка между изреченията в създадения текст",
+            "points": 2
+          },
+          {
+            "text": "Правилно определени граници на изреченията – главна буква в началото и подходящ препинателен знак в края",
+            "points": 2
+          },
+          {
+            "text": "Уместна употреба на думите",
+            "points": 2
+          },
+          {
+            "text": "Точност и яснота на изказа",
+            "points": 2
+          }
+        ],
+        "images": [
+          "asb-2026-g4-key25.png"
         ]
       }
     }

@@ -11,6 +11,12 @@ The Burgas school lists 2019 papers and answers for [grades 1–4](https://elinp
 
 Keep both grade records under `MAIN`. The two grade 1 positions in the register mark the known discrepancy. The remaining paper still needs a full review.
 
+## Additional originals for 2019
+
+The [grade 2 test](../../raw/OBR/2019/grade-2-paper.pdf#page=5) uses a picture and verse in task 16. In [grade 3](../../raw/OBR/2019/grade-3-paper.pdf#page=5), check the separate composition at 21 against the 20 test rows in the [key](../../raw/OBR/2019/grade-3-key.pdf). For [grade 4](../../raw/OBR/2019/grade-4-paper.pdf#page=5), keep the crow’s viewpoint instruction with the story on page 6. The [grade 5 test](../../raw/OBR/2019/grade-5-paper.pdf) and [retelling](../../raw/OBR/2019/grade-5-retelling.pdf) are separate documents.
+
+The [grade 6 key](../../raw/OBR/2019/grade-6-key.pdf) gives examples at 13, 16 and 25. Public verification blocked the linked test. Wait for the original prompts before creating positions.
+
 [Source survey](../survey.md) · [Paper register](../../sources/papers/OBR.json) · [Document inventory](../../sources/documents.json)
 
 [Source decisions](../../sources/scouting.json) · [Review queue](../tracking.json) · [Follow-up calendar](../events.json)

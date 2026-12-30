@@ -25,28 +25,6 @@
       "nextCheck": "2027-01-05"
     },
     {
-      "series": "AB",
-      "year": 2024,
-      "round": "MAIN",
-      "period": "March 2024",
-      "status": "incomplete",
-      "expectedPapers": null,
-      "note": "Look for the grade 3 key, especially the dependency between tasks 8 and 9. Also check the 2024/25 grade 1 materials.",
-      "url": "https://www.sbnu.org/testove/",
-      "nextCheck": "2027-01-06"
-    },
-    {
-      "series": "AB",
-      "year": 2025,
-      "round": "MAIN",
-      "period": "March 2025",
-      "status": "incomplete",
-      "expectedPapers": null,
-      "note": "Find the grade 1 marking guidance and check the colouring and word-building prompts against the paper.",
-      "url": "https://www.sbnu.org/testove/",
-      "nextCheck": "2027-01-06"
-    },
-    {
       "series": "SN",
       "year": 2026,
       "round": "FINAL",
@@ -58,26 +36,37 @@
       "nextCheck": "2027-01-07"
     },
     {
-      "series": "ASB",
-      "year": 2026,
+      "series": "AB",
+      "year": 2024,
       "round": "MAIN",
-      "period": "7 March 2026",
-      "status": "in-review",
-      "expectedPapers": 2,
-      "note": "Grade 3 reviewed. The reading subtotal is blank in the original. The six maxima add up to 30. Review the 2026 grade 4 paper against its own key next.",
-      "url": "https://smb-pleven.com/?page_id=421",
-      "nextCheck": "2027-01-04"
+      "period": "March 2024",
+      "status": "incomplete",
+      "expectedPapers": null,
+      "note": "Find the key for all 12 grade 3 tasks, including the recipe at 7, the acceptable phrases at 8 and their use in the sentence at 9.",
+      "url": "https://www.sbnu.org/testove/",
+      "nextCheck": "2027-01-06"
     },
     {
-      "series": "LYUB",
-      "year": 2026,
+      "series": "AB",
+      "year": 2025,
       "round": "MAIN",
-      "period": "10 February 2026",
-      "status": "in-review",
-      "expectedPapers": 12,
-      "note": "Reviewed grades 2, 7 and 11. Check the other nine grades. Seek clarification of grade 2 tasks 13 and 15 and grade 11 task 11. Look for writing criteria for grades 5–12, including grade 7 and 11 task 21.",
-      "url": "https://lyuboslovie2011.wixsite.com/sustezanie/blank-1",
-      "nextCheck": "2027-01-04"
+      "period": "March 2025",
+      "status": "incomplete",
+      "expectedPapers": null,
+      "note": "Find the official grade 1 marking guidance for tasks 1–11, including colouring and word building.",
+      "url": "https://www.sbnu.org/testove/",
+      "nextCheck": "2027-01-06"
+    },
+    {
+      "series": "SN",
+      "url": "https://www.edu.10knigi.org/bel/testove-i-temi-bel",
+      "note": "The grade 5 paper has 20 tasks. The organizer’s file name gives autumn 2025. Verify the sitting date and locate the matching answer key.",
+      "nextCheck": "2027-01-07",
+      "year": 2025,
+      "round": "FIRST",
+      "status": "incomplete",
+      "expectedPapers": null,
+      "period": "Autumn 2025, 2025/26 school year"
     }
   ]
 }

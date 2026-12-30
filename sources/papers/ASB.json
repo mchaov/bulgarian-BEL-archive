@@ -200,6 +200,1156 @@
         }
       ],
       "note": "The subtotal for questions 6–11 is blank. The six maxima add up to 30. The full paper adds up to 100."
+    },
+    {
+      "id": "ASB-2026-MAIN-4",
+      "year": 2026,
+      "roundCode": "MAIN",
+      "collectionIds": [
+        4
+      ],
+      "date": "2026-03-07",
+      "dateLabel": "07.03.2026 г.",
+      "title": "Състезание по български език и литература „Аз съм българче“ – 4. клас",
+      "credit": "СМБ – секция Плевен",
+      "documentIds": [
+        "666f18274e05a18fe1946fb4909cd1d98cbc58aa677859071aa589a8c60f9640"
+      ],
+      "urls": [
+        "https://smb-pleven.com/wp-content/uploads/2026/03/Tema_4klas_2026_Az_sam_balgarche.pdf"
+      ],
+      "positions": [
+        {
+          "position": "1",
+          "status": "published",
+          "problemId": "ASB-2026-4-01",
+          "question": "Аз съм българче, 4. клас, №1, с. 1",
+          "key": "Аз съм българче, 4. клас, №1, с. 5"
+        },
+        {
+          "position": "2",
+          "status": "published",
+          "problemId": "ASB-2026-4-02",
+          "question": "Аз съм българче, 4. клас, №2, с. 2",
+          "key": "Аз съм българче, 4. клас, №2, с. 5"
+        },
+        {
+          "position": "3",
+          "status": "published",
+          "problemId": "ASB-2026-4-03",
+          "question": "Аз съм българче, 4. клас, №3, с. 2",
+          "key": "Аз съм българче, 4. клас, №3, с. 5"
+        },
+        {
+          "position": "4",
+          "status": "published",
+          "problemId": "ASB-2026-4-04",
+          "question": "Аз съм българче, 4. клас, №4, с. 2",
+          "key": "Аз съм българче, 4. клас, №4, с. 5"
+        },
+        {
+          "position": "5",
+          "status": "published",
+          "problemId": "ASB-2026-4-05",
+          "question": "Аз съм българче, 4. клас, №5, с. 2",
+          "key": "Аз съм българче, 4. клас, №5, с. 5"
+        },
+        {
+          "position": "6",
+          "status": "published",
+          "problemId": "ASB-2026-4-06",
+          "question": "Аз съм българче, 4. клас, №6, с. 2",
+          "key": "Аз съм българче, 4. клас, №6, с. 5"
+        },
+        {
+          "position": "7",
+          "status": "published",
+          "problemId": "ASB-2026-4-07",
+          "question": "Аз съм българче, 4. клас, №7, с. 2",
+          "key": "Аз съм българче, 4. клас, №7, с. 5"
+        },
+        {
+          "position": "8",
+          "status": "published",
+          "problemId": "ASB-2026-4-08",
+          "question": "Аз съм българче, 4. клас, №8, с. 2",
+          "key": "Аз съм българче, 4. клас, №8, с. 5"
+        },
+        {
+          "position": "9",
+          "status": "published",
+          "problemId": "ASB-2026-4-09",
+          "question": "Аз съм българче, 4. клас, №9, с. 2",
+          "key": "Аз съм българче, 4. клас, №9, с. 5"
+        },
+        {
+          "position": "10",
+          "status": "published",
+          "problemId": "ASB-2026-4-10",
+          "question": "Аз съм българче, 4. клас, №10, с. 2",
+          "key": "Аз съм българче, 4. клас, №10, с. 5"
+        },
+        {
+          "position": "11",
+          "status": "published",
+          "problemId": "ASB-2026-4-11",
+          "question": "Аз съм българче, 4. клас, №11, с. 2",
+          "key": "Аз съм българче, 4. клас, №11, с. 5"
+        },
+        {
+          "position": "12",
+          "status": "published",
+          "problemId": "ASB-2026-4-12",
+          "question": "Аз съм българче, 4. клас, №12, с. 2",
+          "key": "Аз съм българче, 4. клас, №12, с. 5"
+        },
+        {
+          "position": "13",
+          "status": "published",
+          "problemId": "ASB-2026-4-13",
+          "question": "Аз съм българче, 4. клас, №13, с. 2",
+          "key": "Аз съм българче, 4. клас, №13, с. 5"
+        },
+        {
+          "position": "14",
+          "status": "published",
+          "problemId": "ASB-2026-4-14",
+          "question": "Аз съм българче, 4. клас, №14, с. 2",
+          "key": "Аз съм българче, 4. клас, №14, с. 5"
+        },
+        {
+          "position": "15",
+          "status": "published",
+          "problemId": "ASB-2026-4-15",
+          "question": "Аз съм българче, 4. клас, №15, с. 2",
+          "key": "Аз съм българче, 4. клас, №15, с. 6"
+        },
+        {
+          "position": "16",
+          "status": "published",
+          "problemId": "ASB-2026-4-16",
+          "question": "Аз съм българче, 4. клас, №16, с. 3",
+          "key": "Аз съм българче, 4. клас, №16, с. 6"
+        },
+        {
+          "position": "17",
+          "status": "published",
+          "problemId": "ASB-2026-4-17",
+          "question": "Аз съм българче, 4. клас, №17, с. 3",
+          "key": "Аз съм българче, 4. клас, №17, с. 6"
+        },
+        {
+          "position": "18",
+          "status": "published",
+          "problemId": "ASB-2026-4-18",
+          "question": "Аз съм българче, 4. клас, №18, с. 3",
+          "key": "Аз съм българче, 4. клас, №18, с. 6"
+        },
+        {
+          "position": "19",
+          "status": "published",
+          "problemId": "ASB-2026-4-19",
+          "question": "Аз съм българче, 4. клас, №19, с. 3",
+          "key": "Аз съм българче, 4. клас, №19, с. 6"
+        },
+        {
+          "position": "20",
+          "status": "published",
+          "problemId": "ASB-2026-4-20",
+          "question": "Аз съм българче, 4. клас, №20, с. 3",
+          "key": "Аз съм българче, 4. клас, №20, с. 6"
+        },
+        {
+          "position": "21",
+          "status": "published",
+          "problemId": "ASB-2026-4-21",
+          "question": "Аз съм българче, 4. клас, №21, с. 3",
+          "key": "Аз съм българче, 4. клас, №21, с. 6"
+        },
+        {
+          "position": "22",
+          "status": "published",
+          "problemId": "ASB-2026-4-22",
+          "question": "Аз съм българче, 4. клас, №22, с. 3",
+          "key": "Аз съм българче, 4. клас, №22, с. 6"
+        },
+        {
+          "position": "23",
+          "status": "published",
+          "problemId": "ASB-2026-4-23",
+          "question": "Аз съм българче, 4. клас, №23, с. 3",
+          "key": "Аз съм българче, 4. клас, №23, с. 6"
+        },
+        {
+          "position": "24",
+          "status": "published",
+          "problemId": "ASB-2026-4-24",
+          "question": "Аз съм българче, 4. клас, №24, с. 3",
+          "key": "Аз съм българче, 4. клас, №24, с. 6"
+        },
+        {
+          "position": "25",
+          "status": "published",
+          "problemId": "ASB-2026-4-25",
+          "question": "Аз съм българче, 4. клас, №25, с. 4",
+          "key": "Аз съм българче, 4. клас, №25, с. 6"
+        }
+      ],
+      "note": "The key prints 30 points for tasks 6–11 on page 5 and 100 overall on page 6. Check the printed forms at 12 and 24 against any later correction."
+    },
+    {
+      "id": "ASB-2023-MAIN-3",
+      "year": 2023,
+      "roundCode": "MAIN",
+      "collectionIds": [
+        3
+      ],
+      "date": "2023-03-12",
+      "dateLabel": "12.03.2023 г.",
+      "title": "Състезание по български език и литература „Аз съм българче“ – 3. клас",
+      "credit": "СМБ – секция Плевен",
+      "documentIds": [
+        "83de803cf4445ab5ee6aee57fc3a197c764bfb76aaddfde91c1620f96a858c1b"
+      ],
+      "urls": [
+        "https://smb-pleven.com/wp-content/uploads/2024/09/Az_sam_balgarche_3_klas_2023.pdf"
+      ],
+      "positions": [
+        {
+          "position": "1",
+          "status": "published",
+          "problemId": "ASB-2023-3-01",
+          "question": "Аз съм българче, 3. клас, №1, с. 1",
+          "key": "Аз съм българче, 3. клас, №1, с. 5"
+        },
+        {
+          "position": "2",
+          "status": "published",
+          "problemId": "ASB-2023-3-02",
+          "question": "Аз съм българче, 3. клас, №2, с. 1",
+          "key": "Аз съм българче, 3. клас, №2, с. 5"
+        },
+        {
+          "position": "3",
+          "status": "published",
+          "problemId": "ASB-2023-3-03",
+          "question": "Аз съм българче, 3. клас, №3, с. 2",
+          "key": "Аз съм българче, 3. клас, №3, с. 5"
+        },
+        {
+          "position": "4",
+          "status": "published",
+          "problemId": "ASB-2023-3-04",
+          "question": "Аз съм българче, 3. клас, №4, с. 2",
+          "key": "Аз съм българче, 3. клас, №4, с. 5"
+        },
+        {
+          "position": "5",
+          "status": "published",
+          "problemId": "ASB-2023-3-05",
+          "question": "Аз съм българче, 3. клас, №5, с. 2",
+          "key": "Аз съм българче, 3. клас, №5 (първи ред, епитети), с. 5"
+        },
+        {
+          "position": "6",
+          "status": "published",
+          "problemId": "ASB-2023-3-06",
+          "question": "Аз съм българче, 3. клас, №6, с. 2",
+          "key": "Аз съм българче, 3. клас, №5 (втори ред, сравнения към №6), с. 5"
+        },
+        {
+          "position": "7",
+          "status": "published",
+          "problemId": "ASB-2023-3-07",
+          "question": "Аз съм българче, 3. клас, №7, с. 2",
+          "key": "Аз съм българче, 3. клас, №7, с. 5"
+        },
+        {
+          "position": "8",
+          "status": "published",
+          "problemId": "ASB-2023-3-08",
+          "question": "Аз съм българче, 3. клас, №8, с. 2",
+          "key": "Аз съм българче, 3. клас, №8, с. 5"
+        },
+        {
+          "position": "9",
+          "status": "published",
+          "problemId": "ASB-2023-3-09",
+          "question": "Аз съм българче, 3. клас, №9, с. 2",
+          "key": "Аз съм българче, 3. клас, №9, с. 5"
+        },
+        {
+          "position": "10",
+          "status": "published",
+          "problemId": "ASB-2023-3-10",
+          "question": "Аз съм българче, 3. клас, №10, с. 2",
+          "key": "Аз съм българче, 3. клас, №10, с. 5"
+        },
+        {
+          "position": "11",
+          "status": "published",
+          "problemId": "ASB-2023-3-11",
+          "question": "Аз съм българче, 3. клас, №11, с. 2",
+          "key": "Аз съм българче, 3. клас, №11, с. 5"
+        },
+        {
+          "position": "12",
+          "status": "published",
+          "problemId": "ASB-2023-3-12",
+          "question": "Аз съм българче, 3. клас, №12, с. 2",
+          "key": "Аз съм българче, 3. клас, №12, с. 5"
+        },
+        {
+          "position": "13",
+          "status": "published",
+          "problemId": "ASB-2023-3-13",
+          "question": "Аз съм българче, 3. клас, №13, с. 3",
+          "key": "Аз съм българче, 3. клас, №13, с. 5"
+        },
+        {
+          "position": "14",
+          "status": "published",
+          "problemId": "ASB-2023-3-14",
+          "question": "Аз съм българче, 3. клас, №14, с. 3",
+          "key": "Аз съм българче, 3. клас, №14, с. 5"
+        },
+        {
+          "position": "15",
+          "status": "published",
+          "problemId": "ASB-2023-3-15",
+          "question": "Аз съм българче, 3. клас, №15, с. 3",
+          "key": "Аз съм българче, 3. клас, №15, с. 6"
+        },
+        {
+          "position": "16",
+          "status": "published",
+          "problemId": "ASB-2023-3-16",
+          "question": "Аз съм българче, 3. клас, №16, с. 3",
+          "key": "Аз съм българче, 3. клас, №16, с. 6"
+        },
+        {
+          "position": "17",
+          "status": "published",
+          "problemId": "ASB-2023-3-17",
+          "question": "Аз съм българче, 3. клас, №17, с. 3",
+          "key": "Аз съм българче, 3. клас, №17, с. 6"
+        },
+        {
+          "position": "18",
+          "status": "published",
+          "problemId": "ASB-2023-3-18",
+          "question": "Аз съм българче, 3. клас, №18, с. 3",
+          "key": "Аз съм българче, 3. клас, №18, с. 6"
+        },
+        {
+          "position": "19",
+          "status": "published",
+          "problemId": "ASB-2023-3-19",
+          "question": "Аз съм българче, 3. клас, №19, с. 4",
+          "key": "Аз съм българче, 3. клас, №19, с. 6"
+        },
+        {
+          "position": "20",
+          "status": "published",
+          "problemId": "ASB-2023-3-20",
+          "question": "Аз съм българче, 3. клас, №20, с. 4",
+          "key": "Аз съм българче, 3. клас, №20, с. 6"
+        },
+        {
+          "position": "21",
+          "status": "published",
+          "problemId": "ASB-2023-3-21",
+          "question": "Аз съм българче, 3. клас, №21, с. 4",
+          "key": "Аз съм българче, 3. клас, №21, с. 6"
+        },
+        {
+          "position": "22",
+          "status": "published",
+          "problemId": "ASB-2023-3-22",
+          "question": "Аз съм българче, 3. клас, №22, с. 4",
+          "key": "Аз съм българче, 3. клас, №22, с. 6, 7"
+        },
+        {
+          "position": "23",
+          "status": "published",
+          "problemId": "ASB-2023-3-23",
+          "question": "Аз съм българче, 3. клас, №23, с. 4",
+          "key": "Аз съм българче, 3. клас, №23, с. 7"
+        }
+      ],
+      "note": "The working time is 90 minutes. The key on page 7 prints a maximum of 65 points. The individual marks, counting the two rows labeled 5 separately, sum to 59. Confirm the discrepancy with the organizer. The paper does not credit the opening passage or the poem „Кален Калчо“."
+    },
+    {
+      "id": "ASB-2024-MAIN-3",
+      "year": 2024,
+      "roundCode": "MAIN",
+      "collectionIds": [
+        3
+      ],
+      "date": "2024-03-09",
+      "dateLabel": "09.03.2024 г.",
+      "title": "Състезание по български език и литература „Аз съм българче“ – 3. клас",
+      "credit": "СМБ – секция Плевен и НУ „Патриарх Евтимий-Плевен",
+      "documentIds": [
+        "b995920cf5d24f34b55f7291427596a15c1c4e985548bce940a5cfa462db385d"
+      ],
+      "urls": [
+        "https://smb-pleven.com/wp-content/uploads/2024/09/Az_sam_balgarche_3_klas_2024.pdf"
+      ],
+      "positions": [
+        {
+          "position": "1",
+          "status": "published",
+          "problemId": "ASB-2024-3-01",
+          "question": "Аз съм българче, 3. клас, №1, с. 1",
+          "key": "Аз съм българче, 3. клас, №1, с. 5"
+        },
+        {
+          "position": "2",
+          "status": "published",
+          "problemId": "ASB-2024-3-02",
+          "question": "Аз съм българче, 3. клас, №2, с. 1",
+          "key": "Аз съм българче, 3. клас, №2, с. 5"
+        },
+        {
+          "position": "3",
+          "status": "published",
+          "problemId": "ASB-2024-3-03",
+          "question": "Аз съм българче, 3. клас, №3, с. 1",
+          "key": "Аз съм българче, 3. клас, №3, с. 5"
+        },
+        {
+          "position": "4",
+          "status": "published",
+          "problemId": "ASB-2024-3-04",
+          "question": "Аз съм българче, 3. клас, №4, с. 1",
+          "key": "Аз съм българче, 3. клас, №4, с. 5"
+        },
+        {
+          "position": "5",
+          "status": "published",
+          "problemId": "ASB-2024-3-05",
+          "question": "Аз съм българче, 3. клас, №5, с. 1",
+          "key": "Аз съм българче, 3. клас, №5, с. 5"
+        },
+        {
+          "position": "6",
+          "status": "published",
+          "problemId": "ASB-2024-3-06",
+          "question": "Аз съм българче, 3. клас, №6, с. 1",
+          "key": "Аз съм българче, 3. клас, №6, с. 5"
+        },
+        {
+          "position": "7",
+          "status": "published",
+          "problemId": "ASB-2024-3-07",
+          "question": "Аз съм българче, 3. клас, №7, с. 3",
+          "key": "Аз съм българче, 3. клас, №7, с. 5"
+        },
+        {
+          "position": "8",
+          "status": "published",
+          "problemId": "ASB-2024-3-08",
+          "question": "Аз съм българче, 3. клас, №8, с. 3",
+          "key": "Аз съм българче, 3. клас, №8, с. 5"
+        },
+        {
+          "position": "9",
+          "status": "published",
+          "problemId": "ASB-2024-3-09",
+          "question": "Аз съм българче, 3. клас, №9, с. 3",
+          "key": "Аз съм българче, 3. клас, №9, с. 5"
+        },
+        {
+          "position": "10",
+          "status": "published",
+          "problemId": "ASB-2024-3-10",
+          "question": "Аз съм българче, 3. клас, №10, с. 3",
+          "key": "Аз съм българче, 3. клас, №10, с. 5"
+        },
+        {
+          "position": "11",
+          "status": "published",
+          "problemId": "ASB-2024-3-11",
+          "question": "Аз съм българче, 3. клас, №11, с. 3",
+          "key": "Аз съм българче, 3. клас, №11, с. 5"
+        },
+        {
+          "position": "12",
+          "status": "published",
+          "problemId": "ASB-2024-3-12",
+          "question": "Аз съм българче, 3. клас, №12, с. 3",
+          "key": "Аз съм българче, 3. клас, №12, с. 5"
+        },
+        {
+          "position": "13",
+          "status": "published",
+          "problemId": "ASB-2024-3-13",
+          "question": "Аз съм българче, 3. клас, №13, с. 3",
+          "key": "Аз съм българче, 3. клас, №13, с. 5"
+        },
+        {
+          "position": "14",
+          "status": "published",
+          "problemId": "ASB-2024-3-14",
+          "question": "Аз съм българче, 3. клас, №14, с. 3",
+          "key": "Аз съм българче, 3. клас, №14, с. 5"
+        },
+        {
+          "position": "15",
+          "status": "published",
+          "problemId": "ASB-2024-3-15",
+          "question": "Аз съм българче, 3. клас, №15, с. 3",
+          "key": "Аз съм българче, 3. клас, №15, с. 5"
+        },
+        {
+          "position": "16",
+          "status": "published",
+          "problemId": "ASB-2024-3-16",
+          "question": "Аз съм българче, 3. клас, №16, с. 3",
+          "key": "Аз съм българче, 3. клас, №16, с. 6"
+        },
+        {
+          "position": "17",
+          "status": "published",
+          "problemId": "ASB-2024-3-17",
+          "question": "Аз съм българче, 3. клас, №17, с. 4",
+          "key": "Аз съм българче, 3. клас, №17, с. 6"
+        },
+        {
+          "position": "18",
+          "status": "published",
+          "problemId": "ASB-2024-3-18",
+          "question": "Аз съм българче, 3. клас, №18, с. 4",
+          "key": "Аз съм българче, 3. клас, №18, с. 6"
+        },
+        {
+          "position": "19",
+          "status": "published",
+          "problemId": "ASB-2024-3-19",
+          "question": "Аз съм българче, 3. клас, №19, с. 4",
+          "key": "Аз съм българче, 3. клас, №19, с. 6"
+        },
+        {
+          "position": "20",
+          "status": "published",
+          "problemId": "ASB-2024-3-20",
+          "question": "Аз съм българче, 3. клас, №20, с. 4",
+          "key": "Аз съм българче, 3. клас, №20, с. 6"
+        },
+        {
+          "position": "21",
+          "status": "published",
+          "problemId": "ASB-2024-3-21",
+          "question": "Аз съм българче, 3. клас, №21, с. 4",
+          "key": "Аз съм българче, 3. клас, №21, с. 6"
+        },
+        {
+          "position": "22",
+          "status": "published",
+          "problemId": "ASB-2024-3-22",
+          "question": "Аз съм българче, 3. клас, №22, с. 4",
+          "key": "Аз съм българче, 3. клас, №22, с. 6"
+        },
+        {
+          "position": "23",
+          "status": "published",
+          "problemId": "ASB-2024-3-23",
+          "question": "Аз съм българче, 3. клас, №23, с. 4",
+          "key": "Аз съм българче, 3. клас, №23, с. 6"
+        },
+        {
+          "position": "24",
+          "status": "published",
+          "problemId": "ASB-2024-3-24",
+          "question": "Аз съм българче, 3. клас, №24, с. 4",
+          "key": "Аз съм българче, 3. клас, №24, с. 6"
+        }
+      ],
+      "note": "The working time is 90 minutes. The key on page 6 prints a maximum of 60 points."
+    },
+    {
+      "id": "ASB-2024-MAIN-4",
+      "year": 2024,
+      "roundCode": "MAIN",
+      "collectionIds": [
+        4
+      ],
+      "date": "2024-03-09",
+      "dateLabel": "09.03.2024 г.",
+      "title": "Състезание по български език и литература „Аз съм българче“ – 4. клас",
+      "credit": "СМБ – секция Плевен и НУ „Патриарх Евтимий-Плевен",
+      "documentIds": [
+        "c50ec84b6055a3242171799015a90a24c4ffd28a7115d1c95e21af08f07201fd",
+        "b995920cf5d24f34b55f7291427596a15c1c4e985548bce940a5cfa462db385d"
+      ],
+      "urls": [
+        "https://smb-pleven.com/wp-content/uploads/2024/09/Az_sam_bylgarche_4_klas_2024.pdf",
+        "https://smb-pleven.com/wp-content/uploads/2024/09/Az_sam_balgarche_3_klas_2024.pdf"
+      ],
+      "positions": [
+        {
+          "position": "1",
+          "status": "published",
+          "problemId": "ASB-2024-4-01",
+          "question": "Аз съм българче, 4. клас, №1, с. 1",
+          "key": "Аз съм българче, 4. клас, №1, с. 5"
+        },
+        {
+          "position": "2",
+          "status": "published",
+          "problemId": "ASB-2024-4-02",
+          "question": "Аз съм българче, 4. клас, №2, с. 1",
+          "key": "Аз съм българче, 4. клас, №2, с. 5"
+        },
+        {
+          "position": "3",
+          "status": "published",
+          "problemId": "ASB-2024-4-03",
+          "question": "Аз съм българче, 4. клас, №3, с. 1",
+          "key": "Аз съм българче, 4. клас, №3, с. 5"
+        },
+        {
+          "position": "4",
+          "status": "published",
+          "problemId": "ASB-2024-4-04",
+          "question": "Аз съм българче, 4. клас, №4, с. 1",
+          "key": "Аз съм българче, 4. клас, №4, с. 5"
+        },
+        {
+          "position": "5",
+          "status": "published",
+          "problemId": "ASB-2024-4-05",
+          "question": "Аз съм българче, 4. клас, №5, с. 1",
+          "key": "Аз съм българче, 4. клас, №5, с. 5"
+        },
+        {
+          "position": "6",
+          "status": "published",
+          "problemId": "ASB-2024-4-06",
+          "question": "Аз съм българче, 4. клас, №6, с. 1",
+          "key": "Аз съм българче, 4. клас, №6, с. 5"
+        },
+        {
+          "position": "7",
+          "status": "published",
+          "problemId": "ASB-2024-4-07",
+          "question": "Аз съм българче, 4. клас, №7, с. 3, 2",
+          "key": "Аз съм българче, 4. клас, №7, с. 5"
+        },
+        {
+          "position": "8",
+          "status": "published",
+          "problemId": "ASB-2024-4-08",
+          "question": "Аз съм българче, 4. клас, №8, с. 3, 2",
+          "key": "Аз съм българче, 4. клас, №8, с. 5"
+        },
+        {
+          "position": "9",
+          "status": "published",
+          "problemId": "ASB-2024-4-09",
+          "question": "Аз съм българче, 4. клас, №9, с. 3, 2",
+          "key": "Аз съм българче, 4. клас, №9, с. 5"
+        },
+        {
+          "position": "10",
+          "status": "published",
+          "problemId": "ASB-2024-4-10",
+          "question": "Аз съм българче, 4. клас, №10, с. 3, 2",
+          "key": "Аз съм българче, 4. клас, №10, с. 5"
+        },
+        {
+          "position": "11",
+          "status": "published",
+          "problemId": "ASB-2024-4-11",
+          "question": "Аз съм българче, 4. клас, №11, с. 3, 2",
+          "key": "Аз съм българче, 4. клас, №11, с. 5"
+        },
+        {
+          "position": "12",
+          "status": "duplicate",
+          "problemId": "ASB-2024-3-12",
+          "question": "Аз съм българче, 4. клас, №12, с. 3, 2",
+          "key": "Аз съм българче, 4. клас, №12, с. 5"
+        },
+        {
+          "position": "13",
+          "status": "published",
+          "problemId": "ASB-2024-4-13",
+          "question": "Аз съм българче, 4. клас, №13, с. 3, 2",
+          "key": "Аз съм българче, 4. клас, №13, с. 5"
+        },
+        {
+          "position": "14",
+          "status": "published",
+          "problemId": "ASB-2024-4-14",
+          "question": "Аз съм българче, 4. клас, №14, с. 3, 2",
+          "key": "Аз съм българче, 4. клас, №14, с. 5"
+        },
+        {
+          "position": "15",
+          "status": "published",
+          "problemId": "ASB-2024-4-15",
+          "question": "Аз съм българче, 4. клас, №15, с. 3, 2",
+          "key": "Аз съм българче, 4. клас, №15, с. 5"
+        },
+        {
+          "position": "16",
+          "status": "published",
+          "problemId": "ASB-2024-4-16",
+          "question": "Аз съм българче, 4. клас, №16, с. 3",
+          "key": "Аз съм българче, 4. клас, №16, с. 5"
+        },
+        {
+          "position": "17",
+          "status": "published",
+          "problemId": "ASB-2024-4-17",
+          "question": "Аз съм българче, 4. клас, №17, с. 4",
+          "key": "Аз съм българче, 4. клас, №17, с. 6"
+        },
+        {
+          "position": "18",
+          "status": "published",
+          "problemId": "ASB-2024-4-18",
+          "question": "Аз съм българче, 4. клас, №18, с. 4",
+          "key": "Аз съм българче, 4. клас, №18, с. 6"
+        },
+        {
+          "position": "19",
+          "status": "published",
+          "problemId": "ASB-2024-4-19",
+          "question": "Аз съм българче, 4. клас, №19, с. 4",
+          "key": "Аз съм българче, 4. клас, №19, с. 6"
+        },
+        {
+          "position": "20",
+          "status": "published",
+          "problemId": "ASB-2024-4-20",
+          "question": "Аз съм българче, 4. клас, №20, с. 4",
+          "key": "Аз съм българче, 4. клас, №20, с. 6"
+        },
+        {
+          "position": "21",
+          "status": "published",
+          "problemId": "ASB-2024-4-21",
+          "question": "Аз съм българче, 4. клас, №21, с. 4",
+          "key": "Аз съм българче, 4. клас, №21, с. 6"
+        },
+        {
+          "position": "22",
+          "status": "published",
+          "problemId": "ASB-2024-4-22",
+          "question": "Аз съм българче, 4. клас, №22, с. 4",
+          "key": "Аз съм българче, 4. клас, №22, с. 6"
+        },
+        {
+          "position": "23",
+          "status": "published",
+          "problemId": "ASB-2024-4-23",
+          "question": "Аз съм българче, 4. клас, №23, с. 4",
+          "key": "Аз съм българче, 4. клас, №23, с. 6"
+        },
+        {
+          "position": "24",
+          "status": "published",
+          "problemId": "ASB-2024-4-24",
+          "question": "Аз съм българче, 4. клас, №24, с. 4",
+          "key": "Аз съм българче, 4. клас, №24, с. 6"
+        }
+      ],
+      "note": "The working time is 90 minutes. The key on page 6 prints a maximum of 60 points. The reading texts and two shared instructions also appear in the grade 3 PDF. The biography prints „1977г.“ here and „1977 г.“ in grade 3. Grade 4 emphasizes the final sentence of the biography and shades the first paragraph of the story. Task 6 refers to the same sentence as task 5 and does not require the answer to task 5."
+    },
+    {
+      "id": "ASB-2025-MAIN-3",
+      "year": 2025,
+      "roundCode": "MAIN",
+      "collectionIds": [
+        3
+      ],
+      "date": "2025-03-08",
+      "dateLabel": "08.03.2025г.",
+      "title": "Състезание по български език и литература „Аз съм българче“ – 3. клас",
+      "credit": "СМБ – секция Плевен и НУ „Патриарх Евтимий“ - Плевен",
+      "documentIds": [
+        "a29dbacebc3272b8c3611a723b8c0e94f97a377a5cf9410a976e34d47186cedd"
+      ],
+      "urls": [
+        "https://smb-pleven.com/wp-content/uploads/2025/03/Tema_3.pdf"
+      ],
+      "positions": [
+        {
+          "position": "1",
+          "status": "published",
+          "problemId": "ASB-2025-3-01",
+          "question": "Аз съм българче, 3. клас, №1, с. 1, 5",
+          "key": "Аз съм българче, 3. клас, №1, с. 7"
+        },
+        {
+          "position": "2",
+          "status": "published",
+          "problemId": "ASB-2025-3-02",
+          "question": "Аз съм българче, 3. клас, №2, с. 1",
+          "key": "Аз съм българче, 3. клас, №2, с. 7"
+        },
+        {
+          "position": "3",
+          "status": "published",
+          "problemId": "ASB-2025-3-03",
+          "question": "Аз съм българче, 3. клас, №3, с. 1",
+          "key": "Аз съм българче, 3. клас, №3, с. 7"
+        },
+        {
+          "position": "4",
+          "status": "published",
+          "problemId": "ASB-2025-3-04",
+          "question": "Аз съм българче, 3. клас, №4, с. 1",
+          "key": "Аз съм българче, 3. клас, №4, с. 7"
+        },
+        {
+          "position": "5",
+          "status": "published",
+          "problemId": "ASB-2025-3-05",
+          "question": "Аз съм българче, 3. клас, №5, с. 1",
+          "key": "Аз съм българче, 3. клас, №5, с. 7"
+        },
+        {
+          "position": "6",
+          "status": "published",
+          "problemId": "ASB-2025-3-06",
+          "question": "Аз съм българче, 3. клас, №6, с. 1",
+          "key": "Аз съм българче, 3. клас, №6, с. 7"
+        },
+        {
+          "position": "7",
+          "status": "published",
+          "problemId": "ASB-2025-3-07",
+          "question": "Аз съм българче, 3. клас, №7, с. 1",
+          "key": "Аз съм българче, 3. клас, №7, с. 7"
+        },
+        {
+          "position": "8",
+          "status": "published",
+          "problemId": "ASB-2025-3-08",
+          "question": "Аз съм българче, 3. клас, №8, с. 2",
+          "key": "Аз съм българче, 3. клас, №8, с. 7"
+        },
+        {
+          "position": "9",
+          "status": "published",
+          "problemId": "ASB-2025-3-09",
+          "question": "Аз съм българче, 3. клас, №9, с. 2",
+          "key": "Аз съм българче, 3. клас, №9, с. 7"
+        },
+        {
+          "position": "10",
+          "status": "published",
+          "problemId": "ASB-2025-3-10",
+          "question": "Аз съм българче, 3. клас, №10, с. 2",
+          "key": "Аз съм българче, 3. клас, №10, с. 7"
+        },
+        {
+          "position": "11",
+          "status": "published",
+          "problemId": "ASB-2025-3-11",
+          "question": "Аз съм българче, 3. клас, №11, с. 2",
+          "key": "Аз съм българче, 3. клас, №11, с. 7"
+        },
+        {
+          "position": "12",
+          "status": "published",
+          "problemId": "ASB-2025-3-12",
+          "question": "Аз съм българче, 3. клас, №12, с. 2",
+          "key": "Аз съм българче, 3. клас, №12, с. 7"
+        },
+        {
+          "position": "13",
+          "status": "published",
+          "problemId": "ASB-2025-3-13",
+          "question": "Аз съм българче, 3. клас, №13, с. 2",
+          "key": "Аз съм българче, 3. клас, №13, с. 7"
+        },
+        {
+          "position": "14",
+          "status": "published",
+          "problemId": "ASB-2025-3-14",
+          "question": "Аз съм българче, 3. клас, №14, с. 3",
+          "key": "Аз съм българче, 3. клас, №14, с. 7"
+        },
+        {
+          "position": "15",
+          "status": "published",
+          "problemId": "ASB-2025-3-15",
+          "question": "Аз съм българче, 3. клас, №15, с. 3",
+          "key": "Аз съм българче, 3. клас, №15, с. 7"
+        },
+        {
+          "position": "16",
+          "status": "published",
+          "problemId": "ASB-2025-3-16",
+          "question": "Аз съм българче, 3. клас, №16, с. 3",
+          "key": "Аз съм българче, 3. клас, №16, с. 7"
+        },
+        {
+          "position": "17",
+          "status": "published",
+          "problemId": "ASB-2025-3-17",
+          "question": "Аз съм българче, 3. клас, №17, с. 3",
+          "key": "Аз съм българче, 3. клас, №17, с. 7"
+        },
+        {
+          "position": "18",
+          "status": "published",
+          "problemId": "ASB-2025-3-18",
+          "question": "Аз съм българче, 3. клас, №18, с. 4",
+          "key": "Аз съм българче, 3. клас, №18, с. 7"
+        },
+        {
+          "position": "19",
+          "status": "published",
+          "problemId": "ASB-2025-3-19",
+          "question": "Аз съм българче, 3. клас, №19, с. 4",
+          "key": "Аз съм българче, 3. клас, №19, с. 7"
+        },
+        {
+          "position": "20",
+          "status": "published",
+          "problemId": "ASB-2025-3-20",
+          "question": "Аз съм българче, 3. клас, №20, с. 4",
+          "key": "Аз съм българче, 3. клас, №20, с. 7"
+        },
+        {
+          "position": "21",
+          "status": "published",
+          "problemId": "ASB-2025-3-21",
+          "question": "Аз съм българче, 3. клас, №21, с. 4",
+          "key": "Аз съм българче, 3. клас, №21, с. 7"
+        },
+        {
+          "position": "22",
+          "status": "published",
+          "problemId": "ASB-2025-3-22",
+          "question": "Аз съм българче, 3. клас, №22, с. 4",
+          "key": "Аз съм българче, 3. клас, №22, с. 7"
+        },
+        {
+          "position": "23",
+          "status": "published",
+          "problemId": "ASB-2025-3-23",
+          "question": "Аз съм българче, 3. клас, №23, с. 4",
+          "key": "Аз съм българче, 3. клас, №23, с. 7"
+        },
+        {
+          "position": "24",
+          "status": "published",
+          "problemId": "ASB-2025-3-24",
+          "question": "Аз съм българче, 3. клас, №24, с. 4",
+          "key": "Аз съм българче, 3. клас, №24, с. 7"
+        },
+        {
+          "position": "25",
+          "status": "published",
+          "problemId": "ASB-2025-3-25",
+          "question": "Аз съм българче, 3. клас, №25, с. 4, 6",
+          "key": "Аз съм българче, 3. клас, №25, с. 7"
+        }
+      ],
+      "note": "The working time is 90 minutes. The separate answer form on pages 5–6 contains the editing passage for task 1. The key on page 7 prints a maximum of 100 points."
+    },
+    {
+      "id": "ASB-2025-MAIN-4",
+      "year": 2025,
+      "roundCode": "MAIN",
+      "collectionIds": [
+        4
+      ],
+      "date": "2025-03-08",
+      "dateLabel": "08.03.2025г.",
+      "title": "Състезание по български език и литература „Аз съм българче“ – 4. клас",
+      "credit": "СМБ – секция Плевен и НУ „Патриарх Евтимий“ - Плевен",
+      "documentIds": [
+        "85e86605c9b23a21f68af9190b7b4a17593d055193ccc7a4b09ea86d9df5eb0c"
+      ],
+      "urls": [
+        "https://smb-pleven.com/wp-content/uploads/2025/03/Tema_4.pdf"
+      ],
+      "positions": [
+        {
+          "position": "1",
+          "status": "published",
+          "problemId": "ASB-2025-4-01",
+          "question": "Аз съм българче, 4. клас, №1, с. 1, 4",
+          "key": "Аз съм българче, 4. клас, №1, с. 6"
+        },
+        {
+          "position": "2",
+          "status": "published",
+          "problemId": "ASB-2025-4-02",
+          "question": "Аз съм българче, 4. клас, №2, с. 1",
+          "key": "Аз съм българче, 4. клас, №2, с. 6"
+        },
+        {
+          "position": "3",
+          "status": "published",
+          "problemId": "ASB-2025-4-03",
+          "question": "Аз съм българче, 4. клас, №3, с. 1",
+          "key": "Аз съм българче, 4. клас, №3, с. 6"
+        },
+        {
+          "position": "4",
+          "status": "published",
+          "problemId": "ASB-2025-4-04",
+          "question": "Аз съм българче, 4. клас, №4, с. 1",
+          "key": "Аз съм българче, 4. клас, №4, с. 6"
+        },
+        {
+          "position": "5",
+          "status": "published",
+          "problemId": "ASB-2025-4-05",
+          "question": "Аз съм българче, 4. клас, №5, с. 1",
+          "key": "Аз съм българче, 4. клас, №5, с. 6"
+        },
+        {
+          "position": "6",
+          "status": "published",
+          "problemId": "ASB-2025-4-06",
+          "question": "Аз съм българче, 4. клас, №6, с. 1",
+          "key": "Аз съм българче, 4. клас, №6, с. 6"
+        },
+        {
+          "position": "7",
+          "status": "published",
+          "problemId": "ASB-2025-4-07",
+          "question": "Аз съм българче, 4. клас, №7, с. 1",
+          "key": "Аз съм българче, 4. клас, №7, с. 6"
+        },
+        {
+          "position": "8",
+          "status": "duplicate",
+          "problemId": "ASB-2024-3-19",
+          "question": "Аз съм българче, 4. клас, №8, с. 1",
+          "key": "Аз съм българче, 4. клас, №8, с. 6"
+        },
+        {
+          "position": "9",
+          "status": "published",
+          "problemId": "ASB-2025-4-09",
+          "question": "Аз съм българче, 4. клас, №9, с. 1",
+          "key": "Аз съм българче, 4. клас, №9, с. 6"
+        },
+        {
+          "position": "10",
+          "status": "published",
+          "problemId": "ASB-2025-4-10",
+          "question": "Аз съм българче, 4. клас, №10, с. 2",
+          "key": "Аз съм българче, 4. клас, №10, с. 6"
+        },
+        {
+          "position": "11",
+          "status": "published",
+          "problemId": "ASB-2025-4-11",
+          "question": "Аз съм българче, 4. клас, №11, с. 2",
+          "key": "Аз съм българче, 4. клас, №11, с. 6"
+        },
+        {
+          "position": "12",
+          "status": "published",
+          "problemId": "ASB-2025-4-12",
+          "question": "Аз съм българче, 4. клас, №12, с. 2",
+          "key": "Аз съм българче, 4. клас, №12, с. 6"
+        },
+        {
+          "position": "13",
+          "status": "published",
+          "problemId": "ASB-2025-4-13",
+          "question": "Аз съм българче, 4. клас, №13, с. 2",
+          "key": "Аз съм българче, 4. клас, №13, с. 6"
+        },
+        {
+          "position": "14",
+          "status": "published",
+          "problemId": "ASB-2025-4-14",
+          "question": "Аз съм българче, 4. клас, №14, с. 2",
+          "key": "Аз съм българче, 4. клас, №14, с. 6"
+        },
+        {
+          "position": "15",
+          "status": "published",
+          "problemId": "ASB-2025-4-15",
+          "question": "Аз съм българче, 4. клас, №15, с. 2, 3",
+          "key": "Аз съм българче, 4. клас, №15, с. 6"
+        },
+        {
+          "position": "16",
+          "status": "published",
+          "problemId": "ASB-2025-4-16",
+          "question": "Аз съм българче, 4. клас, №16, с. 3",
+          "key": "Аз съм българче, 4. клас, №16, с. 6"
+        },
+        {
+          "position": "17",
+          "status": "published",
+          "problemId": "ASB-2025-4-17",
+          "question": "Аз съм българче, 4. клас, №17, с. 3",
+          "key": "Аз съм българче, 4. клас, №17, с. 6"
+        },
+        {
+          "position": "18",
+          "status": "published",
+          "problemId": "ASB-2025-4-18",
+          "question": "Аз съм българче, 4. клас, №18, с. 3",
+          "key": "Аз съм българче, 4. клас, №18, с. 6"
+        },
+        {
+          "position": "19",
+          "status": "published",
+          "problemId": "ASB-2025-4-19",
+          "question": "Аз съм българче, 4. клас, №19, с. 3",
+          "key": "Аз съм българче, 4. клас, №19, с. 6"
+        },
+        {
+          "position": "20",
+          "status": "published",
+          "problemId": "ASB-2025-4-20",
+          "question": "Аз съм българче, 4. клас, №20, с. 3",
+          "key": "Аз съм българче, 4. клас, №20, с. 6"
+        },
+        {
+          "position": "21",
+          "status": "published",
+          "problemId": "ASB-2025-4-21",
+          "question": "Аз съм българче, 4. клас, №21, с. 3, 5",
+          "key": "Аз съм българче, 4. клас, №21, с. 6"
+        },
+        {
+          "position": "22",
+          "status": "published",
+          "problemId": "ASB-2025-4-22",
+          "question": "Аз съм българче, 4. клас, №22, с. 3",
+          "key": "Аз съм българче, 4. клас, №22, с. 6"
+        },
+        {
+          "position": "23",
+          "status": "published",
+          "problemId": "ASB-2025-4-23",
+          "question": "Аз съм българче, 4. клас, №23, с. 3",
+          "key": "Аз съм българче, 4. клас, №23, с. 6"
+        },
+        {
+          "position": "24",
+          "status": "published",
+          "problemId": "ASB-2025-4-24",
+          "question": "Аз съм българче, 4. клас, №24, с. 3",
+          "key": "Аз съм българче, 4. клас, №24, с. 6"
+        },
+        {
+          "position": "25",
+          "status": "published",
+          "problemId": "ASB-2025-4-25",
+          "question": "Аз съм българче, 4. клас, №25, с. 3, 5",
+          "key": "Аз съм българче, 4. клас, №25, с. 6"
+        }
+      ],
+      "note": "The working time is 90 minutes. The separate answer form on pages 4–5 contains the editing passage for task 1. The key on page 6 prints a maximum of 100 points."
     }
   ]
 }

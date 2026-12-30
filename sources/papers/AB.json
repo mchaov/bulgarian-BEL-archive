@@ -14,28 +14,100 @@
         "year": 2024,
         "month": 3
       },
+      "dateLabel": "03/2024 г.",
+      "title": "Аз и буквите – 3. клас",
+      "credit": "Сдружение на българските начални учители",
+      "note": "The grade 3 paper prints the month and year only. No official key or criteria were located in the organizer’s test archive, contest page or rules.",
+      "documentIds": [
+        "630b78f4c0be0622ed57161bbfa4e5570e0ec13275fbd60042c241b2aa0e5dbf"
+      ],
       "urls": [
         "https://www.sbnu.org/wp-content/uploads/2021/11/3.-AB-23-24.pdf"
       ],
-      "note": "The grade 3 PDF has no embedded answer key. The two linked tasks below are the known follow-ups, with the remaining numbering still to review. Seek the 2023/24 grade 3 key from СБНУ and check the whole paper, including the recipe.",
       "positions": [
         {
+          "position": "1",
+          "status": "published",
+          "problemId": "AB-2024-3-01",
+          "question": "Аз и буквите, 3. клас, №1, с. 1",
+          "note": "No official answer or marking criteria were found for the March 2024 grade 3 paper. The СБНУ PDF contains only the questions."
+        },
+        {
+          "position": "2",
+          "status": "published",
+          "problemId": "AB-2024-3-02",
+          "question": "Аз и буквите, 3. клас, №2, с. 2",
+          "note": "No official answer or marking criteria were found for the March 2024 grade 3 paper. The СБНУ PDF contains only the questions."
+        },
+        {
+          "position": "3",
+          "status": "published",
+          "problemId": "AB-2024-3-03",
+          "question": "Аз и буквите, 3. клас, №3, с. 2",
+          "note": "No official answer or marking criteria were found for the March 2024 grade 3 paper. The СБНУ PDF contains only the questions."
+        },
+        {
+          "position": "4",
+          "status": "published",
+          "problemId": "AB-2024-3-04",
+          "question": "Аз и буквите, 3. клас, №4, с. 2",
+          "note": "No official answer or marking criteria were found for the March 2024 grade 3 paper. The СБНУ PDF contains only the questions."
+        },
+        {
+          "position": "5",
+          "status": "published",
+          "problemId": "AB-2024-3-05",
+          "question": "Аз и буквите, 3. клас, №5, с. 2",
+          "note": "No official answer or marking criteria were found for the March 2024 grade 3 paper. The СБНУ PDF contains only the questions."
+        },
+        {
+          "position": "6",
+          "status": "published",
+          "problemId": "AB-2024-3-06",
+          "question": "Аз и буквите, 3. клас, №6, с. 3",
+          "note": "No official answer or marking criteria were found for the March 2024 grade 3 paper. The СБНУ PDF contains only the questions."
+        },
+        {
+          "position": "7",
+          "status": "published",
+          "problemId": "AB-2024-3-07",
+          "question": "Аз и буквите, 3. клас, №7, с. 3",
+          "note": "No official answer or marking criteria were found for the March 2024 grade 3 paper. The СБНУ PDF contains only the questions."
+        },
+        {
           "position": "8",
-          "status": "missing-key",
-          "reason": "The grade 3 PDF supplies the task but no key for the phrase the pupil produces.",
-          "next": "Locate the organizer’s key or criteria for acceptable phrases and preserve the link to task 9.",
-          "checkedUrls": [
-            "https://www.sbnu.org/wp-content/uploads/2021/11/3.-AB-23-24.pdf"
-          ]
+          "status": "published",
+          "problemId": "AB-2024-3-08",
+          "question": "Аз и буквите, 3. клас, №8, с. 3",
+          "note": "No official marking guidance was found for acceptable adjectives. Task 9 uses one of the pupil’s phrases from this task."
         },
         {
           "position": "9",
-          "status": "missing-key",
-          "reason": "The task reuses the pupil’s phrase from 8. The PDF supplies no grading rule for that dependency.",
-          "next": "Find the grade 3 marking guidance for the linked pair and verify whether alternative phrases are allowed.",
-          "checkedUrls": [
-            "https://www.sbnu.org/wp-content/uploads/2021/11/3.-AB-23-24.pdf"
-          ]
+          "status": "published",
+          "problemId": "AB-2024-3-09",
+          "question": "Аз и буквите, 3. клас, №9, с. 4",
+          "note": "No official criteria were found for the sentence or for alternatives based on the phrase the pupil produced in task 8."
+        },
+        {
+          "position": "10",
+          "status": "published",
+          "problemId": "AB-2024-3-10",
+          "question": "Аз и буквите, 3. клас, №10, с. 4",
+          "note": "No official answer or marking criteria were found for the March 2024 grade 3 paper. The СБНУ PDF contains only the questions."
+        },
+        {
+          "position": "11",
+          "status": "published",
+          "problemId": "AB-2024-3-11",
+          "question": "Аз и буквите, 3. клас, №11, с. 4",
+          "note": "No official answer or marking criteria were found for the March 2024 grade 3 paper. The СБНУ PDF contains only the questions."
+        },
+        {
+          "position": "12",
+          "status": "published",
+          "problemId": "AB-2024-3-12",
+          "question": "Аз и буквите, 3. клас, №12, с. 4",
+          "note": "No official answer or marking criteria were found for the March 2024 grade 3 paper. The СБНУ PDF contains only the questions."
         }
       ]
     },
@@ -50,11 +122,95 @@
         "year": 2025,
         "month": 3
       },
+      "dateLabel": "03/2025 г.",
+      "title": "Аз и буквите – 1. клас",
+      "credit": "Сдружение на българските начални учители",
+      "note": "The grade 1 paper prints the month and year only. No official key or criteria were located in the organizer’s test archive, contest page or rules.",
+      "documentIds": [
+        "3b87c29308825ac791a672aca8574fc4c8b64e2de87a2ff4fe687def65dd5f27"
+      ],
       "urls": [
         "https://www.sbnu.org/wp-content/uploads/2025/06/1.-Az-i-bukvite-24-2025.pdf"
       ],
-      "note": "The grade 1 paper contains colouring and word building. Its PDF includes no key and the full numbering has yet to be recorded. Check the 2024/25 grade 1 archive for a separate answer sheet. Verify all numbers and the original illustrations.",
-      "positions": []
+      "positions": [
+        {
+          "position": "1",
+          "status": "published",
+          "problemId": "AB-2025-1-01",
+          "question": "Аз и буквите, 1. клас, №1, с. 1",
+          "note": "No official answer or marking criteria were found for the March 2025 grade 1 paper. The СБНУ PDF contains only the questions."
+        },
+        {
+          "position": "2",
+          "status": "published",
+          "problemId": "AB-2025-1-02",
+          "question": "Аз и буквите, 1. клас, №2, с. 1",
+          "note": "No official answer or marking criteria were found for the March 2025 grade 1 paper. The СБНУ PDF contains only the questions."
+        },
+        {
+          "position": "3",
+          "status": "published",
+          "problemId": "AB-2025-1-03",
+          "question": "Аз и буквите, 1. клас, №3, с. 1",
+          "note": "No official answer or marking criteria were found for the March 2025 grade 1 paper. The СБНУ PDF contains only the questions."
+        },
+        {
+          "position": "4",
+          "status": "published",
+          "problemId": "AB-2025-1-04",
+          "question": "Аз и буквите, 1. клас, №4, с. 2",
+          "note": "No official answer or marking criteria were found for the March 2025 grade 1 paper. The СБНУ PDF contains only the questions."
+        },
+        {
+          "position": "5",
+          "status": "published",
+          "problemId": "AB-2025-1-05",
+          "question": "Аз и буквите, 1. клас, №5, с. 2",
+          "note": "No official answer or marking criteria were found for the March 2025 grade 1 paper. The СБНУ PDF contains only the questions."
+        },
+        {
+          "position": "6",
+          "status": "published",
+          "problemId": "AB-2025-1-06",
+          "question": "Аз и буквите, 1. клас, №6, с. 2",
+          "note": "No official answer or marking criteria were found for the March 2025 grade 1 paper. The СБНУ PDF contains only the questions."
+        },
+        {
+          "position": "7",
+          "status": "published",
+          "problemId": "AB-2025-1-07",
+          "question": "Аз и буквите, 1. клас, №7, с. 3",
+          "note": "No official answer or marking criteria were found for the March 2025 grade 1 paper. The СБНУ PDF contains only the questions."
+        },
+        {
+          "position": "8",
+          "status": "published",
+          "problemId": "AB-2025-1-08",
+          "question": "Аз и буквите, 1. клас, №8, с. 3",
+          "note": "No official answer or marking criteria were found for the March 2025 grade 1 paper. The СБНУ PDF contains only the questions."
+        },
+        {
+          "position": "9",
+          "status": "published",
+          "problemId": "AB-2025-1-09",
+          "question": "Аз и буквите, 1. клас, №9, с. 4",
+          "note": "No official answer or marking criteria were found for the March 2025 grade 1 paper. The СБНУ PDF contains only the questions."
+        },
+        {
+          "position": "10",
+          "status": "published",
+          "problemId": "AB-2025-1-10",
+          "question": "Аз и буквите, 1. клас, №10, с. 4",
+          "note": "No official answer or marking criteria were found for the March 2025 grade 1 paper. The СБНУ PDF contains only the questions."
+        },
+        {
+          "position": "11",
+          "status": "published",
+          "problemId": "AB-2025-1-11",
+          "question": "Аз и буквите, 1. клас, №11, с. 4",
+          "note": "No official answer or marking criteria were found for the March 2025 grade 1 paper. The СБНУ PDF contains only the questions."
+        }
+      ]
     }
   ]
 }

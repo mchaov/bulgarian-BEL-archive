@@ -16,6 +16,19 @@ For grade 2, check whether the organizer clarified the request for 12 words in t
 
 For grades 5–12, row 21 only identifies a writing task. Look for separate marking guidance. Grade 4 has [unweighted criteria for task 24](https://12eb4234-485a-f966-005b-9883c552e5bf.filesusr.com/ugd/817b84_ce59fa314a304401910dc81e9271de99.pdf#page=4), which belong to that task alone.
 
+## Earlier bundles
+
+The [document inventory](../../sources/documents.json) lists 19 additional paper and key pairs from November 2013 through 2025, including the first PDF page for each grade in both files. Use the event year on the paper. The first and second rounds in a single school year can fall in different calendar years. The April 2013 pair still needs direct inspection.
+
+The [2021 bundle](../../raw/LYUB/2021/grades-1-12-papers.pdf) contains several dates. Match the [key](../../raw/LYUB/2021/grades-1-12-keys.pdf) by grade.
+
+| Grade | First PDF page | Printed date |
+| --- | --- | --- |
+| 1–4, 7, 8, 12 | 1, 6, 10, 14, 30, 36, 57 | 17 February 2021 |
+| 5, 10 | 18, 46 | 24 February 2021 |
+| 6, 9 | 24, 41 | 8 March 2021 |
+| 11 | 52 | „24 ФЕВРУРИ 2021 г.“. Check the month against an organizer notice. |
+
 [Source survey](../survey.md) · [Paper register](../../sources/papers/LYUB.json) · [Document inventory](../../sources/documents.json)
 
 [Source decisions](../../sources/scouting.json) · [Review queue](../tracking.json) · [Follow-up calendar](../events.json)

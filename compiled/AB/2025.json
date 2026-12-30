@@ -1,0 +1,528 @@
+{
+  "$schema": "../../schemas/edition.schema.json",
+  "version": 1,
+  "language": "bg",
+  "competitionId": "AB",
+  "year": 2025,
+  "materials": [
+    {
+      "id": "AB-2025-MAIN-1-spring",
+      "text": "Навън е прекрасен пролетен ден. Иво и Емо играят на двора с червена топка. На дървото са кацнали три врабчета.",
+      "pages": [
+        3
+      ],
+      "documentId": "3b87c29308825ac791a672aca8574fc4c8b64e2de87a2ff4fe687def65dd5f27"
+    }
+  ],
+  "problems": [
+    {
+      "id": "AB-2025-1-01",
+      "title": "Попълване на липсваща буква в три думи",
+      "statement": "Допълни липсващата буква, за да образуваш дума.\nт__пка    М__рия    д__рво",
+      "skills": [
+        "spelling"
+      ],
+      "responseType": "completion",
+      "images": [
+        "ab-2025-g1-letters.png"
+      ]
+    },
+    {
+      "id": "AB-2025-1-02",
+      "title": "Оцветяване на отговора на гатанка",
+      "statement": "Прочети гатанката. Оцвети верния отговор.\n\nВ червена торбичка, златни парички.\nЩо е то?",
+      "skills": [
+        "reading",
+        "genres"
+      ],
+      "responseType": "marking",
+      "images": [
+        "ab-2025-g1-riddle.png"
+      ]
+    },
+    {
+      "id": "AB-2025-1-03",
+      "title": "Брой на сричките в четири думи",
+      "statement": "Колко са сричките в думите? Запиши в квадратчето.\nсладолед    балон    папагал    петел",
+      "skills": [
+        "phonetics"
+      ],
+      "responseType": "completion",
+      "images": [
+        "ab-2025-g1-syllables.png"
+      ]
+    },
+    {
+      "id": "AB-2025-1-04",
+      "title": "Верига от названия на животни",
+      "statement": "От последната буква на всяка дума образувай нова дума.\n□□□□ → □□□□ → □□□□ → □□□□□□□ → г а р в а н",
+      "skills": [
+        "vocabulary",
+        "spelling"
+      ],
+      "responseType": "completion",
+      "images": [
+        "ab-2025-g1-animal-chain.png"
+      ]
+    },
+    {
+      "id": "AB-2025-1-05",
+      "title": "Нови думи чрез промяна на първата буква",
+      "statement": "Ако промениш само първата буква от дадената дума, ще получиш нова. Напиши я.\nтом →\nвар →\nжал →",
+      "skills": [
+        "vocabulary",
+        "spelling"
+      ],
+      "responseType": "completion",
+      "images": [
+        "ab-2025-g1-first-letter.png"
+      ]
+    },
+    {
+      "id": "AB-2025-1-06",
+      "title": "Две думи с букви от „РИСУНКА“",
+      "statement": "С някои от буквите на дадената дума образувай две нови думи.\nРИСУНКА\n1.\n2.",
+      "skills": [
+        "vocabulary",
+        "spelling"
+      ],
+      "responseType": "short",
+      "images": [
+        "ab-2025-g1-drawing.png"
+      ]
+    },
+    {
+      "id": "AB-2025-1-07",
+      "title": "Пролетна игра на двора",
+      "statement": "Отговори на въпросите към текста.\n\nПрез кой сезон се случва историята?\nА. есен\nБ. лято\nВ. пролет\n\nНа дървото са кацнали:\nА. три лястовици\nБ. три гълъба\nВ. три врабчета\n\nКакъв цвят е топката на децата?\nА. зелен\nБ. червен\nВ. черен",
+      "skills": [
+        "reading"
+      ],
+      "responseType": "marking",
+      "materialIds": [
+        "AB-2025-MAIN-1-spring"
+      ],
+      "images": [
+        "ab-2025-g1-spring.png"
+      ]
+    },
+    {
+      "id": "AB-2025-1-08",
+      "title": "Брой думи в изреченията за Ива",
+      "statement": "Преброй думите във всяко изречение.\nОгради, както е показано.\n\n3  4  ⑤    През пролетта Ива полива цветята.\n1  2  3    Ива полива.\n3  4  5    Ива полива цветята.\n3  4  5    Ива полива цветята сама.",
+      "skills": [
+        "syntax"
+      ],
+      "responseType": "marking",
+      "images": [
+        "ab-2025-g1-word-count.png"
+      ]
+    },
+    {
+      "id": "AB-2025-1-09",
+      "title": "Подреждане на думи в изречения за приказка и книжка",
+      "statement": "Подреди думите в изречения.\n\nпрочете, приказка, Ани\n\nкнижка, Мария, си купи\n\nе, Приказката, интересна, много",
+      "skills": [
+        "syntax"
+      ],
+      "responseType": "ordering",
+      "images": [
+        "ab-2025-g1-sentences.png"
+      ]
+    },
+    {
+      "id": "AB-2025-1-10",
+      "title": "Избор на последна буква в четири думи",
+      "statement": "Огради вярната буква в думите.\nшокола т/д    вла к/г    мармала т/д    лъ в/ф",
+      "skills": [
+        "spelling",
+        "phonetics"
+      ],
+      "responseType": "marking",
+      "images": [
+        "ab-2025-g1-last-letter.png"
+      ]
+    },
+    {
+      "id": "AB-2025-1-11",
+      "title": "Вярно изписано изречение с предлог",
+      "statement": "Кое изречение е написано вярно? Огради.",
+      "skills": [
+        "spelling",
+        "syntax"
+      ],
+      "responseType": "choice",
+      "images": [
+        "ab-2025-g1-question-mark.png"
+      ],
+      "choices": [
+        {
+          "label": "А",
+          "text": "Отивам на училище с Соня."
+        },
+        {
+          "label": "Б",
+          "text": "Милена играе със кукла."
+        },
+        {
+          "label": "В",
+          "text": "Ирена живее във Варна."
+        }
+      ]
+    }
+  ],
+  "appearances": [
+    {
+      "problemId": "AB-2025-1-01",
+      "paperId": "AB-2025-MAIN-1",
+      "position": "1",
+      "number": "1",
+      "primary": true,
+      "citations": [
+        {
+          "url": "https://www.sbnu.org/wp-content/uploads/2025/06/1.-Az-i-bukvite-24-2025.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "pages": [
+            1
+          ],
+          "label": "Аз и буквите, 1. клас, №1, с. 1",
+          "documentId": "3b87c29308825ac791a672aca8574fc4c8b64e2de87a2ff4fe687def65dd5f27"
+        }
+      ],
+      "assessment": {
+        "basis": "unavailable",
+        "mode": "human-assessment",
+        "note": "No official answer or marking criteria were found for the March 2025 grade 1 paper. The СБНУ PDF contains only the questions.",
+        "checkedUrls": [
+          "https://www.sbnu.org/wp-content/uploads/2025/06/1.-Az-i-bukvite-24-2025.pdf",
+          "https://www.sbnu.org/testove/",
+          "https://www.sbnu.org/az-i-bukvite/",
+          "https://www.sbnu.org/za-uchiteli-i-roditeli/reglament/"
+        ],
+        "missingEvidence": "Official answers or marking criteria for the March 2025 grade 1 paper."
+      }
+    },
+    {
+      "problemId": "AB-2025-1-02",
+      "paperId": "AB-2025-MAIN-1",
+      "position": "2",
+      "number": "2",
+      "primary": true,
+      "citations": [
+        {
+          "url": "https://www.sbnu.org/wp-content/uploads/2025/06/1.-Az-i-bukvite-24-2025.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "pages": [
+            1
+          ],
+          "label": "Аз и буквите, 1. клас, №2, с. 1",
+          "documentId": "3b87c29308825ac791a672aca8574fc4c8b64e2de87a2ff4fe687def65dd5f27"
+        }
+      ],
+      "assessment": {
+        "basis": "unavailable",
+        "mode": "human-assessment",
+        "note": "No official answer or marking criteria were found for the March 2025 grade 1 paper. The СБНУ PDF contains only the questions.",
+        "checkedUrls": [
+          "https://www.sbnu.org/wp-content/uploads/2025/06/1.-Az-i-bukvite-24-2025.pdf",
+          "https://www.sbnu.org/testove/",
+          "https://www.sbnu.org/az-i-bukvite/",
+          "https://www.sbnu.org/za-uchiteli-i-roditeli/reglament/"
+        ],
+        "missingEvidence": "Official answers or marking criteria for the March 2025 grade 1 paper."
+      }
+    },
+    {
+      "problemId": "AB-2025-1-03",
+      "paperId": "AB-2025-MAIN-1",
+      "position": "3",
+      "number": "3",
+      "primary": true,
+      "citations": [
+        {
+          "url": "https://www.sbnu.org/wp-content/uploads/2025/06/1.-Az-i-bukvite-24-2025.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "pages": [
+            1
+          ],
+          "label": "Аз и буквите, 1. клас, №3, с. 1",
+          "documentId": "3b87c29308825ac791a672aca8574fc4c8b64e2de87a2ff4fe687def65dd5f27"
+        }
+      ],
+      "assessment": {
+        "basis": "unavailable",
+        "mode": "human-assessment",
+        "note": "No official answer or marking criteria were found for the March 2025 grade 1 paper. The СБНУ PDF contains only the questions.",
+        "checkedUrls": [
+          "https://www.sbnu.org/wp-content/uploads/2025/06/1.-Az-i-bukvite-24-2025.pdf",
+          "https://www.sbnu.org/testove/",
+          "https://www.sbnu.org/az-i-bukvite/",
+          "https://www.sbnu.org/za-uchiteli-i-roditeli/reglament/"
+        ],
+        "missingEvidence": "Official answers or marking criteria for the March 2025 grade 1 paper."
+      }
+    },
+    {
+      "problemId": "AB-2025-1-04",
+      "paperId": "AB-2025-MAIN-1",
+      "position": "4",
+      "number": "4",
+      "primary": true,
+      "citations": [
+        {
+          "url": "https://www.sbnu.org/wp-content/uploads/2025/06/1.-Az-i-bukvite-24-2025.pdf#page=2",
+          "roles": [
+            "question"
+          ],
+          "pages": [
+            2
+          ],
+          "label": "Аз и буквите, 1. клас, №4, с. 2",
+          "documentId": "3b87c29308825ac791a672aca8574fc4c8b64e2de87a2ff4fe687def65dd5f27"
+        }
+      ],
+      "assessment": {
+        "basis": "unavailable",
+        "mode": "human-assessment",
+        "note": "No official answer or marking criteria were found for the March 2025 grade 1 paper. The СБНУ PDF contains only the questions.",
+        "checkedUrls": [
+          "https://www.sbnu.org/wp-content/uploads/2025/06/1.-Az-i-bukvite-24-2025.pdf",
+          "https://www.sbnu.org/testove/",
+          "https://www.sbnu.org/az-i-bukvite/",
+          "https://www.sbnu.org/za-uchiteli-i-roditeli/reglament/"
+        ],
+        "missingEvidence": "Official answers or marking criteria for the March 2025 grade 1 paper."
+      }
+    },
+    {
+      "problemId": "AB-2025-1-05",
+      "paperId": "AB-2025-MAIN-1",
+      "position": "5",
+      "number": "5",
+      "primary": true,
+      "citations": [
+        {
+          "url": "https://www.sbnu.org/wp-content/uploads/2025/06/1.-Az-i-bukvite-24-2025.pdf#page=2",
+          "roles": [
+            "question"
+          ],
+          "pages": [
+            2
+          ],
+          "label": "Аз и буквите, 1. клас, №5, с. 2",
+          "documentId": "3b87c29308825ac791a672aca8574fc4c8b64e2de87a2ff4fe687def65dd5f27"
+        }
+      ],
+      "assessment": {
+        "basis": "unavailable",
+        "mode": "human-assessment",
+        "note": "No official answer or marking criteria were found for the March 2025 grade 1 paper. The СБНУ PDF contains only the questions.",
+        "checkedUrls": [
+          "https://www.sbnu.org/wp-content/uploads/2025/06/1.-Az-i-bukvite-24-2025.pdf",
+          "https://www.sbnu.org/testove/",
+          "https://www.sbnu.org/az-i-bukvite/",
+          "https://www.sbnu.org/za-uchiteli-i-roditeli/reglament/"
+        ],
+        "missingEvidence": "Official answers or marking criteria for the March 2025 grade 1 paper."
+      }
+    },
+    {
+      "problemId": "AB-2025-1-06",
+      "paperId": "AB-2025-MAIN-1",
+      "position": "6",
+      "number": "6",
+      "primary": true,
+      "citations": [
+        {
+          "url": "https://www.sbnu.org/wp-content/uploads/2025/06/1.-Az-i-bukvite-24-2025.pdf#page=2",
+          "roles": [
+            "question"
+          ],
+          "pages": [
+            2
+          ],
+          "label": "Аз и буквите, 1. клас, №6, с. 2",
+          "documentId": "3b87c29308825ac791a672aca8574fc4c8b64e2de87a2ff4fe687def65dd5f27"
+        }
+      ],
+      "assessment": {
+        "basis": "unavailable",
+        "mode": "human-assessment",
+        "note": "No official answer or marking criteria were found for the March 2025 grade 1 paper. The СБНУ PDF contains only the questions.",
+        "checkedUrls": [
+          "https://www.sbnu.org/wp-content/uploads/2025/06/1.-Az-i-bukvite-24-2025.pdf",
+          "https://www.sbnu.org/testove/",
+          "https://www.sbnu.org/az-i-bukvite/",
+          "https://www.sbnu.org/za-uchiteli-i-roditeli/reglament/"
+        ],
+        "missingEvidence": "Official answers or marking criteria for the March 2025 grade 1 paper."
+      }
+    },
+    {
+      "problemId": "AB-2025-1-07",
+      "paperId": "AB-2025-MAIN-1",
+      "position": "7",
+      "number": "7",
+      "primary": true,
+      "citations": [
+        {
+          "url": "https://www.sbnu.org/wp-content/uploads/2025/06/1.-Az-i-bukvite-24-2025.pdf#page=3",
+          "roles": [
+            "question"
+          ],
+          "pages": [
+            3
+          ],
+          "label": "Аз и буквите, 1. клас, №7, с. 3",
+          "documentId": "3b87c29308825ac791a672aca8574fc4c8b64e2de87a2ff4fe687def65dd5f27"
+        }
+      ],
+      "assessment": {
+        "basis": "unavailable",
+        "mode": "human-assessment",
+        "note": "No official answer or marking criteria were found for the March 2025 grade 1 paper. The СБНУ PDF contains only the questions.",
+        "checkedUrls": [
+          "https://www.sbnu.org/wp-content/uploads/2025/06/1.-Az-i-bukvite-24-2025.pdf",
+          "https://www.sbnu.org/testove/",
+          "https://www.sbnu.org/az-i-bukvite/",
+          "https://www.sbnu.org/za-uchiteli-i-roditeli/reglament/"
+        ],
+        "missingEvidence": "Official answers or marking criteria for the March 2025 grade 1 paper."
+      }
+    },
+    {
+      "problemId": "AB-2025-1-08",
+      "paperId": "AB-2025-MAIN-1",
+      "position": "8",
+      "number": "8",
+      "primary": true,
+      "citations": [
+        {
+          "url": "https://www.sbnu.org/wp-content/uploads/2025/06/1.-Az-i-bukvite-24-2025.pdf#page=3",
+          "roles": [
+            "question"
+          ],
+          "pages": [
+            3
+          ],
+          "label": "Аз и буквите, 1. клас, №8, с. 3",
+          "documentId": "3b87c29308825ac791a672aca8574fc4c8b64e2de87a2ff4fe687def65dd5f27"
+        }
+      ],
+      "assessment": {
+        "basis": "unavailable",
+        "mode": "human-assessment",
+        "note": "No official answer or marking criteria were found for the March 2025 grade 1 paper. The СБНУ PDF contains only the questions.",
+        "checkedUrls": [
+          "https://www.sbnu.org/wp-content/uploads/2025/06/1.-Az-i-bukvite-24-2025.pdf",
+          "https://www.sbnu.org/testove/",
+          "https://www.sbnu.org/az-i-bukvite/",
+          "https://www.sbnu.org/za-uchiteli-i-roditeli/reglament/"
+        ],
+        "missingEvidence": "Official answers or marking criteria for the March 2025 grade 1 paper."
+      }
+    },
+    {
+      "problemId": "AB-2025-1-09",
+      "paperId": "AB-2025-MAIN-1",
+      "position": "9",
+      "number": "9",
+      "primary": true,
+      "citations": [
+        {
+          "url": "https://www.sbnu.org/wp-content/uploads/2025/06/1.-Az-i-bukvite-24-2025.pdf#page=4",
+          "roles": [
+            "question"
+          ],
+          "pages": [
+            4
+          ],
+          "label": "Аз и буквите, 1. клас, №9, с. 4",
+          "documentId": "3b87c29308825ac791a672aca8574fc4c8b64e2de87a2ff4fe687def65dd5f27"
+        }
+      ],
+      "assessment": {
+        "basis": "unavailable",
+        "mode": "human-assessment",
+        "note": "No official answer or marking criteria were found for the March 2025 grade 1 paper. The СБНУ PDF contains only the questions.",
+        "checkedUrls": [
+          "https://www.sbnu.org/wp-content/uploads/2025/06/1.-Az-i-bukvite-24-2025.pdf",
+          "https://www.sbnu.org/testove/",
+          "https://www.sbnu.org/az-i-bukvite/",
+          "https://www.sbnu.org/za-uchiteli-i-roditeli/reglament/"
+        ],
+        "missingEvidence": "Official answers or marking criteria for the March 2025 grade 1 paper."
+      }
+    },
+    {
+      "problemId": "AB-2025-1-10",
+      "paperId": "AB-2025-MAIN-1",
+      "position": "10",
+      "number": "10",
+      "primary": true,
+      "citations": [
+        {
+          "url": "https://www.sbnu.org/wp-content/uploads/2025/06/1.-Az-i-bukvite-24-2025.pdf#page=4",
+          "roles": [
+            "question"
+          ],
+          "pages": [
+            4
+          ],
+          "label": "Аз и буквите, 1. клас, №10, с. 4",
+          "documentId": "3b87c29308825ac791a672aca8574fc4c8b64e2de87a2ff4fe687def65dd5f27"
+        }
+      ],
+      "assessment": {
+        "basis": "unavailable",
+        "mode": "human-assessment",
+        "note": "No official answer or marking criteria were found for the March 2025 grade 1 paper. The СБНУ PDF contains only the questions.",
+        "checkedUrls": [
+          "https://www.sbnu.org/wp-content/uploads/2025/06/1.-Az-i-bukvite-24-2025.pdf",
+          "https://www.sbnu.org/testove/",
+          "https://www.sbnu.org/az-i-bukvite/",
+          "https://www.sbnu.org/za-uchiteli-i-roditeli/reglament/"
+        ],
+        "missingEvidence": "Official answers or marking criteria for the March 2025 grade 1 paper."
+      }
+    },
+    {
+      "problemId": "AB-2025-1-11",
+      "paperId": "AB-2025-MAIN-1",
+      "position": "11",
+      "number": "11",
+      "primary": true,
+      "citations": [
+        {
+          "url": "https://www.sbnu.org/wp-content/uploads/2025/06/1.-Az-i-bukvite-24-2025.pdf#page=4",
+          "roles": [
+            "question"
+          ],
+          "pages": [
+            4
+          ],
+          "label": "Аз и буквите, 1. клас, №11, с. 4",
+          "documentId": "3b87c29308825ac791a672aca8574fc4c8b64e2de87a2ff4fe687def65dd5f27"
+        }
+      ],
+      "assessment": {
+        "basis": "unavailable",
+        "mode": "human-assessment",
+        "note": "No official answer or marking criteria were found for the March 2025 grade 1 paper. The СБНУ PDF contains only the questions.",
+        "checkedUrls": [
+          "https://www.sbnu.org/wp-content/uploads/2025/06/1.-Az-i-bukvite-24-2025.pdf",
+          "https://www.sbnu.org/testove/",
+          "https://www.sbnu.org/az-i-bukvite/",
+          "https://www.sbnu.org/za-uchiteli-i-roditeli/reglament/"
+        ],
+        "missingEvidence": "Official answers or marking criteria for the March 2025 grade 1 paper."
+      }
+    }
+  ]
+}

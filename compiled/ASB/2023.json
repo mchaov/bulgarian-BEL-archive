@@ -1,0 +1,1656 @@
+{
+  "$schema": "../../schemas/edition.schema.json",
+  "version": 1,
+  "language": "bg",
+  "competitionId": "ASB",
+  "year": 2023,
+  "materials": [
+    {
+      "id": "ASB-2023-MAIN-3-lisko",
+      "pages": [
+        1
+      ],
+      "text": "***<u>Прочети текста и отговори на въпросите след него.</u>***\n\n... По чистото синьо небе се появи блед самотен облак - като кораб с платна! Лиско внезапно си спомни за морето, за делфините, за Прочутия Ленив Рак, за Сребърния кефал, за Глагоабазубадуза и най-вече за делфинчето Мони. Нито Домби, нито Димби, нито Мокси – помисли си лисичето – имат каквато и да е представа за морето. И какво прави, че не ги поведе по течението на реката? Всяка река свършва своя път в морето... Но после отново го обхвана тревогата за Димби, а и корабът с платната изчезна, раздроби се на парчета като след корабокрушение.\n\n<u>Марийка закрещя. Тримата изпонаскачаха. Маймунката висеше на опашката си на най-високия клон и се люлееше като махало. Лиско, Домби и Мокси се развикаха от радост, махалото им отвърна с крясък, скочи на друг клон, люшна се и тупна пред краката им.</u>\n\n- Да я хванем! – извика Лиско.\n\nМоже би маймунката искаше точно това – да я гонят. Приятелите бягаха, скачаха, къде не се мятаха, но Марийка им се изплъзваше ловко, прескачаше ги, спираше до тях, изчакваше, предизвикваше и в последния момент винаги се изплъзваше. Три пъти мина под Мокси, това отчая магарето и той се отказа първи. Втори напусна гонитбата Домби, отпусна се запъхтян на тревата и махна с ръка.\n\n- Безсмислено е! – отсече задъхано Лиско и седна до него.\n\n**Марийка се смееше от дървото и може би им се подиграваше на своя маймунски език, а накрая спокойно слезе на земята и подскочи върху рамото на Лиско. Хитрото лисиче дори не посегна, знаеше, че в последните мигове ще хване въздуха** и после все пак посегна, защото не можеше да не посегне, тъй като маймунката вече го прегръщаше и целуваше, а Домби и Мокси викаха \"ура“.\n\nЛиско взе маймунката в лапите си, а тя протегна ръчичката си и му подаде часовника на Димби...",
+      "documentId": "83de803cf4445ab5ee6aee57fc3a197c764bfb76aaddfde91c1620f96a858c1b",
+      "images": [
+        "asb-2023-g3-story.png"
+      ]
+    },
+    {
+      "id": "ASB-2023-MAIN-3-language",
+      "pages": [
+        2
+      ],
+      "text": "***<u>Огради буквата пред верния отговор!</u>***",
+      "documentId": "83de803cf4445ab5ee6aee57fc3a197c764bfb76aaddfde91c1620f96a858c1b",
+      "images": [
+        "asb-2023-g3-instruction.png"
+      ]
+    }
+  ],
+  "problems": [
+    {
+      "id": "ASB-2023-3-01",
+      "title": "Герои в разказа за Лиско и Марийка",
+      "skills": [
+        "reading",
+        "characters"
+      ],
+      "statement": "Кои са героите в текста? Запиши.",
+      "responseType": "short",
+      "materialIds": [
+        "ASB-2023-MAIN-3-lisko"
+      ],
+      "images": [
+        "asb-2023-g3-q1.png"
+      ]
+    },
+    {
+      "id": "ASB-2023-3-02",
+      "title": "Причина за желанието на Лиско да пътува с кораб",
+      "skills": [
+        "reading",
+        "characters"
+      ],
+      "statement": "Кое провокира желанието на Лиско да тръгне с кораб по реката?",
+      "responseType": "choice",
+      "choices": [
+        {
+          "label": "а",
+          "text": "всяка река стига до море;"
+        },
+        {
+          "label": "б",
+          "text": "иска да поведе приятелите си;"
+        },
+        {
+          "label": "в",
+          "text": "никой от приятелите му не знае какво е море."
+        }
+      ],
+      "materialIds": [
+        "ASB-2023-MAIN-3-lisko"
+      ]
+    },
+    {
+      "id": "ASB-2023-3-03",
+      "title": "Причина за отказа от пътешествието",
+      "skills": [
+        "reading",
+        "characters"
+      ],
+      "statement": "Защо се отказва от пътешествието?",
+      "responseType": "choice",
+      "choices": [
+        {
+          "label": "а",
+          "text": "корабът с платната изчезва, раздробява се на парчета;"
+        },
+        {
+          "label": "б",
+          "text": "тревожи се за Димби;"
+        },
+        {
+          "label": "в",
+          "text": "споменът за морето е негов, а не на приятелите му."
+        }
+      ],
+      "materialIds": [
+        "ASB-2023-MAIN-3-lisko"
+      ]
+    },
+    {
+      "id": "ASB-2023-3-04",
+      "title": "Защо Лиско посяга към маймунката",
+      "skills": [
+        "reading",
+        "characters"
+      ],
+      "statement": "Защо Лиско все пак посяга към маймунката?",
+      "responseType": "choice",
+      "choices": [
+        {
+          "label": "а",
+          "text": "защото Домби и Мокси викаха „ура“;"
+        },
+        {
+          "label": "б",
+          "text": "защото не можеше да не посегне;"
+        },
+        {
+          "label": "в",
+          "text": "защото маймунката го прегръщаше и целуваше."
+        }
+      ],
+      "materialIds": [
+        "ASB-2023-MAIN-3-lisko"
+      ]
+    },
+    {
+      "id": "ASB-2023-3-05",
+      "title": "Епитети към небето и облака",
+      "skills": [
+        "reading",
+        "devices"
+      ],
+      "statement": "Извади епитетите от първото изречение.",
+      "responseType": "short",
+      "materialIds": [
+        "ASB-2023-MAIN-3-lisko"
+      ],
+      "images": [
+        "asb-2023-g3-q5.png"
+      ]
+    },
+    {
+      "id": "ASB-2023-3-06",
+      "title": "Сравненията в разказа за Лиско",
+      "skills": [
+        "reading",
+        "devices"
+      ],
+      "statement": "Препиши сравненията от текста.",
+      "responseType": "short",
+      "materialIds": [
+        "ASB-2023-MAIN-3-lisko"
+      ],
+      "images": [
+        "asb-2023-g3-q6.png"
+      ]
+    },
+    {
+      "id": "ASB-2023-3-07",
+      "title": "Правопис на „блясък“, „подарък“ и „дързък“",
+      "skills": [
+        "spelling"
+      ],
+      "statement": "На кой ред всички думи са написани правилно?",
+      "responseType": "choice",
+      "choices": [
+        {
+          "label": "а",
+          "text": "блясък, подарък, дързък;"
+        },
+        {
+          "label": "б",
+          "text": "бодър, щедар, мъдър;"
+        },
+        {
+          "label": "в",
+          "text": "рекал, цопнал, паднал."
+        }
+      ],
+      "materialIds": [
+        "ASB-2023-MAIN-3-language"
+      ]
+    },
+    {
+      "id": "ASB-2023-3-08",
+      "title": "Правопис на съществителни имена",
+      "skills": [
+        "spelling",
+        "morphology"
+      ],
+      "statement": "На кой ред всички съществителни имена са записани правилно?",
+      "responseType": "choice",
+      "choices": [
+        {
+          "label": "а",
+          "text": "граничар, пързалка, стакло;"
+        },
+        {
+          "label": "б",
+          "text": "шушукане, бърборене, кукуригане;"
+        },
+        {
+          "label": "в",
+          "text": "къщурка, тънцуване, тъмница."
+        }
+      ],
+      "materialIds": [
+        "ASB-2023-MAIN-3-language"
+      ]
+    },
+    {
+      "id": "ASB-2023-3-09",
+      "title": "Разпознаване на правописна грешка в три реда думи",
+      "skills": [
+        "spelling"
+      ],
+      "statement": "На кой ред откриваш дума, в която е допусната правописна грешка?",
+      "responseType": "choice",
+      "choices": [
+        {
+          "label": "а",
+          "text": "чаршаф, картоф, шкаф;"
+        },
+        {
+          "label": "б",
+          "text": "залез, сладолед, вход;"
+        },
+        {
+          "label": "в",
+          "text": "молив, самолед, строг."
+        }
+      ],
+      "materialIds": [
+        "ASB-2023-MAIN-3-language"
+      ]
+    },
+    {
+      "id": "ASB-2023-3-10",
+      "title": "Откриване на дума с две правописни грешки",
+      "skills": [
+        "spelling"
+      ],
+      "statement": "На кой ред откриваш дума, при която са допуснати две правописни грешки?",
+      "responseType": "choice",
+      "choices": [
+        {
+          "label": "а",
+          "text": "пръст, текст, мос;"
+        },
+        {
+          "label": "б",
+          "text": "блъгодарнос, новост, местност;"
+        },
+        {
+          "label": "в",
+          "text": "футболист, тръкторист, машинист."
+        }
+      ],
+      "materialIds": [
+        "ASB-2023-MAIN-3-language"
+      ]
+    },
+    {
+      "id": "ASB-2023-3-11",
+      "title": "Правопис на „колибка“, „таралежче“ и „ризка“",
+      "skills": [
+        "spelling"
+      ],
+      "statement": "На кой ред всички думи са записани правилно?",
+      "responseType": "choice",
+      "choices": [
+        {
+          "label": "а",
+          "text": "колибка, таралежче, ризка;"
+        },
+        {
+          "label": "б",
+          "text": "целувка, блузка, загатка;"
+        },
+        {
+          "label": "в",
+          "text": "копче, плотче , залифче."
+        }
+      ],
+      "materialIds": [
+        "ASB-2023-MAIN-3-language"
+      ]
+    },
+    {
+      "id": "ASB-2023-3-12",
+      "title": "Дума с грешка в правописа на „щ“",
+      "skills": [
+        "spelling"
+      ],
+      "statement": "На кой ред ИМА дума, при която е допусната правописна грешка?",
+      "responseType": "choice",
+      "choices": [
+        {
+          "label": "а",
+          "text": "свещник, хищник, помощник;"
+        },
+        {
+          "label": "б",
+          "text": "нощ, свещ, площ;"
+        },
+        {
+          "label": "в",
+          "text": "щангистка, кощница, нощница."
+        }
+      ],
+      "materialIds": [
+        "ASB-2023-MAIN-3-language"
+      ]
+    },
+    {
+      "id": "ASB-2023-3-13",
+      "title": "Степенуване на прилагателни имена",
+      "skills": [
+        "morphology"
+      ],
+      "statement": "Къде могат да се степенуват всички думи?",
+      "responseType": "choice",
+      "choices": [
+        {
+          "label": "а",
+          "text": "цветен, компютърен, бъбрив;"
+        },
+        {
+          "label": "б",
+          "text": "цветен, описателен, настолен;"
+        },
+        {
+          "label": "в",
+          "text": "очарователен, зъл, млад."
+        }
+      ],
+      "materialIds": [
+        "ASB-2023-MAIN-3-language"
+      ]
+    },
+    {
+      "id": "ASB-2023-3-14",
+      "title": "Поправяне на сгрешени прилагателни с „н“ и „нн“",
+      "skills": [
+        "editing",
+        "spelling"
+      ],
+      "statement": "Открий кои думи от дадените са сгрешени и ги запиши правилно.\n\nстранна, обикновенна, скъпоцено, постоянна, районно, вдъхновенна, искренни",
+      "responseType": "correction",
+      "images": [
+        "asb-2023-g3-q14.png"
+      ]
+    },
+    {
+      "id": "ASB-2023-3-15",
+      "title": "Липсваща част на речта в последното изречение за Лиско",
+      "skills": [
+        "reading",
+        "morphology"
+      ],
+      "statement": "Коя част на речта липсва в последното изречение на текста? Огради буквата пред верния отговор.",
+      "responseType": "choice",
+      "choices": [
+        {
+          "label": "а",
+          "text": "съществително име;"
+        },
+        {
+          "label": "б",
+          "text": "прилагателно име;"
+        },
+        {
+          "label": "в",
+          "text": "глагол."
+        }
+      ],
+      "materialIds": [
+        "ASB-2023-MAIN-3-lisko"
+      ]
+    },
+    {
+      "id": "ASB-2023-3-16",
+      "title": "Род на словосъчетания от откъса за маймунката",
+      "skills": [
+        "reading",
+        "morphology"
+      ],
+      "statement": "От оцветената част на текста извади словосъчетанията, образувани от съществително и прилагателно име. Определете рода им.",
+      "responseType": "short",
+      "materialIds": [
+        "ASB-2023-MAIN-3-lisko"
+      ],
+      "images": [
+        "asb-2023-g3-q16.png"
+      ]
+    },
+    {
+      "id": "ASB-2023-3-17",
+      "title": "Корен, представка и сродна дума за подчертаните глаголи",
+      "skills": [
+        "reading",
+        "word-formation"
+      ],
+      "statement": "От подчертаната част на текста извади в първата колона на таблицата думите с представки и срещу всяка от тях в съответната колона посочи корен, представка и сродна дума.\n\nДума от текста с представка | Корен | Представка | Сродна дума\n________ | ________ | ________ | ________\n________ | ________ | ________ | ________\n________ | ________ | ________ | ________\n________ | ________ | ________ | ________",
+      "responseType": "completion",
+      "materialIds": [
+        "ASB-2023-MAIN-3-lisko"
+      ],
+      "images": [
+        "asb-2023-g3-q17.png"
+      ]
+    },
+    {
+      "id": "ASB-2023-3-18",
+      "title": "Сродни думи, рими, синоним и сложна дума в „Кален Калчо“",
+      "skills": [
+        "reading",
+        "word-formation",
+        "devices",
+        "vocabulary"
+      ],
+      "statement": "Прочетете стихотворението.\n\nКален Калчо\n\nКалчо с кал си опръска\nновата връзка\nи бялата ризка\nбез да иска.\nИзкаля си ботушките,\nприсмяха му се синегушките:\n\n– Калчо – Калчо-о-о,\nкално момченце\nс изцапано носленце\nВиж!\nОкаля си и панталоните сини\nи съвсем се освини!\n\nА) Извади сродните думи.\nБ) Извади римуваните думи.\nВ) Коя дума от текста е синоним на думата *кално*?\nГ) Коя дума има два корена?",
+      "responseType": "short",
+      "images": [
+        "asb-2023-g3-q18.png"
+      ]
+    },
+    {
+      "id": "ASB-2023-3-19",
+      "title": "Две значения на дума в скороговорка",
+      "skills": [
+        "vocabulary"
+      ],
+      "statement": "Подчертай скороговорката, в която има дума, употребена в две различни значения.\n\nНа баир Борил бръмбари ловил и пред бора ги броил.\nЛовка скокла в локва скоква – скок!\nКрал Карл крал корал, а кралица Каролина крала кларинети от кралската кларинетница.",
+      "responseType": "marking",
+      "images": [
+        "asb-2023-g3-q19.png"
+      ]
+    },
+    {
+      "id": "ASB-2023-3-20",
+      "title": "Поправки на думи със сгрешени представки",
+      "skills": [
+        "editing",
+        "spelling",
+        "word-formation"
+      ],
+      "statement": "Запиши правилно сгрешените думи при правописа на представките в следните изречеия:\n\nОт храста искочи оплашено зайче и бързо исчезна зад баира.\n\nИзкрено се въсхищавам на българските народни танци.\n\nОт камината исхвръкна изкра, упари Маца по нослето и тя се фтурна презглава към утворената врата.",
+      "responseType": "correction",
+      "images": [
+        "asb-2023-g3-q20.png"
+      ]
+    },
+    {
+      "id": "ASB-2023-3-21",
+      "title": "Умалителни съществителни нарицателни имена в текста за Лиско",
+      "skills": [
+        "reading",
+        "morphology",
+        "word-formation"
+      ],
+      "statement": "От текста извади умалителните съществителни нарицателни имена?",
+      "responseType": "short",
+      "materialIds": [
+        "ASB-2023-MAIN-3-lisko"
+      ],
+      "images": [
+        "asb-2023-g3-q21.png"
+      ]
+    },
+    {
+      "id": "ASB-2023-3-22",
+      "title": "Разместване на близки по звучене глаголи",
+      "skills": [
+        "vocabulary",
+        "editing"
+      ],
+      "statement": "Някои думи не са в своите изречения. Разместете ги така, че съдържанието на всички изречения да не буди смях. Запишете изреченията.\n\nАз съм вегетарианец, защото конкурирам само растителна храна.\n\nУчителят консумира учениците по български език.\n\nВ последния кръг от състезанието ще се конструирам с най-добрия шахматист в страната.\n\nАко консултирате шоколадовия сладолед без мен, ще се разсърдя.",
+      "responseType": "correction",
+      "images": [
+        "asb-2023-g3-q22.png"
+      ]
+    },
+    {
+      "id": "ASB-2023-3-23",
+      "title": "Дванадесет грешки в текста за Лиско, Червените шапчици и вълците",
+      "skills": [
+        "editing",
+        "spelling"
+      ],
+      "statement": "В текста са допуснати 12 правописни грешки. Открий ги и ги поправи. Извади в колона сгрешените думи и срещу всяка запиши как се изписва правилно.\n\nСкрит зад големия бряс, Лиско седна на камака и зачака. Исчисленията му показаха не двусмисленно, че Червените шапчици, макар да вървят по-късите пътеки, винаги пристигат след вълците. Тук ще видат ягоди, после капини или някой бръмбър. Вълците, колкото и да е дълак пътят им, пристигат запахтяни, но първи.",
+      "responseType": "correction",
+      "images": [
+        "asb-2023-g3-q23.png"
+      ]
+    }
+  ],
+  "appearances": [
+    {
+      "problemId": "ASB-2023-3-01",
+      "paperId": "ASB-2023-MAIN-3",
+      "position": "1",
+      "number": "1",
+      "primary": true,
+      "citations": [
+        {
+          "url": "https://smb-pleven.com/wp-content/uploads/2024/09/Az_sam_balgarche_3_klas_2023.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "pages": [
+            1
+          ],
+          "label": "Аз съм българче, 3. клас, №1, с. 1",
+          "documentId": "83de803cf4445ab5ee6aee57fc3a197c764bfb76aaddfde91c1620f96a858c1b"
+        },
+        {
+          "url": "https://smb-pleven.com/wp-content/uploads/2024/09/Az_sam_balgarche_3_klas_2023.pdf#page=5",
+          "roles": [
+            "key",
+            "criteria"
+          ],
+          "pages": [
+            5
+          ],
+          "label": "Аз съм българче, 3. клас, №1, с. 5",
+          "documentId": "83de803cf4445ab5ee6aee57fc3a197c764bfb76aaddfde91c1620f96a858c1b"
+        }
+      ],
+      "assessment": {
+        "basis": "official-key",
+        "mode": "direct",
+        "answer": "Лиско, Марийка, Домби, Мокси",
+        "maxPoints": 2,
+        "images": [
+          "asb-2023-g3-k1.png"
+        ],
+        "criteria": [
+          {
+            "text": "По 0,5т. за вярна дума"
+          }
+        ]
+      }
+    },
+    {
+      "problemId": "ASB-2023-3-02",
+      "paperId": "ASB-2023-MAIN-3",
+      "position": "2",
+      "number": "2",
+      "primary": true,
+      "citations": [
+        {
+          "url": "https://smb-pleven.com/wp-content/uploads/2024/09/Az_sam_balgarche_3_klas_2023.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "pages": [
+            1
+          ],
+          "label": "Аз съм българче, 3. клас, №2, с. 1",
+          "documentId": "83de803cf4445ab5ee6aee57fc3a197c764bfb76aaddfde91c1620f96a858c1b"
+        },
+        {
+          "url": "https://smb-pleven.com/wp-content/uploads/2024/09/Az_sam_balgarche_3_klas_2023.pdf#page=5",
+          "roles": [
+            "key",
+            "criteria"
+          ],
+          "pages": [
+            5
+          ],
+          "label": "Аз съм българче, 3. клас, №2, с. 5",
+          "documentId": "83de803cf4445ab5ee6aee57fc3a197c764bfb76aaddfde91c1620f96a858c1b"
+        }
+      ],
+      "assessment": {
+        "basis": "official-key",
+        "mode": "direct",
+        "answer": "в/ никой от приятелите му не знае какво е море.",
+        "maxPoints": 1,
+        "correctChoice": "в",
+        "criteria": [
+          {
+            "text": "Вярно – 1т.",
+            "points": 1
+          },
+          {
+            "text": "Невярно – 0т.",
+            "points": 0
+          }
+        ]
+      }
+    },
+    {
+      "problemId": "ASB-2023-3-03",
+      "paperId": "ASB-2023-MAIN-3",
+      "position": "3",
+      "number": "3",
+      "primary": true,
+      "citations": [
+        {
+          "url": "https://smb-pleven.com/wp-content/uploads/2024/09/Az_sam_balgarche_3_klas_2023.pdf#page=2",
+          "roles": [
+            "question"
+          ],
+          "pages": [
+            2
+          ],
+          "label": "Аз съм българче, 3. клас, №3, с. 2",
+          "documentId": "83de803cf4445ab5ee6aee57fc3a197c764bfb76aaddfde91c1620f96a858c1b"
+        },
+        {
+          "url": "https://smb-pleven.com/wp-content/uploads/2024/09/Az_sam_balgarche_3_klas_2023.pdf#page=5",
+          "roles": [
+            "key",
+            "criteria"
+          ],
+          "pages": [
+            5
+          ],
+          "label": "Аз съм българче, 3. клас, №3, с. 5",
+          "documentId": "83de803cf4445ab5ee6aee57fc3a197c764bfb76aaddfde91c1620f96a858c1b"
+        }
+      ],
+      "assessment": {
+        "basis": "official-key",
+        "mode": "direct",
+        "answer": "б/ тревожи се за Димби.",
+        "maxPoints": 1,
+        "correctChoice": "б",
+        "criteria": [
+          {
+            "text": "Вярно – 1т.",
+            "points": 1
+          },
+          {
+            "text": "Невярно – 0т",
+            "points": 0
+          }
+        ]
+      }
+    },
+    {
+      "problemId": "ASB-2023-3-04",
+      "paperId": "ASB-2023-MAIN-3",
+      "position": "4",
+      "number": "4",
+      "primary": true,
+      "citations": [
+        {
+          "url": "https://smb-pleven.com/wp-content/uploads/2024/09/Az_sam_balgarche_3_klas_2023.pdf#page=2",
+          "roles": [
+            "question"
+          ],
+          "pages": [
+            2
+          ],
+          "label": "Аз съм българче, 3. клас, №4, с. 2",
+          "documentId": "83de803cf4445ab5ee6aee57fc3a197c764bfb76aaddfde91c1620f96a858c1b"
+        },
+        {
+          "url": "https://smb-pleven.com/wp-content/uploads/2024/09/Az_sam_balgarche_3_klas_2023.pdf#page=5",
+          "roles": [
+            "key",
+            "criteria"
+          ],
+          "pages": [
+            5
+          ],
+          "label": "Аз съм българче, 3. клас, №4, с. 5",
+          "documentId": "83de803cf4445ab5ee6aee57fc3a197c764bfb76aaddfde91c1620f96a858c1b"
+        }
+      ],
+      "assessment": {
+        "basis": "official-key",
+        "mode": "direct",
+        "answer": "в/ защото маймунката го прегръщаше и целуваше.",
+        "maxPoints": 1,
+        "correctChoice": "в",
+        "criteria": [
+          {
+            "text": "Вярно – 1т.",
+            "points": 1
+          },
+          {
+            "text": "Невярно – 0т",
+            "points": 0
+          }
+        ]
+      }
+    },
+    {
+      "problemId": "ASB-2023-3-05",
+      "paperId": "ASB-2023-MAIN-3",
+      "position": "5",
+      "number": "5",
+      "primary": true,
+      "citations": [
+        {
+          "url": "https://smb-pleven.com/wp-content/uploads/2024/09/Az_sam_balgarche_3_klas_2023.pdf#page=2",
+          "roles": [
+            "question"
+          ],
+          "pages": [
+            2
+          ],
+          "label": "Аз съм българче, 3. клас, №5, с. 2",
+          "documentId": "83de803cf4445ab5ee6aee57fc3a197c764bfb76aaddfde91c1620f96a858c1b"
+        },
+        {
+          "url": "https://smb-pleven.com/wp-content/uploads/2024/09/Az_sam_balgarche_3_klas_2023.pdf#page=5",
+          "roles": [
+            "key",
+            "criteria"
+          ],
+          "pages": [
+            5
+          ],
+          "label": "Аз съм българче, 3. клас, №5 (първи ред, епитети), с. 5",
+          "documentId": "83de803cf4445ab5ee6aee57fc3a197c764bfb76aaddfde91c1620f96a858c1b"
+        }
+      ],
+      "assessment": {
+        "basis": "official-key",
+        "mode": "direct",
+        "answer": "чистото синьо /небе/, блед самотен /облак/",
+        "maxPoints": 2,
+        "images": [
+          "asb-2023-g3-k5.png"
+        ],
+        "criteria": [
+          {
+            "text": "По 0,5т. за всяка дума."
+          }
+        ]
+      }
+    },
+    {
+      "problemId": "ASB-2023-3-06",
+      "paperId": "ASB-2023-MAIN-3",
+      "position": "6",
+      "number": "6",
+      "primary": true,
+      "citations": [
+        {
+          "url": "https://smb-pleven.com/wp-content/uploads/2024/09/Az_sam_balgarche_3_klas_2023.pdf#page=2",
+          "roles": [
+            "question"
+          ],
+          "pages": [
+            2
+          ],
+          "label": "Аз съм българче, 3. клас, №6, с. 2",
+          "documentId": "83de803cf4445ab5ee6aee57fc3a197c764bfb76aaddfde91c1620f96a858c1b"
+        },
+        {
+          "url": "https://smb-pleven.com/wp-content/uploads/2024/09/Az_sam_balgarche_3_klas_2023.pdf#page=5",
+          "roles": [
+            "key",
+            "criteria"
+          ],
+          "pages": [
+            5
+          ],
+          "label": "Аз съм българче, 3. клас, №5 (втори ред, сравнения към №6), с. 5",
+          "documentId": "83de803cf4445ab5ee6aee57fc3a197c764bfb76aaddfde91c1620f96a858c1b"
+        }
+      ],
+      "assessment": {
+        "basis": "official-key",
+        "mode": "human-assessment",
+        "answer": "облак като кораб с платна;\nраздроби се ...като след корабокрушение; люлееше се като махало",
+        "maxPoints": 3,
+        "images": [
+          "asb-2023-g3-k6.png"
+        ],
+        "criteria": [
+          {
+            "text": "За всяко сравнение по 1т."
+          }
+        ],
+        "conflict": "The key prints 5 twice. The second row lists three comparisons and awards one point for each. This uniquely matches the comparison task printed as 6, between the epithets in 5 and the spelling choices in 7."
+      }
+    },
+    {
+      "problemId": "ASB-2023-3-07",
+      "paperId": "ASB-2023-MAIN-3",
+      "position": "7",
+      "number": "7",
+      "primary": true,
+      "citations": [
+        {
+          "url": "https://smb-pleven.com/wp-content/uploads/2024/09/Az_sam_balgarche_3_klas_2023.pdf#page=2",
+          "roles": [
+            "question"
+          ],
+          "pages": [
+            2
+          ],
+          "label": "Аз съм българче, 3. клас, №7, с. 2",
+          "documentId": "83de803cf4445ab5ee6aee57fc3a197c764bfb76aaddfde91c1620f96a858c1b"
+        },
+        {
+          "url": "https://smb-pleven.com/wp-content/uploads/2024/09/Az_sam_balgarche_3_klas_2023.pdf#page=5",
+          "roles": [
+            "key",
+            "criteria"
+          ],
+          "pages": [
+            5
+          ],
+          "label": "Аз съм българче, 3. клас, №7, с. 5",
+          "documentId": "83de803cf4445ab5ee6aee57fc3a197c764bfb76aaddfde91c1620f96a858c1b"
+        }
+      ],
+      "assessment": {
+        "basis": "official-key",
+        "mode": "direct",
+        "answer": "а/ блясък, подарък, дързък;",
+        "maxPoints": 1,
+        "correctChoice": "а",
+        "criteria": [
+          {
+            "text": "Вярно – 1т.",
+            "points": 1
+          },
+          {
+            "text": "Невярно – 0т",
+            "points": 0
+          }
+        ]
+      }
+    },
+    {
+      "problemId": "ASB-2023-3-08",
+      "paperId": "ASB-2023-MAIN-3",
+      "position": "8",
+      "number": "8",
+      "primary": true,
+      "citations": [
+        {
+          "url": "https://smb-pleven.com/wp-content/uploads/2024/09/Az_sam_balgarche_3_klas_2023.pdf#page=2",
+          "roles": [
+            "question"
+          ],
+          "pages": [
+            2
+          ],
+          "label": "Аз съм българче, 3. клас, №8, с. 2",
+          "documentId": "83de803cf4445ab5ee6aee57fc3a197c764bfb76aaddfde91c1620f96a858c1b"
+        },
+        {
+          "url": "https://smb-pleven.com/wp-content/uploads/2024/09/Az_sam_balgarche_3_klas_2023.pdf#page=5",
+          "roles": [
+            "key",
+            "criteria"
+          ],
+          "pages": [
+            5
+          ],
+          "label": "Аз съм българче, 3. клас, №8, с. 5",
+          "documentId": "83de803cf4445ab5ee6aee57fc3a197c764bfb76aaddfde91c1620f96a858c1b"
+        }
+      ],
+      "assessment": {
+        "basis": "official-key",
+        "mode": "direct",
+        "answer": "б/ шушукане, бърборене, кукуригане;",
+        "maxPoints": 1,
+        "correctChoice": "б",
+        "criteria": [
+          {
+            "text": "Вярно – 1т.",
+            "points": 1
+          },
+          {
+            "text": "Невярно – 0т",
+            "points": 0
+          }
+        ]
+      }
+    },
+    {
+      "problemId": "ASB-2023-3-09",
+      "paperId": "ASB-2023-MAIN-3",
+      "position": "9",
+      "number": "9",
+      "primary": true,
+      "citations": [
+        {
+          "url": "https://smb-pleven.com/wp-content/uploads/2024/09/Az_sam_balgarche_3_klas_2023.pdf#page=2",
+          "roles": [
+            "question"
+          ],
+          "pages": [
+            2
+          ],
+          "label": "Аз съм българче, 3. клас, №9, с. 2",
+          "documentId": "83de803cf4445ab5ee6aee57fc3a197c764bfb76aaddfde91c1620f96a858c1b"
+        },
+        {
+          "url": "https://smb-pleven.com/wp-content/uploads/2024/09/Az_sam_balgarche_3_klas_2023.pdf#page=5",
+          "roles": [
+            "key",
+            "criteria"
+          ],
+          "pages": [
+            5
+          ],
+          "label": "Аз съм българче, 3. клас, №9, с. 5",
+          "documentId": "83de803cf4445ab5ee6aee57fc3a197c764bfb76aaddfde91c1620f96a858c1b"
+        }
+      ],
+      "assessment": {
+        "basis": "official-key",
+        "mode": "direct",
+        "answer": "в/ молив, самолед, строг.",
+        "maxPoints": 1,
+        "correctChoice": "в",
+        "criteria": [
+          {
+            "text": "Вярно – 1т.",
+            "points": 1
+          },
+          {
+            "text": "Невярно – 0т",
+            "points": 0
+          }
+        ]
+      }
+    },
+    {
+      "problemId": "ASB-2023-3-10",
+      "paperId": "ASB-2023-MAIN-3",
+      "position": "10",
+      "number": "10",
+      "primary": true,
+      "citations": [
+        {
+          "url": "https://smb-pleven.com/wp-content/uploads/2024/09/Az_sam_balgarche_3_klas_2023.pdf#page=2",
+          "roles": [
+            "question"
+          ],
+          "pages": [
+            2
+          ],
+          "label": "Аз съм българче, 3. клас, №10, с. 2",
+          "documentId": "83de803cf4445ab5ee6aee57fc3a197c764bfb76aaddfde91c1620f96a858c1b"
+        },
+        {
+          "url": "https://smb-pleven.com/wp-content/uploads/2024/09/Az_sam_balgarche_3_klas_2023.pdf#page=5",
+          "roles": [
+            "key",
+            "criteria"
+          ],
+          "pages": [
+            5
+          ],
+          "label": "Аз съм българче, 3. клас, №10, с. 5",
+          "documentId": "83de803cf4445ab5ee6aee57fc3a197c764bfb76aaddfde91c1620f96a858c1b"
+        }
+      ],
+      "assessment": {
+        "basis": "official-key",
+        "mode": "direct",
+        "answer": "б/ блъгодарнос, новост, местност;",
+        "maxPoints": 1,
+        "correctChoice": "б",
+        "criteria": [
+          {
+            "text": "Вярно – 1т.",
+            "points": 1
+          },
+          {
+            "text": "Невярно – 0т",
+            "points": 0
+          }
+        ]
+      }
+    },
+    {
+      "problemId": "ASB-2023-3-11",
+      "paperId": "ASB-2023-MAIN-3",
+      "position": "11",
+      "number": "11",
+      "primary": true,
+      "citations": [
+        {
+          "url": "https://smb-pleven.com/wp-content/uploads/2024/09/Az_sam_balgarche_3_klas_2023.pdf#page=2",
+          "roles": [
+            "question"
+          ],
+          "pages": [
+            2
+          ],
+          "label": "Аз съм българче, 3. клас, №11, с. 2",
+          "documentId": "83de803cf4445ab5ee6aee57fc3a197c764bfb76aaddfde91c1620f96a858c1b"
+        },
+        {
+          "url": "https://smb-pleven.com/wp-content/uploads/2024/09/Az_sam_balgarche_3_klas_2023.pdf#page=5",
+          "roles": [
+            "key",
+            "criteria"
+          ],
+          "pages": [
+            5
+          ],
+          "label": "Аз съм българче, 3. клас, №11, с. 5",
+          "documentId": "83de803cf4445ab5ee6aee57fc3a197c764bfb76aaddfde91c1620f96a858c1b"
+        }
+      ],
+      "assessment": {
+        "basis": "official-key",
+        "mode": "direct",
+        "answer": "а/ колибка, таралежче, ризка;",
+        "maxPoints": 1,
+        "correctChoice": "а",
+        "criteria": [
+          {
+            "text": "Вярно – 1т.",
+            "points": 1
+          },
+          {
+            "text": "Невярно – 0т",
+            "points": 0
+          }
+        ]
+      }
+    },
+    {
+      "problemId": "ASB-2023-3-12",
+      "paperId": "ASB-2023-MAIN-3",
+      "position": "12",
+      "number": "12",
+      "primary": true,
+      "citations": [
+        {
+          "url": "https://smb-pleven.com/wp-content/uploads/2024/09/Az_sam_balgarche_3_klas_2023.pdf#page=2",
+          "roles": [
+            "question"
+          ],
+          "pages": [
+            2
+          ],
+          "label": "Аз съм българче, 3. клас, №12, с. 2",
+          "documentId": "83de803cf4445ab5ee6aee57fc3a197c764bfb76aaddfde91c1620f96a858c1b"
+        },
+        {
+          "url": "https://smb-pleven.com/wp-content/uploads/2024/09/Az_sam_balgarche_3_klas_2023.pdf#page=5",
+          "roles": [
+            "key",
+            "criteria"
+          ],
+          "pages": [
+            5
+          ],
+          "label": "Аз съм българче, 3. клас, №12, с. 5",
+          "documentId": "83de803cf4445ab5ee6aee57fc3a197c764bfb76aaddfde91c1620f96a858c1b"
+        }
+      ],
+      "assessment": {
+        "basis": "official-key",
+        "mode": "direct",
+        "answer": "в/ щангистка, кощница, нощница.",
+        "maxPoints": 1,
+        "correctChoice": "в",
+        "criteria": [
+          {
+            "text": "Вярно – 1т.",
+            "points": 1
+          },
+          {
+            "text": "Невярно – 0т",
+            "points": 0
+          }
+        ]
+      }
+    },
+    {
+      "problemId": "ASB-2023-3-13",
+      "paperId": "ASB-2023-MAIN-3",
+      "position": "13",
+      "number": "13",
+      "primary": true,
+      "citations": [
+        {
+          "url": "https://smb-pleven.com/wp-content/uploads/2024/09/Az_sam_balgarche_3_klas_2023.pdf#page=3",
+          "roles": [
+            "question"
+          ],
+          "pages": [
+            3
+          ],
+          "label": "Аз съм българче, 3. клас, №13, с. 3",
+          "documentId": "83de803cf4445ab5ee6aee57fc3a197c764bfb76aaddfde91c1620f96a858c1b"
+        },
+        {
+          "url": "https://smb-pleven.com/wp-content/uploads/2024/09/Az_sam_balgarche_3_klas_2023.pdf#page=5",
+          "roles": [
+            "key",
+            "criteria"
+          ],
+          "pages": [
+            5
+          ],
+          "label": "Аз съм българче, 3. клас, №13, с. 5",
+          "documentId": "83de803cf4445ab5ee6aee57fc3a197c764bfb76aaddfde91c1620f96a858c1b"
+        }
+      ],
+      "assessment": {
+        "basis": "official-key",
+        "mode": "direct",
+        "answer": "в/ очарователен, зъл, млад.",
+        "maxPoints": 1,
+        "correctChoice": "в",
+        "criteria": [
+          {
+            "text": "Вярно – 1т.",
+            "points": 1
+          },
+          {
+            "text": "Невярно – 0т",
+            "points": 0
+          }
+        ]
+      }
+    },
+    {
+      "problemId": "ASB-2023-3-14",
+      "paperId": "ASB-2023-MAIN-3",
+      "position": "14",
+      "number": "14",
+      "primary": true,
+      "citations": [
+        {
+          "url": "https://smb-pleven.com/wp-content/uploads/2024/09/Az_sam_balgarche_3_klas_2023.pdf#page=3",
+          "roles": [
+            "question"
+          ],
+          "pages": [
+            3
+          ],
+          "label": "Аз съм българче, 3. клас, №14, с. 3",
+          "documentId": "83de803cf4445ab5ee6aee57fc3a197c764bfb76aaddfde91c1620f96a858c1b"
+        },
+        {
+          "url": "https://smb-pleven.com/wp-content/uploads/2024/09/Az_sam_balgarche_3_klas_2023.pdf#page=5",
+          "roles": [
+            "key",
+            "criteria"
+          ],
+          "pages": [
+            5
+          ],
+          "label": "Аз съм българче, 3. клас, №14, с. 5",
+          "documentId": "83de803cf4445ab5ee6aee57fc3a197c764bfb76aaddfde91c1620f96a858c1b"
+        }
+      ],
+      "assessment": {
+        "basis": "official-key",
+        "mode": "direct",
+        "answer": "обикновена, скъпоценно, вдъхновена, искрени",
+        "maxPoints": 2,
+        "images": [
+          "asb-2023-g3-k14.png"
+        ],
+        "criteria": [
+          {
+            "text": "По 0,5т. за всяка дума."
+          }
+        ]
+      }
+    },
+    {
+      "problemId": "ASB-2023-3-15",
+      "paperId": "ASB-2023-MAIN-3",
+      "position": "15",
+      "number": "15",
+      "primary": true,
+      "citations": [
+        {
+          "url": "https://smb-pleven.com/wp-content/uploads/2024/09/Az_sam_balgarche_3_klas_2023.pdf#page=3",
+          "roles": [
+            "question"
+          ],
+          "pages": [
+            3
+          ],
+          "label": "Аз съм българче, 3. клас, №15, с. 3",
+          "documentId": "83de803cf4445ab5ee6aee57fc3a197c764bfb76aaddfde91c1620f96a858c1b"
+        },
+        {
+          "url": "https://smb-pleven.com/wp-content/uploads/2024/09/Az_sam_balgarche_3_klas_2023.pdf#page=6",
+          "roles": [
+            "key",
+            "criteria"
+          ],
+          "pages": [
+            6
+          ],
+          "label": "Аз съм българче, 3. клас, №15, с. 6",
+          "documentId": "83de803cf4445ab5ee6aee57fc3a197c764bfb76aaddfde91c1620f96a858c1b"
+        }
+      ],
+      "assessment": {
+        "basis": "official-key",
+        "mode": "direct",
+        "answer": "б/ прилагателно име;",
+        "maxPoints": 1,
+        "correctChoice": "б",
+        "criteria": [
+          {
+            "text": "Вярно – 1т.",
+            "points": 1
+          },
+          {
+            "text": "Невярно – 0т",
+            "points": 0
+          }
+        ]
+      }
+    },
+    {
+      "problemId": "ASB-2023-3-16",
+      "paperId": "ASB-2023-MAIN-3",
+      "position": "16",
+      "number": "16",
+      "primary": true,
+      "citations": [
+        {
+          "url": "https://smb-pleven.com/wp-content/uploads/2024/09/Az_sam_balgarche_3_klas_2023.pdf#page=3",
+          "roles": [
+            "question"
+          ],
+          "pages": [
+            3
+          ],
+          "label": "Аз съм българче, 3. клас, №16, с. 3",
+          "documentId": "83de803cf4445ab5ee6aee57fc3a197c764bfb76aaddfde91c1620f96a858c1b"
+        },
+        {
+          "url": "https://smb-pleven.com/wp-content/uploads/2024/09/Az_sam_balgarche_3_klas_2023.pdf#page=6",
+          "roles": [
+            "key",
+            "criteria"
+          ],
+          "pages": [
+            6
+          ],
+          "label": "Аз съм българче, 3. клас, №16, с. 6",
+          "documentId": "83de803cf4445ab5ee6aee57fc3a197c764bfb76aaddfde91c1620f96a858c1b"
+        }
+      ],
+      "assessment": {
+        "basis": "official-key",
+        "mode": "human-assessment",
+        "answer": "маймунски език – м.р.;\nхитрото лисиче – ср.р.;\nпоследните мигове – м.р.;",
+        "maxPoints": 3,
+        "images": [
+          "asb-2023-g3-k16.png"
+        ],
+        "criteria": [
+          {
+            "text": "За вярно словосъчетание - 1т."
+          }
+        ],
+        "note": "The prompt calls the passage colored. The source displays the relevant lines in bold black type."
+      }
+    },
+    {
+      "problemId": "ASB-2023-3-17",
+      "paperId": "ASB-2023-MAIN-3",
+      "position": "17",
+      "number": "17",
+      "primary": true,
+      "citations": [
+        {
+          "url": "https://smb-pleven.com/wp-content/uploads/2024/09/Az_sam_balgarche_3_klas_2023.pdf#page=3",
+          "roles": [
+            "question"
+          ],
+          "pages": [
+            3
+          ],
+          "label": "Аз съм българче, 3. клас, №17, с. 3",
+          "documentId": "83de803cf4445ab5ee6aee57fc3a197c764bfb76aaddfde91c1620f96a858c1b"
+        },
+        {
+          "url": "https://smb-pleven.com/wp-content/uploads/2024/09/Az_sam_balgarche_3_klas_2023.pdf#page=6",
+          "roles": [
+            "key",
+            "criteria"
+          ],
+          "pages": [
+            6
+          ],
+          "label": "Аз съм българче, 3. клас, №17, с. 6",
+          "documentId": "83de803cf4445ab5ee6aee57fc3a197c764bfb76aaddfde91c1620f96a858c1b"
+        }
+      ],
+      "assessment": {
+        "basis": "official-key",
+        "mode": "human-assessment",
+        "answer": "Дума от текста с представка | Корен | Представка | Сродна дума\nзакрещя . | крещ-я | за | крещя, изкрещя\nизпонаскачаха | скач-а | из, по, на | скачаха, подскачаха\nразвикаха | вик -а | раз | извикаха, надвикаха\nотвърна | върн-а | от | върна, превърна",
+        "maxPoints": 9,
+        "images": [
+          "asb-2023-g3-k17.png"
+        ],
+        "criteria": [
+          {
+            "text": "За всяка правилно извадена дума по 0,5т.- общо 2т.",
+            "points": 2
+          },
+          {
+            "text": "За всеки правилно определен корен по 0,5т. – общо 2т.",
+            "points": 2
+          },
+          {
+            "text": "За всяка правилно определена представка по 0,5т. – общо 3т.",
+            "points": 3
+          },
+          {
+            "text": "За една сродна на дадена дума по 0,5т. – общо 2т.",
+            "points": 2
+          }
+        ]
+      }
+    },
+    {
+      "problemId": "ASB-2023-3-18",
+      "paperId": "ASB-2023-MAIN-3",
+      "position": "18",
+      "number": "18",
+      "primary": true,
+      "citations": [
+        {
+          "url": "https://smb-pleven.com/wp-content/uploads/2024/09/Az_sam_balgarche_3_klas_2023.pdf#page=3",
+          "roles": [
+            "question"
+          ],
+          "pages": [
+            3
+          ],
+          "label": "Аз съм българче, 3. клас, №18, с. 3",
+          "documentId": "83de803cf4445ab5ee6aee57fc3a197c764bfb76aaddfde91c1620f96a858c1b"
+        },
+        {
+          "url": "https://smb-pleven.com/wp-content/uploads/2024/09/Az_sam_balgarche_3_klas_2023.pdf#page=6",
+          "roles": [
+            "key",
+            "criteria"
+          ],
+          "pages": [
+            6
+          ],
+          "label": "Аз съм българче, 3. клас, №18, с. 6",
+          "documentId": "83de803cf4445ab5ee6aee57fc3a197c764bfb76aaddfde91c1620f96a858c1b"
+        }
+      ],
+      "assessment": {
+        "basis": "official-key",
+        "mode": "human-assessment",
+        "answer": "А/ Кален, Калчо, кал, изкаля, кално, окаля – 3т\nБ/ опръска – връзка\nризка – иска\nботушките – синегушките\nмомченце – носленце\nсини – освини 5т.\nВ/ изцапано – 1т.\nГ/ синегушки 1т.",
+        "maxPoints": 10,
+        "images": [
+          "asb-2023-g3-k18.png"
+        ],
+        "criteria": [
+          {
+            "text": "А/ За всяка дума по 0,5т. Общо 3т.",
+            "points": 3
+          },
+          {
+            "text": "Б/ За всяка рима по 1т. Общо 5т.",
+            "points": 5
+          },
+          {
+            "text": "В/ Вярно – 1т. Невярно – 0т.",
+            "points": 1
+          },
+          {
+            "text": "Г/ Вярно – 1т. Невярно – 0т.",
+            "points": 1
+          }
+        ],
+        "components": [
+          {
+            "label": "А/",
+            "answer": "Кален, Калчо, кал, изкаля, кално, окаля",
+            "points": 3
+          },
+          {
+            "label": "Б/",
+            "answer": "опръска – връзка\nризка – иска\nботушките – синегушките\nмомченце – носленце\nсини – освини",
+            "points": 5
+          },
+          {
+            "label": "В/",
+            "answer": "изцапано",
+            "points": 1
+          },
+          {
+            "label": "Г/",
+            "answer": "синегушки",
+            "points": 1
+          }
+        ]
+      }
+    },
+    {
+      "problemId": "ASB-2023-3-19",
+      "paperId": "ASB-2023-MAIN-3",
+      "position": "19",
+      "number": "19",
+      "primary": true,
+      "citations": [
+        {
+          "url": "https://smb-pleven.com/wp-content/uploads/2024/09/Az_sam_balgarche_3_klas_2023.pdf#page=4",
+          "roles": [
+            "question"
+          ],
+          "pages": [
+            4
+          ],
+          "label": "Аз съм българче, 3. клас, №19, с. 4",
+          "documentId": "83de803cf4445ab5ee6aee57fc3a197c764bfb76aaddfde91c1620f96a858c1b"
+        },
+        {
+          "url": "https://smb-pleven.com/wp-content/uploads/2024/09/Az_sam_balgarche_3_klas_2023.pdf#page=6",
+          "roles": [
+            "key",
+            "criteria"
+          ],
+          "pages": [
+            6
+          ],
+          "label": "Аз съм българче, 3. клас, №19, с. 6",
+          "documentId": "83de803cf4445ab5ee6aee57fc3a197c764bfb76aaddfde91c1620f96a858c1b"
+        }
+      ],
+      "assessment": {
+        "basis": "official-key",
+        "mode": "human-assessment",
+        "answer": "Крал - крал",
+        "maxPoints": 1,
+        "images": [
+          "asb-2023-g3-k19.png"
+        ],
+        "criteria": [
+          {
+            "text": "Вярно – 1т.",
+            "points": 1
+          },
+          {
+            "text": "Невярно – 0т.",
+            "points": 0
+          }
+        ],
+        "note": "The key identifies the repeated word. The task asks for the whole tongue twister to be underlined."
+      }
+    },
+    {
+      "problemId": "ASB-2023-3-20",
+      "paperId": "ASB-2023-MAIN-3",
+      "position": "20",
+      "number": "20",
+      "primary": true,
+      "citations": [
+        {
+          "url": "https://smb-pleven.com/wp-content/uploads/2024/09/Az_sam_balgarche_3_klas_2023.pdf#page=4",
+          "roles": [
+            "question"
+          ],
+          "pages": [
+            4
+          ],
+          "label": "Аз съм българче, 3. клас, №20, с. 4",
+          "documentId": "83de803cf4445ab5ee6aee57fc3a197c764bfb76aaddfde91c1620f96a858c1b"
+        },
+        {
+          "url": "https://smb-pleven.com/wp-content/uploads/2024/09/Az_sam_balgarche_3_klas_2023.pdf#page=6",
+          "roles": [
+            "key",
+            "criteria"
+          ],
+          "pages": [
+            6
+          ],
+          "label": "Аз съм българче, 3. клас, №20, с. 6",
+          "documentId": "83de803cf4445ab5ee6aee57fc3a197c764bfb76aaddfde91c1620f96a858c1b"
+        }
+      ],
+      "assessment": {
+        "basis": "official-key",
+        "mode": "human-assessment",
+        "answer": "из-скочи, у – плашено, из—чезна\nвъз-хищавам\nиз-хвръкна, о- пари , в-турна ,о-твор",
+        "maxPoints": 4,
+        "images": [
+          "asb-2023-g3-k20.png"
+        ],
+        "criteria": [
+          {
+            "text": "За вярно посочена дума по 0,5т."
+          }
+        ],
+        "conflict": "The prompt asks for the corrected words. The eighth entry of the key ends at „о-твор“ for „утворената“, omitting the end of the word. Verify the intended answer with the organizer."
+      }
+    },
+    {
+      "problemId": "ASB-2023-3-21",
+      "paperId": "ASB-2023-MAIN-3",
+      "position": "21",
+      "number": "21",
+      "primary": true,
+      "citations": [
+        {
+          "url": "https://smb-pleven.com/wp-content/uploads/2024/09/Az_sam_balgarche_3_klas_2023.pdf#page=4",
+          "roles": [
+            "question"
+          ],
+          "pages": [
+            4
+          ],
+          "label": "Аз съм българче, 3. клас, №21, с. 4",
+          "documentId": "83de803cf4445ab5ee6aee57fc3a197c764bfb76aaddfde91c1620f96a858c1b"
+        },
+        {
+          "url": "https://smb-pleven.com/wp-content/uploads/2024/09/Az_sam_balgarche_3_klas_2023.pdf#page=6",
+          "roles": [
+            "key",
+            "criteria"
+          ],
+          "pages": [
+            6
+          ],
+          "label": "Аз съм българче, 3. клас, №21, с. 6",
+          "documentId": "83de803cf4445ab5ee6aee57fc3a197c764bfb76aaddfde91c1620f96a858c1b"
+        }
+      ],
+      "assessment": {
+        "basis": "official-key",
+        "mode": "direct",
+        "answer": "делфинчето, лисичето, маймунката, ръчичката",
+        "maxPoints": 2,
+        "images": [
+          "asb-2023-g3-k21.png"
+        ],
+        "criteria": [
+          {
+            "text": "За вярно посочена дума по 0,5т."
+          }
+        ],
+        "note": "The four words in the key identify the opening passage as the text referenced in the question."
+      }
+    },
+    {
+      "problemId": "ASB-2023-3-22",
+      "paperId": "ASB-2023-MAIN-3",
+      "position": "22",
+      "number": "22",
+      "primary": true,
+      "citations": [
+        {
+          "url": "https://smb-pleven.com/wp-content/uploads/2024/09/Az_sam_balgarche_3_klas_2023.pdf#page=4",
+          "roles": [
+            "question"
+          ],
+          "pages": [
+            4
+          ],
+          "label": "Аз съм българче, 3. клас, №22, с. 4",
+          "documentId": "83de803cf4445ab5ee6aee57fc3a197c764bfb76aaddfde91c1620f96a858c1b"
+        },
+        {
+          "url": "https://smb-pleven.com/wp-content/uploads/2024/09/Az_sam_balgarche_3_klas_2023.pdf#page=6",
+          "roles": [
+            "key",
+            "criteria"
+          ],
+          "pages": [
+            6,
+            7
+          ],
+          "label": "Аз съм българче, 3. клас, №22, с. 6, 7",
+          "documentId": "83de803cf4445ab5ee6aee57fc3a197c764bfb76aaddfde91c1620f96a858c1b"
+        }
+      ],
+      "assessment": {
+        "basis": "official-key",
+        "mode": "human-assessment",
+        "answer": "Аз съм вегетарианец, защото консумирам само растителна храна.\nУчителят консултира учениците по български език.\nВ последния кръг от състезанието ще се конкурирам с най-добрия шахматист в страната.\nАко консумирате шоколадовия сладолед без мен, ще се разсърдя.",
+        "maxPoints": 4,
+        "images": [
+          "asb-2023-g3-k22a.png",
+          "asb-2023-g3-k22b.png"
+        ],
+        "criteria": [
+          {
+            "text": "За всяко вярно изречение по 1т."
+          }
+        ],
+        "conflict": "The instruction asks pupils to rearrange words. The key uses forms of „консумирам“ twice, omits „конструирам“ and changes verb endings. A simple rearrangement cannot yield the four keyed sentences."
+      }
+    },
+    {
+      "problemId": "ASB-2023-3-23",
+      "paperId": "ASB-2023-MAIN-3",
+      "position": "23",
+      "number": "23",
+      "primary": true,
+      "citations": [
+        {
+          "url": "https://smb-pleven.com/wp-content/uploads/2024/09/Az_sam_balgarche_3_klas_2023.pdf#page=4",
+          "roles": [
+            "question"
+          ],
+          "pages": [
+            4
+          ],
+          "label": "Аз съм българче, 3. клас, №23, с. 4",
+          "documentId": "83de803cf4445ab5ee6aee57fc3a197c764bfb76aaddfde91c1620f96a858c1b"
+        },
+        {
+          "url": "https://smb-pleven.com/wp-content/uploads/2024/09/Az_sam_balgarche_3_klas_2023.pdf#page=7",
+          "roles": [
+            "key",
+            "criteria"
+          ],
+          "pages": [
+            7
+          ],
+          "label": "Аз съм българче, 3. клас, №23, с. 7",
+          "documentId": "83de803cf4445ab5ee6aee57fc3a197c764bfb76aaddfde91c1620f96a858c1b"
+        }
+      ],
+      "assessment": {
+        "basis": "official-key",
+        "mode": "human-assessment",
+        "answer": "бряс – бряст -0,5г.\nкамака – камъка -0,5г.\nисчисленията – изчисленията – 0,5г.\nне двусмисленно – недвусмислено – 1 г.\nпо-късите – по късите – 0,5т.\nвидат – видят – 0,5т.\nкапина – къпина -05т.\nбръмбър – бръмбар – 0,5т.\nдълак – дълъг -1г.\nзапахтяни - запъхтяни - 0,5т.",
+        "maxPoints": 6,
+        "images": [
+          "asb-2023-g3-k23.png"
+        ],
+        "criteria": [
+          {
+            "text": "За всяка коригирана грешка по 0,5т."
+          }
+        ],
+        "conflict": "The prompt prints „капини“. The key prints „капина – къпина -05т.“ in the singular with an unclear point value. Its ten groups cover twelve errors, with two groups marked as one each. The overall criterion gives half a point per corrected error."
+      }
+    }
+  ]
+}
