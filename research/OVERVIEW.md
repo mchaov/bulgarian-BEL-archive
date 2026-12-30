@@ -6,7 +6,7 @@ Generated from the Bulgarian language and literature catalogs and research recor
 
 The archive contains 6,084 distinct questions with 6,216 appearances across 351 published papers. This includes 132 repeats and 132 alternate presentations.
 
-The archive monitors 7 competitions and has published material for 7. Closed investigations are retained in the [competition catalog](../catalog/competitions.json).
+The archive monitors 9 competitions and has published material for 7. Closed investigations are retained in the [competition catalog](../catalog/competitions.json).
 
 ## Grading evidence
 
@@ -28,5 +28,5 @@ The [optional grading notes](LEDGER.md#optional-grading-notes) link to published
 - Published editions contain 474 shared texts, instructions and other reading materials.
 - [Document inventory](../sources/documents.json) covers 130 unique originals and attachments, with 130 source paths.
 - [Image inventory](../assets/manifest.json) covers 3,034 logical images and 3,033 unique PNGs. 0 images accompany research only.
-- [Source decisions](../sources/scouting.json) cover 172 reviewed links. 0 discovered leads still await decisions. A lead does not establish a new question.
-- [Watch list](../sources/websites.json) includes 18 pages. The earliest recorded follow-up date is 2027-01-04.
+- [Source decisions](../sources/scouting.json) cover 280 reviewed links. 0 discovered leads still await decisions. A lead does not establish a new question.
+- [Watch list](../sources/websites.json) includes 20 pages. The earliest recorded follow-up date is 2027-01-04.

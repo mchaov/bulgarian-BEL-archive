@@ -18,6 +18,19 @@ Omit a filter to widen the scope. A check visits the configured pages and record
 
 A `checked` page yielded recognizable links. Record a `manualReview` with `date` and `note` on a `manual` result after reading the page. A failed request leaves the previous successful check intact. Retry outstanding pages with `npm run check -- --run 2027-03-10-01`. Start a new session to change filters, pick up a new watch list or refresh successful pages. A source-only review can record a new notice or an unsuccessful search without adding questions.
 
+### Shared examination catalogue
+
+For NVO and DZI use the same local clone of [ivandavidov/nvo](https://github.com/ivandavidov/nvo). Keep it beside this repository as `../nvo` or pass its directory with `--nvo-repo`. Refresh the clone before checking for updates. The check reads committed files at its current HEAD and leaves the clone unchanged.
+
+```sh
+npm run check -- --series NVO --round MODEL
+npm run check -- --series DZI --nvo-repo ../nvo
+```
+
+The reader compares the БЕЛ rows in `data/mon/exam-tests.csv` with `docs/api/v1/tests.json`. Findings record the revision, CSV checksum and individual test metadata. Missing clones, unrecognized origins and mismatched indexes produce a failed check. An offline review skips the reader.
+
+Review new links and those marked `revised` against the corresponding ministry original. Save the reviewed row's `catalogue.fingerprint` as `catalogueFingerprint` in its scouting decision. Update `queuedOn` when a replacement needs capture. A changed catalogue entry alone cannot establish that the original bytes have changed. The catalogue's answer flag is a hint. Inspect the grading for each position.
+
 ## 3. Capture selected originals
 
 Confirm the file belongs to this competition and session. Substitute the exact eligible public URL from the check in this example.

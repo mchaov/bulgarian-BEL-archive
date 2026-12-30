@@ -4,7 +4,7 @@ Source survey · 30 December 2026
 
 **The pilot focuses on practice with a parent or teacher.** It pairs „Аз съм българче“ for detailed scoring with „Любословие“ for coverage across grades 1–12. Children could practise a passage and its questions together. An adult could check selections against the key, compare written answers with examples and use the organizer’s criteria to discuss a story. A requirement to grade every response automatically would exclude much of what these competitions reward.
 
-The archive covers **български език и литература** (БЕЛ). The [separate linguistics olympiad](https://uchastvai.olympicbg.org/parvi-krug-lingvistika-2025-2026/) has its own problems, solutions and selection process. National examinations such as НВО and ДЗИ are outside this review, even where a competition borrows their format.
+The archive covers **български език и литература** (БЕЛ). The [separate linguistics olympiad](https://uchastvai.olympicbg.org/parvi-krug-lingvistika-2025-2026/) has its own problems, solutions and selection process. The archive has since added [НВО](competitions/NVO.md) and [ДЗИ](competitions/DZI.md) as separate examination series. Both use the [same test catalogue](https://github.com/ivandavidov/nvo/blob/main/data/mon/exam-tests.csv). School results and rankings are outside the archive’s scope.
 
 ## Which competitions are worth following?
 

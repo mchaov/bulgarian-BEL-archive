@@ -15,6 +15,8 @@ Select the competition for the research brief or the paper count for its registe
 | [AB · Аз и буквите](competitions/AB.md) | active | [20](../sources/papers/AB.json) | 2022–2026 | 241 | 1 | 0 | 0 | 0 | 2027-01-06 |
 | [SN · Стъпала на знанието. Български език и литература](competitions/SN.md) | active | [30](../sources/papers/SN.json) | 2019–2020, 2025–2026 | 359 | 0 | 0 | 0 | 1 | 2027-01-07 |
 | [NTBEL · Национално състезание тест по БЕЛ за VII клас](competitions/NTBEL.md) | active | [11](../sources/papers/NTBEL.json) | 2008–2011 | 653 | 7 | 0 | 0 | 0 | 2027-01-05 |
+| [NVO · НВО по БЕЛ](competitions/NVO.md) | active | [0](../sources/papers/NVO.json) | — | 0 | 0 | 0 | 0 | 0 | — |
+| [DZI · ДЗИ по БЕЛ](competitions/DZI.md) | active | [0](../sources/papers/DZI.json) | — | 0 | 0 | 0 | 0 | 0 | — |
 
 ## Published questions by grade, series and year
 

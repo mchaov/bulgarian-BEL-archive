@@ -2,6 +2,7 @@ import { mkdirSync } from "node:fs";
 import { parseArgs } from "node:util";
 import { activeSeries, check, json, main, root, safe, session, today, workPath } from "./session.mjs";
 import { discover } from "./pages.mjs";
+import { checkExams, examIndex } from "./exams.mjs";
 import { candidateDocuments, reviewScouting, scoutKey } from "../review/scouting.mjs";
 
 function reserve(base) {
@@ -65,7 +66,9 @@ export async function inspect(base, options, { fetchImpl = fetch, log = console.
       const index = run.checks.findIndex(c => scoutKey(c.series, c.url) === scoutKey(item.id, page.url));
       const last = run.checks[index];
       if (last && (last.status === "checked" || last.manualReview)) continue;
-      const [result] = await discover({ ...item, pages: [page] }, { ...scope, fetchImpl, known });
+      const result = page.url === examIndex && ["NVO", "DZI"].includes(item.id)
+        ? checkExams(base, options["nvo-repo"], item.id, scope, known, reviewed)
+        : (await discover({ ...item, pages: [page] }, { ...scope, fetchImpl, known }))[0];
       const entry = { series: item.id, date: today(), ...result };
       const prior = tracking.checks[item.id]?.[page.url]?.sha256;
       if (prior && result.sha256) entry.changed = prior !== result.sha256;
@@ -73,6 +76,7 @@ export async function inspect(base, options, { fetchImpl = fetch, log = console.
       else run.checks.push(entry);
       current.persist(run);
       log(run.id, item.id, entry.status, entry.links.filter(link => !link.known).length, page.url);
+      for (const link of entry.links.filter(l => l.revised)) log(run.id, item.id, "revised", link.url);
     }
   }
   log("Review", current.path + "/findings.json");
@@ -81,7 +85,7 @@ export async function inspect(base, options, { fetchImpl = fetch, log = console.
 
 if (main(import.meta.url)) {
   const { values } = parseArgs({ options: { offline: { type: "boolean" }, ...Object.fromEntries(
-    ["run", "series", "year", "round"].map(key => [key, { type: "string" }])
+    ["run", "series", "year", "round", "nvo-repo"].map(key => [key, { type: "string" }])
   ) } });
   await inspect(root, values);
 }

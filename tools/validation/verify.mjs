@@ -3,7 +3,7 @@ import { archive, counts, sha } from '../archive-data.mjs';
 import { reviewScouting, scoutKey } from '../review/scouting.mjs';
 import { sourceURL } from '../archive/http.mjs';
 import { check, unique, presentation, evidence } from './content.mjs';
-import { checkPages, dependencies, sourceMaterials } from './materials.mjs';
+import { checkMember, checkPages, dependencies, sourceMaterials } from './materials.mjs';
 import { schemas } from './schema.mjs';
 
 export function verifyFiles(fs, documents, assets) {
@@ -14,7 +14,10 @@ export function verifyFiles(fs, documents, assets) {
     const bytes = readFileSync(fs.locate(doc.path));
     check(bytes.length === doc.size && sha(bytes) === doc.id, 'Damaged original ' + doc.path);
     for (const related of doc.relatedDocuments ?? []) check(documents.has(related), 'Missing attachment ' + related);
-    for (const member of doc.members ?? []) check(!/(^\/|\\|(^|\/)\.\.(\/|$)|:)/.test(member.name), 'Invalid member ' + member.name);
+    unique(doc.members ?? [], 'archive member', m => m.name);
+    for (const member of doc.members ?? []) {
+      check(member.name.split('/').every(part => part && !/[. ]$|[\\:\x00-\x1f]/.test(part)), 'Invalid member ' + member.name);
+    }
     if (/\.html?$/i.test(doc.path)) check(doc.inert, 'HTML must stay inert ' + doc.path);
   }
   check(!raw.size, 'Unlisted source ' + raw.values().next().value);
@@ -169,8 +172,10 @@ export function verify(fs, { checkFiles = true } = {}) {
         const page = new URL(citation.url).hash.match(/^#page=(\d+)$/);
         if (page && citation.pages) check(Number(page[1]) === citation.pages[0], 'Page locator mismatch ' + key);
         const refs = citation.documentIds ?? (citation.documentId ? [citation.documentId] : []);
+        if (citation.member) check(refs.length === 1, 'Expected one archive for ' + key);
         for (const h of refs) {
           const doc = documents.get(h);
+          checkMember(doc, citation, key);
           checkPages(doc, citation.pages, key);
           const indexed = doc && fromIndex(doc,e.competitionId,citation.url) &&
             citation.documentId === h && !new URL(citation.url).hash &&

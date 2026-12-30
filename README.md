@@ -20,7 +20,7 @@
 
 В [първоначалното проучване](research/survey.md) са включени шест състезания за ученици от 1. до 12. клас.
 
-| Код | Състезание |
+| Код | Състезание или изпит |
 | --- | --- |
 | `ASB` | [Аз съм българче](research/competitions/ASB.md) |
 | `LYUB` | [Любословие](research/competitions/LYUB.md) |
@@ -29,6 +29,10 @@
 | `NTBEL` | [Национално състезание тест по български език и литература за VII клас](research/competitions/NTBEL.md) |
 | `AB` | [Аз и буквите](research/competitions/AB.md) |
 | `SN` | [Стъпала на знанието. Български език и литература](research/competitions/SN.md) |
+| `NVO` | [Национално външно оценяване по БЕЛ за 4., 7. и 10. клас](research/competitions/NVO.md) |
+| `DZI` | [Държавен зрелостен изпит по БЕЛ за 12. клас](research/competitions/DZI.md) |
+
+За изпитите използвам [каталога на Иван Давидов](https://github.com/ivandavidov/nvo/blob/main/data/mon/exam-tests.csv). В архива отделям изпитните теми (`MAIN`, `MAY`, `AUG`) от примерните тестове (`SAMPLE`), задачите от моделите (`MODEL`) и пробните изпити (`TRIAL`).
 
 Първите четири теми в архива са от 2026 г. — за [3. клас от „Аз съм българче“](compiled/ASB/2026.json) и за [2., 7. и 11. клас от „Любословие“](compiled/LYUB/2026.json). В [справката за обхвата](research/COVERAGE.md) можете да видите кои задачи вече са част от архива.
 

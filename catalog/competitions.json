@@ -208,6 +208,57 @@
       "websites": [
         "https://www.mon.bg/dyasno-menyu/olimpiadi-i-sastezaniya/izpitni-materiali-i-resheniya/arhiv-izpitni-materiali-i-resheniya-po-predmeti-za-olimpiadi-i-natsionalni-sastezaniya/balgarski-ezik-i-literatura/"
       ]
+    },
+    {
+      "id": "NVO",
+      "category": "contest",
+      "name": "НВО по БЕЛ",
+      "fullName": "Национално външно оценяване по български език и литература",
+      "aliases": [
+        "НВО"
+      ],
+      "status": "active",
+      "collectionIds": [
+        4,
+        7,
+        10
+      ],
+      "rounds": [
+        "MAIN",
+        "SAMPLE",
+        "MODEL"
+      ],
+      "organizers": [
+        "Министерство на образованието и науката"
+      ],
+      "websites": [
+        "https://github.com/ivandavidov/nvo/blob/main/data/mon/exam-tests.csv"
+      ]
+    },
+    {
+      "id": "DZI",
+      "category": "contest",
+      "name": "ДЗИ по БЕЛ",
+      "fullName": "Държавен зрелостен изпит по български език и литература",
+      "aliases": [
+        "ДЗИ"
+      ],
+      "status": "active",
+      "collectionIds": [
+        12
+      ],
+      "rounds": [
+        "MAY",
+        "AUG",
+        "SAMPLE",
+        "TRIAL"
+      ],
+      "organizers": [
+        "Министерство на образованието и науката"
+      ],
+      "websites": [
+        "https://github.com/ivandavidov/nvo/blob/main/data/mon/exam-tests.csv"
+      ]
     }
   ]
 }

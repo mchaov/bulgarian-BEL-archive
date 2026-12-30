@@ -1,4 +1,13 @@
 // An edition owns reusable texts. Dependencies name earlier positions on this paper.
+export function checkMember(doc, citation, label) {
+  if (citation.member || doc?.members?.length || doc?.mediaType === 'application/zip') {
+    if (!doc?.members?.some(m => m.name === citation.member) || !citation.pages?.length ||
+        !citation.label.includes(citation.member) || new URL(citation.url).hash) {
+      throw Error('Missing or inconsistent archive member for ' + label);
+    }
+  }
+}
+
 export function checkPages(doc, pages, label) {
   if (doc?.pageCount && (!pages?.length || pages.some(page => page > doc.pageCount))) {
     throw Error('Missing or out-of-range page for ' + label);

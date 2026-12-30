@@ -214,6 +214,53 @@
           "url": "https://www.mon.bg/dyasno-menyu/olimpiadi-i-sastezaniya/izpitni-materiali-i-resheniya/arhiv-izpitni-materiali-i-resheniya-po-predmeti-za-olimpiadi-i-natsionalni-sastezaniya/balgarski-ezik-i-literatura/"
         }
       ]
+    },
+    {
+      "id": "NVO",
+      "name": "НВО по БЕЛ",
+      "collectionIds": [
+        4,
+        7,
+        10
+      ],
+      "rounds": [
+        "MAIN",
+        "SAMPLE",
+        "MODEL"
+      ],
+      "window": "Check the catalogue for grade 4, 7 and 10 tests after the summer sittings and for models before the next school year.",
+      "pages": [
+        {
+          "label": "ivandavidov/nvo · каталог на изпитните материали",
+          "url": "https://github.com/ivandavidov/nvo/blob/main/data/mon/exam-tests.csv"
+        }
+      ],
+      "documentHosts": [
+        "mon.bg"
+      ]
+    },
+    {
+      "id": "DZI",
+      "name": "ДЗИ по БЕЛ",
+      "collectionIds": [
+        12
+      ],
+      "rounds": [
+        "MAY",
+        "AUG",
+        "SAMPLE",
+        "TRIAL"
+      ],
+      "window": "Check grade 12 after both sessions. Keep samples and trials separate from the May and August series.",
+      "pages": [
+        {
+          "label": "ivandavidov/nvo · каталог на изпитните материали",
+          "url": "https://github.com/ivandavidov/nvo/blob/main/data/mon/exam-tests.csv"
+        }
+      ],
+      "documentHosts": [
+        "mon.bg"
+      ]
     }
   ]
 }
