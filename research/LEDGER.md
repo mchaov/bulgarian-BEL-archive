@@ -23,7 +23,7 @@ A paper can appear in several rows. Each question or subpart counts once per pap
 
 - **Missing or unclear questions.** Look up the paper ID in the [paper registers](../sources/papers/) or the `queue` in [tracking.json](tracking.json). The `reason` and `next` fields explain the gap and what would resolve it. Browse [pending numbers](OUTSTANDING.md#pending-paper-numbers) by competition.
 - **Upcoming work.** The [event calendar](events.json) tracks 0 announcements and 8 other follow-ups. Check the [next review dates](COVERAGE.md) and share a new paper, key or correction from the organizer.
-- **Source leads.** The [tracking file](tracking.json) holds 0 leads under `unreviewed`. Check [past decisions](../sources/scouting.json) before suggesting a link. The follow-up report lists [0 pages to inspect](OUTSTANDING.md#sources-to-inspect) and [6 queued documents](OUTSTANDING.md#queued-documents).
+- **Source leads.** The [tracking file](tracking.json) holds 0 leads under `unreviewed`. Check [past decisions](../sources/scouting.json) before suggesting a link. The follow-up report lists [0 pages to inspect](OUTSTANDING.md#sources-to-inspect) and [4 queued documents](OUTSTANDING.md#queued-documents).
 - **Published questions.** The [evidence summary](OVERVIEW.md#grading-evidence) covers keys, examples and marking criteria. The [external citations](OUTSTANDING.md#external-citations) list covers 0 URLs without a confirmed local copy.
 
 ## Share a lead
@@ -98,6 +98,8 @@ These questions are complete. Select a paper to read the assessment and source n
 | [DZI-2024-MAY-12](../compiled/DZI/2024.json) | 3 | 0 | — |
 | [DZI-2025-AUG-12](../compiled/DZI/2025.json) | 3 | 0 | — |
 | [DZI-2025-MAY-12](../compiled/DZI/2025.json) | 3 | 0 | — |
+| [DZI-2026-AUG-12](../compiled/DZI/2026.json) | 3 | 0 | — |
+| [DZI-2026-MAY-12](../compiled/DZI/2026.json) | 3 | 0 | — |
 | [LYUB-2013-FIRST-5](../compiled/LYUB/2013.json) | 1 | 0 | — |
 | [LYUB-2013-FIRST-6](../compiled/LYUB/2013.json) | 1 | 0 | — |
 | [LYUB-2013-FIRST-7](../compiled/LYUB/2013.json) | 1 | 0 | 13 |

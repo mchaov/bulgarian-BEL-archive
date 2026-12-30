@@ -1726,6 +1726,18 @@
       "url": "https://www.mon.bg/nfs/2018/01/answers_bel.pdf",
       "date": "2026-12-30",
       "sha256": "16e632ac3c9126f81ac74a8448bcd5a33f6415f0bade4b882708cd0b6aec745f"
+    },
+    {
+      "series": "DZI",
+      "url": "https://www.mon.bg/nfs/2026/05/dzi_bel_otgovori_20.05.2026.pdf",
+      "date": "2026-12-30",
+      "sha256": "c82980b4b562acba0a553ea8deabf1d91419074519b2517dcf66740b0aabf95f"
+    },
+    {
+      "series": "DZI",
+      "url": "https://www.mon.bg/nfs/2026/08/dzi_bel_21.08.2026otgovori.pdf",
+      "date": "2026-12-30",
+      "sha256": "4ac060a4557f43d4e54a60baa49b65103a1fd2114a1eb002851bff2783fa36a3"
     }
   ]
 }

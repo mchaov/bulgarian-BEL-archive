@@ -7654,6 +7654,80 @@
         "Казимир Малевич",
         "Сандро Ботичели"
       ]
+    },
+    {
+      "id": "c82980b4b562acba0a553ea8deabf1d91419074519b2517dcf66740b0aabf95f",
+      "path": "raw/DZI/2026/grade-12-may.pdf",
+      "sha256": "c82980b4b562acba0a553ea8deabf1d91419074519b2517dcf66740b0aabf95f",
+      "size": 965169,
+      "mediaType": "application/pdf",
+      "pageCount": 12,
+      "originalNames": [
+        "dzi_bel_otgovori_20.05.2026.pdf"
+      ],
+      "urls": [
+        "https://www.mon.bg/nfs/2026/05/dzi_bel_otgovori_20.05.2026.pdf"
+      ],
+      "referrers": [
+        "https://github.com/ivandavidov/nvo/blob/main/data/mon/exam-tests.csv",
+        "https://github.com/ivandavidov/nvo/blob/1d6333cd08e0b07d4c15dd1445f8c1ae991a8515/data/mon/exam-tests.csv"
+      ],
+      "series": [
+        "DZI"
+      ],
+      "roles": [
+        "question",
+        "key",
+        "example",
+        "guidance",
+        "criteria"
+      ],
+      "rights": {
+        "status": "undocumented"
+      },
+      "publisher": "Министерство на образованието и науката",
+      "sourceNotes": [
+        "Question paper, nos. 1–41, pp. 1–10. Key and points, pp. 11–12. The note under the key accepts equivalent responses for the specified examples.",
+        "Further printed attributions by question number, 30. Станка Пенчева, „И пак на дъщеря ми“ / 40. Георги Марков, „Празното пространство“. Емилиян Станев, „Крадецът на праскови“.",
+        "No. 41, „Песента на колелетата“."
+      ]
+    },
+    {
+      "id": "4ac060a4557f43d4e54a60baa49b65103a1fd2114a1eb002851bff2783fa36a3",
+      "path": "raw/DZI/2026/grade-12-aug.pdf",
+      "sha256": "4ac060a4557f43d4e54a60baa49b65103a1fd2114a1eb002851bff2783fa36a3",
+      "size": 981301,
+      "mediaType": "application/pdf",
+      "pageCount": 11,
+      "originalNames": [
+        "dzi_bel_21.08.2026otgovori.pdf"
+      ],
+      "urls": [
+        "https://www.mon.bg/nfs/2026/08/dzi_bel_21.08.2026otgovori.pdf"
+      ],
+      "referrers": [
+        "https://github.com/ivandavidov/nvo/blob/main/data/mon/exam-tests.csv",
+        "https://github.com/ivandavidov/nvo/blob/1d6333cd08e0b07d4c15dd1445f8c1ae991a8515/data/mon/exam-tests.csv"
+      ],
+      "series": [
+        "DZI"
+      ],
+      "roles": [
+        "question",
+        "key",
+        "example",
+        "guidance",
+        "criteria"
+      ],
+      "rights": {
+        "status": "undocumented"
+      },
+      "publisher": "Министерство на образованието и науката",
+      "sourceNotes": [
+        "Question paper, nos. 1–41, pp. 1–9. Key and points, pp. 10–11. The note under the key accepts equivalent responses for the specified examples.",
+        "Further printed attributions by question number, 25. Н. Вапцаров, „Вяра“ и „Завод“ / 31. Елисавета Багряна / 37. Ив. Вазов, „Новото гробище над Сливница“ / 40. Александър Калчев, „Буря“. Пейо Яворов, „Градушка“.",
+        "No. 41, Ат. Далчев, „Молитва“."
+      ]
     }
   ]
 }
