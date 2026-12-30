@@ -22,19 +22,19 @@ Please check **5 published positions** for a correction or official grading evid
 
 ## Sources to inspect
 
-0 checks need a retry or manual review. 3 monitored pages await their first check. See the [event calendar](events.json) for 7 expected events.
+1 checks need a retry or manual review. 0 monitored pages await their first check. See the [event calendar](events.json) for 7 expected events.
 
-- OBEL · initial check · <https://www.mon.bg/dyasno-menyu/olimpiadi-i-sastezaniya/izpitni-materiali-i-resheniya/arhiv-izpitni-materiali-i-resheniya-po-predmeti-za-olimpiadi-i-natsionalni-sastezaniya/balgarski-ezik-i-literatura/>
-- SN · initial check · <https://www.edu.10knigi.org/bel/testove-i-temi-bel>
-- SN · initial check · <https://edu.10knigi.org/bel/reglament-bel>
+- OBEL · failed · <https://www.mon.bg/dyasno-menyu/olimpiadi-i-sastezaniya/izpitni-materiali-i-resheniya/arhiv-izpitni-materiali-i-resheniya-po-predmeti-za-olimpiadi-i-natsionalni-sastezaniya/balgarski-ezik-i-literatura/>
 
 ## Queued documents
 
 
 ## Hosts awaiting approval
 
-- OBEL · <https://www.regalia6.com/olimpiads/olimpiads_files/bel/2012/oblasten/test_7kl_2012bel_oblasten.pdf>
-- OBEL · <https://www.regalia6.com/olimpiads/olimpiads_files/bel/2012/oblasten/otg_7kl_2012bel_oblasten.pdf>
+- OBEL · <https://ruo.mon.bg/montana/ucheniczi/olimpiadi-i-sastezaniya/>
+- OBEL · <https://ruo.mon.bg/montana/contest/reglamenti-na-naczionalni-olimpiadi-za-2026-2027-uchebna-godina/>
+- OBEL · <https://ruo.mon.bg/montana/files/sites/15/2026/10/26regl_ol-bel_2910206.pdf>
+- OBEL · <https://ruo.mon.bg/gabrovo/files/sites/10/2026/10/6-zapoved-grafik-uons-2026-2027-31082026.pdf>
 
 ## External citations
 

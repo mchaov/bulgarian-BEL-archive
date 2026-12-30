@@ -96,6 +96,681 @@
       "sourceNotes": [
         "The matching 13-page key has direct answers, examples, criteria and bare writing labels."
       ]
+    },
+    {
+      "id": "666f18274e05a18fe1946fb4909cd1d98cbc58aa677859071aa589a8c60f9640",
+      "path": "raw/ASB/2026/grade-4-paper-and-key.pdf",
+      "sha256": "666f18274e05a18fe1946fb4909cd1d98cbc58aa677859071aa589a8c60f9640",
+      "size": 842273,
+      "mediaType": "application/pdf",
+      "pageCount": 6,
+      "originalNames": [
+        "Tema_4klas_2026_Az_sam_balgarche.pdf"
+      ],
+      "urls": [
+        "https://smb-pleven.com/wp-content/uploads/2026/03/Tema_4klas_2026_Az_sam_balgarche.pdf"
+      ],
+      "referrers": [
+        "https://smb-pleven.com/?page_id=421"
+      ],
+      "series": [
+        "ASB"
+      ],
+      "roles": [
+        "question",
+        "key",
+        "criteria",
+        "example"
+      ],
+      "rights": {
+        "status": "undocumented"
+      },
+      "publisher": "СМБ – секция Плевен",
+      "sourceNotes": [
+        "Grade 4, 7 March 2026. Pages 1–4 contain tasks 1–25, including „Седемте рилски езера“ without a byline. The key and criteria on pages 5–6 give 100 points and allow personal wording at 11.",
+        "On page 2, choice А at 12 reads „подпудително“. The 12-point editing key at 24 on page 6 prints „карЙ“ and strikes through „със“ before „с“. Check for an erratum before scoring.",
+        "Task 25 on page 4 uses four pictures, three guiding questions and four support words. The nine criteria on page 6 total 24 points."
+      ]
+    },
+    {
+      "id": "a29dbacebc3272b8c3611a723b8c0e94f97a377a5cf9410a976e34d47186cedd",
+      "path": "raw/ASB/2025/grade-3-paper-and-key.pdf",
+      "sha256": "a29dbacebc3272b8c3611a723b8c0e94f97a377a5cf9410a976e34d47186cedd",
+      "size": 1911755,
+      "mediaType": "application/pdf",
+      "pageCount": 7,
+      "originalNames": [
+        "Tema_3.pdf"
+      ],
+      "urls": [
+        "https://smb-pleven.com/wp-content/uploads/2025/03/Tema_3.pdf"
+      ],
+      "referrers": [
+        "https://smb-pleven.com/?page_id=421"
+      ],
+      "series": [
+        "ASB"
+      ],
+      "roles": [
+        "question",
+        "key",
+        "criteria",
+        "example"
+      ],
+      "rights": {
+        "status": "undocumented"
+      },
+      "publisher": "СМБ – секция Плевен и НУ „Патриарх Евтимий“ – Плевен",
+      "sourceNotes": [
+        "Grade 3, 8 March 2025. Tasks 1–25 occupy pages 1–4. Pages 2–3 contain „Магарешки съвет“ without a byline. Task 25 uses the swimming scene on page 4. The answer form on pages 5–6 includes the text for task 1 on page 5.",
+        "The marking table on page 7 covers all 25 tasks and allows equivalent wording at 21. Task 1 starts at 20 points with one deducted per error. Tasks 2–17 carry 32 points, 18–24 carry 24 and the eight criteria at 25 carry 24, for 100 overall."
+      ]
+    },
+    {
+      "id": "85e86605c9b23a21f68af9190b7b4a17593d055193ccc7a4b09ea86d9df5eb0c",
+      "path": "raw/ASB/2025/grade-4-paper-and-key.pdf",
+      "sha256": "85e86605c9b23a21f68af9190b7b4a17593d055193ccc7a4b09ea86d9df5eb0c",
+      "size": 2136832,
+      "mediaType": "application/pdf",
+      "pageCount": 6,
+      "originalNames": [
+        "Tema_4.pdf"
+      ],
+      "urls": [
+        "https://smb-pleven.com/wp-content/uploads/2025/03/Tema_4.pdf"
+      ],
+      "referrers": [
+        "https://smb-pleven.com/?page_id=421"
+      ],
+      "series": [
+        "ASB"
+      ],
+      "roles": [
+        "question",
+        "key",
+        "criteria",
+        "example"
+      ],
+      "rights": {
+        "status": "undocumented"
+      },
+      "publisher": "СМБ – секция Плевен и НУ „Патриарх Евтимий“ – Плевен",
+      "sourceNotes": [
+        "Grade 4, 8 March 2025. Pages 1–3 contain tasks 1–25, including „Европа“ on page 2 and the parrot illustration on page 3. The answer form on pages 4–5 supplies „Най-хубавата земя“ for task 1. Neither text has a byline.",
+        "The marking table on page 6 covers all 25 tasks and allows equivalent explanations at 23. Task 1 starts at 20 points with one deducted per error. Tasks 2–17 carry 32 points, 18–24 carry 24 and the eight criteria at 25 carry 24, for 100 overall."
+      ]
+    },
+    {
+      "id": "b995920cf5d24f34b55f7291427596a15c1c4e985548bce940a5cfa462db385d",
+      "path": "raw/ASB/2024/grade-3-paper-and-key.pdf",
+      "sha256": "b995920cf5d24f34b55f7291427596a15c1c4e985548bce940a5cfa462db385d",
+      "size": 340271,
+      "mediaType": "application/pdf",
+      "pageCount": 6,
+      "originalNames": [
+        "Az_sam_balgarche_3_klas_2024.pdf"
+      ],
+      "urls": [
+        "https://smb-pleven.com/wp-content/uploads/2024/09/Az_sam_balgarche_3_klas_2024.pdf"
+      ],
+      "referrers": [
+        "https://smb-pleven.com/?page_id=421"
+      ],
+      "series": [
+        "ASB"
+      ],
+      "roles": [
+        "question",
+        "key",
+        "criteria"
+      ],
+      "rights": {
+        "status": "undocumented"
+      },
+      "publisher": "СМБ – секция Плевен и НУ „Патриарх Евтимий“ – Плевен",
+      "authors": [
+        "Валери Петров"
+      ],
+      "sourceNotes": [
+        "Grade 3, 9 March 2024. Tasks 1–24 occupy pages 1–4. Page 2 credits the excerpt from „Бяла приказка“ to Валери Петров. Preserve the verse columns, shading and response layout on pages 2–3.",
+        "The key and criteria on pages 5–6 total 60 points. At task 24 the paper on page 4 reads „преближило“ and the key on page 6 reads „птУближили“. Seek a correction before scoring."
+      ]
+    },
+    {
+      "id": "c50ec84b6055a3242171799015a90a24c4ffd28a7115d1c95e21af08f07201fd",
+      "path": "raw/ASB/2024/grade-4-paper-and-key.pdf",
+      "sha256": "c50ec84b6055a3242171799015a90a24c4ffd28a7115d1c95e21af08f07201fd",
+      "size": 355388,
+      "mediaType": "application/pdf",
+      "pageCount": 6,
+      "originalNames": [
+        "Az_sam_bylgarche_4_klas_2024.pdf"
+      ],
+      "urls": [
+        "https://smb-pleven.com/wp-content/uploads/2024/09/Az_sam_bylgarche_4_klas_2024.pdf"
+      ],
+      "referrers": [
+        "https://smb-pleven.com/?page_id=421"
+      ],
+      "series": [
+        "ASB"
+      ],
+      "roles": [
+        "question",
+        "key",
+        "criteria"
+      ],
+      "rights": {
+        "status": "undocumented"
+      },
+      "publisher": "СМБ – секция Плевен и НУ „Патриарх Евтимий“ – Плевен",
+      "authors": [
+        "Валери Петров"
+      ],
+      "sourceNotes": [
+        "Grade 4, 9 March 2024. Tasks 1–24 occupy pages 1–4. Tasks 5 and 6 use the emphasized sentence on page 1. Page 2 credits the excerpt from „Бяла приказка“ to Валери Петров. The marked passage differs from the grade 3 selection.",
+        "The key and criteria on pages 5–6 total 60 points. Row 13 on page 5 prints „намислил – на-сисл“. Row 24 on page 6 lists nine groups of corrections with a ten-point maximum and one point per correct fix. Check the scoring against any erratum."
+      ]
+    },
+    {
+      "id": "83de803cf4445ab5ee6aee57fc3a197c764bfb76aaddfde91c1620f96a858c1b",
+      "path": "raw/ASB/2023/grade-3-paper-and-key.pdf",
+      "sha256": "83de803cf4445ab5ee6aee57fc3a197c764bfb76aaddfde91c1620f96a858c1b",
+      "size": 315509,
+      "mediaType": "application/pdf",
+      "pageCount": 7,
+      "originalNames": [
+        "Az_sam_balgarche_3_klas_2023.pdf"
+      ],
+      "urls": [
+        "https://smb-pleven.com/wp-content/uploads/2024/09/Az_sam_balgarche_3_klas_2023.pdf"
+      ],
+      "referrers": [
+        "https://smb-pleven.com/?page_id=421"
+      ],
+      "series": [
+        "ASB"
+      ],
+      "roles": [
+        "question",
+        "key",
+        "criteria"
+      ],
+      "rights": {
+        "status": "undocumented"
+      },
+      "publisher": "СМБ – секция Плевен",
+      "sourceNotes": [
+        "Grade 3, 12 March 2023. The upload directory dates from 2024. Tasks 1–23 occupy pages 1–4. The passages about Лиско and „Кален Калчо“ lack bylines. Tasks 16 and 17 rely on the emphasis and underlining on page 1.",
+        "The key and criteria on pages 5–7 total 65 points. On page 2 the epithet and comparison tasks are numbered 5 and 6. The key on page 5 labels both rows 5 and resumes at 7. Check for an erratum. At task 22 the verb „конструирам“ on page 4 does not occur in the key on pages 6–7. Page 7 groups the twelve errors in task 23 into ten entries."
+      ]
+    },
+    {
+      "id": "ac2b7575f44d994e9e29bf56f9c03bd41da825db7c72c7849e6a8c0152beb224",
+      "path": "raw/OBR/2019/grade-1-paper.pdf",
+      "sha256": "ac2b7575f44d994e9e29bf56f9c03bd41da825db7c72c7849e6a8c0152beb224",
+      "size": 957240,
+      "mediaType": "application/pdf",
+      "pageCount": 4,
+      "originalNames": [
+        "1 клас 2019.pdf"
+      ],
+      "urls": [
+        "https://elinpelin-burgas.com/sites/default/files/documents/1%20клас%202019.pdf"
+      ],
+      "referrers": [
+        "https://elinpelin-burgas.com/състезателни-теми-и-отговори-на-обича/"
+      ],
+      "series": [
+        "OBR"
+      ],
+      "roles": [
+        "question"
+      ],
+      "rights": {
+        "status": "undocumented"
+      },
+      "publisher": "ОУ „Елин Пелин“ – Бургас",
+      "sourceNotes": [
+        "Grade 1, twentieth edition, 24 March 2019. The heading credits УЧИЛИЩНОТО НАСТОЯТЕЛСТВО КЪМ ОУ “ЕЛИН ПЕЛИН” – БУРГАС. Page 1 includes „Цирк“ without a byline and tasks 1–5. Page 2 prints 6, 8 and 9. Pages 3–4 give 10–14 and the riddle at 15 with its two diagonal lines.",
+        "The paper has 14 numbered tasks. It skips 7. Check the eight blanks at 8 and the three picture schemes at 9 individually against the key."
+      ]
+    },
+    {
+      "id": "4125162ebf18e3fb810b97806c73a85f2c125d229094ffb0c24f5215ddb45554",
+      "path": "raw/OBR/2019/grade-1-key.pdf",
+      "sha256": "4125162ebf18e3fb810b97806c73a85f2c125d229094ffb0c24f5215ddb45554",
+      "size": 189938,
+      "mediaType": "application/pdf",
+      "pageCount": 1,
+      "originalNames": [
+        "отговори - 1 клас.pdf"
+      ],
+      "urls": [
+        "https://elinpelin-burgas.com/sites/default/files/documents/отговори%20-%201%20клас.pdf"
+      ],
+      "referrers": [
+        "https://elinpelin-burgas.com/състезателни-теми-и-отговори-на-обича/"
+      ],
+      "series": [
+        "OBR"
+      ],
+      "roles": [
+        "key",
+        "criteria"
+      ],
+      "rights": {
+        "status": "undocumented"
+      },
+      "publisher": "ОУ „Елин Пелин“ – Бургас",
+      "sourceNotes": [
+        "The school index pairs this undated grade 1 key with the 2019 paper. On page 1, rows 7 and 8 appear to correspond to paper tasks 8 and 9. Row 9 gives a half-point letter answer with no confirmed match. Keep the labels and seek an erratum before scoring.",
+        "Row 15 lists five two-point criteria for the riddle. The stated total is 30 points."
+      ]
+    },
+    {
+      "id": "c4efac95c12dab23f5466c31a1b0ea6567573a0c859734eff48b0f4878f5d586",
+      "path": "raw/OBR/2019/grade-2-key.pdf",
+      "sha256": "c4efac95c12dab23f5466c31a1b0ea6567573a0c859734eff48b0f4878f5d586",
+      "size": 334070,
+      "mediaType": "application/pdf",
+      "pageCount": 1,
+      "originalNames": [
+        "отговори - 2 клас.pdf"
+      ],
+      "urls": [
+        "https://elinpelin-burgas.com/sites/default/files/documents/%D0%BE%D1%82%D0%B3%D0%BE%D0%B2%D0%BE%D1%80%D0%B8%20-%202%20%D0%BA%D0%BB%D0%B0%D1%81.pdf"
+      ],
+      "referrers": [
+        "https://elinpelin-burgas.com/състезателни-теми-и-отговори-на-обича/"
+      ],
+      "series": [
+        "OBR"
+      ],
+      "roles": [
+        "key",
+        "criteria"
+      ],
+      "rights": {
+        "status": "undocumented"
+      },
+      "publisher": "ОУ „Елин Пелин“ – Бургас",
+      "sourceNotes": [
+        "The heading and school index identify the 2019 grade 2 key. Page 1 has rows 1–15, gray markings at 8 and a split of 1.5 and 0.5 points at 9. The test carries 20 points and six writing criteria carry 10. Check the writing task number against the missing paper."
+      ]
+    },
+    {
+      "id": "9b8e84eb17360ec2dfb5bc5c9b0123d61d5c89d658c64ef602f840632d51b38a",
+      "path": "raw/OBR/2019/grade-3-key.pdf",
+      "sha256": "9b8e84eb17360ec2dfb5bc5c9b0123d61d5c89d658c64ef602f840632d51b38a",
+      "size": 139607,
+      "mediaType": "application/pdf",
+      "pageCount": 2,
+      "originalNames": [
+        "отговори 3 клас.pdf"
+      ],
+      "urls": [
+        "https://elinpelin-burgas.com/sites/default/files/documents/%D0%BE%D1%82%D0%B3%D0%BE%D0%B2%D0%BE%D1%80%D0%B8%203%20%D0%BA%D0%BB%D0%B0%D1%81.pdf"
+      ],
+      "referrers": [
+        "https://elinpelin-burgas.com/състезателни-теми-и-отговори-на-обича/"
+      ],
+      "series": [
+        "OBR"
+      ],
+      "roles": [
+        "key",
+        "criteria"
+      ],
+      "rights": {
+        "status": "undocumented"
+      },
+      "publisher": "ОУ „Елин Пелин“ – Бургас",
+      "sourceNotes": [
+        "The heading gives the competition and grade 3. The school index gives 2019. The 20 test rows on pages 1–2 total 30 points. The corrections at 20 continue across the page break.",
+        "Page 2 gives four criteria worth 10 points for „Малкият магьосник“. The preamble mentions a foreign language. Compare the rubric with the missing paper before using it."
+      ]
+    },
+    {
+      "id": "08b13fe7fb3b6294a3b4f053c6e6972c5ed63a40c2de05b2111742bc0e78d4e8",
+      "path": "raw/OBR/2019/grade-4-key.pdf",
+      "sha256": "08b13fe7fb3b6294a3b4f053c6e6972c5ed63a40c2de05b2111742bc0e78d4e8",
+      "size": 130555,
+      "mediaType": "application/pdf",
+      "pageCount": 1,
+      "originalNames": [
+        "oтговори - 4 клас.pdf"
+      ],
+      "urls": [
+        "https://elinpelin-burgas.com/sites/default/files/documents/o%D1%82%D0%B3%D0%BE%D0%B2%D0%BE%D1%80%D0%B8%20-%204%20%D0%BA%D0%BB%D0%B0%D1%81.pdf"
+      ],
+      "referrers": [
+        "https://elinpelin-burgas.com/състезателни-теми-и-отговори-на-обича/"
+      ],
+      "series": [
+        "OBR"
+      ],
+      "roles": [
+        "key",
+        "criteria"
+      ],
+      "rights": {
+        "status": "undocumented"
+      },
+      "publisher": "ОУ „Елин Пелин“ – Бургас",
+      "sourceNotes": [
+        "The school index pairs this undated grade 4 key with the 2019 paper. Page 1 allows close paraphrases at 5 and underlines corrections at 20. The rubric at 21 carries 10 of the 40 points. Check its presentation requirements against the missing paper."
+      ]
+    },
+    {
+      "id": "cf9bafdf589e50bbb94b9dbcaad42541c94951372b095703f71ced03e1a76ee5",
+      "path": "raw/OBR/2019/grade-5-retelling.pdf",
+      "sha256": "cf9bafdf589e50bbb94b9dbcaad42541c94951372b095703f71ced03e1a76ee5",
+      "size": 202721,
+      "mediaType": "application/pdf",
+      "pageCount": 1,
+      "originalNames": [
+        "5клас Дидактическа задача.pdf"
+      ],
+      "urls": [
+        "https://elinpelin-burgas.com/sites/default/files/documents/5%D0%BA%D0%BB%D0%B0%D1%81%20%D0%94%D0%B8%D0%B4%D0%B0%D0%BA%D1%82%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B0%20%D0%B7%D0%B0%D0%B4%D0%B0%D1%87%D0%B0.pdf"
+      ],
+      "referrers": [
+        "https://elinpelin-burgas.com/състезателни-теми-и-отговори-на-обича-2/"
+      ],
+      "series": [
+        "OBR"
+      ],
+      "roles": [
+        "question"
+      ],
+      "rights": {
+        "status": "undocumented"
+      },
+      "publisher": "ОУ „Елин Пелин“ – Бургас",
+      "sourceNotes": [
+        "The school index lists this supplement under grade 5 in 2019. Page 1 gives an unnumbered detailed retelling from дядо Нейко’s viewpoint, the passage and five glossary items. No title or author is printed. The main test and a separate retelling rubric are still needed."
+      ]
+    },
+    {
+      "id": "cc8a69075b8cc2598951dbc2984febe93c8c26d3f5739121789add749c61443e",
+      "path": "raw/OBR/2019/grade-5-key.pdf",
+      "sha256": "cc8a69075b8cc2598951dbc2984febe93c8c26d3f5739121789add749c61443e",
+      "size": 120013,
+      "mediaType": "application/pdf",
+      "pageCount": 2,
+      "originalNames": [
+        "Отговори - 5 клас.pdf"
+      ],
+      "urls": [
+        "https://elinpelin-burgas.com/sites/default/files/documents/%D0%9E%D1%82%D0%B3%D0%BE%D0%B2%D0%BE%D1%80%D0%B8%20-%205%20%D0%BA%D0%BB%D0%B0%D1%81.pdf"
+      ],
+      "referrers": [
+        "https://elinpelin-burgas.com/състезателни-теми-и-отговори-на-обича-2/"
+      ],
+      "series": [
+        "OBR"
+      ],
+      "roles": [
+        "key",
+        "example",
+        "criteria"
+      ],
+      "rights": {
+        "status": "undocumented"
+      },
+      "publisher": "ОУ „Елин Пелин“ – Бургас",
+      "sourceNotes": [
+        "The heading and school index identify the 2019 grade 5 key. Page 1 covers rows 1–20, with examples and three scoring components at 12. Page 2 covers rows 21–25, including tables at 21 and 24 and three points for keywords, tense and spelling at 25.",
+        "Check the rows against the missing main test. The key supplies no separate rubric for the unnumbered retelling."
+      ]
+    },
+    {
+      "id": "a92d7ef394d0ac20d8e66dd37637d369d488c1230107bc68b235110076a8d6f5",
+      "path": "raw/OBR/2019/grade-7-paper.pdf",
+      "sha256": "a92d7ef394d0ac20d8e66dd37637d369d488c1230107bc68b235110076a8d6f5",
+      "size": 907679,
+      "mediaType": "application/pdf",
+      "pageCount": 7,
+      "originalNames": [
+        "7клас 2019.pdf"
+      ],
+      "urls": [
+        "https://elinpelin-burgas.com/sites/default/files/documents/7клас%202019.pdf"
+      ],
+      "referrers": [
+        "https://elinpelin-burgas.com/състезателни-теми-и-отговори-на-обича-2/"
+      ],
+      "series": [
+        "OBR"
+      ],
+      "roles": [
+        "question"
+      ],
+      "rights": {
+        "status": "undocumented"
+      },
+      "publisher": "ОУ „Елин Пелин“ – Бургас",
+      "authors": [
+        "Оскар Уайлд"
+      ],
+      "sourceNotes": [
+        "Grade 7, twentieth edition, 24 March 2019. The heading credits УЧИЛИЩНОТО НАСТОЯТЕЛСТВО КЪМ ОУ “ЕЛИН ПЕЛИН” – БУРГАС. Page 1 refers to a separate answer sheet. Page 2 gives the passage, glossary and three images for tasks 1–7. Captions 2 and 3 appear reversed relative to the drawings and photograph. Preserve their order.",
+        "Tasks 1–25 occupy pages 3–6. Page 7 gives an unnumbered retelling by a neutral narrator and an excerpt from „СЛАВЕЯТ И РОЗАТА” by Оскар Уайлд with omissions marked. No translator is credited."
+      ]
+    },
+    {
+      "id": "6e77b2f6306fc3bd3811e6385ebe0ee6b01c1ae8619a0a00737132868c022cb3",
+      "path": "raw/OBR/2019/grade-7-key.pdf",
+      "sha256": "6e77b2f6306fc3bd3811e6385ebe0ee6b01c1ae8619a0a00737132868c022cb3",
+      "size": 309328,
+      "mediaType": "application/pdf",
+      "pageCount": 2,
+      "originalNames": [
+        "Отговори - 7 клас.pdf"
+      ],
+      "urls": [
+        "https://elinpelin-burgas.com/sites/default/files/documents/Отговори%20-%207%20клас.pdf"
+      ],
+      "referrers": [
+        "https://elinpelin-burgas.com/състезателни-теми-и-отговори-на-обича-2/"
+      ],
+      "series": [
+        "OBR"
+      ],
+      "roles": [
+        "key",
+        "example",
+        "guidance"
+      ],
+      "rights": {
+        "status": "undocumented"
+      },
+      "publisher": "ОУ „Елин Пелин“ – Бургас",
+      "sourceNotes": [
+        "The heading and school index identify the 2019 grade 7 key. Page 1 covers rows 1–18 with examples at 16 and 15 marked corrections worth 15 points at 17. Page 2 covers 19–25 and ends with six-point interpretive guidance at 25.",
+        "The unnumbered retelling on page 7 of the paper has no corresponding row. Seek a separate rubric and delivery instructions."
+      ]
+    },
+    {
+      "id": "3b87c29308825ac791a672aca8574fc4c8b64e2de87a2ff4fe687def65dd5f27",
+      "path": "raw/AB/2025/grade-1-paper.pdf",
+      "sha256": "3b87c29308825ac791a672aca8574fc4c8b64e2de87a2ff4fe687def65dd5f27",
+      "size": 2006036,
+      "mediaType": "application/pdf",
+      "pageCount": 4,
+      "originalNames": [
+        "1.-Az-i-bukvite-24-2025.pdf"
+      ],
+      "urls": [
+        "https://www.sbnu.org/wp-content/uploads/2025/06/1.-Az-i-bukvite-24-2025.pdf"
+      ],
+      "referrers": [
+        "https://www.sbnu.org/testove/"
+      ],
+      "series": [
+        "AB"
+      ],
+      "roles": [
+        "question"
+      ],
+      "rights": {
+        "status": "undocumented"
+      },
+      "publisher": "Сдружение на българските начални учители",
+      "sourceNotes": [
+        "Grade 1, March 2025. Pages 1–4 contain tasks 1–3, 4–6, 7–8 and 9–11 respectively. Keep the three pictures for colouring at 2, the animal chain at 4, the pre-circled demonstration at 8 and the stacked letter pairs at 10.",
+        "The PDF retains the publisher’s permission settings. It contains no answer key or exact sitting day."
+      ]
+    },
+    {
+      "id": "630b78f4c0be0622ed57161bbfa4e5570e0ec13275fbd60042c241b2aa0e5dbf",
+      "path": "raw/AB/2024/grade-3-paper.pdf",
+      "sha256": "630b78f4c0be0622ed57161bbfa4e5570e0ec13275fbd60042c241b2aa0e5dbf",
+      "size": 874555,
+      "mediaType": "application/pdf",
+      "pageCount": 4,
+      "originalNames": [
+        "3.-AB-23-24.pdf"
+      ],
+      "urls": [
+        "https://www.sbnu.org/wp-content/uploads/2021/11/3.-AB-23-24.pdf"
+      ],
+      "referrers": [
+        "https://www.sbnu.org/testove/"
+      ],
+      "series": [
+        "AB"
+      ],
+      "roles": [
+        "question"
+      ],
+      "rights": {
+        "status": "undocumented"
+      },
+      "publisher": "Сдружение на българските начални учители",
+      "sourceNotes": [
+        "Grade 3, March 2024. The upload directory dates from 2021. Pages 1–4 contain tasks 1, 2–5, 6–8 and 9–12 respectively. Keep the recipe errors at 7 and the pictures at 8. Task 9 on page 4 uses a phrase produced in task 8 on page 3. Task 11 includes verse.",
+        "The PDF retains the publisher’s permission settings. It contains no answer key or exact sitting day."
+      ]
+    },
+    {
+      "id": "852d02c26d281e6f305ae292b116294598ef761e8689b2c6640fbe8bb4c91b1b",
+      "path": "raw/SN/2025/grade-5-first-paper.pdf",
+      "sha256": "852d02c26d281e6f305ae292b116294598ef761e8689b2c6640fbe8bb4c91b1b",
+      "size": 349886,
+      "mediaType": "application/pdf",
+      "pageCount": 3,
+      "originalNames": [
+        "5-klas-esen-2025_F.pdf"
+      ],
+      "urls": [
+        "https://www.edu.10knigi.org/testove-i-temi-BEL-2025-2026/1-krag/5-klas-esen-2025_F.pdf"
+      ],
+      "referrers": [],
+      "series": [
+        "SN"
+      ],
+      "roles": [
+        "question"
+      ],
+      "rights": {
+        "status": "undocumented"
+      },
+      "publisher": "Сдружение „10 книги“",
+      "sourceNotes": [
+        "Grade 5, first round, 2025. Pages 1–3 contain tasks 1–6, 7–15 and 16–20 respectively. Task 20 supplies verse from „Обичам те, Родино“ and asks for the author. No exact date or key is printed.",
+        "Direct organizer file. No separate referring page was confirmed."
+      ]
+    },
+    {
+      "id": "5bfed99583de9552184a1a663557765bacd49c7087352e61e13a4fb81e99d7fb",
+      "path": "raw/SN/2026/grade-7-final-paper.pdf",
+      "sha256": "5bfed99583de9552184a1a663557765bacd49c7087352e61e13a4fb81e99d7fb",
+      "size": 329788,
+      "mediaType": "application/pdf",
+      "pageCount": 3,
+      "originalNames": [
+        "7-klas-2026.pdf"
+      ],
+      "urls": [
+        "https://edu.10knigi.org/testove-i-temi-BEL-2025-2026/final/7-klas-2026.pdf"
+      ],
+      "referrers": [],
+      "series": [
+        "SN"
+      ],
+      "roles": [
+        "question"
+      ],
+      "rights": {
+        "status": "undocumented"
+      },
+      "publisher": "Сдружение „10 книги“",
+      "sourceNotes": [
+        "Grade 7 final, 2026. Page 1 identifies the grade and round. Page 3 gives the year. Pages 1–3 contain tasks 1–6, 7–17 and 18–25 respectively. The 25 printed tasks differ from the 20 in the general rules for grades 5–8. Verify the rules for this edition. No exact date or key is printed.",
+        "Keep the underlining at 5, 6 and 11. Task 10 refers to the sentence at 9. Preserve the verse at 18–20 and the matching columns at 25.",
+        "Direct organizer file. No separate referring page was confirmed."
+      ]
+    },
+    {
+      "id": "b6102706ef6be271fc14dafe1ff76f9ff68c77998762fb280ceb0319f16673e2",
+      "path": "raw/SN/2026/grade-9-final-paper.pdf",
+      "sha256": "b6102706ef6be271fc14dafe1ff76f9ff68c77998762fb280ceb0319f16673e2",
+      "size": 284258,
+      "mediaType": "application/pdf",
+      "pageCount": 3,
+      "originalNames": [
+        "9-klas-2026.pdf"
+      ],
+      "urls": [
+        "https://www.edu.10knigi.org/testove-i-temi-BEL-2025-2026/final/9-klas-2026.pdf"
+      ],
+      "referrers": [],
+      "series": [
+        "SN"
+      ],
+      "roles": [
+        "question"
+      ],
+      "rights": {
+        "status": "undocumented"
+      },
+      "publisher": "Сдружение „10 книги“",
+      "sourceNotes": [
+        "Grade 9 final, 2026. Page 1 identifies the grade and round. Page 3 gives the year. Pages 1–3 contain tasks 1–6, 7–17 and 18–25 respectively. Keep the accent marks at 10 and the matching columns for works and authors at 18 and works and characters at 20. No exact date or key is printed.",
+        "Direct organizer file. No separate referring page was confirmed."
+      ]
+    },
+    {
+      "id": "cda02342e4059902f4bf8faf88f7ed987a1634382a358e12ebdb1a908f731ac1",
+      "path": "raw/SN/2026/grade-11-final-paper.pdf",
+      "sha256": "cda02342e4059902f4bf8faf88f7ed987a1634382a358e12ebdb1a908f731ac1",
+      "size": 334203,
+      "mediaType": "application/pdf",
+      "pageCount": 3,
+      "originalNames": [
+        "11-klas-2026.pdf"
+      ],
+      "urls": [
+        "https://www.edu.10knigi.org/testove-i-temi-BEL-2025-2026/final/11-klas-2026.pdf"
+      ],
+      "referrers": [
+        "https://www.edu.10knigi.org/bel/testove-i-temi-bel"
+      ],
+      "series": [
+        "SN"
+      ],
+      "roles": [
+        "question"
+      ],
+      "rights": {
+        "status": "undocumented"
+      },
+      "publisher": "Сдружение „10 книги“",
+      "sourceNotes": [
+        "Grade 11 final, 2026. Pages 1–3 contain tasks 1–7, 8–17 and 18–25 respectively. Task 15 matches works to genres and task 25 matches authors to works. Preserve all four verse lines at 23. No exact date or key is printed."
+      ]
     }
   ]
 }

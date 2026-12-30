@@ -8,6 +8,12 @@
         "status": "checked",
         "lastSuccess": "2026-12-30",
         "sha256": "1ecee2d756be0687aff3ac396735690baaf628ab062f92dc820f07269e5a7088"
+      },
+      "https://smb-pleven.com/?page_id=16": {
+        "date": "2026-12-30",
+        "status": "checked",
+        "lastSuccess": "2026-12-30",
+        "sha256": "1340f4a1b2edff14df6b9e807e96f6d9b3e425d9f615fb4e86a08f56beec9c5c"
       }
     },
     "LYUB": {
@@ -28,6 +34,12 @@
         "status": "checked",
         "lastSuccess": "2026-12-30",
         "sha256": "b076efa8c9011198af7a2f0242b908609146963d10d589b815897650b951005f"
+      },
+      "https://lyuboslovie2011.wixsite.com/sustezanie": {
+        "date": "2026-12-30",
+        "status": "checked",
+        "lastSuccess": "2026-12-30",
+        "sha256": "7064007c762fb7bd8bb5b6ee30013db363b09581f2718e94cc55639eb6b4283a"
       }
     },
     "OBR": {
@@ -35,13 +47,13 @@
         "date": "2026-12-30",
         "status": "checked",
         "lastSuccess": "2026-12-30",
-        "sha256": "53e0e66e392acf44c5f02c08c12223ea2270e605443ed83a6f48213c56a15d82"
+        "sha256": "482fe0da41f3ce65f48abf9ac4dd42cf4ecd28a267bef6213ed1b5e2b3550bf2"
       },
       "https://elinpelin-burgas.com/състезателни-теми-и-отговори-на-обича-2/": {
         "date": "2026-12-30",
         "status": "checked",
         "lastSuccess": "2026-12-30",
-        "sha256": "7fac9b97eb4a7d1a6ddcb3515b700cd97cbc5541595cae98cb10afe6a9eb9c50"
+        "sha256": "8f928540ec7e207018efc74a76f5c0b028b4666fcd9ed523900290fb36e32e46"
       }
     },
     "AB": {
@@ -49,19 +61,53 @@
         "date": "2026-12-30",
         "status": "checked",
         "lastSuccess": "2026-12-30",
-        "sha256": "4bda8fbe83721db1b143d0aa5ee698410355ddd9c727b563879270f63df8a084"
+        "sha256": "2bb8ba344306e2f8caf6f5a22c2350690ffcccd9bef3ea7431aa324e176441a4"
       },
       "https://www.sbnu.org/az-i-bukvite/": {
         "date": "2026-12-30",
         "status": "checked",
         "lastSuccess": "2026-12-30",
-        "sha256": "7a0df1f31582f99a16889ec774132a6cdae422ed405b7a219fed4887e987d4f7"
+        "sha256": "3c6947326ccdcc4f267c124ddb455ddc65d3e4e7be845766a6e4691437a7c937"
       },
       "https://www.sbnu.org/za-uchiteli-i-roditeli/reglament/": {
         "date": "2026-12-30",
         "status": "checked",
         "lastSuccess": "2026-12-30",
-        "sha256": "08cb0eb6c8764be21c2143557badeb1427b4041f5ad13bb1724944be7f57f257"
+        "sha256": "7a48c7dea9c99188da6c3d7ad2f1d02953e884308e76b46c9633987d97ed96a6"
+      },
+      "https://www.sbnu.org/za-uchiteli-i-roditeli/kalendar/": {
+        "date": "2026-12-30",
+        "status": "checked",
+        "lastSuccess": "2026-12-30",
+        "sha256": "11678b7f0109abcd14df17997328316f8aaefa24950794bd966e142d60259c32"
+      }
+    },
+    "OBEL": {
+      "https://www.mon.bg/dyasno-menyu/olimpiadi-i-sastezaniya/izpitni-materiali-i-resheniya/arhiv-izpitni-materiali-i-resheniya-po-predmeti-za-olimpiadi-i-natsionalni-sastezaniya/balgarski-ezik-i-literatura/": {
+        "date": "2026-12-30",
+        "status": "failed",
+        "lastSuccess": null,
+        "note": "HTTP 403"
+      }
+    },
+    "SN": {
+      "https://www.edu.10knigi.org/bel/testove-i-temi-bel": {
+        "date": "2026-12-30",
+        "status": "checked",
+        "lastSuccess": "2026-12-30",
+        "sha256": "93caa354b25384566b522ecf863752d5ec6a0eed53af638f5de64ca8357ede9a"
+      },
+      "https://edu.10knigi.org/bel/reglament-bel": {
+        "date": "2026-12-30",
+        "status": "checked",
+        "lastSuccess": "2026-12-30",
+        "sha256": "f8609c9a66aa7b6a4112b729d68359ec2e06fadaaa4f603f80a83f370d4eae9e"
+      },
+      "https://www.edu.10knigi.org/bel/grafik-bel": {
+        "date": "2026-12-30",
+        "status": "checked",
+        "lastSuccess": "2026-12-30",
+        "sha256": "4ed6e3f9f078e14a6f13ba9f8e1a0737c21e428d551be4dc0784690dcd6e8e82"
       }
     }
   },
@@ -69,7 +115,7 @@
     "ASB": {
       "series": "ASB",
       "url": "https://smb-pleven.com/?page_id=421",
-      "note": "Grade 3 reviewed. The reading subtotal is blank in the original. The six maxima add up to 30. Review the 2026 grade 4 paper against its own key next.",
+      "note": "Keep the blank grade 3 reading subtotal for 2026 and the calculated 30 points. Compare grade 4 tasks 12 and 24 with any corrections. Check the editing keys for both 2024 papers and the repeated row 5 in the 2023 grade 3 key.",
       "nextCheck": "2027-01-04"
     },
     "LYUB": {
@@ -81,25 +127,25 @@
     "OBR": {
       "series": "OBR",
       "url": "https://elinpelin-burgas.com/състезателни-теми-и-отговори-на-обича/",
-      "note": "Resolve grade 1 tasks 8 and 9 against key rows 7 and 8. Check the grades 5–7 archive for a separate retelling guide.",
+      "note": "Seek a correction for grade 1 tasks 8 and 9 and verify key row 9 separately. Inspect the linked main papers for grades 2–6 and retry the deferred grade 6 key. Check grade 3 writing criteria, grade 7 image captions and the separate grade 5 and 7 retelling rubrics.",
       "nextCheck": "2027-01-05"
     },
     "OBEL": {
       "series": "OBEL",
       "url": "https://www.mon.bg/dyasno-menyu/olimpiadi-i-sastezaniya/izpitni-materiali-i-resheniya/arhiv-izpitni-materiali-i-resheniya-po-predmeti-za-olimpiadi-i-natsionalni-sastezaniya/balgarski-ezik-i-literatura/",
-      "note": "Retry the ministry index for the grade 7 regional test, its key and the literary guide. Compare mirror copies only after approval.",
+      "note": "The ministry index returned HTTP 403. Retry for the grade 7 regional test, key and literary guide. The Regalia 6 file host is approved for OBEL. Both mirror files remain deferred until comparison with ministry originals.",
       "nextCheck": "2027-01-05"
     },
     "AB": {
       "series": "AB",
       "url": "https://www.sbnu.org/testove/",
-      "note": "Look for the grade 3 key, especially the dependency between tasks 8 and 9. Also check the 2024/25 grade 1 materials.",
+      "note": "Seek the March 2024 grade 3 key for tasks 1–12, especially the recipe at 7 and the link from 9 to 8. Find the March 2025 grade 1 key for tasks 1–11, including colouring and word building.",
       "nextCheck": "2027-01-06"
     },
     "SN": {
       "series": "SN",
       "url": "https://www.edu.10knigi.org/bel/testove-i-temi-bel",
-      "note": "Seek the grade 11 final key and verify the date. Check the second-round writing file for its grade groups and separate criteria.",
+      "note": "Confirm dates and keys for the 2025 grade 5 first round and the 2026 grade 7, 9 and 11 finals. Verify the 25 printed grade 7 tasks against the rules for this edition. Check the second-round writing groups and criteria separately.",
       "nextCheck": "2027-01-07"
     }
   },
@@ -252,80 +298,507 @@
   "unreviewed": [
     {
       "series": "ASB",
-      "url": "https://smb-pleven.com/?page_id=16",
+      "url": "https://smb-pleven.com/",
       "referrer": "https://smb-pleven.com/?page_id=421",
       "discovered": "2026-12-30",
-      "kind": "announcement"
+      "kind": "paper"
     },
     {
       "series": "ASB",
-      "url": "https://smb-pleven.com/?page_id=14",
+      "url": "http://www.math.bas.bg/~smb/",
       "referrer": "https://smb-pleven.com/?page_id=421",
       "discovered": "2026-12-30",
       "kind": "paper"
     },
     {
-      "series": "OBR",
-      "url": "https://elinpelin-burgas.com/sites/default/files/documents/%D0%BE%D1%82%D0%B3%D0%BE%D0%B2%D0%BE%D1%80%D0%B8%20-%202%20%D0%BA%D0%BB%D0%B0%D1%81.pdf",
-      "referrer": "https://elinpelin-burgas.com/състезателни-теми-и-отговори-на-обича/",
+      "series": "LYUB",
+      "url": "https://12eb4234-485a-f966-005b-9883c552e5bf.filesusr.com/ugd/817b84_22d73f8dceaa48b7a58b31db31793eee.pdf",
+      "referrer": "https://lyuboslovie2011.wixsite.com/sustezanie/blank-1",
+      "discovered": "2026-12-30",
+      "kind": "paper"
+    },
+    {
+      "series": "LYUB",
+      "url": "https://12eb4234-485a-f966-005b-9883c552e5bf.filesusr.com/ugd/817b84_09cf88ca34394a949114f89814ed77be.pdf",
+      "referrer": "https://lyuboslovie2011.wixsite.com/sustezanie/blank-1",
+      "discovered": "2026-12-30",
+      "kind": "paper"
+    },
+    {
+      "series": "LYUB",
+      "url": "https://12eb4234-485a-f966-005b-9883c552e5bf.filesusr.com/ugd/817b84_ac14aea915ef46528a50957ea7a8964e.pdf",
+      "referrer": "https://lyuboslovie2011.wixsite.com/sustezanie/blank-1",
+      "discovered": "2026-12-30",
+      "kind": "paper"
+    },
+    {
+      "series": "LYUB",
+      "url": "https://12eb4234-485a-f966-005b-9883c552e5bf.filesusr.com/ugd/817b84_be4987dc956645459aa7ed163d9ede31.pdf",
+      "referrer": "https://lyuboslovie2011.wixsite.com/sustezanie/blank-1",
+      "discovered": "2026-12-30",
+      "kind": "paper"
+    },
+    {
+      "series": "LYUB",
+      "url": "https://12eb4234-485a-f966-005b-9883c552e5bf.filesusr.com/ugd/817b84_62e6bf54d82241d0bd8c543413ba56ce.pdf",
+      "referrer": "https://lyuboslovie2011.wixsite.com/sustezanie/blank-1",
+      "discovered": "2026-12-30",
+      "kind": "paper"
+    },
+    {
+      "series": "LYUB",
+      "url": "https://12eb4234-485a-f966-005b-9883c552e5bf.filesusr.com/ugd/817b84_b04284a4b9be4e40868c1e5a4fbb8ef5.pdf",
+      "referrer": "https://lyuboslovie2011.wixsite.com/sustezanie/blank-1",
+      "discovered": "2026-12-30",
+      "kind": "paper"
+    },
+    {
+      "series": "LYUB",
+      "url": "https://12eb4234-485a-f966-005b-9883c552e5bf.filesusr.com/ugd/817b84_795c0b8442e2451fa3360713fe6e5fa9.pdf",
+      "referrer": "https://lyuboslovie2011.wixsite.com/sustezanie/blank-1",
+      "discovered": "2026-12-30",
+      "kind": "paper"
+    },
+    {
+      "series": "LYUB",
+      "url": "https://12eb4234-485a-f966-005b-9883c552e5bf.filesusr.com/ugd/817b84_9e073ef3dbdf44949c3cd883d6acb570.pdf",
+      "referrer": "https://lyuboslovie2011.wixsite.com/sustezanie/blank-1",
+      "discovered": "2026-12-30",
+      "kind": "paper"
+    },
+    {
+      "series": "LYUB",
+      "url": "https://12eb4234-485a-f966-005b-9883c552e5bf.filesusr.com/ugd/817b84_1b1800208e404e4880f40107ac4d1027.pdf",
+      "referrer": "https://lyuboslovie2011.wixsite.com/sustezanie/blank-1",
+      "discovered": "2026-12-30",
+      "kind": "paper"
+    },
+    {
+      "series": "LYUB",
+      "url": "https://12eb4234-485a-f966-005b-9883c552e5bf.filesusr.com/ugd/817b84_b237b0d3b0824f27ab3e78383e7b8ec7.pdf",
+      "referrer": "https://lyuboslovie2011.wixsite.com/sustezanie/blank-1",
+      "discovered": "2026-12-30",
+      "kind": "paper"
+    },
+    {
+      "series": "LYUB",
+      "url": "https://12eb4234-485a-f966-005b-9883c552e5bf.filesusr.com/ugd/817b84_ff7d5d74ad5a4d348acde81103465603.pdf",
+      "referrer": "https://lyuboslovie2011.wixsite.com/sustezanie/blank-1",
+      "discovered": "2026-12-30",
+      "kind": "paper"
+    },
+    {
+      "series": "LYUB",
+      "url": "https://12eb4234-485a-f966-005b-9883c552e5bf.filesusr.com/ugd/817b84_1f759b12012e45bf9da076212f1f4489.pdf",
+      "referrer": "https://lyuboslovie2011.wixsite.com/sustezanie/blank-1",
+      "discovered": "2026-12-30",
+      "kind": "paper"
+    },
+    {
+      "series": "LYUB",
+      "url": "https://12eb4234-485a-f966-005b-9883c552e5bf.filesusr.com/ugd/817b84_5cc04289ed92489f8d460d47e2148283.pdf",
+      "referrer": "https://lyuboslovie2011.wixsite.com/sustezanie/blank-1",
+      "discovered": "2026-12-30",
+      "kind": "paper"
+    },
+    {
+      "series": "LYUB",
+      "url": "https://12eb4234-485a-f966-005b-9883c552e5bf.filesusr.com/ugd/817b84_a430b247227c4388b2839632a0c3e131.pdf",
+      "referrer": "https://lyuboslovie2011.wixsite.com/sustezanie/blank-1",
+      "discovered": "2026-12-30",
+      "kind": "paper"
+    },
+    {
+      "series": "LYUB",
+      "url": "https://12eb4234-485a-f966-005b-9883c552e5bf.filesusr.com/ugd/817b84_4791019b9d23433b95df2d0bbce55489.pdf",
+      "referrer": "https://lyuboslovie2011.wixsite.com/sustezanie/blank-1",
+      "discovered": "2026-12-30",
+      "kind": "paper"
+    },
+    {
+      "series": "LYUB",
+      "url": "https://12eb4234-485a-f966-005b-9883c552e5bf.filesusr.com/ugd/817b84_d2fd5fc20bd540e7a9e25b10e2ca7f80.pdf",
+      "referrer": "https://lyuboslovie2011.wixsite.com/sustezanie/blank-1",
+      "discovered": "2026-12-30",
+      "kind": "paper"
+    },
+    {
+      "series": "LYUB",
+      "url": "https://12eb4234-485a-f966-005b-9883c552e5bf.filesusr.com/ugd/817b84_384e4b122a3d49df8935f98aaf4f19c2.pdf",
+      "referrer": "https://lyuboslovie2011.wixsite.com/sustezanie/blank-1",
+      "discovered": "2026-12-30",
+      "kind": "paper"
+    },
+    {
+      "series": "LYUB",
+      "url": "https://12eb4234-485a-f966-005b-9883c552e5bf.filesusr.com/ugd/817b84_ae3687d292574ba0b9a7563adee0b6a1.pdf",
+      "referrer": "https://lyuboslovie2011.wixsite.com/sustezanie/blank-1",
+      "discovered": "2026-12-30",
+      "kind": "paper"
+    },
+    {
+      "series": "LYUB",
+      "url": "https://12eb4234-485a-f966-005b-9883c552e5bf.filesusr.com/ugd/817b84_3eff0fd6d54a4b01aaa141aa49c1c1d9.pdf",
+      "referrer": "https://lyuboslovie2011.wixsite.com/sustezanie/blank-1",
+      "discovered": "2026-12-30",
+      "kind": "paper"
+    },
+    {
+      "series": "LYUB",
+      "url": "https://12eb4234-485a-f966-005b-9883c552e5bf.filesusr.com/ugd/817b84_6278e49da11a487793ab96d31cef5af3.pdf",
+      "referrer": "https://lyuboslovie2011.wixsite.com/sustezanie/blank-1",
+      "discovered": "2026-12-30",
+      "kind": "paper"
+    },
+    {
+      "series": "LYUB",
+      "url": "https://12eb4234-485a-f966-005b-9883c552e5bf.filesusr.com/ugd/817b84_64d45dbd68834b7e8e13459f669c7b4a.pdf",
+      "referrer": "https://lyuboslovie2011.wixsite.com/sustezanie/blank-1",
+      "discovered": "2026-12-30",
+      "kind": "key"
+    },
+    {
+      "series": "LYUB",
+      "url": "https://12eb4234-485a-f966-005b-9883c552e5bf.filesusr.com/ugd/817b84_10e5145e4167437db8e7343edd816905.pdf",
+      "referrer": "https://lyuboslovie2011.wixsite.com/sustezanie/blank-1",
+      "discovered": "2026-12-30",
+      "kind": "key"
+    },
+    {
+      "series": "LYUB",
+      "url": "https://12eb4234-485a-f966-005b-9883c552e5bf.filesusr.com/ugd/817b84_3b6a5cf085834016a79a14b0753da711.pdf",
+      "referrer": "https://lyuboslovie2011.wixsite.com/sustezanie/blank-1",
+      "discovered": "2026-12-30",
+      "kind": "key"
+    },
+    {
+      "series": "LYUB",
+      "url": "https://12eb4234-485a-f966-005b-9883c552e5bf.filesusr.com/ugd/817b84_9c49dc9b82a3428cb02e6565d97496d8.pdf",
+      "referrer": "https://lyuboslovie2011.wixsite.com/sustezanie/blank-1",
+      "discovered": "2026-12-30",
+      "kind": "key"
+    },
+    {
+      "series": "LYUB",
+      "url": "https://12eb4234-485a-f966-005b-9883c552e5bf.filesusr.com/ugd/817b84_6aa648e3637e481abc325fcf05c5814f.pdf",
+      "referrer": "https://lyuboslovie2011.wixsite.com/sustezanie/blank-1",
+      "discovered": "2026-12-30",
+      "kind": "key"
+    },
+    {
+      "series": "LYUB",
+      "url": "https://12eb4234-485a-f966-005b-9883c552e5bf.filesusr.com/ugd/817b84_1bbc2fd731314c19bea49c979f6585bd.pdf",
+      "referrer": "https://lyuboslovie2011.wixsite.com/sustezanie/blank-1",
+      "discovered": "2026-12-30",
+      "kind": "key"
+    },
+    {
+      "series": "LYUB",
+      "url": "https://12eb4234-485a-f966-005b-9883c552e5bf.filesusr.com/ugd/817b84_c3c66f427f554351a2695ef974c0509f.pdf",
+      "referrer": "https://lyuboslovie2011.wixsite.com/sustezanie/blank-1",
+      "discovered": "2026-12-30",
+      "kind": "key"
+    },
+    {
+      "series": "LYUB",
+      "url": "https://12eb4234-485a-f966-005b-9883c552e5bf.filesusr.com/ugd/817b84_b835d590ded446b991a7138cfb1bc928.pdf",
+      "referrer": "https://lyuboslovie2011.wixsite.com/sustezanie/blank-1",
+      "discovered": "2026-12-30",
+      "kind": "key"
+    },
+    {
+      "series": "LYUB",
+      "url": "https://12eb4234-485a-f966-005b-9883c552e5bf.filesusr.com/ugd/817b84_7f023facc3a34b73995c2d4cec67ddf7.pdf",
+      "referrer": "https://lyuboslovie2011.wixsite.com/sustezanie/blank-1",
+      "discovered": "2026-12-30",
+      "kind": "key"
+    },
+    {
+      "series": "LYUB",
+      "url": "https://12eb4234-485a-f966-005b-9883c552e5bf.filesusr.com/ugd/817b84_f49a5e223b58415bacecfdeb56e6c8c5.pdf",
+      "referrer": "https://lyuboslovie2011.wixsite.com/sustezanie/blank-1",
+      "discovered": "2026-12-30",
+      "kind": "key"
+    },
+    {
+      "series": "LYUB",
+      "url": "https://12eb4234-485a-f966-005b-9883c552e5bf.filesusr.com/ugd/817b84_aa9ae9e0085d46dc8a0a3c43b8846e3a.pdf",
+      "referrer": "https://lyuboslovie2011.wixsite.com/sustezanie/blank-1",
+      "discovered": "2026-12-30",
+      "kind": "key"
+    },
+    {
+      "series": "LYUB",
+      "url": "https://12eb4234-485a-f966-005b-9883c552e5bf.filesusr.com/ugd/817b84_aaa472c7ac7f43b986bf65f234254461.pdf",
+      "referrer": "https://lyuboslovie2011.wixsite.com/sustezanie/blank-1",
+      "discovered": "2026-12-30",
+      "kind": "key"
+    },
+    {
+      "series": "LYUB",
+      "url": "https://12eb4234-485a-f966-005b-9883c552e5bf.filesusr.com/ugd/817b84_f75bebfd62014ee8bb590c929684ff6d.pdf",
+      "referrer": "https://lyuboslovie2011.wixsite.com/sustezanie/blank-1",
+      "discovered": "2026-12-30",
+      "kind": "key"
+    },
+    {
+      "series": "LYUB",
+      "url": "https://12eb4234-485a-f966-005b-9883c552e5bf.filesusr.com/ugd/817b84_bb4c4977b18c4922b844eccd8d59f16e.pdf",
+      "referrer": "https://lyuboslovie2011.wixsite.com/sustezanie/blank-1",
+      "discovered": "2026-12-30",
+      "kind": "key"
+    },
+    {
+      "series": "LYUB",
+      "url": "https://12eb4234-485a-f966-005b-9883c552e5bf.filesusr.com/ugd/817b84_60a66ca4b08d4c078d1cd2eff134f527.pdf",
+      "referrer": "https://lyuboslovie2011.wixsite.com/sustezanie/blank-1",
+      "discovered": "2026-12-30",
+      "kind": "key"
+    },
+    {
+      "series": "LYUB",
+      "url": "https://12eb4234-485a-f966-005b-9883c552e5bf.filesusr.com/ugd/817b84_469fea2fa2c14deba22f86e4fd710136.pdf",
+      "referrer": "https://lyuboslovie2011.wixsite.com/sustezanie/blank-1",
+      "discovered": "2026-12-30",
+      "kind": "key"
+    },
+    {
+      "series": "LYUB",
+      "url": "https://12eb4234-485a-f966-005b-9883c552e5bf.filesusr.com/ugd/817b84_a5a32943fc3b4dc98937885cdd9bb18c.pdf",
+      "referrer": "https://lyuboslovie2011.wixsite.com/sustezanie/blank-1",
+      "discovered": "2026-12-30",
+      "kind": "key"
+    },
+    {
+      "series": "LYUB",
+      "url": "https://12eb4234-485a-f966-005b-9883c552e5bf.filesusr.com/ugd/817b84_e3f10756adcd4e8a9cd1f9c9c43f55d9.pdf",
+      "referrer": "https://lyuboslovie2011.wixsite.com/sustezanie/blank-1",
+      "discovered": "2026-12-30",
+      "kind": "key"
+    },
+    {
+      "series": "LYUB",
+      "url": "https://12eb4234-485a-f966-005b-9883c552e5bf.filesusr.com/ugd/817b84_4873518025054c1f9a3f0329727de8cf.pdf",
+      "referrer": "https://lyuboslovie2011.wixsite.com/sustezanie/blank-1",
+      "discovered": "2026-12-30",
+      "kind": "key"
+    },
+    {
+      "series": "LYUB",
+      "url": "https://12eb4234-485a-f966-005b-9883c552e5bf.filesusr.com/ugd/817b84_f9c48c0d6cac4921a1060cdea791fb9f.pdf",
+      "referrer": "https://lyuboslovie2011.wixsite.com/sustezanie/blank-1",
       "discovered": "2026-12-30",
       "kind": "key"
     },
     {
       "series": "OBR",
-      "url": "https://elinpelin-burgas.com/sites/default/files/documents/%D0%BE%D1%82%D0%B3%D0%BE%D0%B2%D0%BE%D1%80%D0%B8%203%20%D0%BA%D0%BB%D0%B0%D1%81.pdf",
+      "url": "https://elinpelin-burgas.com/profil-na-kupuvacha/%d0%b0%d1%80%d1%85%d0%b8%d0%b2/",
       "referrer": "https://elinpelin-burgas.com/състезателни-теми-и-отговори-на-обича/",
       "discovered": "2026-12-30",
-      "kind": "key"
+      "kind": "index"
     },
     {
       "series": "OBR",
-      "url": "https://elinpelin-burgas.com/sites/default/files/documents/o%D1%82%D0%B3%D0%BE%D0%B2%D0%BE%D1%80%D0%B8%20-%204%20%D0%BA%D0%BB%D0%B0%D1%81.pdf",
+      "url": "https://elinpelin-burgas.com/%d0%ba%d0%be%d0%bd%d0%ba%d1%83%d1%80%d1%81%d0%b8/",
       "referrer": "https://elinpelin-burgas.com/състезателни-теми-и-отговори-на-обича/",
       "discovered": "2026-12-30",
-      "kind": "key"
+      "kind": "announcement"
     },
     {
       "series": "OBR",
-      "url": "https://elinpelin-burgas.com/sites/default/files/documents/5%D0%BA%D0%BB%D0%B0%D1%81%20%D0%94%D0%B8%D0%B4%D0%B0%D0%BA%D1%82%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B0%20%D0%B7%D0%B0%D0%B4%D0%B0%D1%87%D0%B0.pdf",
+      "url": "https://elinpelin-burgas.com/olimpiadi/",
+      "referrer": "https://elinpelin-burgas.com/състезателни-теми-и-отговори-на-обича/",
+      "discovered": "2026-12-30",
+      "kind": "announcement"
+    },
+    {
+      "series": "OBR",
+      "url": "https://elinpelin-burgas.com/sites/default/files/documents/2%20%D0%BA%D0%BB%D0%B0%D1%81%202019.pdf",
+      "referrer": "https://elinpelin-burgas.com/състезателни-теми-и-отговори-на-обича/",
+      "discovered": "2026-12-30",
+      "kind": "paper"
+    },
+    {
+      "series": "OBR",
+      "url": "https://elinpelin-burgas.com/sites/default/files/documents/3%20%D0%BA%D0%BB%D0%B0%D1%81%202019.pdf",
+      "referrer": "https://elinpelin-burgas.com/състезателни-теми-и-отговори-на-обича/",
+      "discovered": "2026-12-30",
+      "kind": "paper"
+    },
+    {
+      "series": "OBR",
+      "url": "https://elinpelin-burgas.com/sites/default/files/documents/4%20%D0%BA%D0%BB%D0%B0%D1%81%202019.pdf",
+      "referrer": "https://elinpelin-burgas.com/състезателни-теми-и-отговори-на-обича/",
+      "discovered": "2026-12-30",
+      "kind": "paper"
+    },
+    {
+      "series": "OBR",
+      "url": "https://elinpelin-burgas.com/%d0%bf%d1%80%d0%b0%d0%b7%d0%bd%d0%b8%d1%87%d0%b5%d0%bd-%d1%81%d0%bf%d0%be%d1%80%d1%82%d0%b5%d0%bd-%d0%b4%d1%83%d1%85-%d0%bf%d1%80%d0%be%d0%b2%d0%b5%d0%b4%d0%b5-%d1%81%d0%b5-%d1%82%d1%80%d0%b0%d0%b4/",
+      "referrer": "https://elinpelin-burgas.com/състезателни-теми-и-отговори-на-обича/",
+      "discovered": "2026-12-30",
+      "kind": "announcement"
+    },
+    {
+      "series": "OBR",
+      "url": "https://elinpelin-burgas.com/%d0%ba%d0%be%d0%bb%d0%b5%d0%b4%d0%b5%d0%bd-%d1%82%d1%83%d1%80%d0%bd%d0%b8%d1%80-%d0%bd%d0%b0-%d0%bf%d1%80%d0%b8%d1%8f%d1%82%d0%b5%d0%bb%d1%81%d1%82%d0%b2%d0%be%d1%82%d0%be-%d1%82%d0%be%d0%bf/",
+      "referrer": "https://elinpelin-burgas.com/състезателни-теми-и-отговори-на-обича/",
+      "discovered": "2026-12-30",
+      "kind": "announcement"
+    },
+    {
+      "series": "OBR",
+      "url": "https://elinpelin-burgas.com/sites/default/files/documents/5%D0%BA%D0%BB%D0%B0%D1%81%202019%20.pdf",
       "referrer": "https://elinpelin-burgas.com/състезателни-теми-и-отговори-на-обича-2/",
       "discovered": "2026-12-30",
       "kind": "paper"
     },
     {
       "series": "OBR",
-      "url": "https://elinpelin-burgas.com/sites/default/files/documents/%D0%9E%D1%82%D0%B3%D0%BE%D0%B2%D0%BE%D1%80%D0%B8%20-%205%20%D0%BA%D0%BB%D0%B0%D1%81.pdf",
+      "url": "https://elinpelin-burgas.com/sites/default/files/documents/6%D0%BA%D0%BB%D0%B0%D1%812019.pdf",
       "referrer": "https://elinpelin-burgas.com/състезателни-теми-и-отговори-на-обича-2/",
-      "discovered": "2026-12-30",
-      "kind": "key"
-    },
-    {
-      "series": "OBR",
-      "url": "https://elinpelin-burgas.com/sites/default/files/documents/%D0%BE%D1%82%D0%B3%D0%BE%D0%B2%D0%BE%D1%80%D0%B8%20-%206%20%D0%BA%D0%BB%D0%B0%D1%81.pdf",
-      "referrer": "https://elinpelin-burgas.com/състезателни-теми-и-отговори-на-обича-2/",
-      "discovered": "2026-12-30",
-      "kind": "key"
-    },
-    {
-      "series": "AB",
-      "url": "https://www.sbnu.org/za-uchiteli-i-roditeli/kalendar/",
-      "referrer": "https://www.sbnu.org/testove/",
-      "discovered": "2026-12-30",
-      "kind": "announcement"
-    },
-    {
-      "series": "AB",
-      "url": "https://www.sbnu.org/wp-content/uploads/2026/06/ABU-test-2026-copy.pdf",
-      "referrer": "https://www.sbnu.org/testove/",
       "discovered": "2026-12-30",
       "kind": "paper"
     },
     {
       "series": "AB",
-      "url": "https://www.sbnu.org/uchiteli-i-roditeli/kalendar/",
-      "referrer": "https://www.sbnu.org/za-uchiteli-i-roditeli/reglament/",
+      "url": "https://www.sbnu.org/category/uchiteli-roditeli-kategoria/sastezania-za-znania/",
+      "referrer": "https://www.sbnu.org/testove/",
       "discovered": "2026-12-30",
       "kind": "announcement"
+    },
+    {
+      "series": "AB",
+      "url": "https://www.sbnu.org/natsionalno-finalno-sastezanie/",
+      "referrer": "https://www.sbnu.org/testove/",
+      "discovered": "2026-12-30",
+      "kind": "announcement"
+    },
+    {
+      "series": "SN",
+      "url": "https://www.edu.10knigi.org/bel/reglament-bel",
+      "referrer": "https://www.edu.10knigi.org/bel/testove-i-temi-bel",
+      "discovered": "2026-12-30",
+      "kind": "announcement"
+    },
+    {
+      "series": "SN",
+      "url": "https://www.edu.10knigi.org/testove-i-temi-2019-2010/5%20%D0%BA%D0%BB%D0%B0%D1%81.docx",
+      "referrer": "https://www.edu.10knigi.org/bel/testove-i-temi-bel",
+      "discovered": "2026-12-30",
+      "kind": "paper"
+    },
+    {
+      "series": "SN",
+      "url": "https://www.edu.10knigi.org/testove-i-temi-2019-2010/6%20%D0%BA%D0%BB%D0%B0%D1%81.docx",
+      "referrer": "https://www.edu.10knigi.org/bel/testove-i-temi-bel",
+      "discovered": "2026-12-30",
+      "kind": "paper"
+    },
+    {
+      "series": "SN",
+      "url": "https://www.edu.10knigi.org/testove-i-temi-2019-2010/7%20%D0%BA%D0%BB%D0%B0%D1%81.docx",
+      "referrer": "https://www.edu.10knigi.org/bel/testove-i-temi-bel",
+      "discovered": "2026-12-30",
+      "kind": "paper"
+    },
+    {
+      "series": "SN",
+      "url": "https://www.edu.10knigi.org/testove-i-temi-2019-2010/8%20%D0%BA%D0%BB%D0%B0%D1%81.docx",
+      "referrer": "https://www.edu.10knigi.org/bel/testove-i-temi-bel",
+      "discovered": "2026-12-30",
+      "kind": "paper"
+    },
+    {
+      "series": "SN",
+      "url": "https://www.edu.10knigi.org/testove-i-temi-2019-2010/9%20%D0%BA%D0%BB%D0%B0%D1%81.docx",
+      "referrer": "https://www.edu.10knigi.org/bel/testove-i-temi-bel",
+      "discovered": "2026-12-30",
+      "kind": "paper"
+    },
+    {
+      "series": "SN",
+      "url": "https://www.edu.10knigi.org/testove-i-temi-2019-2010/10%20%D0%BA%D0%BB%D0%B0%D1%81.docx",
+      "referrer": "https://www.edu.10knigi.org/bel/testove-i-temi-bel",
+      "discovered": "2026-12-30",
+      "kind": "paper"
+    },
+    {
+      "series": "SN",
+      "url": "https://www.edu.10knigi.org/testove-i-temi-2019-2010/11%20%D0%BA%D0%BB%D0%B0%D1%81.docx",
+      "referrer": "https://www.edu.10knigi.org/bel/testove-i-temi-bel",
+      "discovered": "2026-12-30",
+      "kind": "paper"
+    },
+    {
+      "series": "SN",
+      "url": "https://www.edu.10knigi.org/testove-i-temi-2019-2010/12%20%D0%BA%D0%BB%D0%B0%D1%81.docx",
+      "referrer": "https://www.edu.10knigi.org/bel/testove-i-temi-bel",
+      "discovered": "2026-12-30",
+      "kind": "paper"
+    },
+    {
+      "series": "SN",
+      "url": "https://www.edu.10knigi.org/testove-i-temi-2019-2010/%D0%A2%D0%B5%D0%BC%D0%B0%206%20%D0%BA%D0%BB%D0%B0%D1%81.docx",
+      "referrer": "https://www.edu.10knigi.org/bel/testove-i-temi-bel",
+      "discovered": "2026-12-30",
+      "kind": "paper"
+    },
+    {
+      "series": "SN",
+      "url": "https://www.edu.10knigi.org/testove-i-temi-2019-2010/%D0%A2%D0%B5%D0%BC%D0%B0%207%20%D0%BA%D0%BB%D0%B0%D1%81.docx",
+      "referrer": "https://www.edu.10knigi.org/bel/testove-i-temi-bel",
+      "discovered": "2026-12-30",
+      "kind": "paper"
+    },
+    {
+      "series": "SN",
+      "url": "https://www.edu.10knigi.org/testove-i-temi-2019-2010/%D0%A2%D0%B5%D0%BC%D0%B0%208%20%D0%BA%D0%BB%D0%B0%D1%81.docx",
+      "referrer": "https://www.edu.10knigi.org/bel/testove-i-temi-bel",
+      "discovered": "2026-12-30",
+      "kind": "paper"
+    },
+    {
+      "series": "SN",
+      "url": "https://www.edu.10knigi.org/testove-i-temi-2019-2010/%D0%A2%D0%B5%D0%BC%D0%B0%209%20%D0%BA%D0%BB%D0%B0%D1%81.docx",
+      "referrer": "https://www.edu.10knigi.org/bel/testove-i-temi-bel",
+      "discovered": "2026-12-30",
+      "kind": "paper"
+    },
+    {
+      "series": "SN",
+      "url": "https://www.edu.10knigi.org/testove-i-temi-2019-2010/%D0%A2%D0%B5%D0%BC%D0%B0%2010%20%D0%BA%D0%BB%D0%B0%D1%81.docx",
+      "referrer": "https://www.edu.10knigi.org/bel/testove-i-temi-bel",
+      "discovered": "2026-12-30",
+      "kind": "paper"
+    },
+    {
+      "series": "SN",
+      "url": "https://www.edu.10knigi.org/testove-i-temi-2019-2010/%D0%A2%D0%B5%D0%BC%D0%B0%2011%20%D0%BA%D0%BB%D0%B0%D1%81.docx",
+      "referrer": "https://www.edu.10knigi.org/bel/testove-i-temi-bel",
+      "discovered": "2026-12-30",
+      "kind": "paper"
+    },
+    {
+      "series": "SN",
+      "url": "https://www.edu.10knigi.org/testove-i-temi-2019-2010/%D0%A2%D0%B5%D0%BC%D0%B0%2012%20%D0%BA%D0%BB%D0%B0%D1%81.docx",
+      "referrer": "https://www.edu.10knigi.org/bel/testove-i-temi-bel",
+      "discovered": "2026-12-30",
+      "kind": "paper"
+    },
+    {
+      "series": "SN",
+      "url": "https://edu.10knigi.org/bel/grafik-bel",
+      "referrer": "https://edu.10knigi.org/bel/reglament-bel",
+      "discovered": "2026-12-30",
+      "kind": "announcement"
+    },
+    {
+      "series": "SN",
+      "url": "https://edu.10knigi.org/bel/testove-i-temi-bel",
+      "referrer": "https://edu.10knigi.org/bel/reglament-bel",
+      "discovered": "2026-12-30",
+      "kind": "paper"
     }
   ],
   "archived": [
@@ -346,6 +819,132 @@
       "url": "https://12eb4234-485a-f966-005b-9883c552e5bf.filesusr.com/ugd/817b84_ce59fa314a304401910dc81e9271de99.pdf",
       "date": "2026-12-30",
       "sha256": "3df0969273305426a78926f2c9c45c6cc06dbfd37c7bc1487de4ab12f1da6ab9"
+    },
+    {
+      "series": "ASB",
+      "url": "https://smb-pleven.com/wp-content/uploads/2026/03/Tema_4klas_2026_Az_sam_balgarche.pdf",
+      "date": "2026-12-30",
+      "sha256": "666f18274e05a18fe1946fb4909cd1d98cbc58aa677859071aa589a8c60f9640"
+    },
+    {
+      "series": "ASB",
+      "url": "https://smb-pleven.com/wp-content/uploads/2025/03/Tema_3.pdf",
+      "date": "2026-12-30",
+      "sha256": "a29dbacebc3272b8c3611a723b8c0e94f97a377a5cf9410a976e34d47186cedd"
+    },
+    {
+      "series": "ASB",
+      "url": "https://smb-pleven.com/wp-content/uploads/2025/03/Tema_4.pdf",
+      "date": "2026-12-30",
+      "sha256": "85e86605c9b23a21f68af9190b7b4a17593d055193ccc7a4b09ea86d9df5eb0c"
+    },
+    {
+      "series": "ASB",
+      "url": "https://smb-pleven.com/wp-content/uploads/2024/09/Az_sam_balgarche_3_klas_2024.pdf",
+      "date": "2026-12-30",
+      "sha256": "b995920cf5d24f34b55f7291427596a15c1c4e985548bce940a5cfa462db385d"
+    },
+    {
+      "series": "ASB",
+      "url": "https://smb-pleven.com/wp-content/uploads/2024/09/Az_sam_bylgarche_4_klas_2024.pdf",
+      "date": "2026-12-30",
+      "sha256": "c50ec84b6055a3242171799015a90a24c4ffd28a7115d1c95e21af08f07201fd"
+    },
+    {
+      "series": "ASB",
+      "url": "https://smb-pleven.com/wp-content/uploads/2024/09/Az_sam_balgarche_3_klas_2023.pdf",
+      "date": "2026-12-30",
+      "sha256": "83de803cf4445ab5ee6aee57fc3a197c764bfb76aaddfde91c1620f96a858c1b"
+    },
+    {
+      "series": "OBR",
+      "url": "https://elinpelin-burgas.com/sites/default/files/documents/1%20%D0%BA%D0%BB%D0%B0%D1%81%202019.pdf",
+      "date": "2026-12-30",
+      "sha256": "ac2b7575f44d994e9e29bf56f9c03bd41da825db7c72c7849e6a8c0152beb224"
+    },
+    {
+      "series": "OBR",
+      "url": "https://elinpelin-burgas.com/sites/default/files/documents/%D0%BE%D1%82%D0%B3%D0%BE%D0%B2%D0%BE%D1%80%D0%B8%20-%201%20%D0%BA%D0%BB%D0%B0%D1%81.pdf",
+      "date": "2026-12-30",
+      "sha256": "4125162ebf18e3fb810b97806c73a85f2c125d229094ffb0c24f5215ddb45554"
+    },
+    {
+      "series": "OBR",
+      "url": "https://elinpelin-burgas.com/sites/default/files/documents/%D0%BE%D1%82%D0%B3%D0%BE%D0%B2%D0%BE%D1%80%D0%B8%20-%202%20%D0%BA%D0%BB%D0%B0%D1%81.pdf",
+      "date": "2026-12-30",
+      "sha256": "c4efac95c12dab23f5466c31a1b0ea6567573a0c859734eff48b0f4878f5d586"
+    },
+    {
+      "series": "OBR",
+      "url": "https://elinpelin-burgas.com/sites/default/files/documents/%D0%BE%D1%82%D0%B3%D0%BE%D0%B2%D0%BE%D1%80%D0%B8%203%20%D0%BA%D0%BB%D0%B0%D1%81.pdf",
+      "date": "2026-12-30",
+      "sha256": "9b8e84eb17360ec2dfb5bc5c9b0123d61d5c89d658c64ef602f840632d51b38a"
+    },
+    {
+      "series": "OBR",
+      "url": "https://elinpelin-burgas.com/sites/default/files/documents/o%D1%82%D0%B3%D0%BE%D0%B2%D0%BE%D1%80%D0%B8%20-%204%20%D0%BA%D0%BB%D0%B0%D1%81.pdf",
+      "date": "2026-12-30",
+      "sha256": "08b13fe7fb3b6294a3b4f053c6e6972c5ed63a40c2de05b2111742bc0e78d4e8"
+    },
+    {
+      "series": "OBR",
+      "url": "https://elinpelin-burgas.com/sites/default/files/documents/5%D0%BA%D0%BB%D0%B0%D1%81%20%D0%94%D0%B8%D0%B4%D0%B0%D0%BA%D1%82%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B0%20%D0%B7%D0%B0%D0%B4%D0%B0%D1%87%D0%B0.pdf",
+      "date": "2026-12-30",
+      "sha256": "cf9bafdf589e50bbb94b9dbcaad42541c94951372b095703f71ced03e1a76ee5"
+    },
+    {
+      "series": "OBR",
+      "url": "https://elinpelin-burgas.com/sites/default/files/documents/%D0%9E%D1%82%D0%B3%D0%BE%D0%B2%D0%BE%D1%80%D0%B8%20-%205%20%D0%BA%D0%BB%D0%B0%D1%81.pdf",
+      "date": "2026-12-30",
+      "sha256": "cc8a69075b8cc2598951dbc2984febe93c8c26d3f5739121789add749c61443e"
+    },
+    {
+      "series": "OBR",
+      "url": "https://elinpelin-burgas.com/sites/default/files/documents/7%D0%BA%D0%BB%D0%B0%D1%81%202019.pdf",
+      "date": "2026-12-30",
+      "sha256": "a92d7ef394d0ac20d8e66dd37637d369d488c1230107bc68b235110076a8d6f5"
+    },
+    {
+      "series": "OBR",
+      "url": "https://elinpelin-burgas.com/sites/default/files/documents/%D0%9E%D1%82%D0%B3%D0%BE%D0%B2%D0%BE%D1%80%D0%B8%20-%207%20%D0%BA%D0%BB%D0%B0%D1%81.pdf",
+      "date": "2026-12-30",
+      "sha256": "6e77b2f6306fc3bd3811e6385ebe0ee6b01c1ae8619a0a00737132868c022cb3"
+    },
+    {
+      "series": "AB",
+      "url": "https://www.sbnu.org/wp-content/uploads/2025/06/1.-Az-i-bukvite-24-2025.pdf",
+      "date": "2026-12-30",
+      "sha256": "3b87c29308825ac791a672aca8574fc4c8b64e2de87a2ff4fe687def65dd5f27"
+    },
+    {
+      "series": "AB",
+      "url": "https://www.sbnu.org/wp-content/uploads/2021/11/3.-AB-23-24.pdf",
+      "date": "2026-12-30",
+      "sha256": "630b78f4c0be0622ed57161bbfa4e5570e0ec13275fbd60042c241b2aa0e5dbf"
+    },
+    {
+      "series": "SN",
+      "url": "https://www.edu.10knigi.org/testove-i-temi-BEL-2025-2026/1-krag/5-klas-esen-2025_F.pdf",
+      "date": "2026-12-30",
+      "sha256": "852d02c26d281e6f305ae292b116294598ef761e8689b2c6640fbe8bb4c91b1b"
+    },
+    {
+      "series": "SN",
+      "url": "https://edu.10knigi.org/testove-i-temi-BEL-2025-2026/final/7-klas-2026.pdf",
+      "date": "2026-12-30",
+      "sha256": "5bfed99583de9552184a1a663557765bacd49c7087352e61e13a4fb81e99d7fb"
+    },
+    {
+      "series": "SN",
+      "url": "https://www.edu.10knigi.org/testove-i-temi-BEL-2025-2026/final/9-klas-2026.pdf",
+      "date": "2026-12-30",
+      "sha256": "b6102706ef6be271fc14dafe1ff76f9ff68c77998762fb280ceb0319f16673e2"
+    },
+    {
+      "series": "SN",
+      "url": "https://www.edu.10knigi.org/testove-i-temi-BEL-2025-2026/final/11-klas-2026.pdf",
+      "date": "2026-12-30",
+      "sha256": "cda02342e4059902f4bf8faf88f7ed987a1634382a358e12ebdb1a908f731ac1"
     }
   ]
 }

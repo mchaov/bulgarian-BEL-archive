@@ -26,7 +26,7 @@ See [published questions needing review](OUTSTANDING.md#published-questions-need
 ## Preserved material
 
 - Published editions contain 6 shared texts, instructions and other reading materials.
-- [Document inventory](../sources/documents.json) covers 3 unique originals and attachments, with 3 source paths.
+- [Document inventory](../sources/documents.json) covers 24 unique originals and attachments, with 24 source paths.
 - [Image inventory](../assets/manifest.json) covers 42 logical images and 42 unique PNGs. 0 images accompany research only.
-- [Source decisions](../sources/scouting.json) cover 32 reviewed links. 11 discovered leads still await decisions. A lead does not establish a new question.
-- [Watch list](../sources/websites.json) includes 12 pages. The earliest recorded follow-up date is 2027-01-04.
+- [Source decisions](../sources/scouting.json) cover 58 reviewed links. 72 discovered leads still await decisions. A lead does not establish a new question.
+- [Watch list](../sources/websites.json) includes 16 pages. The earliest recorded follow-up date is 2027-01-04.

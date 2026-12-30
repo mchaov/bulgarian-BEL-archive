@@ -17,6 +17,10 @@
         {
           "label": "СМБ – Плевен · архив на темите",
           "url": "https://smb-pleven.com/?page_id=421"
+        },
+        {
+          "label": "СМБ – Плевен · календарен план",
+          "url": "https://smb-pleven.com/?page_id=16"
         }
       ]
     },
@@ -55,6 +59,10 @@
         {
           "label": "Организация в училищата",
           "url": "https://lyuboslovie2011.wixsite.com/sustezanie/page3"
+        },
+        {
+          "label": "Любословие · съобщения за предстоящото състезание",
+          "url": "https://lyuboslovie2011.wixsite.com/sustezanie"
         }
       ],
       "documentHosts": [
@@ -112,6 +120,9 @@
           "label": "МОН · изпитни материали и решения по БЕЛ",
           "url": "https://www.mon.bg/dyasno-menyu/olimpiadi-i-sastezaniya/izpitni-materiali-i-resheniya/arhiv-izpitni-materiali-i-resheniya-po-predmeti-za-olimpiadi-i-natsionalni-sastezaniya/balgarski-ezik-i-literatura/"
         }
+      ],
+      "documentHosts": [
+        "regalia6.com"
       ]
     },
     {
@@ -139,6 +150,10 @@
         {
           "label": "СБНУ · регламент",
           "url": "https://www.sbnu.org/za-uchiteli-i-roditeli/reglament/"
+        },
+        {
+          "label": "СБНУ · календар на състезанията",
+          "url": "https://www.sbnu.org/za-uchiteli-i-roditeli/kalendar/"
         }
       ]
     },
@@ -169,6 +184,10 @@
         {
           "label": "Сдружение „10 книги“ · регламент по БЕЛ",
           "url": "https://edu.10knigi.org/bel/reglament-bel"
+        },
+        {
+          "label": "Стъпала на знанието · график по БЕЛ",
+          "url": "https://www.edu.10knigi.org/bel/grafik-bel"
         }
       ]
     }
