@@ -183,6 +183,31 @@
         "https://www.edu.10knigi.org/bel/testove-i-temi-bel",
         "https://edu.10knigi.org/bel/reglament-bel"
       ]
+    },
+    {
+      "id": "NTBEL",
+      "category": "contest",
+      "name": "Национално състезание тест по БЕЛ за VII клас",
+      "fullName": "Национално състезание тест по български език и литература за VII клас",
+      "aliases": [
+        "Национално състезание тест по БЕЛ"
+      ],
+      "status": "active",
+      "collectionIds": [
+        7
+      ],
+      "rounds": [
+        "MUN",
+        "REG",
+        "FINAL",
+        "MAIN"
+      ],
+      "organizers": [
+        "Министерство на образованието и науката"
+      ],
+      "websites": [
+        "https://www.mon.bg/dyasno-menyu/olimpiadi-i-sastezaniya/izpitni-materiali-i-resheniya/arhiv-izpitni-materiali-i-resheniya-po-predmeti-za-olimpiadi-i-natsionalni-sastezaniya/balgarski-ezik-i-literatura/"
+      ]
     }
   ]
 }

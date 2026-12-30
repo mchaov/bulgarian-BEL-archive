@@ -6,9 +6,9 @@ Retain the reading instructions and timing for retellings in grades 5 and 6. Kee
 
 ## Grade 7 regional paper, 9 April 2012
 
-Indexed results for the [ministry archive](https://www.mon.bg/dyasno-menyu/olimpiadi-i-sastezaniya/izpitni-materiali-i-resheniya/arhiv-izpitni-materiali-i-resheniya-po-predmeti-za-olimpiadi-i-natsionalni-sastezaniya/balgarski-ezik-i-literatura/) identify the paper. Direct access returned HTTP 403 during the survey. The [test copy](https://www.regalia6.com/olimpiads/olimpiads_files/bel/2012/oblasten/test_7kl_2012bel_oblasten.pdf) and [key copy](https://www.regalia6.com/olimpiads/olimpiads_files/bel/2012/oblasten/otg_7kl_2012bel_oblasten.pdf) are mirrors awaiting host approval. Retry the public index and locate the ministry originals for comparison.
+The [ministry archive](https://www.mon.bg/dyasno-menyu/olimpiadi-i-sastezaniya/izpitni-materiali-i-resheniya/arhiv-izpitni-materiali-i-resheniya-po-predmeti-za-olimpiadi-i-natsionalni-sastezaniya/balgarski-ezik-i-literatura/) identifies the regional papers. The supplied 2012bel_oblasten.pdf contains the grade 7 test on PDF pages 3–9 and the key on pages 10–11. The [test copy](https://www.regalia6.com/olimpiads/olimpiads_files/bel/2012/oblasten/test_7kl_2012bel_oblasten.pdf) and [key copy](https://www.regalia6.com/olimpiads/olimpiads_files/bel/2012/oblasten/otg_7kl_2012bel_oblasten.pdf) match the text of those pages. Keep the unnumbered literary question distinct from the 30 numbered test tasks.
 
-The mirror’s 18 letter answers account for 19 of 60 test points. Its key covers 30 positions including a corrected passage, a table and matching. Seek a separate guide for the literary question on page 7. Confirm its printed identifier before adding a position. Keep the separate 2010–2011 grade 7 national test competition outside the olympiad register.
+The ministry lists the 2011 regional Olympiad on 6 March. The [grade 7 national test](NTBEL.md) held on 12 March belongs to a separate competition. The [regional index](https://ruo.mon.bg/montana/ucheniczi/olimpiadi-i-sastezaniya/) is approved for monitoring annual rules and schedules.
 
 [Source survey](../survey.md) · [Paper register](../../sources/papers/OBEL.json) · [Document inventory](../../sources/documents.json)
 

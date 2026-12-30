@@ -119,6 +119,10 @@
         {
           "label": "МОН · изпитни материали и решения по БЕЛ",
           "url": "https://www.mon.bg/dyasno-menyu/olimpiadi-i-sastezaniya/izpitni-materiali-i-resheniya/arhiv-izpitni-materiali-i-resheniya-po-predmeti-za-olimpiadi-i-natsionalni-sastezaniya/balgarski-ezik-i-literatura/"
+        },
+        {
+          "label": "РУО – Монтана · олимпиади и състезания",
+          "url": "https://ruo.mon.bg/montana/ucheniczi/olimpiadi-i-sastezaniya/"
         }
       ],
       "documentHosts": [
@@ -188,6 +192,26 @@
         {
           "label": "Стъпала на знанието · график по БЕЛ",
           "url": "https://www.edu.10knigi.org/bel/grafik-bel"
+        }
+      ]
+    },
+    {
+      "id": "NTBEL",
+      "name": "Национално състезание тест по БЕЛ за VII клас",
+      "collectionIds": [
+        7
+      ],
+      "rounds": [
+        "MUN",
+        "REG",
+        "FINAL",
+        "MAIN"
+      ],
+      "window": "Historical grade 7 tests. Distinguish each local variant and the Olympiad held on a different date.",
+      "pages": [
+        {
+          "label": "МОН · изпитни материали и решения по БЕЛ",
+          "url": "https://www.mon.bg/dyasno-menyu/olimpiadi-i-sastezaniya/izpitni-materiali-i-resheniya/arhiv-izpitni-materiali-i-resheniya-po-predmeti-za-olimpiadi-i-natsionalni-sastezaniya/balgarski-ezik-i-literatura/"
         }
       ]
     }

@@ -26,6 +26,10 @@ Confirm the file belongs to this competition and session. Substitute the exact e
 npm run archive -- --run 2027-03-10-01 --series LYUB --url "PUBLIC_DOCUMENT_URL"
 ```
 
+For supplied originals, `npm run check -- --offline --series OBEL` snapshots the current watch list and queued documents without recording a new page check. Use the resulting session ID. Add `--file "local-file.pdf"` to the archive command to import bytes for an eligible direct URL without fetching it. The receipt stores the basename and omits the private path.
+
+When only the public index is known, use `--referrer "PUBLIC_INDEX_URL" --file "local-file.pdf"` in place of `--url`. This requires a monitored index for the series and a session without year or round filters. Keep `urls` empty on the original, record the index in `referrers` and preserve the original filename. Cite the index without a page fragment. Include the filename in the label, the exact `documentId`, and the pages for a paginated file. Use `questionDocumentId` and `keyDocumentId` on review rows to distinguish files sharing a URL.
+
 The command writes a checksum-named download in the session and records the URL, digest and byte count. It rejects unsafe redirects, mismatched formats and oversized files. For changed content at an old URL, keep both versions. For identical bytes, reuse the existing document and add the source alias. Check document type, page count, publisher, reuse terms and attribution by hand. Keep the original unchanged. Follow [sources and attribution](sources-and-attribution.md) for image crops, attachments and page references.
 
 ## 4. Fill in the findings

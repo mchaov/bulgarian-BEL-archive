@@ -493,19 +493,67 @@ Please check **476 published positions** for a correction or official grading ev
 
 ## Sources to inspect
 
-1 checks need a retry or manual review. 0 monitored pages await their first check. See the [event calendar](events.json) for 6 expected events.
+1 checks need a retry or manual review. 2 monitored pages await their first check. See the [event calendar](events.json) for 6 expected events.
 
 - OBEL · failed · <https://www.mon.bg/dyasno-menyu/olimpiadi-i-sastezaniya/izpitni-materiali-i-resheniya/arhiv-izpitni-materiali-i-resheniya-po-predmeti-za-olimpiadi-i-natsionalni-sastezaniya/balgarski-ezik-i-literatura/>
+- OBEL · initial check · <https://ruo.mon.bg/montana/ucheniczi/olimpiadi-i-sastezaniya/>
+- NTBEL · initial check · <https://www.mon.bg/dyasno-menyu/olimpiadi-i-sastezaniya/izpitni-materiali-i-resheniya/arhiv-izpitni-materiali-i-resheniya-po-predmeti-za-olimpiadi-i-natsionalni-sastezaniya/balgarski-ezik-i-literatura/>
 
 ## Queued documents
 
+- OBEL · 2010 · REG · <https://www.mon.bg/nfs/2018/01/bel_2010o.pdf>
+- OBEL · 2012 · REG · <https://www.mon.bg/nfs/2018/01/2012bel_oblasten.pdf>
+- OBEL · 2013 · REG · <https://www.mon.bg/nfs/2018/01/2013_bel_test_7kl_otgovori_1.pdf>
+- SN · 2026 · SECOND · <https://www.edu.10knigi.org/testove-i-temi-BEL-2025-2026/2-krag/BEL-Temi-2-krag.docx>
+- SN · 2025 · FINAL · <https://www.edu.10knigi.org/testove-i-temi-2024-2025/final/5%20klas%2024-25_F.pdf>
+- SN · 2025 · FINAL · <https://www.edu.10knigi.org/testove-i-temi-2024-2025/final/6%20klas%2024-25_F.pdf>
+- SN · 2025 · FINAL · <https://www.edu.10knigi.org/testove-i-temi-2024-2025/final/7%20klas%2024-25_F.pdf>
+- AB · 2022 · MAIN · <https://www.sbnu.org/wp-content/uploads/2021/11/1.-klas-AB-2021.pdf>
+- AB · 2022 · MAIN · <https://www.sbnu.org/wp-content/uploads/2021/11/2.-klas-AB-2021.pdf>
+- AB · 2022 · MAIN · <https://www.sbnu.org/wp-content/uploads/2021/11/3.-klas-AB-21-22.pdf>
+- AB · 2022 · MAIN · <https://www.sbnu.org/wp-content/uploads/2021/11/4.-klas-AB-2021.pdf>
+- AB · 2023 · MAIN · <https://www.sbnu.org/wp-content/uploads/2021/11/1.-klas-AB-22-23.pdf>
+- AB · 2023 · MAIN · <https://www.sbnu.org/wp-content/uploads/2021/11/2.-klas-AB-22-23.pdf>
+- AB · 2023 · MAIN · <https://www.sbnu.org/wp-content/uploads/2021/11/3.-klas-AB-22-23.pdf>
+- AB · 2023 · MAIN · <https://www.sbnu.org/wp-content/uploads/2021/11/4.-klas-AB-22-23.pdf>
+- AB · 2024 · MAIN · <https://www.sbnu.org/wp-content/uploads/2021/11/1.-AB-23-24.pdf>
+- AB · 2024 · MAIN · <https://www.sbnu.org/wp-content/uploads/2021/11/2.-AB-23-24.pdf>
+- AB · 2024 · MAIN · <https://www.sbnu.org/wp-content/uploads/2021/11/4.-AB-23-24.pdf>
+- AB · 2025 · MAIN · <https://www.sbnu.org/wp-content/uploads/2025/06/2.-Az-i-bukvite-24-2025.pdf>
+- AB · 2025 · MAIN · <https://www.sbnu.org/wp-content/uploads/2025/06/3.-Az-i-bukvite-24-2025.pdf>
+- AB · 2025 · MAIN · <https://www.sbnu.org/wp-content/uploads/2025/06/4.-Az-i-bukvite-24-2025.pdf>
+- AB · 2026 · MAIN · <https://www.sbnu.org/wp-content/uploads/2026/06/1.-Az-i-bukvite-2026-copy.pdf>
+- AB · 2026 · MAIN · <https://www.sbnu.org/wp-content/uploads/2026/06/2.-Az-i-bukvite-2026-copy.pdf>
+- AB · 2026 · MAIN · <https://www.sbnu.org/wp-content/uploads/2026/06/3.-Az-i-bukvite-2026-copy.pdf>
+- AB · 2026 · MAIN · <https://www.sbnu.org/wp-content/uploads/2026/06/4.-Az-i-bukvite-2026-copy.pdf>
+- SN · 2019 · FIRST · <https://www.edu.10knigi.org/testove-i-temi-2019-2010/5%20%D0%BA%D0%BB%D0%B0%D1%81.docx>
+- SN · 2019 · FIRST · <https://www.edu.10knigi.org/testove-i-temi-2019-2010/6%20%D0%BA%D0%BB%D0%B0%D1%81.docx>
+- SN · 2019 · FIRST · <https://www.edu.10knigi.org/testove-i-temi-2019-2010/7%20%D0%BA%D0%BB%D0%B0%D1%81.docx>
+- SN · 2019 · FIRST · <https://www.edu.10knigi.org/testove-i-temi-2019-2010/8%20%D0%BA%D0%BB%D0%B0%D1%81.docx>
+- SN · 2019 · FIRST · <https://www.edu.10knigi.org/testove-i-temi-2019-2010/9%20%D0%BA%D0%BB%D0%B0%D1%81.docx>
+- SN · 2019 · FIRST · <https://www.edu.10knigi.org/testove-i-temi-2019-2010/10%20%D0%BA%D0%BB%D0%B0%D1%81.docx>
+- SN · 2019 · FIRST · <https://www.edu.10knigi.org/testove-i-temi-2019-2010/11%20%D0%BA%D0%BB%D0%B0%D1%81.docx>
+- SN · 2019 · FIRST · <https://www.edu.10knigi.org/testove-i-temi-2019-2010/12%20%D0%BA%D0%BB%D0%B0%D1%81.docx>
+- SN · 2020 · SECOND · <https://www.edu.10knigi.org/testove-i-temi-2019-2010/%D0%A2%D0%B5%D0%BC%D0%B0%206%20%D0%BA%D0%BB%D0%B0%D1%81.docx>
+- SN · 2020 · SECOND · <https://www.edu.10knigi.org/testove-i-temi-2019-2010/%D0%A2%D0%B5%D0%BC%D0%B0%207%20%D0%BA%D0%BB%D0%B0%D1%81.docx>
+- SN · 2020 · SECOND · <https://www.edu.10knigi.org/testove-i-temi-2019-2010/%D0%A2%D0%B5%D0%BC%D0%B0%208%20%D0%BA%D0%BB%D0%B0%D1%81.docx>
+- SN · 2020 · SECOND · <https://www.edu.10knigi.org/testove-i-temi-2019-2010/%D0%A2%D0%B5%D0%BC%D0%B0%209%20%D0%BA%D0%BB%D0%B0%D1%81.docx>
+- SN · 2020 · SECOND · <https://www.edu.10knigi.org/testove-i-temi-2019-2010/%D0%A2%D0%B5%D0%BC%D0%B0%2010%20%D0%BA%D0%BB%D0%B0%D1%81.docx>
+- SN · 2020 · SECOND · <https://www.edu.10knigi.org/testove-i-temi-2019-2010/%D0%A2%D0%B5%D0%BC%D0%B0%2011%20%D0%BA%D0%BB%D0%B0%D1%81.docx>
+- SN · 2020 · SECOND · <https://www.edu.10knigi.org/testove-i-temi-2019-2010/%D0%A2%D0%B5%D0%BC%D0%B0%2012%20%D0%BA%D0%BB%D0%B0%D1%81.docx>
+- NTBEL · 2008 · MAIN · <https://www.mon.bg/nfs/2018/01/2008_test_nac_sastezanie_bel_7kl.pdf>
+- NTBEL · 2009 · FINAL · <https://www.mon.bg/nfs/2018/01/2009_test_nac_sastezanie_bel_7kl.pdf>
+- NTBEL · 2010 · FINAL · <https://www.mon.bg/nfs/2018/01/2010_bel_7kl_nac.pdf>
+- NTBEL · 2010 · REG · <https://www.mon.bg/nfs/2018/01/2010_bel_7kl_obl.pdf>
+- NTBEL · 2010 · MUN · <https://www.mon.bg/nfs/2018/01/2010_bel_7kl_rio_burgas.pdf>
+- NTBEL · 2010 · MUN · <https://www.mon.bg/nfs/2018/01/2010_bel_7kl_rio_kardzhali.pdf>
+- NTBEL · 2010 · MUN · <https://www.mon.bg/nfs/2018/01/2010_bel_7kl_rio_montana.pdf>
+- NTBEL · 2010 · MUN · <https://www.mon.bg/nfs/2018/01/2010_bel_7kl_rio_plovdiv.pdf>
+- NTBEL · 2010 · MUN · <https://www.mon.bg/nfs/2018/01/2010_bel_7kl_rio_ruse.pdf>
+- NTBEL · 2011 · FINAL · <https://www.mon.bg/nfs/2018/01/2011n_bel_test_7kl.pdf>
 
 ## Hosts awaiting approval
 
-- OBEL · <https://ruo.mon.bg/montana/ucheniczi/olimpiadi-i-sastezaniya/>
-- OBEL · <https://ruo.mon.bg/montana/contest/reglamenti-na-naczionalni-olimpiadi-za-2026-2027-uchebna-godina/>
-- OBEL · <https://ruo.mon.bg/montana/files/sites/15/2026/10/26regl_ol-bel_2910206.pdf>
-- OBEL · <https://ruo.mon.bg/gabrovo/files/sites/10/2026/10/6-zapoved-grafik-uons-2026-2027-31082026.pdf>
 
 ## External citations
 

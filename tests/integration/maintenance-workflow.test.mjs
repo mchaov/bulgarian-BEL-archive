@@ -1,7 +1,7 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
 import { tmpdir } from "node:os";
-import { existsSync, mkdtempSync, readFileSync, rmSync } from "node:fs";
+import { existsSync, mkdtempSync, readFileSync, rmSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 import { inspect } from "../../tools/discovery/check.mjs";
 import { fileHash, safe, json, save, session, workPath } from "../../tools/discovery/session.mjs";
@@ -53,6 +53,45 @@ function prepare(t) {
   inspectReview(base, run, { prepare: true, execute });
   return { base, approval: publish(base, run, { execute }).digest };
 }
+
+test("offline imports bind direct URLs to candidates and keep separate receipts for a shared index", async t => {
+  const base = baseFor(t);
+  const index = { series:"LYUB", url, referrer:url, decision:"monitored", kind:"index", discovered:"2025-01-01",
+    inspected:"2025-01-01", evidence:"Public list", next:"Check for revisions" };
+  const candidate = { ...index, decision:"document", kind:"paper", url:questionUrl, year:2025, round:"MAIN", queuedOn:index.inspected };
+  save(base, "sources/scouting.json", { version:1, entries:[index, candidate] });
+  const offline = { log() {}, fetchImpl: () => assert.fail("Unexpected network access") };
+  const initial = await inspect(base, { offline:true, series:"LYUB" }, offline);
+  assert.deepEqual(initial.checks, []);
+  const local = opts => archive(base, { run:initial.id, ...opts }, offline.fetchImpl);
+  const docs = [];
+  for (const name of ["first.pdf","second.pdf","third.pdf"]) {
+    const file = join(base, name);
+    writeFileSync(file, "%PDF-" + name);
+    const direct = name === "third.pdf";
+    const options = direct ? { file, url:questionUrl } : { file, referrer:url };
+    const imported = await local(options);
+    assert.equal(imported.originalName, name);
+    assert.deepEqual(await local(options), imported);
+    assert.equal(fileHash(base, imported.path), imported.sha256);
+    docs.push({ sha256:imported.sha256, series:["LYUB"], urls:direct ? [questionUrl] : [], referrers:[url], originalNames:[name] });
+  }
+  const file = join(base, "first.pdf");
+  await assert.rejects(() => local({ file, referrer:url + "other" }), /monitored index/);
+  await assert.rejects(() => local({ file, referrer:url, url:questionUrl }), /instead of/);
+  await assert.rejects(() => local({ file, url:url + "other.pdf" }), /reviewed URL/);
+  await assert.rejects(() => local({ file, url:"https://another.example/file.pdf" }), /Host needs approval/);
+  const scoped = await inspect(base, { series:"LYUB", year:"2025", offline:true }, offline);
+  await assert.rejects(() => local({ run:scoped.id, file, referrer:url }), /monitored index/);
+  writeFileSync(file, "<html>Error</html>");
+  await assert.rejects(() => local({ file, referrer:url }), /format/);
+  save(base, "sources/documents.json", { version:1, documents:docs });
+  assert.equal(session(base, initial.id).findings.archives.length, 3);
+  inspectReview(base, initial.id, { prepare:true, execute });
+  const result = json(base, workPath(initial.id) + "/staged/research/tracking.json");
+  assert.deepEqual(result.archived.map(e => e.sha256), docs.map(d => d.sha256));
+  assert.deepEqual(result.checks, {});
+});
 
 test("failed pages resume, successful pages wait for a fresh run and only approved hosts download", async t => {
   const base = baseFor(t);

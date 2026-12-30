@@ -51,6 +51,10 @@ export async function inspect(base, options, { fetchImpl = fetch, log = console.
     }
   } else current.persist(run);
   for (const doc of run.candidates) log(run.id, doc.series, "document", doc.kind, doc.url);
+  if (options.offline) {
+    log("Offline review", current.path + "/findings.json");
+    return run;
+  }
   const documents = json(base, "sources/documents.json").documents;
   for (const item of selected) {
     const known = new Set([
@@ -76,8 +80,8 @@ export async function inspect(base, options, { fetchImpl = fetch, log = console.
 }
 
 if (main(import.meta.url)) {
-  const { values } = parseArgs({ options: Object.fromEntries(
+  const { values } = parseArgs({ options: { offline: { type: "boolean" }, ...Object.fromEntries(
     ["run", "series", "year", "round"].map(key => [key, { type: "string" }])
-  ) });
+  ) } });
   await inspect(root, values);
 }

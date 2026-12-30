@@ -6,13 +6,13 @@ const eventKey = e => [e.series, e.year, e.round, e.variant ?? ""].join("/");
 const unresolved = new Set(["missing-paper", "missing-key", "missing-passage", "missing-image", "missing-criteria", "ambiguous", "missing-date", "excluded"]);
 
 // Generated outputs contain the current state only. The session itself stays private.
-export function stageResearch(base, staged, run, sources) {
+export function stageResearch(base, staged, run) {
   function proposed(path) {
     return json(base, existsSync(safe(base, staged + "/" + path)) ? staged + "/" + path : path);
   }
   const tracking = json(base, "research/tracking.json");
   const events = json(base, "research/events.json");
-  const scouting = reviewScouting(proposed("sources/scouting.json"), sources);
+  const scouting = reviewScouting(proposed("sources/scouting.json"), proposed("sources/websites.json").series);
   const leads = new Map(tracking.unreviewed.map(e => [scoutKey(e.series, e.url), e]));
   for (const key of scouting.keys()) leads.delete(key);
   for (const c of run.checks) {
@@ -56,11 +56,17 @@ export function stageResearch(base, staged, run, sources) {
   }
   if (run.archives.length) {
     const originals = new Map(proposed("sources/documents.json").documents.map(d => [d.sha256, d]));
-    for (const { series, url, date, sha256 } of run.archives) {
+    for (const { series, url, date, sha256, viaIndex, originalName } of run.archives) {
       const doc = originals.get(sha256);
-      if (!doc?.series.includes(series) || !doc.urls.some(u => scoutKey(series, u) === scoutKey(series, url))) continue;
+      if (!doc?.series.includes(series)) continue;
       const key = scoutKey(series, url);
-      tracking.archived = tracking.archived.filter(e => scoutKey(e.series, e.url) !== key);
+      if (viaIndex) {
+        check(!doc.urls.length && doc.originalNames.includes(originalName) &&
+          doc.referrers.some(u => scoutKey(series, u) === key) &&
+          scouting.get(key)?.decision === "monitored" && scouting.get(key).kind === "index",
+          "Missing index provenance for " + sha256);
+      } else if (!doc.urls.some(u => scoutKey(series, u) === key)) continue;
+      tracking.archived = tracking.archived.filter(e => scoutKey(e.series, e.url) !== key || (viaIndex && e.sha256 !== sha256));
       tracking.archived.push({ series, url, date, sha256 });
     }
   }

@@ -26,6 +26,7 @@
 | `LYUB` | [Любословие](research/competitions/LYUB.md) |
 | `OBR` | [Обичам те, българска реч!](research/competitions/OBR.md) |
 | `OBEL` | [Национална олимпиада по български език и литература](research/competitions/OBEL.md) |
+| `NTBEL` | [Национално състезание тест по български език и литература за VII клас](research/competitions/NTBEL.md) |
 | `AB` | [Аз и буквите](research/competitions/AB.md) |
 | `SN` | [Стъпала на знанието. Български език и литература](research/competitions/SN.md) |
 

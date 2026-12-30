@@ -14,6 +14,7 @@ Select the competition for the research brief or the paper count for its registe
 | [OBEL · Олимпиада по български език и литература](competitions/OBEL.md) | active | [1](../sources/papers/OBEL.json) | — | 0 | 0 | 0 | 0 | 1 | 2027-01-05 |
 | [AB · Аз и буквите](competitions/AB.md) | active | [2](../sources/papers/AB.json) | 2024–2025 | 23 | 0 | 0 | 0 | 0 | 2027-01-06 |
 | [SN · Стъпала на знанието. Български език и литература](competitions/SN.md) | active | [4](../sources/papers/SN.json) | 2025–2026 | 95 | 0 | 0 | 0 | 0 | 2027-01-07 |
+| [NTBEL · Национално състезание тест по БЕЛ за VII клас](competitions/NTBEL.md) | active | [0](../sources/papers/NTBEL.json) | — | 0 | 0 | 0 | 0 | 0 | — |
 
 ## Published questions by grade, series and year
 

@@ -14,7 +14,7 @@ export function inspectReview(base, id, { prepare = false, execute = runTool } =
   current.editable();
   const staged = current.path + "/staged";
   match(base, staged, reviewResult);
-  stageResearch(base, staged, current.findings, sources);
+  stageResearch(base, staged, current.findings);
   execute(base, "reporting", "--overlay", staged);
   const batch = {
     ...manifest(base, staged),

@@ -47,7 +47,11 @@ function effective(index, key, visiting = new Set()) {
 function matchRow(review, key, appearance, action) {
   const row = review.ready.get(key)?.row;
   const mark = appearance.assessment;
-  const has = (role, url, label) => appearance.citations.some(c => c.roles.includes(role) && c.url === url && c.label === label);
+  const has = (role, url, label) => {
+    const id = role === "question" ? row.questionDocumentId : row.keyDocumentId;
+    return appearance.citations.some(c => c.roles.includes(role) && c.url === url && c.label === label &&
+      (!id || id === c.documentId || c.documentIds?.includes(id)));
+  };
   check(row?.action === action && row.id === appearance.problemId && row.basis === mark.basis &&
     row.mode === mark.mode && has("question", row.questionUrl, row.question) &&
     (!roles[mark.basis] || has(roles[mark.basis], row.keyUrl, row.key)) &&

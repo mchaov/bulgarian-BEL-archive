@@ -59,7 +59,13 @@ function reviewState(data, competitions, documents, positions) {
       site.rounds.every(r => competition.rounds.includes(r)), 'Unexpected watch scope ' + id);
     unique(site.pages, 'monitored page', x => scoutKey(id,x.url));
   }
-  reviewScouting(data.scouting,data.websites.series);
+  const reviewed = reviewScouting(data.scouting,data.websites.series);
+  function fromIndex(doc, series, url) {
+    const key = scoutKey(series,url);
+    const index = reviewed.get(key);
+    return !doc.urls.length && index?.decision === 'monitored' && index.kind === 'index' &&
+      doc.referrers.some(u => scoutKey(series,u) === key);
+  }
   const t = data.tracking;
   for (const item of [...data.events.events,...t.unreviewed,...t.archived]) {
     check(websites.has(item.series), 'Unmonitored event or URL ' + item.series);
@@ -71,7 +77,8 @@ function reviewState(data, competitions, documents, positions) {
   for (const [id,item] of Object.entries(t.latest)) check(websites.has(id) && item.series === id,'Unknown follow-up ' + id);
   for (const receipt of t.archived) {
     const doc = documents.get(receipt.sha256);
-    check(doc?.series.includes(receipt.series) && doc.urls.some(url => scoutKey(receipt.series,url) === scoutKey(receipt.series,receipt.url)),
+    check(doc?.series.includes(receipt.series) && (fromIndex(doc,receipt.series,receipt.url) ||
+      doc.urls.some(url => scoutKey(receipt.series,url) === scoutKey(receipt.series,receipt.url))),
       'Missing archived source ' + receipt.sha256);
   }
   for (const [id,p] of [...Object.entries(t.queue), ...Object.entries(t.closedAliases)]) {
@@ -82,6 +89,7 @@ function reviewState(data, competitions, documents, positions) {
     check(p.pending.length === pending.size && new Set(p.pending).size === pending.size && p.pending.every(n => pending.has(n)), 'Queue mismatch ' + id);
     for (const n of p.pending) check(!positions.get(id + '/' + n)?.problemId, 'Published position in queue ' + id + '/' + n);
   }
+  return fromIndex;
 }
 
 // Match known aliases without changing the source spelling stored in citations.
@@ -127,7 +135,7 @@ export function verify(fs, { checkFiles = true } = {}) {
       }
     }
   }
-  reviewState(data,competitions,documents,positions);
+  const fromIndex = reviewState(data,competitions,documents,positions);
   const problems = unique(data.editions.flatMap(e => e.problems),'problem');
   const primaries = unique(data.editions.flatMap(e => e.appearances.filter(a => a.primary)), 'primary',a => a.problemId);
   const used = new Set();
@@ -164,7 +172,12 @@ export function verify(fs, { checkFiles = true } = {}) {
         for (const h of refs) {
           const doc = documents.get(h);
           checkPages(doc, citation.pages, key);
-          check(doc?.series.includes(e.competitionId) && paper.documentIds?.includes(h) && doc?.urls.some(u => locator(u) === locator(citation.url)), 'Citation disagrees with original ' + key);
+          const indexed = doc && fromIndex(doc,e.competitionId,citation.url) &&
+            citation.documentId === h && !new URL(citation.url).hash &&
+            doc.originalNames.some(name => citation.label.includes(name)) &&
+            (!doc.pageCount || citation.pages?.length) && citation.roles.every(role => doc.roles.includes(role));
+          check(doc?.series.includes(e.competitionId) && paper.documentIds?.includes(h) &&
+            (indexed || doc.urls.some(u => locator(u) === locator(citation.url))), 'Citation disagrees with original ' + key);
         }
       }
       try {

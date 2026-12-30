@@ -67,6 +67,31 @@ function fixture() {
   return { fs, entries, edition, document, image };
 }
 
+test('index citations require the exact original, filename and pages on a monitored index', () => {
+  const {fs,entries,edition,document} = fixture();
+  document.urls = [];
+  document.referrers = [url];
+  entries['sources/scouting.json'].entries.push({ series:'BEL', url, referrer:url, kind:'index', decision:'monitored',
+    discovered:'2026-03-09', inspected:'2026-03-09', evidence:'Paper index', next:'Review updates' });
+  entries['research/tracking.json'].archived.push({ series:'BEL', url, sha256:documentId, date:'2026-03-09' });
+  for (const a of edition.appearances) for (const c of a.citations) {
+    c.url = url;
+    c.label += ' paper.txt';
+  }
+  const check = () => verify(fs, { checkFiles:false });
+  check();
+  const c = edition.appearances[0].citations[0];
+  for (const field of [{ label:'other.txt' }, { url:url + '#page=1' }, { pages:[3] }, { pages:undefined },
+    { url:'https://example.org/other' }]) {
+    const saved = { ...c };
+    Object.assign(c,field);
+    assert.throws(check);
+    Object.assign(c,saved);
+  }
+  entries['sources/scouting.json'].entries = [];
+  assert.throws(check, /Missing archived source/);
+});
+
 test('a validated export preserves shared text, dependencies and grading with a reproducible digest', () => {
   const {fs} = fixture();
   const checked = verify(fs, {checkFiles:false});
