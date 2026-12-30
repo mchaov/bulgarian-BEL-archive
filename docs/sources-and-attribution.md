@@ -23,6 +23,7 @@ Use the [document inventory](../sources/documents.json) and [document schema](..
 | Shared original | Store a file once and retain every relevant series and role. Use `raw/shared/` for originals shared across competitions. Reference a multi-grade bundle from every paper it supports. |
 | HTML and attachments | Preserve relative attachments with their referring HTML. Record relationships in `relatedDocuments` and set `inert` to `true` for archived HTML. |
 | ZIP package | Preserve the unopened package bytes. Record each member’s exact name, uncompressed size and SHA-256 in `members`. Cite an individual file with its `member` locator. |
+| Contributor-supplied extracted PDFs | Use `npm run archive -- --run <run> --url <reviewed-zip-url> --file <local-pdf> --member <exact-filename>` once per PDF. Its own bytes determine the document ID. Set `memberOf` to the ZIP URL, include that link in `referrers` and leave `urls` empty. Cite the same package URL without a fragment, the exact `member` and inner PDF pages. Record the contributor's confirmation of provenance. Never synthesize a package or its digest. |
 
 Use exact case and repository-relative paths with forward slashes. Inspect office documents, attachments and packages as untrusted data. Keep scripts and macros disabled. Check for absolute paths, traversal and unsafe member names before extracting into a review directory. Keep downloads inside the review session until the [publication procedure](maintenance.md) installs the approved changes.
 

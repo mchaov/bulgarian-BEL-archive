@@ -93,6 +93,32 @@ test("offline imports bind direct URLs to candidates and keep separate receipts 
   assert.deepEqual(result.checks, {});
 });
 
+test("separately supplied PDFs retain their own receipts under the same approved ZIP", async t => {
+  const base = baseFor(t);
+  const parent = url + "exam.zip";
+  const candidate = { series:"LYUB", url:parent, referrer:url, decision:"document", kind:"paper",
+    year:2025, round:"MAIN", discovered:"2025-01-01", inspected:"2025-01-01", queuedOn:"2025-01-01",
+    evidence:"Published members", next:"Check for revisions" };
+  save(base, "sources/scouting.json", { version:1, entries:[candidate] });
+  const offline = { log() {}, fetchImpl: () => assert.fail("Unexpected network access") };
+  const {id} = await inspect(base, { offline:true,series:"LYUB" }, offline);
+  const docs = [];
+  for (const member of ["test.pdf","key.pdf"]) {
+    const file = join(base,member);
+    writeFileSync(file, "%PDF-" + member);
+    const capture = name => archive(base,{run:id,file,url:parent,member:name},offline.fetchImpl);
+    await assert.rejects(capture("other.pdf"), /extracted PDF/);
+    const item = await capture(member);
+    assert.equal(item.member,member);
+    assert.equal(item.url,parent);
+    docs.push({sha256:item.sha256,series:["LYUB"],urls:[],memberOf:parent,originalNames:[member],referrers:[parent]});
+  }
+  save(base,"sources/documents.json",{version:1,documents:docs});
+  inspectReview(base,id,{prepare:true,execute});
+  const result = json(base,workPath(id) + "/staged/research/tracking.json");
+  assert.deepEqual(result.archived.map(e => e.sha256),docs.map(d => d.sha256));
+});
+
 test("failed pages resume, successful pages wait for a fresh run and only approved hosts download", async t => {
   const base = baseFor(t);
   const seen = [];

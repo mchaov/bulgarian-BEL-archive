@@ -56,17 +56,20 @@ export function stageResearch(base, staged, run) {
   }
   if (run.archives.length) {
     const originals = new Map(proposed("sources/documents.json").documents.map(d => [d.sha256, d]));
-    for (const { series, url, date, sha256, viaIndex, originalName } of run.archives) {
+    for (const { series, url, date, sha256, viaIndex, originalName, member } of run.archives) {
       const doc = originals.get(sha256);
       if (!doc?.series.includes(series)) continue;
       const key = scoutKey(series, url);
-      if (viaIndex) {
+      if (member) {
+        check(doc.memberOf === url && doc.originalNames.includes(member) && doc.referrers.includes(url) &&
+          scouting.get(key)?.decision === "document", "Missing package provenance for " + sha256);
+      } else if (viaIndex) {
         check(!doc.urls.length && doc.originalNames.includes(originalName) &&
           doc.referrers.some(u => scoutKey(series, u) === key) &&
           scouting.get(key)?.decision === "monitored" && scouting.get(key).kind === "index",
           "Missing index provenance for " + sha256);
       } else if (!doc.urls.some(u => scoutKey(series, u) === key)) continue;
-      tracking.archived = tracking.archived.filter(e => scoutKey(e.series, e.url) !== key || (viaIndex && e.sha256 !== sha256));
+      tracking.archived = tracking.archived.filter(e => scoutKey(e.series, e.url) !== key || ((viaIndex || member) && e.sha256 !== sha256));
       tracking.archived.push({ series, url, date, sha256 });
     }
   }

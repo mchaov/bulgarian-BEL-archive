@@ -20,7 +20,7 @@ function supplied(file, url) {
 }
 
 // A download is an untrusted review candidate. Only a separate, approved batch adds originals.
-export async function archive(base, { run, url, series, file, referrer }, fetchImpl = fetch) {
+export async function archive(base, { run, url, series, file, referrer, member }, fetchImpl = fetch) {
   const current = session(base, run);
   current.editable();
   const sources = activeSeries(base);
@@ -43,14 +43,21 @@ export async function archive(base, { run, url, series, file, referrer }, fetchI
   } else {
     check(canArchive(findings, reviewed, id, target), "Choose a reviewed URL in this session");
   }
-  const doc = file ? supplied(file, target) : await download(target, fetchImpl, limit);
-  const extension = detectFormat({ ...doc, url: target });
+  if (member !== undefined) {
+    check(file && url && !referrer && /\.zip$/i.test(new URL(target).pathname) &&
+      member === basename(file) && !/[\\/:\x00-\x1f]/.test(member) && /\.pdf$/i.test(member),
+      "Expected an extracted PDF and its reviewed ZIP link");
+  }
+  const locator = member ? new URL(encodeURIComponent(member), target).href : target;
+  const doc = file ? supplied(file, locator) : await download(target, fetchImpl, limit);
+  const extension = detectFormat({ ...doc, url: locator });
   const directory = current.path + "/downloads";
   const path = directory + "/" + doc.sha256 + "." + extension;
   const entry = { date: today(), series: id, url: target, path, sha256: doc.sha256, size: doc.bytes.length };
   if (file) entry.originalName = basename(file);
   if (referrer) entry.viaIndex = true;
-  if (doc.url !== target) entry.resolvedUrl = doc.url;
+  if (member) entry.member = member;
+  else if (doc.url !== target) entry.resolvedUrl = doc.url;
   mkdirSync(safe(base, directory), { recursive: true });
   if (fileHash(base, path) === null) writeFileSync(safe(base, path), doc.bytes, { flag: "wx" });
   check(fileHash(base, path) === doc.sha256, "Existing download has different bytes");
@@ -62,7 +69,7 @@ export async function archive(base, { run, url, series, file, referrer }, fetchI
 }
 
 if (main(import.meta.url)) {
-  const { values } = parseArgs({ options: Object.fromEntries(["run","series","url","file","referrer"].map(k => [k, { type: "string" }])) });
+  const { values } = parseArgs({ options: Object.fromEntries(["run","series","url","file","referrer","member"].map(k => [k, { type: "string" }])) });
   const result = await archive(root, values);
   console.log(result.path, result.size, "bytes", result.url);
 }

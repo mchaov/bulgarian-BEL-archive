@@ -1,5 +1,13 @@
 // An edition owns reusable texts. Dependencies name earlier positions on this paper.
 export function checkMember(doc, citation, label) {
+  if (doc?.memberOf) {
+    if (citation.url !== doc.memberOf || !doc.originalNames.includes(citation.member) ||
+        !citation.label.includes(citation.member) || !citation.pages?.length ||
+        !citation.roles.every(role => doc.roles.includes(role))) {
+      throw Error('Wrong extracted member for ' + label);
+    }
+    return;
+  }
   if (citation.member || doc?.members?.length || doc?.mediaType === 'application/zip') {
     if (!doc?.members?.some(m => m.name === citation.member) || !citation.pages?.length ||
         !citation.label.includes(citation.member) || new URL(citation.url).hash) {

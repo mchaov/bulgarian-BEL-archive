@@ -120,6 +120,10 @@
               "pattern": "^[a-f0-9]{64}$"
             }
           },
+          "memberOf": {
+            "type": "string",
+            "pattern": "^https?://[^?#]+[.][zZ][iI][pP]$"
+          },
           "members": {
             "type": "array",
             "items": {

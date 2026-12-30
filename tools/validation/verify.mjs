@@ -63,6 +63,14 @@ function reviewState(data, competitions, documents, positions) {
     unique(site.pages, 'monitored page', x => scoutKey(id,x.url));
   }
   const reviewed = reviewScouting(data.scouting,data.websites.series);
+  for (const doc of documents.values()) if (doc.memberOf) {
+    sourceURL(doc.memberOf);
+    check(!doc.urls.length && !doc.members && doc.mediaType === 'application/pdf' &&
+      doc.originalNames.length === 1 && /^[^\\/:\x00-\x1f]+\.pdf$/i.test(doc.originalNames[0]) &&
+      doc.pageCount && doc.referrers.includes(doc.memberOf) &&
+      doc.series.every(id => reviewed.get(scoutKey(id,doc.memberOf))?.decision === 'document'),
+      'Invalid extracted document ' + doc.path);
+  }
   function fromIndex(doc, series, url) {
     const key = scoutKey(series,url);
     const index = reviewed.get(key);
@@ -80,7 +88,7 @@ function reviewState(data, competitions, documents, positions) {
   for (const [id,item] of Object.entries(t.latest)) check(websites.has(id) && item.series === id,'Unknown follow-up ' + id);
   for (const receipt of t.archived) {
     const doc = documents.get(receipt.sha256);
-    check(doc?.series.includes(receipt.series) && (fromIndex(doc,receipt.series,receipt.url) ||
+    check(doc?.series.includes(receipt.series) && (doc.memberOf === receipt.url || fromIndex(doc,receipt.series,receipt.url) ||
       doc.urls.some(url => scoutKey(receipt.series,url) === scoutKey(receipt.series,receipt.url))),
       'Missing archived source ' + receipt.sha256);
   }
@@ -182,7 +190,7 @@ export function verify(fs, { checkFiles = true } = {}) {
             doc.originalNames.some(name => citation.label.includes(name)) &&
             (!doc.pageCount || citation.pages?.length) && citation.roles.every(role => doc.roles.includes(role));
           check(doc?.series.includes(e.competitionId) && paper.documentIds?.includes(h) &&
-            (indexed || doc.urls.some(u => locator(u) === locator(citation.url))), 'Citation disagrees with original ' + key);
+            (indexed || doc.memberOf === citation.url || doc.urls.some(u => locator(u) === locator(citation.url))), 'Citation disagrees with original ' + key);
         }
       }
       try {
