@@ -10,34 +10,119 @@
       "collectionIds": [
         1
       ],
-      "date": "2019-03-24",
+      "positions": [
+        {
+          "position": "1",
+          "status": "published",
+          "problemId": "OBR-2019-MAIN-1-01",
+          "question": "Обичам те, българска реч!, 1. клас, №1, с. 1",
+          "key": "Обичам те, българска реч!, 1. клас, №1, с. 1"
+        },
+        {
+          "position": "2",
+          "status": "published",
+          "problemId": "OBR-2019-MAIN-1-02",
+          "question": "Обичам те, българска реч!, 1. клас, №2, с. 1",
+          "key": "Обичам те, българска реч!, 1. клас, №2, с. 1"
+        },
+        {
+          "position": "3",
+          "status": "published",
+          "problemId": "OBR-2019-MAIN-1-03",
+          "question": "Обичам те, българска реч!, 1. клас, №3, с. 1",
+          "key": "Обичам те, българска реч!, 1. клас, №3, с. 1"
+        },
+        {
+          "position": "4",
+          "status": "published",
+          "problemId": "OBR-2019-MAIN-1-04",
+          "question": "Обичам те, българска реч!, 1. клас, №4, с. 1",
+          "key": "Обичам те, българска реч!, 1. клас, №4, с. 1"
+        },
+        {
+          "position": "5",
+          "status": "published",
+          "problemId": "OBR-2019-MAIN-1-05",
+          "question": "Обичам те, българска реч!, 1. клас, №5, с. 1",
+          "key": "Обичам те, българска реч!, 1. клас, №5, с. 1"
+        },
+        {
+          "position": "6",
+          "status": "published",
+          "problemId": "OBR-2019-MAIN-1-06",
+          "question": "Обичам те, българска реч!, 1. клас, №6, с. 2",
+          "key": "Обичам те, българска реч!, 1. клас, №6, с. 1"
+        },
+        {
+          "position": "8",
+          "status": "published",
+          "problemId": "OBR-2019-MAIN-1-08",
+          "question": "Обичам те, българска реч!, 1. клас, №8, с. 2",
+          "key": "Обичам те, българска реч!, 1. клас, ключ, редове 7–9, с. 1 (неуточнена номерация)"
+        },
+        {
+          "position": "9",
+          "status": "published",
+          "problemId": "OBR-2019-MAIN-1-09",
+          "question": "Обичам те, българска реч!, 1. клас, №9, с. 2",
+          "key": "Обичам те, българска реч!, 1. клас, ключ, редове 7–9, с. 1 (неуточнена номерация)"
+        },
+        {
+          "position": "10",
+          "status": "published",
+          "problemId": "OBR-2019-MAIN-1-10",
+          "question": "Обичам те, българска реч!, 1. клас, №10, с. 3",
+          "key": "Обичам те, българска реч!, 1. клас, №10, с. 1"
+        },
+        {
+          "position": "11",
+          "status": "published",
+          "problemId": "OBR-2019-MAIN-1-11",
+          "question": "Обичам те, българска реч!, 1. клас, №11, с. 3",
+          "key": "Обичам те, българска реч!, 1. клас, №11, с. 1"
+        },
+        {
+          "position": "12",
+          "status": "published",
+          "problemId": "OBR-2019-MAIN-1-12",
+          "question": "Обичам те, българска реч!, 1. клас, №12, с. 3",
+          "key": "Обичам те, българска реч!, 1. клас, №12, с. 1"
+        },
+        {
+          "position": "13",
+          "status": "published",
+          "problemId": "OBR-2019-MAIN-1-13",
+          "question": "Обичам те, българска реч!, 1. клас, №13, с. 3",
+          "key": "Обичам те, българска реч!, 1. клас, №13, с. 1"
+        },
+        {
+          "position": "14",
+          "status": "published",
+          "problemId": "OBR-2019-MAIN-1-14",
+          "question": "Обичам те, българска реч!, 1. клас, №14, с. 3",
+          "key": "Обичам те, българска реч!, 1. клас, №14, с. 1"
+        },
+        {
+          "position": "15",
+          "status": "published",
+          "problemId": "OBR-2019-MAIN-1-15",
+          "question": "Обичам те, българска реч!, 1. клас, №15, с. 4",
+          "key": "Обичам те, българска реч!, 1. клас, №15, с. 1"
+        }
+      ],
+      "title": "ХХ състезание „Обичам те, българска реч!” – 1. клас",
+      "credit": "УЧИЛИЩНОТО НАСТОЯТЕЛСТВО КЪМ ОУ “ЕЛИН ПЕЛИН” – БУРГАС",
+      "documentIds": [
+        "ac2b7575f44d994e9e29bf56f9c03bd41da825db7c72c7849e6a8c0152beb224",
+        "4125162ebf18e3fb810b97806c73a85f2c125d229094ffb0c24f5215ddb45554"
+      ],
       "urls": [
         "https://elinpelin-burgas.com/sites/default/files/documents/1%20клас%202019.pdf",
         "https://elinpelin-burgas.com/sites/default/files/documents/отговори%20-%201%20клас.pdf"
       ],
-      "note": "The grade 1 paper skips 7. The two recorded rows are the printed positions with a known alignment issue. Compare the complete grade 1 paper and key with any school erratum before extending the register.",
-      "positions": [
-        {
-          "position": "8",
-          "status": "ambiguous",
-          "reason": "Page 2 labels the eight йо/ьо blanks as 8. The eight half-point entries appear under key row 7.",
-          "next": "Confirm the mapping with the school or a corrected key. Keep both printed labels.",
-          "checkedUrls": [
-            "https://elinpelin-burgas.com/sites/default/files/documents/1%20клас%202019.pdf",
-            "https://elinpelin-burgas.com/sites/default/files/documents/отговори%20-%201%20клас.pdf"
-          ]
-        },
-        {
-          "position": "9",
-          "status": "ambiguous",
-          "reason": "The sentences from paper task 9 appear at key row 8.",
-          "next": "Verify the sentences individually and check where numbering resumes before pairing later rows.",
-          "checkedUrls": [
-            "https://elinpelin-burgas.com/sites/default/files/documents/1%20клас%202019.pdf",
-            "https://elinpelin-burgas.com/sites/default/files/documents/отговори%20-%201%20клас.pdf"
-          ]
-        }
-      ]
+      "date": "2019-03-24",
+      "dateLabel": "24.03.2019 г.",
+      "note": "The test jumps from 6 to 8. Positions 8 and 9 retain the printed numbers and prompts. The key has fifteen rows. Rows 7 and 8 suggest a shift. Row 9 is unmatched. Tasks 10–14 retain the letters printed in the same-numbered rows. Check the numbering with the school. The last row is explicitly identified by the riddle and its rubric."
     },
     {
       "id": "OBR-2019-MAIN-7",
@@ -46,13 +131,202 @@
       "collectionIds": [
         7
       ],
-      "date": "2019-03-24",
+      "positions": [
+        {
+          "position": "1",
+          "status": "published",
+          "problemId": "OBR-2019-MAIN-7-01",
+          "question": "Обичам те, българска реч!, 7. клас, №1, с. 3",
+          "key": "Обичам те, българска реч!, 7. клас, №1, с. 1"
+        },
+        {
+          "position": "2",
+          "status": "published",
+          "problemId": "OBR-2019-MAIN-7-02",
+          "question": "Обичам те, българска реч!, 7. клас, №2, с. 3",
+          "key": "Обичам те, българска реч!, 7. клас, №2, с. 1"
+        },
+        {
+          "position": "3",
+          "status": "published",
+          "problemId": "OBR-2019-MAIN-7-03",
+          "question": "Обичам те, българска реч!, 7. клас, №3, с. 3",
+          "key": "Обичам те, българска реч!, 7. клас, №3, с. 1"
+        },
+        {
+          "position": "4",
+          "status": "published",
+          "problemId": "OBR-2019-MAIN-7-04",
+          "question": "Обичам те, българска реч!, 7. клас, №4, с. 3",
+          "key": "Обичам те, българска реч!, 7. клас, №4, с. 1"
+        },
+        {
+          "position": "5",
+          "status": "published",
+          "problemId": "OBR-2019-MAIN-7-05",
+          "question": "Обичам те, българска реч!, 7. клас, №5, с. 3",
+          "key": "Обичам те, българска реч!, 7. клас, №5, с. 1"
+        },
+        {
+          "position": "6",
+          "status": "published",
+          "problemId": "OBR-2019-MAIN-7-06",
+          "question": "Обичам те, българска реч!, 7. клас, №6, с. 3",
+          "key": "Обичам те, българска реч!, 7. клас, №6, с. 1"
+        },
+        {
+          "position": "7",
+          "status": "published",
+          "problemId": "OBR-2019-MAIN-7-07",
+          "question": "Обичам те, българска реч!, 7. клас, №7, с. 3",
+          "key": "Обичам те, българска реч!, 7. клас, №7, с. 1"
+        },
+        {
+          "position": "8",
+          "status": "published",
+          "problemId": "OBR-2019-MAIN-7-08",
+          "question": "Обичам те, българска реч!, 7. клас, №8, с. 4",
+          "key": "Обичам те, българска реч!, 7. клас, №8, с. 1"
+        },
+        {
+          "position": "9",
+          "status": "published",
+          "problemId": "OBR-2019-MAIN-7-09",
+          "question": "Обичам те, българска реч!, 7. клас, №9, с. 4",
+          "key": "Обичам те, българска реч!, 7. клас, №9, с. 1"
+        },
+        {
+          "position": "10",
+          "status": "published",
+          "problemId": "OBR-2019-MAIN-7-10",
+          "question": "Обичам те, българска реч!, 7. клас, №10, с. 4",
+          "key": "Обичам те, българска реч!, 7. клас, №10, с. 1"
+        },
+        {
+          "position": "11",
+          "status": "published",
+          "problemId": "OBR-2019-MAIN-7-11",
+          "question": "Обичам те, българска реч!, 7. клас, №11, с. 4",
+          "key": "Обичам те, българска реч!, 7. клас, №11, с. 1"
+        },
+        {
+          "position": "12",
+          "status": "published",
+          "problemId": "OBR-2019-MAIN-7-12",
+          "question": "Обичам те, българска реч!, 7. клас, №12, с. 4",
+          "key": "Обичам те, българска реч!, 7. клас, №12, с. 1"
+        },
+        {
+          "position": "13",
+          "status": "published",
+          "problemId": "OBR-2019-MAIN-7-13",
+          "question": "Обичам те, българска реч!, 7. клас, №13, с. 4",
+          "key": "Обичам те, българска реч!, 7. клас, №13, с. 1"
+        },
+        {
+          "position": "14",
+          "status": "published",
+          "problemId": "OBR-2019-MAIN-7-14",
+          "question": "Обичам те, българска реч!, 7. клас, №14, с. 4",
+          "key": "Обичам те, българска реч!, 7. клас, №14, с. 1"
+        },
+        {
+          "position": "15",
+          "status": "published",
+          "problemId": "OBR-2019-MAIN-7-15",
+          "question": "Обичам те, българска реч!, 7. клас, №15, с. 4",
+          "key": "Обичам те, българска реч!, 7. клас, №15, с. 1"
+        },
+        {
+          "position": "16",
+          "status": "published",
+          "problemId": "OBR-2019-MAIN-7-16",
+          "question": "Обичам те, българска реч!, 7. клас, №16, с. 5",
+          "key": "Обичам те, българска реч!, 7. клас, №16, с. 1"
+        },
+        {
+          "position": "17",
+          "status": "published",
+          "problemId": "OBR-2019-MAIN-7-17",
+          "question": "Обичам те, българска реч!, 7. клас, №17, с. 5",
+          "key": "Обичам те, българска реч!, 7. клас, №17, с. 1"
+        },
+        {
+          "position": "18",
+          "status": "published",
+          "problemId": "OBR-2019-MAIN-7-18",
+          "question": "Обичам те, българска реч!, 7. клас, №18, с. 5",
+          "key": "Обичам те, българска реч!, 7. клас, №18, с. 1"
+        },
+        {
+          "position": "19",
+          "status": "published",
+          "problemId": "OBR-2019-MAIN-7-19",
+          "question": "Обичам те, българска реч!, 7. клас, №19, с. 5",
+          "key": "Обичам те, българска реч!, 7. клас, №19, с. 2"
+        },
+        {
+          "position": "20",
+          "status": "published",
+          "problemId": "OBR-2019-MAIN-7-20",
+          "question": "Обичам те, българска реч!, 7. клас, №20, с. 5",
+          "key": "Обичам те, българска реч!, 7. клас, №20, с. 2"
+        },
+        {
+          "position": "21",
+          "status": "published",
+          "problemId": "OBR-2019-MAIN-7-21",
+          "question": "Обичам те, българска реч!, 7. клас, №21, с. 5, 6",
+          "key": "Обичам те, българска реч!, 7. клас, №21, с. 2"
+        },
+        {
+          "position": "22",
+          "status": "published",
+          "problemId": "OBR-2019-MAIN-7-22",
+          "question": "Обичам те, българска реч!, 7. клас, №22, с. 6",
+          "key": "Обичам те, българска реч!, 7. клас, №22, с. 2"
+        },
+        {
+          "position": "23",
+          "status": "published",
+          "problemId": "OBR-2019-MAIN-7-23",
+          "question": "Обичам те, българска реч!, 7. клас, №23, с. 6",
+          "key": "Обичам те, българска реч!, 7. клас, №23, с. 2"
+        },
+        {
+          "position": "24",
+          "status": "published",
+          "problemId": "OBR-2019-MAIN-7-24",
+          "question": "Обичам те, българска реч!, 7. клас, №24, с. 6",
+          "key": "Обичам те, българска реч!, 7. клас, №24, с. 2"
+        },
+        {
+          "position": "25",
+          "status": "published",
+          "problemId": "OBR-2019-MAIN-7-25",
+          "question": "Обичам те, българска реч!, 7. клас, №25, с. 6",
+          "key": "Обичам те, българска реч!, 7. клас, №25, с. 2"
+        },
+        {
+          "position": "retelling",
+          "status": "published",
+          "problemId": "OBR-2019-MAIN-7-retelling",
+          "question": "Обичам те, българска реч!, 7. клас, преразказ без номер, с. 7"
+        }
+      ],
+      "title": "ХХ състезание „Обичам те, българска реч!” – 7. клас",
+      "credit": "УЧИЛИЩНОТО НАСТОЯТЕЛСТВО КЪМ ОУ “ЕЛИН ПЕЛИН” – БУРГАС",
+      "documentIds": [
+        "a92d7ef394d0ac20d8e66dd37637d369d488c1230107bc68b235110076a8d6f5",
+        "6e77b2f6306fc3bd3811e6385ebe0ee6b01c1ae8619a0a00737132868c022cb3"
+      ],
       "urls": [
         "https://elinpelin-burgas.com/sites/default/files/documents/7клас%202019.pdf",
         "https://elinpelin-burgas.com/sites/default/files/documents/Отговори%20-%207%20клас.pdf"
       ],
-      "note": "The grade 7 key gives six points and guidance at 25. The separate retelling on page 7 has no corresponding row in that key. Find the separate retelling guide and verify its printed identifier and source text before adding positions.",
-      "positions": []
+      "date": "2019-03-24",
+      "dateLabel": "24.03.2019 г.",
+      "note": "Preserve the order of the three illustrations and their printed captions even though the second and third captions appear reversed. The position retelling is the unnumbered task on page 7. The key supplies no rubric for it. No translator is named."
     },
     {
       "id": "OBR-2019-MAIN-2",

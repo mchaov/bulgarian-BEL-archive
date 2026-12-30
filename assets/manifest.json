@@ -23355,6 +23355,2136 @@
       "height": 1853,
       "alt": "Неномерирана дидактическа задача и изходен текст за преразказ.",
       "usage": "published"
+    },
+    {
+      "id": "lyub-2014-first-1-paper-p1.png",
+      "path": "assets/LYUB/2014/lyub-2014-first-1-paper-p1.png",
+      "sha256": "34bfc6822b17b957421cd590229e9655e615de61d5cbd6169f5051f575423c1b",
+      "size": 330485,
+      "width": 1280,
+      "height": 1811,
+      "alt": "Лист със задачи за 1. клас, „Любословие“, І кръг, 2014 г., с. 1 от PDF. Задачи № 1–2. Звукови модели и рисунки на елен, лъв, круша, ухо, жаба и ботуш. Куче, дете и трактор до думи за избор.",
+      "usage": "published"
+    },
+    {
+      "id": "lyub-2014-first-1-paper-p2.png",
+      "path": "assets/LYUB/2014/lyub-2014-first-1-paper-p2.png",
+      "sha256": "3c719ae040a848785ee4342985c84d9408bdfb223617db17ea3ed4f1da47b4fc",
+      "size": 215127,
+      "width": 1280,
+      "height": 1811,
+      "alt": "Лист със задачи за 1. клас, „Любословие“, І кръг, 2014 г., с. 2 от PDF. Задачи № 3–6. Преплетени букви, верижка от кръгове, срички и рисунки на муха, череши, лъжица, кола и балони.",
+      "usage": "published"
+    },
+    {
+      "id": "lyub-2014-first-1-paper-p3.png",
+      "path": "assets/LYUB/2014/lyub-2014-first-1-paper-p3.png",
+      "sha256": "60c26e755ae76dec38f42773897366194d68388725e57785b900bac6f35e55c9",
+      "size": 159648,
+      "width": 1280,
+      "height": 1811,
+      "alt": "Лист със задачи за 1. клас, „Любословие“, І кръг, 2014 г., с. 3 от PDF. Задачи № 7–10. Маймуна до изречението, модели и пъзел с букви. Рисунки на планина и море до „Румен и Мони“.",
+      "usage": "published"
+    },
+    {
+      "id": "lyub-2014-first-1-key-p1.png",
+      "path": "assets/LYUB/2014/lyub-2014-first-1-key-p1.png",
+      "sha256": "3983b4bc7501b1238f0e7c7e86217002e633091f49c9df931bc8b79ad2a56eec",
+      "size": 177160,
+      "width": 1280,
+      "height": 1811,
+      "alt": "Ключ за 1. клас, „Любословие“, І кръг, 2014 г., с. 1 от PDF. Отговори № 1–10. Думите в решетката са оградени в червено.",
+      "usage": "published"
+    },
+    {
+      "id": "lyub-2014-first-2-paper-p4.png",
+      "path": "assets/LYUB/2014/lyub-2014-first-2-paper-p4.png",
+      "sha256": "461d2529cbb2417afc6d65be078ffea3380b1cfe5905d8be22e0c9a0086d7d61",
+      "size": 282932,
+      "width": 1280,
+      "height": 1811,
+      "alt": "Лист със задачи за 2. клас, „Любословие“, І кръг, 2014 г., с. 4 от PDF. Текст за четене. Задачи № 1–4.",
+      "usage": "published"
+    },
+    {
+      "id": "lyub-2014-first-2-paper-p5.png",
+      "path": "assets/LYUB/2014/lyub-2014-first-2-paper-p5.png",
+      "sha256": "833bec6a08ecbcd752f7a341f892d6310e48225600e25cec077345067cef13e9",
+      "size": 62479,
+      "width": 1280,
+      "height": 1811,
+      "alt": "Лист със задачи за 2. клас, „Любословие“, І кръг, 2014 г., с. 5 от PDF. Задачи № 5–9. Варианти на липсващите букви над и под думите.",
+      "usage": "published"
+    },
+    {
+      "id": "lyub-2014-first-2-paper-p6.png",
+      "path": "assets/LYUB/2014/lyub-2014-first-2-paper-p6.png",
+      "sha256": "72cee24ca3dfac9b93797856a62994bd880d4551c736a4801c010434d0cdd37f",
+      "size": 83797,
+      "width": 1280,
+      "height": 1811,
+      "alt": "Лист със задачи за 2. клас, „Любословие“, І кръг, 2014 г., с. 6 от PDF. Задачи № 10–13. Изречения с полета за номериране.",
+      "usage": "published"
+    },
+    {
+      "id": "lyub-2014-first-2-key-p2.png",
+      "path": "assets/LYUB/2014/lyub-2014-first-2-key-p2.png",
+      "sha256": "cec4ae18bb98587a893e4ec45e8ceabd4e8cab15b8d58ac09c39672864947772",
+      "size": 86560,
+      "width": 1280,
+      "height": 1811,
+      "alt": "Ключ за 2. клас, „Любословие“, І кръг, 2014 г., с. 2 от PDF. Отговори № 1–13.",
+      "usage": "published"
+    },
+    {
+      "id": "lyub-2014-first-3-paper-p7.png",
+      "path": "assets/LYUB/2014/lyub-2014-first-3-paper-p7.png",
+      "sha256": "4925b5190faabda18e17bdc0321d4df9ee13afd825ff405e34890631b9f00c37",
+      "size": 376454,
+      "width": 1280,
+      "height": 1811,
+      "alt": "Лист със задачи за 3. клас, „Любословие“, І кръг, 2014 г., с. 7 от PDF. Текст за четене. Приказката „Слънчовата сватба“ с подчертани думи.",
+      "usage": "published"
+    },
+    {
+      "id": "lyub-2014-first-3-paper-p8.png",
+      "path": "assets/LYUB/2014/lyub-2014-first-3-paper-p8.png",
+      "sha256": "8d6f8e5b9a67ad350fcaf15d46786a4fc64ed7b89471806df8dcd97cab9a4b52",
+      "size": 65460,
+      "width": 1280,
+      "height": 1811,
+      "alt": "Лист със задачи за 3. клас, „Любословие“, І кръг, 2014 г., с. 8 от PDF. Задачи № 1–7.",
+      "usage": "published"
+    },
+    {
+      "id": "lyub-2014-first-3-paper-p9.png",
+      "path": "assets/LYUB/2014/lyub-2014-first-3-paper-p9.png",
+      "sha256": "7c0d468795142c74a798ac3f0112aecd4649da8e9486b04c7eba3317a75bc0e7",
+      "size": 85836,
+      "width": 1280,
+      "height": 1811,
+      "alt": "Лист със задачи за 3. клас, „Любословие“, І кръг, 2014 г., с. 9 от PDF. Задачи № 8–12.",
+      "usage": "published"
+    },
+    {
+      "id": "lyub-2014-first-3-paper-p10.png",
+      "path": "assets/LYUB/2014/lyub-2014-first-3-paper-p10.png",
+      "sha256": "a43c28751c157078b62e0dd003828a10ef4fdf14081e1c68ff16116413b1e2c5",
+      "size": 33747,
+      "width": 1280,
+      "height": 1811,
+      "alt": "Лист със задачи за 3. клас, „Любословие“, І кръг, 2014 г., с. 10 от PDF. Задачи № 13.",
+      "usage": "published"
+    },
+    {
+      "id": "lyub-2014-first-3-key-p3.png",
+      "path": "assets/LYUB/2014/lyub-2014-first-3-key-p3.png",
+      "sha256": "cdc7f0baf4d954b6476773a59eb528fa7028ab25c577f2947ad23ab43eca1bdd",
+      "size": 84602,
+      "width": 1280,
+      "height": 1811,
+      "alt": "Ключ за 3. клас, „Любословие“, І кръг, 2014 г., с. 3 от PDF. Отговори № 1–13.",
+      "usage": "published"
+    },
+    {
+      "id": "lyub-2014-first-4-paper-p11.png",
+      "path": "assets/LYUB/2014/lyub-2014-first-4-paper-p11.png",
+      "sha256": "c2285ca90f76cb8d415eb3c9cfaeafb5e945951155776721bf1fff1435cc02aa",
+      "size": 444154,
+      "width": 1280,
+      "height": 1811,
+      "alt": "Лист със задачи за 4. клас, „Любословие“, І кръг, 2014 г., с. 11 от PDF. Текст за четене. Начало на „Старият щърк“ от Константин Константинов.",
+      "usage": "published"
+    },
+    {
+      "id": "lyub-2014-first-4-paper-p12.png",
+      "path": "assets/LYUB/2014/lyub-2014-first-4-paper-p12.png",
+      "sha256": "f89d60bbdba8d112d378dca6bfc01de41a695977161736750b573811abd0def4",
+      "size": 118747,
+      "width": 1280,
+      "height": 1811,
+      "alt": "Лист със задачи за 4. клас, „Любословие“, І кръг, 2014 г., с. 12 от PDF. Текст за четене. Задачи № 1–5. Продължение на разказа с маркирани откъси.",
+      "usage": "published"
+    },
+    {
+      "id": "lyub-2014-first-4-paper-p13.png",
+      "path": "assets/LYUB/2014/lyub-2014-first-4-paper-p13.png",
+      "sha256": "c827f3c4923f412cdcc681071229b74f28c9612414da73333f1966d9962f5c96",
+      "size": 111654,
+      "width": 1280,
+      "height": 1811,
+      "alt": "Лист със задачи за 4. клас, „Любословие“, І кръг, 2014 г., с. 13 от PDF. Задачи № 6–13.",
+      "usage": "published"
+    },
+    {
+      "id": "lyub-2014-first-4-paper-p14.png",
+      "path": "assets/LYUB/2014/lyub-2014-first-4-paper-p14.png",
+      "sha256": "f777f44b0c163ee77d48363cfc6dc44fe8c2dd7ff1a36dbec1372720b1a764dd",
+      "size": 61936,
+      "width": 1280,
+      "height": 1811,
+      "alt": "Лист със задачи за 4. клас, „Любословие“, І кръг, 2014 г., с. 14 от PDF. Задачи № 14–16.",
+      "usage": "published"
+    },
+    {
+      "id": "lyub-2014-first-4-key-p4.png",
+      "path": "assets/LYUB/2014/lyub-2014-first-4-key-p4.png",
+      "sha256": "164d1bd6bd964b6d6444930fc13379b95f9a3c9f40e513641f1382ee7fc0bd5f",
+      "size": 279189,
+      "width": 1280,
+      "height": 1811,
+      "alt": "Ключ за 4. клас, „Любословие“, І кръг, 2014 г., с. 4 от PDF. Отговори № 1–16.",
+      "usage": "published"
+    },
+    {
+      "id": "lyub-2014-first-g5-paper-p15.png",
+      "path": "assets/LYUB/2014/lyub-2014-first-g5-paper-p15.png",
+      "sha256": "38dc3939bcf616c306893497207315013e5354ae52fce524b27732bf9b8dbd83",
+      "size": 491247,
+      "width": 1309,
+      "height": 1853,
+      "alt": "Текст за четене. Задачи № 1 – 2. „Любословие“, 5. клас, 2014 г., І кръг, с. 15 от PDF.",
+      "usage": "published"
+    },
+    {
+      "id": "lyub-2014-first-g5-paper-p16.png",
+      "path": "assets/LYUB/2014/lyub-2014-first-g5-paper-p16.png",
+      "sha256": "5ad9619aa3b620a341900e2a8a1aa713d9f79a2be9807f4a167206c4d9a01659",
+      "size": 306302,
+      "width": 1309,
+      "height": 1853,
+      "alt": "Задачи № 3 – 11. „Любословие“, 5. клас, 2014 г., І кръг, с. 16 от PDF.",
+      "usage": "published"
+    },
+    {
+      "id": "lyub-2014-first-g5-paper-p17.png",
+      "path": "assets/LYUB/2014/lyub-2014-first-g5-paper-p17.png",
+      "sha256": "18d146c5259015e7d4ef0a75bb8745a99c6a1d56b64041c0a85ef4f3e48499eb",
+      "size": 255363,
+      "width": 1309,
+      "height": 1853,
+      "alt": "Задачи № 12 – 15. „Любословие“, 5. клас, 2014 г., І кръг, с. 17 от PDF.",
+      "usage": "published"
+    },
+    {
+      "id": "lyub-2014-first-g5-paper-p18.png",
+      "path": "assets/LYUB/2014/lyub-2014-first-g5-paper-p18.png",
+      "sha256": "7ab214018ffc8af8bc19c42bacfb12267fe77f0a0e91e0c5d12a17092aea159e",
+      "size": 152191,
+      "width": 1309,
+      "height": 1853,
+      "alt": "Задачи № 16 – 18. „Любословие“, 5. клас, 2014 г., І кръг, с. 18 от PDF.",
+      "usage": "published"
+    },
+    {
+      "id": "lyub-2014-first-g5-key-p5.png",
+      "path": "assets/LYUB/2014/lyub-2014-first-g5-key-p5.png",
+      "sha256": "db6db24585045e16855e5e59e8b178d7c377fe59f974cd5775bfd313935c2c61",
+      "size": 241683,
+      "width": 1309,
+      "height": 1853,
+      "alt": "Официален ключ, редове № 1 – 18. „Любословие“, 5. клас, 2014 г., І кръг, с. 5 от PDF.",
+      "usage": "published"
+    },
+    {
+      "id": "lyub-2014-first-g6-paper-p19.png",
+      "path": "assets/LYUB/2014/lyub-2014-first-g6-paper-p19.png",
+      "sha256": "bff0de690a773b5587e399f5f6c8fea8fbc3e0e31efacdbb930ade340ae65232",
+      "size": 541553,
+      "width": 1309,
+      "height": 1853,
+      "alt": "Текст за четене. Задача № 1. „Любословие“, 6. клас, 2014 г., І кръг, с. 19 от PDF.",
+      "usage": "published"
+    },
+    {
+      "id": "lyub-2014-first-g6-paper-p20.png",
+      "path": "assets/LYUB/2014/lyub-2014-first-g6-paper-p20.png",
+      "sha256": "6a3ec0abcc69ce600c6b5ddb8043955d1cd0e52e18f83f03bd62b43557030ec7",
+      "size": 339357,
+      "width": 1309,
+      "height": 1853,
+      "alt": "Задачи № 2 – 9. „Любословие“, 6. клас, 2014 г., І кръг, с. 20 от PDF.",
+      "usage": "published"
+    },
+    {
+      "id": "lyub-2014-first-g6-paper-p21.png",
+      "path": "assets/LYUB/2014/lyub-2014-first-g6-paper-p21.png",
+      "sha256": "15f44fd3aeef414fb354d64cc2cdd272d01e3ab3095dca55ef9e7d9c041f040c",
+      "size": 310120,
+      "width": 1309,
+      "height": 1853,
+      "alt": "Задачи № 10 – 15. Схемата в задача 14 съдържа пет знака – две линии с две черти, единична линия, вълнообразна, двойна с две черти и двойна линия. „Любословие“, 6. клас, 2014 г., І кръг, с. 21 от PDF.",
+      "usage": "published"
+    },
+    {
+      "id": "lyub-2014-first-g6-paper-p22.png",
+      "path": "assets/LYUB/2014/lyub-2014-first-g6-paper-p22.png",
+      "sha256": "c927a1c4e6feec3bf53753a897f3199ee2f0d75c93ad4a53eca05d22f4b81bf6",
+      "size": 262693,
+      "width": 1309,
+      "height": 1853,
+      "alt": "Задачи № 16 – 20. „Любословие“, 6. клас, 2014 г., І кръг, с. 22 от PDF.",
+      "usage": "published"
+    },
+    {
+      "id": "lyub-2014-first-g6-paper-p23.png",
+      "path": "assets/LYUB/2014/lyub-2014-first-g6-paper-p23.png",
+      "sha256": "5cdc771770d6c42fc34b89c2de0f61b53b9d714e834858d04e11e921dec15563",
+      "size": 11813,
+      "width": 1309,
+      "height": 1853,
+      "alt": "Редове за писмен отговор на задача № 20. „Любословие“, 6. клас, 2014 г., І кръг, с. 23 от PDF.",
+      "usage": "published"
+    },
+    {
+      "id": "lyub-2014-first-g6-key-p6.png",
+      "path": "assets/LYUB/2014/lyub-2014-first-g6-key-p6.png",
+      "sha256": "0d324111d141139a5bbbd24009114abb87486c74a75ffa1ba501977985c4f088",
+      "size": 269228,
+      "width": 1309,
+      "height": 1853,
+      "alt": "Официален ключ, редове № 1 – 20. В ред 12 е подчертана обособената част. „Любословие“, 6. клас, 2014 г., І кръг, с. 6 от PDF.",
+      "usage": "published"
+    },
+    {
+      "id": "lyub-2014-first-g7-paper-p24.png",
+      "path": "assets/LYUB/2014/lyub-2014-first-g7-paper-p24.png",
+      "sha256": "21c966d0b3d4c78c9a77662856fe5b04492e745f0f5061e3f1b7f10b129e98b7",
+      "size": 622095,
+      "width": 1309,
+      "height": 1853,
+      "alt": "Текст за четене. „Любословие“, 7. клас, 2014 г., І кръг, с. 24 от PDF.",
+      "usage": "published"
+    },
+    {
+      "id": "lyub-2014-first-g7-paper-p25.png",
+      "path": "assets/LYUB/2014/lyub-2014-first-g7-paper-p25.png",
+      "sha256": "fdc7054fefc27a1c6f45758c5b9a88efc7545ef8dd02202a8bb5cf6257ad46d1",
+      "size": 298800,
+      "width": 1309,
+      "height": 1853,
+      "alt": "Задачи № 1 – 7. „Любословие“, 7. клас, 2014 г., І кръг, с. 25 от PDF.",
+      "usage": "published"
+    },
+    {
+      "id": "lyub-2014-first-g7-paper-p26.png",
+      "path": "assets/LYUB/2014/lyub-2014-first-g7-paper-p26.png",
+      "sha256": "904279b69eb414600e8e3d2db791b7f2dacf98e6d8676b4b2a5c01ba8f3895c9",
+      "size": 320618,
+      "width": 1309,
+      "height": 1853,
+      "alt": "Задачи № 8 – 13. „Любословие“, 7. клас, 2014 г., І кръг, с. 26 от PDF.",
+      "usage": "published"
+    },
+    {
+      "id": "lyub-2014-first-g7-paper-p27.png",
+      "path": "assets/LYUB/2014/lyub-2014-first-g7-paper-p27.png",
+      "sha256": "4d3a7a71b04f3463438da36baed4196a870b12ed29a3feb0c0531828951b65d8",
+      "size": 299372,
+      "width": 1309,
+      "height": 1853,
+      "alt": "Задачи № 14 – 17. „Любословие“, 7. клас, 2014 г., І кръг, с. 27 от PDF.",
+      "usage": "published"
+    },
+    {
+      "id": "lyub-2014-first-g7-paper-p28.png",
+      "path": "assets/LYUB/2014/lyub-2014-first-g7-paper-p28.png",
+      "sha256": "e80278ef726ef1517cde8dd64ab1cc114493b8ffdc91e31678d2e00f452a7051",
+      "size": 176085,
+      "width": 1309,
+      "height": 1853,
+      "alt": "Задачи № 18 – 20. „Любословие“, 7. клас, 2014 г., І кръг, с. 28 от PDF.",
+      "usage": "published"
+    },
+    {
+      "id": "lyub-2014-first-g7-key-p7.png",
+      "path": "assets/LYUB/2014/lyub-2014-first-g7-key-p7.png",
+      "sha256": "671f5aeac881f7024ac1c56fa592b3dabe2715937a7e320846dd19cf43ba57c6",
+      "size": 235996,
+      "width": 1309,
+      "height": 1853,
+      "alt": "Официален ключ, редове № 1 – 20. „Любословие“, 7. клас, 2014 г., І кръг, с. 7 от PDF.",
+      "usage": "published"
+    },
+    {
+      "id": "lyub-2014-first-g8-paper-p29.png",
+      "path": "assets/LYUB/2014/lyub-2014-first-g8-paper-p29.png",
+      "sha256": "27831553c19d8ae91dbe7ba48f50c7bbb7c57dc026e063ace0131e2eb7c98be9",
+      "size": 603038,
+      "width": 1309,
+      "height": 1853,
+      "alt": "Текст за четене. „Любословие“, 8. клас, 2014 г., І кръг, с. 29 от PDF.",
+      "usage": "published"
+    },
+    {
+      "id": "lyub-2014-first-g8-paper-p30.png",
+      "path": "assets/LYUB/2014/lyub-2014-first-g8-paper-p30.png",
+      "sha256": "3fe279f8b308b6c75e186efde44af325e39c8c87001b2ea29d10fc0cad808bd0",
+      "size": 301768,
+      "width": 1309,
+      "height": 1853,
+      "alt": "Задачи № 1 – 8. „Любословие“, 8. клас, 2014 г., І кръг, с. 30 от PDF.",
+      "usage": "published"
+    },
+    {
+      "id": "lyub-2014-first-g8-paper-p31.png",
+      "path": "assets/LYUB/2014/lyub-2014-first-g8-paper-p31.png",
+      "sha256": "0e4bd186b71eda5b46a39acddd54e908e4b47f8d5e816eefee2b2a6a09b98b53",
+      "size": 337995,
+      "width": 1309,
+      "height": 1853,
+      "alt": "Задачи № 9 – 14. „Любословие“, 8. клас, 2014 г., І кръг, с. 31 от PDF.",
+      "usage": "published"
+    },
+    {
+      "id": "lyub-2014-first-g8-paper-p32.png",
+      "path": "assets/LYUB/2014/lyub-2014-first-g8-paper-p32.png",
+      "sha256": "01152b95c0ed7815ad0c2392ad100441ae866e9d4d2996bb5034607ba3d44da5",
+      "size": 285103,
+      "width": 1309,
+      "height": 1853,
+      "alt": "Задачи № 15 – 18. „Любословие“, 8. клас, 2014 г., І кръг, с. 32 от PDF.",
+      "usage": "published"
+    },
+    {
+      "id": "lyub-2014-first-g8-paper-p33.png",
+      "path": "assets/LYUB/2014/lyub-2014-first-g8-paper-p33.png",
+      "sha256": "4dd766d903db16368d6ffdae8e5c8ea9cb96b65e882f01f278735350933d8ed4",
+      "size": 94894,
+      "width": 1309,
+      "height": 1853,
+      "alt": "Задачи № 19 – 20. „Любословие“, 8. клас, 2014 г., І кръг, с. 33 от PDF.",
+      "usage": "published"
+    },
+    {
+      "id": "lyub-2014-first-g8-key-p8.png",
+      "path": "assets/LYUB/2014/lyub-2014-first-g8-key-p8.png",
+      "sha256": "ca0950212375e7a0f532253e23b538447a03fa3471d32e3d5d587bd0612eeaca",
+      "size": 277047,
+      "width": 1309,
+      "height": 1853,
+      "alt": "Официален ключ, редове № 1 – 20. „Любословие“, 8. клас, 2014 г., І кръг, с. 8 от PDF.",
+      "usage": "published"
+    },
+    {
+      "id": "lyub-2014-first-9-paper-p34.png",
+      "path": "assets/LYUB/2014/lyub-2014-first-9-paper-p34.png",
+      "sha256": "71ce9eabe17a35fd87ce1ed9a0feec88f6029483993c537fd1982d81797bf536",
+      "size": 507238,
+      "width": 1190,
+      "height": 1684,
+      "alt": "Общ текст и указания за работа. „Любословие“, 9. клас, 2014 г., І кръг, с. 34 от PDF.",
+      "usage": "published"
+    },
+    {
+      "id": "lyub-2014-first-9-paper-p35.png",
+      "path": "assets/LYUB/2014/lyub-2014-first-9-paper-p35.png",
+      "sha256": "03eee02629533cd001e85cb8e3c90ff6e4f4d9fa4ba6c8724b83c5e4f31a208b",
+      "size": 293729,
+      "width": 1190,
+      "height": 1684,
+      "alt": "Оригинално оформление на задачи от № 1 до № 8. „Любословие“, 9. клас, 2014 г., І кръг, с. 35 от PDF.",
+      "usage": "published"
+    },
+    {
+      "id": "lyub-2014-first-9-key-p9.png",
+      "path": "assets/LYUB/2014/lyub-2014-first-9-key-p9.png",
+      "sha256": "e59f2ad313b3e75214dacc3a90b572d10d70f56cf16ee9bb71b6a8a1a082f90e",
+      "size": 296647,
+      "width": 1190,
+      "height": 1684,
+      "alt": "Официален ключ с отговори и означения за проверка. „Любословие“, 9. клас, 2014 г., І кръг, с. 9 от PDF.",
+      "usage": "published"
+    },
+    {
+      "id": "lyub-2014-first-9-paper-p36.png",
+      "path": "assets/LYUB/2014/lyub-2014-first-9-paper-p36.png",
+      "sha256": "6fbe07b745297cbdf6965a3b541afedb5f95bbf23531e93c0f8c34bbed67a74c",
+      "size": 411558,
+      "width": 1190,
+      "height": 1684,
+      "alt": "Оригинално оформление на задачи от № 9 до № 15. „Любословие“, 9. клас, 2014 г., І кръг, с. 36 от PDF.",
+      "usage": "published"
+    },
+    {
+      "id": "lyub-2014-first-9-paper-p37.png",
+      "path": "assets/LYUB/2014/lyub-2014-first-9-paper-p37.png",
+      "sha256": "e1ae25d78194c39acbe6c30307ab23754253110b786601bd744380eb318142ec",
+      "size": 143904,
+      "width": 1190,
+      "height": 1684,
+      "alt": "Оригинално оформление на задачи от № 16 до № 19. „Любословие“, 9. клас, 2014 г., І кръг, с. 37 от PDF.",
+      "usage": "published"
+    },
+    {
+      "id": "lyub-2014-first-9-paper-p38.png",
+      "path": "assets/LYUB/2014/lyub-2014-first-9-paper-p38.png",
+      "sha256": "e47d3ebe4b1718e7023a106eefa6b420702febdb7ccc6222acd6d45f355b9a6d",
+      "size": 41506,
+      "width": 1190,
+      "height": 1684,
+      "alt": "Продължение на листа за отговор на задача № 20. „Любословие“, 9. клас, 2014 г., І кръг, с. 38 от PDF.",
+      "usage": "published"
+    },
+    {
+      "id": "lyub-2014-first-10-paper-p39.png",
+      "path": "assets/LYUB/2014/lyub-2014-first-10-paper-p39.png",
+      "sha256": "a2d18bfa08b6a135713112ac6a14fb568087b27c77c0361e3520dd19287cb97a",
+      "size": 585362,
+      "width": 1190,
+      "height": 1684,
+      "alt": "Общ текст и указания за работа. „Любословие“, 10. клас, 2014 г., І кръг, с. 39 от PDF.",
+      "usage": "published"
+    },
+    {
+      "id": "lyub-2014-first-10-paper-p40.png",
+      "path": "assets/LYUB/2014/lyub-2014-first-10-paper-p40.png",
+      "sha256": "dd6a6b805ac241b145048156c076b3dd48d7f7eefbf576d6fd5eaafffc1930e5",
+      "size": 321861,
+      "width": 1190,
+      "height": 1684,
+      "alt": "Оригинално оформление на задачи от № 1 до № 7. „Любословие“, 10. клас, 2014 г., І кръг, с. 40 от PDF.",
+      "usage": "published"
+    },
+    {
+      "id": "lyub-2014-first-10-key-p10.png",
+      "path": "assets/LYUB/2014/lyub-2014-first-10-key-p10.png",
+      "sha256": "cb729b3b127235528145fb001a86b213238c46d6eed652a0dfc2697f607bc513",
+      "size": 258264,
+      "width": 1190,
+      "height": 1684,
+      "alt": "Официален ключ с отговори и означения за проверка. „Любословие“, 10. клас, 2014 г., І кръг, с. 10 от PDF.",
+      "usage": "published"
+    },
+    {
+      "id": "lyub-2014-first-10-paper-p41.png",
+      "path": "assets/LYUB/2014/lyub-2014-first-10-paper-p41.png",
+      "sha256": "f2b88edab1ebe6bc92886f2efd9dd06f137c857aba656c26d719863ebdaa7909",
+      "size": 332243,
+      "width": 1190,
+      "height": 1684,
+      "alt": "Оригинално оформление на задачи от № 8 до № 15. „Любословие“, 10. клас, 2014 г., І кръг, с. 41 от PDF.",
+      "usage": "published"
+    },
+    {
+      "id": "lyub-2014-first-10-paper-p42.png",
+      "path": "assets/LYUB/2014/lyub-2014-first-10-paper-p42.png",
+      "sha256": "80a9f8270b644420d98da6955a7f0c0de7e1fd4b84254ad61a1acf7146ca0c6b",
+      "size": 255127,
+      "width": 1190,
+      "height": 1684,
+      "alt": "Оригинално оформление на задачи от № 15 до № 19. „Любословие“, 10. клас, 2014 г., І кръг, с. 42 от PDF.",
+      "usage": "published"
+    },
+    {
+      "id": "lyub-2014-first-10-paper-p43.png",
+      "path": "assets/LYUB/2014/lyub-2014-first-10-paper-p43.png",
+      "sha256": "e5c1df6a0db90cb50ac04bde1e93bdb5f68e703f8f8e6d19d12a6697847e9092",
+      "size": 58528,
+      "width": 1190,
+      "height": 1684,
+      "alt": "Оригинално оформление на задачи от № 19 до № 20. „Любословие“, 10. клас, 2014 г., І кръг, с. 43 от PDF.",
+      "usage": "published"
+    },
+    {
+      "id": "lyub-2014-first-11-paper-p44.png",
+      "path": "assets/LYUB/2014/lyub-2014-first-11-paper-p44.png",
+      "sha256": "c6601eb5f15c3ae39db908afb8241f2d7f57fd86fa074fdf6c2c85bf0f7f1130",
+      "size": 585408,
+      "width": 1190,
+      "height": 1684,
+      "alt": "Общ текст и указания за работа. „Любословие“, 11. клас, 2014 г., І кръг, с. 44 от PDF.",
+      "usage": "published"
+    },
+    {
+      "id": "lyub-2014-first-11-paper-p45.png",
+      "path": "assets/LYUB/2014/lyub-2014-first-11-paper-p45.png",
+      "sha256": "90fea82280b6276425ef29c319aa3b5004a65a7c237ea16a04e644268993f2c5",
+      "size": 312666,
+      "width": 1190,
+      "height": 1684,
+      "alt": "Оригинално оформление на задачи от № 1 до № 9. „Любословие“, 11. клас, 2014 г., І кръг, с. 45 от PDF.",
+      "usage": "published"
+    },
+    {
+      "id": "lyub-2014-first-11-key-p11.png",
+      "path": "assets/LYUB/2014/lyub-2014-first-11-key-p11.png",
+      "sha256": "bf664b794d827c4f6f1d4cce8f3650717b5014350792e512d224d46dd93d6a88",
+      "size": 334562,
+      "width": 1190,
+      "height": 1684,
+      "alt": "Официален ключ с отговори и означения за проверка. „Любословие“, 11. клас, 2014 г., І кръг, с. 11 от PDF.",
+      "usage": "published"
+    },
+    {
+      "id": "lyub-2014-first-11-paper-p46.png",
+      "path": "assets/LYUB/2014/lyub-2014-first-11-paper-p46.png",
+      "sha256": "902435d0a4ead4758813a4c719a4ef48e76456144199b80b0fd1fe8f03003e37",
+      "size": 340916,
+      "width": 1190,
+      "height": 1684,
+      "alt": "Оригинално оформление на задачи от № 10 до № 15. „Любословие“, 11. клас, 2014 г., І кръг, с. 46 от PDF.",
+      "usage": "published"
+    },
+    {
+      "id": "lyub-2014-first-11-paper-p47.png",
+      "path": "assets/LYUB/2014/lyub-2014-first-11-paper-p47.png",
+      "sha256": "049fd6ba188eb55185c7149eebf3d55f4fbf3f9f89e89b3a6c229f023204024f",
+      "size": 262993,
+      "width": 1190,
+      "height": 1684,
+      "alt": "Оригинално оформление на задачи от № 16 до № 20. „Любословие“, 11. клас, 2014 г., І кръг, с. 47 от PDF.",
+      "usage": "published"
+    },
+    {
+      "id": "lyub-2014-first-11-paper-p48.png",
+      "path": "assets/LYUB/2014/lyub-2014-first-11-paper-p48.png",
+      "sha256": "02a433064885ce9590ceed3bcad8ddbca0c5fcf402e7a77b8f30a6821363bea2",
+      "size": 50869,
+      "width": 1190,
+      "height": 1684,
+      "alt": "Продължение на листа за отговор на задача № 21. „Любословие“, 11. клас, 2014 г., І кръг, с. 48 от PDF.",
+      "usage": "published"
+    },
+    {
+      "id": "lyub-2014-first-12-paper-p49.png",
+      "path": "assets/LYUB/2014/lyub-2014-first-12-paper-p49.png",
+      "sha256": "fd583ade23f7c89445fc88da4755ef2faa3301077b83c74d8220bdf6514ae9aa",
+      "size": 523992,
+      "width": 1190,
+      "height": 1684,
+      "alt": "Общ текст и указания за работа. „Любословие“, 12. клас, 2014 г., І кръг, с. 49 от PDF.",
+      "usage": "published"
+    },
+    {
+      "id": "lyub-2014-first-12-paper-p50.png",
+      "path": "assets/LYUB/2014/lyub-2014-first-12-paper-p50.png",
+      "sha256": "d844e5d77fdfb2f9ae6bb6ad11fb5d4a825c328900010c3dcc300cdcabdb34e4",
+      "size": 372358,
+      "width": 1190,
+      "height": 1684,
+      "alt": "Оригинално оформление на задачи от № 1 до № 5. „Любословие“, 12. клас, 2014 г., І кръг, с. 50 от PDF.",
+      "usage": "published"
+    },
+    {
+      "id": "lyub-2014-first-12-key-p12.png",
+      "path": "assets/LYUB/2014/lyub-2014-first-12-key-p12.png",
+      "sha256": "2394fbdc0129950989df446eeacbe66f190d7c9bc6176fcf85d00a7950b72ce7",
+      "size": 361147,
+      "width": 1190,
+      "height": 1684,
+      "alt": "Официален ключ с отговори и означения за проверка. „Любословие“, 12. клас, 2014 г., І кръг, с. 12 от PDF.",
+      "usage": "published"
+    },
+    {
+      "id": "lyub-2014-first-12-paper-p51.png",
+      "path": "assets/LYUB/2014/lyub-2014-first-12-paper-p51.png",
+      "sha256": "d207707df98c1d83f2ba2ef30bf3bc0ef102cefd74d57c973980fb5868967450",
+      "size": 292518,
+      "width": 1190,
+      "height": 1684,
+      "alt": "Оригинално оформление на задачи от № 6 до № 11. „Любословие“, 12. клас, 2014 г., І кръг, с. 51 от PDF.",
+      "usage": "published"
+    },
+    {
+      "id": "lyub-2014-first-12-paper-p52.png",
+      "path": "assets/LYUB/2014/lyub-2014-first-12-paper-p52.png",
+      "sha256": "4bd509be3fae4df4f0f5c612d1e0050254f55ee1475eed95bfe60bfe44664607",
+      "size": 174555,
+      "width": 1190,
+      "height": 1684,
+      "alt": "Оригинално оформление на задачи от № 12 до № 13. „Любословие“, 12. клас, 2014 г., І кръг, с. 52 от PDF.",
+      "usage": "published"
+    },
+    {
+      "id": "lyub-2014-first-12-paper-p53.png",
+      "path": "assets/LYUB/2014/lyub-2014-first-12-paper-p53.png",
+      "sha256": "f19dd1e1a3b710101489c67c8da51f4d81b58b9f4b00afedc93dde2c63512ab5",
+      "size": 214089,
+      "width": 1190,
+      "height": 1684,
+      "alt": "Оригинално оформление на задачи от № 14 до № 17. „Любословие“, 12. клас, 2014 г., І кръг, с. 53 от PDF.",
+      "usage": "published"
+    },
+    {
+      "id": "lyub-2014-first-12-paper-p54.png",
+      "path": "assets/LYUB/2014/lyub-2014-first-12-paper-p54.png",
+      "sha256": "c86fcecf9f5484bb03d9f4fe887e1d08d82909d43920925001b4901df18b8c63",
+      "size": 231309,
+      "width": 1190,
+      "height": 1684,
+      "alt": "Оригинално оформление на задачи от № 18 до № 21. „Любословие“, 12. клас, 2014 г., І кръг, с. 54 от PDF.",
+      "usage": "published"
+    },
+    {
+      "id": "lyub-2014-first-12-paper-p55.png",
+      "path": "assets/LYUB/2014/lyub-2014-first-12-paper-p55.png",
+      "sha256": "f5cc662a9f7af878ed19329186edb565c06a7620db563259f993a54502e2b5ae",
+      "size": 47662,
+      "width": 1190,
+      "height": 1684,
+      "alt": "Продължение на листа за отговор на задача № 21. „Любословие“, 12. клас, 2014 г., І кръг, с. 55 от PDF.",
+      "usage": "published"
+    },
+    {
+      "id": "lyub-2014-second-1-paper-p1.png",
+      "path": "assets/LYUB/2014/lyub-2014-second-1-paper-p1.png",
+      "sha256": "d68d59e17bd942ad8cd53a6bc6ee3967e57e44714255bcd8d1d27605228f74a9",
+      "size": 277022,
+      "width": 1280,
+      "height": 1811,
+      "alt": "Лист със задачи за 1. клас, „Любословие“, ІІ кръг, 2014 г., с. 1 от PDF. Задачи № 1–5. Празни квадратчета за броя на звуковете и рисунка на носорог до думите с пропуснати букви.",
+      "usage": "published"
+    },
+    {
+      "id": "lyub-2014-second-1-paper-p2.png",
+      "path": "assets/LYUB/2014/lyub-2014-second-1-paper-p2.png",
+      "sha256": "cc6e46b336dbb4e6c2b6dcf12764580ba04c4ab03e447539a9b748471410b302",
+      "size": 122600,
+      "width": 1280,
+      "height": 1811,
+      "alt": "Лист със задачи за 1. клас, „Любословие“, ІІ кръг, 2014 г., с. 2 от PDF. Задачи № 6–9. Четири изречения с полета за подреждане до рисунка на момиче в гората.",
+      "usage": "published"
+    },
+    {
+      "id": "lyub-2014-second-1-paper-p3.png",
+      "path": "assets/LYUB/2014/lyub-2014-second-1-paper-p3.png",
+      "sha256": "bfa1fc8ea39255fafa8272881e3822c73899394fd95c858a315f3741febe1efc",
+      "size": 53877,
+      "width": 1280,
+      "height": 1811,
+      "alt": "Лист със задачи за 1. клас, „Любословие“, ІІ кръг, 2014 г., с. 3 от PDF. Текст за четене. Задачи № 10–12.",
+      "usage": "published"
+    },
+    {
+      "id": "lyub-2014-second-1-key-p1.png",
+      "path": "assets/LYUB/2014/lyub-2014-second-1-key-p1.png",
+      "sha256": "9f98ede7942526246e3e20d580c4076d72f003046d61bbd278cdcc7170d4a417",
+      "size": 68761,
+      "width": 1280,
+      "height": 1811,
+      "alt": "Ключ за 1. клас, „Любословие“, ІІ кръг, 2014 г., с. 1 от PDF. Отговори № 1–12.",
+      "usage": "published"
+    },
+    {
+      "id": "lyub-2014-second-2-paper-p4.png",
+      "path": "assets/LYUB/2014/lyub-2014-second-2-paper-p4.png",
+      "sha256": "3f87196e76673e7fb5e52fed6d9fd43bf8d859b1a74c477e3fa8cc7f8b2f5be2",
+      "size": 255292,
+      "width": 1280,
+      "height": 1811,
+      "alt": "Лист със задачи за 2. клас, „Любословие“, ІІ кръг, 2014 г., с. 4 от PDF. Текст за четене. Задачи № 1–3. Текстът „Завръщане на прелетните птици“.",
+      "usage": "published"
+    },
+    {
+      "id": "lyub-2014-second-2-paper-p5.png",
+      "path": "assets/LYUB/2014/lyub-2014-second-2-paper-p5.png",
+      "sha256": "c10355cdba0255b174bf4f294ba8e1d8ff987e80021b883696491a4cd62944f8",
+      "size": 71190,
+      "width": 1280,
+      "height": 1811,
+      "alt": "Лист със задачи за 2. клас, „Любословие“, ІІ кръг, 2014 г., с. 5 от PDF. Задачи № 4–10.",
+      "usage": "published"
+    },
+    {
+      "id": "lyub-2014-second-2-paper-p6.png",
+      "path": "assets/LYUB/2014/lyub-2014-second-2-paper-p6.png",
+      "sha256": "65d4ed36cbf0eafd9f9e8c8457ecd546ba871bbe91d861e699204495d33f01cd",
+      "size": 437162,
+      "width": 1280,
+      "height": 1811,
+      "alt": "Лист със задачи за 2. клас, „Любословие“, ІІ кръг, 2014 г., с. 6 от PDF. Задачи № 11–15. Рисунки на птици, къщичка и гнездо.",
+      "usage": "published"
+    },
+    {
+      "id": "lyub-2014-second-2-key-p2.png",
+      "path": "assets/LYUB/2014/lyub-2014-second-2-key-p2.png",
+      "sha256": "338f5c7e29d89eb93ecd9aecb4eb7a6b1129182e92aab5864e3ef1aa7c43867d",
+      "size": 108566,
+      "width": 1280,
+      "height": 1811,
+      "alt": "Ключ за 2. клас, „Любословие“, ІІ кръг, 2014 г., с. 2 от PDF. Отговори № 1–15.",
+      "usage": "published"
+    },
+    {
+      "id": "lyub-2014-second-3-paper-p7.png",
+      "path": "assets/LYUB/2014/lyub-2014-second-3-paper-p7.png",
+      "sha256": "01c8d28341d006be9d845fa259eba157de23aea155b82dc72ad3d9613b826f77",
+      "size": 301985,
+      "width": 1280,
+      "height": 1811,
+      "alt": "Лист със задачи за 3. клас, „Любословие“, ІІ кръг, 2014 г., с. 7 от PDF. Текст за четене. Задачи № 1–2. „Водопадът и кладенчето“ с подчертан откъс.",
+      "usage": "published"
+    },
+    {
+      "id": "lyub-2014-second-3-paper-p8.png",
+      "path": "assets/LYUB/2014/lyub-2014-second-3-paper-p8.png",
+      "sha256": "a827c9fab4f42691778f772cfa58967af3d2f7e9e9c4dfcec88ef9ce53ddbbc2",
+      "size": 92486,
+      "width": 1280,
+      "height": 1811,
+      "alt": "Лист със задачи за 3. клас, „Любословие“, ІІ кръг, 2014 г., с. 8 от PDF. Задачи № 3–10.",
+      "usage": "published"
+    },
+    {
+      "id": "lyub-2014-second-3-paper-p9.png",
+      "path": "assets/LYUB/2014/lyub-2014-second-3-paper-p9.png",
+      "sha256": "2b9522f523f605fa460efb230bfa205d6700c53c519a2baf4f1872f335d37147",
+      "size": 99746,
+      "width": 1280,
+      "height": 1811,
+      "alt": "Лист със задачи за 3. клас, „Любословие“, ІІ кръг, 2014 г., с. 9 от PDF. Задачи № 11–16.",
+      "usage": "published"
+    },
+    {
+      "id": "lyub-2014-second-3-key-p3.png",
+      "path": "assets/LYUB/2014/lyub-2014-second-3-key-p3.png",
+      "sha256": "e8fff1c94f016d488dc63d3b840e0931e0a9f1e3101829cff97660f511109c31",
+      "size": 94920,
+      "width": 1280,
+      "height": 1811,
+      "alt": "Ключ за 3. клас, „Любословие“, ІІ кръг, 2014 г., с. 3 от PDF. Отговори № 1–16.",
+      "usage": "published"
+    },
+    {
+      "id": "lyub-2014-second-4-paper-p10.png",
+      "path": "assets/LYUB/2014/lyub-2014-second-4-paper-p10.png",
+      "sha256": "a7be4b6752c005ac6377b0e79db9afca9f89c7e43320e4fa8cc05687bc289662",
+      "size": 388096,
+      "width": 1280,
+      "height": 1811,
+      "alt": "Лист със задачи за 4. клас, „Любословие“, ІІ кръг, 2014 г., с. 10 от PDF. Текст за четене. Задачи № 1. Разказът „Братя“ от Ангел Каралийчев с маркиран начален абзац.",
+      "usage": "published"
+    },
+    {
+      "id": "lyub-2014-second-4-paper-p11.png",
+      "path": "assets/LYUB/2014/lyub-2014-second-4-paper-p11.png",
+      "sha256": "f94332f84166d545af9f7033410b3523cf380cd18738db847ab96c4c0d189fdb",
+      "size": 70066,
+      "width": 1280,
+      "height": 1811,
+      "alt": "Лист със задачи за 4. клас, „Любословие“, ІІ кръг, 2014 г., с. 11 от PDF. Задачи № 2–8.",
+      "usage": "published"
+    },
+    {
+      "id": "lyub-2014-second-4-paper-p12.png",
+      "path": "assets/LYUB/2014/lyub-2014-second-4-paper-p12.png",
+      "sha256": "19685c02abad28c0461f980c2738476238dc861b44dc04d021c5e14575a38ddd",
+      "size": 78595,
+      "width": 1280,
+      "height": 1811,
+      "alt": "Лист със задачи за 4. клас, „Любословие“, ІІ кръг, 2014 г., с. 12 от PDF. Задачи № 9–15.",
+      "usage": "published"
+    },
+    {
+      "id": "lyub-2014-second-4-paper-p13.png",
+      "path": "assets/LYUB/2014/lyub-2014-second-4-paper-p13.png",
+      "sha256": "c10a6113306834322b0c5dd17251a0a0feb1b4e96a47e12949c72b7033298a68",
+      "size": 45968,
+      "width": 1280,
+      "height": 1811,
+      "alt": "Лист със задачи за 4. клас, „Любословие“, ІІ кръг, 2014 г., с. 13 от PDF. Задачи № 16–17.",
+      "usage": "published"
+    },
+    {
+      "id": "lyub-2014-second-4-key-p4.png",
+      "path": "assets/LYUB/2014/lyub-2014-second-4-key-p4.png",
+      "sha256": "d4bfe2dcabc4e076fe2bb85c3bfb1a34ef9f6346b7acd11fb8e4fbbd8f63df28",
+      "size": 278234,
+      "width": 1280,
+      "height": 1811,
+      "alt": "Ключ за 4. клас, „Любословие“, ІІ кръг, 2014 г., с. 4 от PDF. Отговори № 1–17.",
+      "usage": "published"
+    },
+    {
+      "id": "lyub-2014-second-g5-paper-p14.png",
+      "path": "assets/LYUB/2014/lyub-2014-second-g5-paper-p14.png",
+      "sha256": "f1f456de7f17ac309fab16f241e5117056607c6009657d6b846972fa6c69e503",
+      "size": 525554,
+      "width": 1309,
+      "height": 1853,
+      "alt": "Текст за четене. Задачи № 1 – 3. „Любословие“, 5. клас, 2014 г., ІІ кръг, с. 14 от PDF.",
+      "usage": "published"
+    },
+    {
+      "id": "lyub-2014-second-g5-paper-p15.png",
+      "path": "assets/LYUB/2014/lyub-2014-second-g5-paper-p15.png",
+      "sha256": "1b2073758ecb76ca32df5dc6186918b8e6a8b926e633ace87b6eff1fbca0d5d5",
+      "size": 288519,
+      "width": 1309,
+      "height": 1853,
+      "alt": "Задачи № 4 – 12. „Любословие“, 5. клас, 2014 г., ІІ кръг, с. 15 от PDF.",
+      "usage": "published"
+    },
+    {
+      "id": "lyub-2014-second-g5-paper-p16.png",
+      "path": "assets/LYUB/2014/lyub-2014-second-g5-paper-p16.png",
+      "sha256": "fe2826e3e8182b3ef9a2b4bfaf9eb282fc244f3af455579b95023b9d6ff7c55e",
+      "size": 249581,
+      "width": 1309,
+      "height": 1853,
+      "alt": "Задачи № 13 – 16. „Любословие“, 5. клас, 2014 г., ІІ кръг, с. 16 от PDF.",
+      "usage": "published"
+    },
+    {
+      "id": "lyub-2014-second-g5-paper-p17.png",
+      "path": "assets/LYUB/2014/lyub-2014-second-g5-paper-p17.png",
+      "sha256": "a89a9a157dbfda2b1811e1f5e1e253d66060a4c459da2fd189f68d2da371c12f",
+      "size": 220380,
+      "width": 1309,
+      "height": 1853,
+      "alt": "Задачи № 17 – 18. Въпроси А, Б и В по откъса от „Скъпият урок” на Елин Пелин. „Любословие“, 5. клас, 2014 г., ІІ кръг, с. 17 от PDF.",
+      "usage": "published"
+    },
+    {
+      "id": "lyub-2014-second-g5-paper-p18.png",
+      "path": "assets/LYUB/2014/lyub-2014-second-g5-paper-p18.png",
+      "sha256": "30515b4eae5276d197e8da7345c3a05c4c0d1d6c4c9e9b40d6eee5b18fc3afdd",
+      "size": 41007,
+      "width": 1309,
+      "height": 1853,
+      "alt": "Задача № 19. „Любословие“, 5. клас, 2014 г., ІІ кръг, с. 18 от PDF.",
+      "usage": "published"
+    },
+    {
+      "id": "lyub-2014-second-g5-key-p5.png",
+      "path": "assets/LYUB/2014/lyub-2014-second-g5-key-p5.png",
+      "sha256": "d781573c4da807013b3a203b944bfe2fe4e83e0ca54c10c09f90c0000c362ae3",
+      "size": 259673,
+      "width": 1309,
+      "height": 1853,
+      "alt": "Официален ключ, редове № 1 – 19. Отговорите А, Б, В между 17 и 19 са в неномериран ред. „Любословие“, 5. клас, 2014 г., ІІ кръг, с. 5 от PDF.",
+      "usage": "published"
+    },
+    {
+      "id": "lyub-2014-second-g6-paper-p19.png",
+      "path": "assets/LYUB/2014/lyub-2014-second-g6-paper-p19.png",
+      "sha256": "364e9e4bd947b3e5290acaa8111aa6c83c9e2a8b63244a81cc4e5bf8e502b7d1",
+      "size": 568446,
+      "width": 1309,
+      "height": 1853,
+      "alt": "Текст за четене. Задача № 1. „Любословие“, 6. клас, 2014 г., ІІ кръг, с. 19 от PDF.",
+      "usage": "published"
+    },
+    {
+      "id": "lyub-2014-second-g6-paper-p20.png",
+      "path": "assets/LYUB/2014/lyub-2014-second-g6-paper-p20.png",
+      "sha256": "0e774c1f5af6e30c41280fc729eedce607ba0c1f41c7846e160fa5107311ab96",
+      "size": 364860,
+      "width": 1309,
+      "height": 1853,
+      "alt": "Задачи № 2 – 10. „Любословие“, 6. клас, 2014 г., ІІ кръг, с. 20 от PDF.",
+      "usage": "published"
+    },
+    {
+      "id": "lyub-2014-second-g6-paper-p21.png",
+      "path": "assets/LYUB/2014/lyub-2014-second-g6-paper-p21.png",
+      "sha256": "f1311ac5f9021ff33532426e2fdcffe99ff2c55fd11dacbc5dcf9cbfb8e3b442",
+      "size": 269991,
+      "width": 1309,
+      "height": 1853,
+      "alt": "Задачи № 11 – 15. „Любословие“, 6. клас, 2014 г., ІІ кръг, с. 21 от PDF.",
+      "usage": "published"
+    },
+    {
+      "id": "lyub-2014-second-g6-paper-p22.png",
+      "path": "assets/LYUB/2014/lyub-2014-second-g6-paper-p22.png",
+      "sha256": "03d8423ca62f23a1a75db73a1f752cb3cfb8f9a2a1141024b645875169db544e",
+      "size": 251630,
+      "width": 1309,
+      "height": 1853,
+      "alt": "Задачи № 16 – 19. „Любословие“, 6. клас, 2014 г., ІІ кръг, с. 22 от PDF.",
+      "usage": "published"
+    },
+    {
+      "id": "lyub-2014-second-g6-paper-p23.png",
+      "path": "assets/LYUB/2014/lyub-2014-second-g6-paper-p23.png",
+      "sha256": "cdc14f99b578f2b754634eb763bb4c312f1dfd2cfea110696cce80f7905bc9eb",
+      "size": 43938,
+      "width": 1309,
+      "height": 1853,
+      "alt": "Задача № 20. „Любословие“, 6. клас, 2014 г., ІІ кръг, с. 23 от PDF.",
+      "usage": "published"
+    },
+    {
+      "id": "lyub-2014-second-g6-key-p6.png",
+      "path": "assets/LYUB/2014/lyub-2014-second-g6-key-p6.png",
+      "sha256": "aa243d229c51348c986c29ff520b9719c00f688d6bd6a50056d597ac5a0cb092",
+      "size": 355147,
+      "width": 1309,
+      "height": 1853,
+      "alt": "Официален ключ, редове № 1 – 20. Съюзите в ред 10 са подчертани. „Любословие“, 6. клас, 2014 г., ІІ кръг, с. 6 от PDF.",
+      "usage": "published"
+    },
+    {
+      "id": "lyub-2014-second-g7-paper-p24.png",
+      "path": "assets/LYUB/2014/lyub-2014-second-g7-paper-p24.png",
+      "sha256": "660de3eb088f1ed49fb76b1332390e4644ce71d1b6a9249551cf4ab86d401282",
+      "size": 570291,
+      "width": 1309,
+      "height": 1853,
+      "alt": "Текст за четене. Задача № 1. „Любословие“, 7. клас, 2014 г., ІІ кръг, с. 24 от PDF.",
+      "usage": "published"
+    },
+    {
+      "id": "lyub-2014-second-g7-paper-p25.png",
+      "path": "assets/LYUB/2014/lyub-2014-second-g7-paper-p25.png",
+      "sha256": "ff28b6ec6ccf6107ba4a559e168b73264469543f8677a6e26b1d23bab3c8402d",
+      "size": 350927,
+      "width": 1309,
+      "height": 1853,
+      "alt": "Задачи № 2 – 9. „Любословие“, 7. клас, 2014 г., ІІ кръг, с. 25 от PDF.",
+      "usage": "published"
+    },
+    {
+      "id": "lyub-2014-second-g7-paper-p26.png",
+      "path": "assets/LYUB/2014/lyub-2014-second-g7-paper-p26.png",
+      "sha256": "80281898ceb2a83765f9c650aabeea7015bb6fc82427e81d8b61ad70346b69c1",
+      "size": 464464,
+      "width": 1309,
+      "height": 1853,
+      "alt": "Задачи № 10 – 15. „Любословие“, 7. клас, 2014 г., ІІ кръг, с. 26 от PDF.",
+      "usage": "published"
+    },
+    {
+      "id": "lyub-2014-second-g7-paper-p27.png",
+      "path": "assets/LYUB/2014/lyub-2014-second-g7-paper-p27.png",
+      "sha256": "a9669f4777beb72ea81a130323db44bb105560f58a9599c5e5db75d1b0e1fcdb",
+      "size": 222877,
+      "width": 1309,
+      "height": 1853,
+      "alt": "Задачи № 15 – 20. „Любословие“, 7. клас, 2014 г., ІІ кръг, с. 27 от PDF.",
+      "usage": "published"
+    },
+    {
+      "id": "lyub-2014-second-g7-key-p7.png",
+      "path": "assets/LYUB/2014/lyub-2014-second-g7-key-p7.png",
+      "sha256": "019cef1775516f6997b38167c5743ec0e8156c31d913642ee094287f8cfbafc0",
+      "size": 274462,
+      "width": 1309,
+      "height": 1853,
+      "alt": "Официален ключ, редове № 1 – 20. „Любословие“, 7. клас, 2014 г., ІІ кръг, с. 7 от PDF.",
+      "usage": "published"
+    },
+    {
+      "id": "lyub-2014-second-g8-paper-p28.png",
+      "path": "assets/LYUB/2014/lyub-2014-second-g8-paper-p28.png",
+      "sha256": "f4c11fda86422fd2018c971129adf40fbe31a4f08ec54a947b552d3f4755d659",
+      "size": 536936,
+      "width": 1309,
+      "height": 1853,
+      "alt": "Текст за четене. Задача № 1. „Любословие“, 8. клас, 2014 г., ІІ кръг, с. 28 от PDF.",
+      "usage": "published"
+    },
+    {
+      "id": "lyub-2014-second-g8-paper-p29.png",
+      "path": "assets/LYUB/2014/lyub-2014-second-g8-paper-p29.png",
+      "sha256": "695aaa9393a8c92453b4c816a044b5548b5c2c8bf5a176c174ead5bd2d7763a7",
+      "size": 381843,
+      "width": 1309,
+      "height": 1853,
+      "alt": "Задачи № 2 – 9. „Любословие“, 8. клас, 2014 г., ІІ кръг, с. 29 от PDF.",
+      "usage": "published"
+    },
+    {
+      "id": "lyub-2014-second-g8-paper-p30.png",
+      "path": "assets/LYUB/2014/lyub-2014-second-g8-paper-p30.png",
+      "sha256": "6f8bc4d1fea742e6a542f8c62f24cd37c73e92349a5cb54d6069af866a5ea026",
+      "size": 432521,
+      "width": 1309,
+      "height": 1853,
+      "alt": "Задачи № 9 – 15. „Любословие“, 8. клас, 2014 г., ІІ кръг, с. 30 от PDF.",
+      "usage": "published"
+    },
+    {
+      "id": "lyub-2014-second-g8-paper-p31.png",
+      "path": "assets/LYUB/2014/lyub-2014-second-g8-paper-p31.png",
+      "sha256": "12d763544bcfb58ea6aa6040b2d2df5fddb9d15f412c6b450a0043a302fbde94",
+      "size": 256728,
+      "width": 1309,
+      "height": 1853,
+      "alt": "Задачи № 15 – 19. „Любословие“, 8. клас, 2014 г., ІІ кръг, с. 31 от PDF.",
+      "usage": "published"
+    },
+    {
+      "id": "lyub-2014-second-g8-paper-p32.png",
+      "path": "assets/LYUB/2014/lyub-2014-second-g8-paper-p32.png",
+      "sha256": "7ebd90ed80a94c5a0b92468f37fed9547cd9bf21fa777c89d2fac9fcec5e7ef0",
+      "size": 81691,
+      "width": 1309,
+      "height": 1853,
+      "alt": "Задачи № 19 – 20. „Любословие“, 8. клас, 2014 г., ІІ кръг, с. 32 от PDF.",
+      "usage": "published"
+    },
+    {
+      "id": "lyub-2014-second-g8-key-p8.png",
+      "path": "assets/LYUB/2014/lyub-2014-second-g8-key-p8.png",
+      "sha256": "27b2a43f17fc7c1c1f62d892f1f960a3249eda4c901c369b3b1b866aa15d8058",
+      "size": 228686,
+      "width": 1309,
+      "height": 1853,
+      "alt": "Официален ключ, редове № 1 – 20. „Любословие“, 8. клас, 2014 г., ІІ кръг, с. 8 от PDF.",
+      "usage": "published"
+    },
+    {
+      "id": "lyub-2014-second-9-paper-p33.png",
+      "path": "assets/LYUB/2014/lyub-2014-second-9-paper-p33.png",
+      "sha256": "643aa725dc6eea9428d21a982596ade9dc3b7d83359433c4e9cc7a8ebe029440",
+      "size": 521284,
+      "width": 1190,
+      "height": 1684,
+      "alt": "Текст за четене и задача № 1. „Любословие“, 9. клас, 2014 г., ІІ кръг, с. 33 от PDF.",
+      "usage": "published"
+    },
+    {
+      "id": "lyub-2014-second-9-paper-p34.png",
+      "path": "assets/LYUB/2014/lyub-2014-second-9-paper-p34.png",
+      "sha256": "33fcf5f16f4b50ed88b16f16ae7e4db52b28e8e7d0ba42e39f6e402bdb16809d",
+      "size": 327980,
+      "width": 1190,
+      "height": 1684,
+      "alt": "Оригинално оформление на задачи от № 1 до № 10. „Любословие“, 9. клас, 2014 г., ІІ кръг, с. 34 от PDF.",
+      "usage": "published"
+    },
+    {
+      "id": "lyub-2014-second-9-key-p9.png",
+      "path": "assets/LYUB/2014/lyub-2014-second-9-key-p9.png",
+      "sha256": "0bf9464f47933bff6ecf3c64ee58b9b68c99c1c0b5616d8f8e4b78dc68a24ae4",
+      "size": 272606,
+      "width": 1190,
+      "height": 1684,
+      "alt": "Официален ключ с отговори и означения за проверка. „Любословие“, 9. клас, 2014 г., ІІ кръг, с. 9 от PDF.",
+      "usage": "published"
+    },
+    {
+      "id": "lyub-2014-second-9-paper-p35.png",
+      "path": "assets/LYUB/2014/lyub-2014-second-9-paper-p35.png",
+      "sha256": "b65416ea990e4ae1b44019121d5ba8dfc3049cff44161c927cf01575bac08af1",
+      "size": 286658,
+      "width": 1190,
+      "height": 1684,
+      "alt": "Оригинално оформление на задачи от № 11 до № 14. „Любословие“, 9. клас, 2014 г., ІІ кръг, с. 35 от PDF.",
+      "usage": "published"
+    },
+    {
+      "id": "lyub-2014-second-9-paper-p36.png",
+      "path": "assets/LYUB/2014/lyub-2014-second-9-paper-p36.png",
+      "sha256": "b57608e3f27e13b23b9dcf3b0180f0f1f3eec9493d0bffe785858b636ef87549",
+      "size": 156275,
+      "width": 1190,
+      "height": 1684,
+      "alt": "Оригинално оформление на задачи от № 15 до № 20. „Любословие“, 9. клас, 2014 г., ІІ кръг, с. 36 от PDF.",
+      "usage": "published"
+    },
+    {
+      "id": "lyub-2014-second-10-paper-p37.png",
+      "path": "assets/LYUB/2014/lyub-2014-second-10-paper-p37.png",
+      "sha256": "87681895f547da5165f5e13962e69f4b9b79db277466294a9c9c4e161ee93b0a",
+      "size": 502942,
+      "width": 1190,
+      "height": 1684,
+      "alt": "Текст за четене и задача № 1. „Любословие“, 10. клас, 2014 г., ІІ кръг, с. 37 от PDF.",
+      "usage": "published"
+    },
+    {
+      "id": "lyub-2014-second-10-paper-p38.png",
+      "path": "assets/LYUB/2014/lyub-2014-second-10-paper-p38.png",
+      "sha256": "ea7e6b9fe17d0952273e7619daa9c1204f9879dbfa54d6d44aa12d3f71a11550",
+      "size": 365218,
+      "width": 1190,
+      "height": 1684,
+      "alt": "Оригинално оформление на задачи от № 1 до № 9. „Любословие“, 10. клас, 2014 г., ІІ кръг, с. 38 от PDF.",
+      "usage": "published"
+    },
+    {
+      "id": "lyub-2014-second-10-key-p10.png",
+      "path": "assets/LYUB/2014/lyub-2014-second-10-key-p10.png",
+      "sha256": "72998ff0a1f37963cf5dfd92dda2c1b2953dddacb164ec366503d9acddd939ba",
+      "size": 378379,
+      "width": 1190,
+      "height": 1684,
+      "alt": "Официален ключ с отговори и означения за проверка. „Любословие“, 10. клас, 2014 г., ІІ кръг, с. 10 от PDF.",
+      "usage": "published"
+    },
+    {
+      "id": "lyub-2014-second-10-paper-p39.png",
+      "path": "assets/LYUB/2014/lyub-2014-second-10-paper-p39.png",
+      "sha256": "51fd7a95174bf460ed1ef3ed088b225f9ad0c8ba1501bc60f630ba8e4c080d39",
+      "size": 330644,
+      "width": 1190,
+      "height": 1684,
+      "alt": "Оригинално оформление на задачи от № 10 до № 15. „Любословие“, 10. клас, 2014 г., ІІ кръг, с. 39 от PDF.",
+      "usage": "published"
+    },
+    {
+      "id": "lyub-2014-second-10-paper-p40.png",
+      "path": "assets/LYUB/2014/lyub-2014-second-10-paper-p40.png",
+      "sha256": "2c97dc341ea82dc5d137f33b2167d79e25a4beab48e9508925320bf4014ca1dc",
+      "size": 169951,
+      "width": 1190,
+      "height": 1684,
+      "alt": "Оригинално оформление на задачи от № 16 до № 20. „Любословие“, 10. клас, 2014 г., ІІ кръг, с. 40 от PDF.",
+      "usage": "published"
+    },
+    {
+      "id": "lyub-2014-second-11-paper-p41.png",
+      "path": "assets/LYUB/2014/lyub-2014-second-11-paper-p41.png",
+      "sha256": "81dac6502ef7dd396a4d5d678f2104cad6b1dac4f308b41e068234f3e22bafca",
+      "size": 533337,
+      "width": 1190,
+      "height": 1684,
+      "alt": "Текст за четене и задача № 1. „Любословие“, 11. клас, 2014 г., ІІ кръг, с. 41 от PDF.",
+      "usage": "published"
+    },
+    {
+      "id": "lyub-2014-second-11-paper-p42.png",
+      "path": "assets/LYUB/2014/lyub-2014-second-11-paper-p42.png",
+      "sha256": "b8feea12dbc10c1330d0a1a2383bcf36b53c72d65fa3d3c07924e6b95eb0b4e3",
+      "size": 337420,
+      "width": 1190,
+      "height": 1684,
+      "alt": "Оригинално оформление на задачи от № 1 до № 9. „Любословие“, 11. клас, 2014 г., ІІ кръг, с. 42 от PDF.",
+      "usage": "published"
+    },
+    {
+      "id": "lyub-2014-second-11-key-p11.png",
+      "path": "assets/LYUB/2014/lyub-2014-second-11-key-p11.png",
+      "sha256": "cc4b41b7f6073cfdb9ed090ee5da2da5487e846ba9ffaf1971e5e3a96fb483d8",
+      "size": 288221,
+      "width": 1190,
+      "height": 1684,
+      "alt": "Официален ключ с отговори и означения за проверка. „Любословие“, 11. клас, 2014 г., ІІ кръг, с. 11 от PDF.",
+      "usage": "published"
+    },
+    {
+      "id": "lyub-2014-second-11-paper-p43.png",
+      "path": "assets/LYUB/2014/lyub-2014-second-11-paper-p43.png",
+      "sha256": "bd90591bb9d17050ece3270946b3125faed00fae3f9283a363041eb735c5b2b0",
+      "size": 337676,
+      "width": 1190,
+      "height": 1684,
+      "alt": "Оригинално оформление на задачи от № 10 до № 14. „Любословие“, 11. клас, 2014 г., ІІ кръг, с. 43 от PDF.",
+      "usage": "published"
+    },
+    {
+      "id": "lyub-2014-second-11-paper-p44.png",
+      "path": "assets/LYUB/2014/lyub-2014-second-11-paper-p44.png",
+      "sha256": "86cd519db0da3cb9b79eca9b9781570e676c5b1993a958fbf0f11ba9d747ee64",
+      "size": 232239,
+      "width": 1190,
+      "height": 1684,
+      "alt": "Оригинално оформление на задачи от № 15 до № 19. „Любословие“, 11. клас, 2014 г., ІІ кръг, с. 44 от PDF.",
+      "usage": "published"
+    },
+    {
+      "id": "lyub-2014-second-11-paper-p45.png",
+      "path": "assets/LYUB/2014/lyub-2014-second-11-paper-p45.png",
+      "sha256": "923c7a5fc85096c503ec564f1d1d7953868f6911f0e27d9f2250893d52d17d44",
+      "size": 115306,
+      "width": 1190,
+      "height": 1684,
+      "alt": "Оригинално оформление на задачи от № 20 до № 21. „Любословие“, 11. клас, 2014 г., ІІ кръг, с. 45 от PDF.",
+      "usage": "published"
+    },
+    {
+      "id": "lyub-2014-second-12-paper-p46.png",
+      "path": "assets/LYUB/2014/lyub-2014-second-12-paper-p46.png",
+      "sha256": "ad25c293e70d51919cae7239066035721aaf8eb0e2e1bd97d74bfec1d8cfb044",
+      "size": 462650,
+      "width": 1190,
+      "height": 1684,
+      "alt": "Общ текст и указания за работа. „Любословие“, 12. клас, 2014 г., ІІ кръг, с. 46 от PDF.",
+      "usage": "published"
+    },
+    {
+      "id": "lyub-2014-second-12-paper-p47.png",
+      "path": "assets/LYUB/2014/lyub-2014-second-12-paper-p47.png",
+      "sha256": "87e00c94e034c86b89407243a65bce81974621e494c67f41bfda165962cbeffb",
+      "size": 400235,
+      "width": 1190,
+      "height": 1684,
+      "alt": "Оригинално оформление на задачи от № 1 до № 6. „Любословие“, 12. клас, 2014 г., ІІ кръг, с. 47 от PDF.",
+      "usage": "published"
+    },
+    {
+      "id": "lyub-2014-second-12-key-p12.png",
+      "path": "assets/LYUB/2014/lyub-2014-second-12-key-p12.png",
+      "sha256": "8e825e16bda74f1cacaff27d1e5b015beb089cb005cbc23373cf0d3087c42fb0",
+      "size": 307219,
+      "width": 1190,
+      "height": 1684,
+      "alt": "Официален ключ с отговори и означения за проверка. „Любословие“, 12. клас, 2014 г., ІІ кръг, с. 12 от PDF.",
+      "usage": "published"
+    },
+    {
+      "id": "lyub-2014-second-12-paper-p48.png",
+      "path": "assets/LYUB/2014/lyub-2014-second-12-paper-p48.png",
+      "sha256": "842ac1b475cc4e8008fa466b97452043d42a4330169fb129df721b93bb3e0138",
+      "size": 293493,
+      "width": 1190,
+      "height": 1684,
+      "alt": "Оригинално оформление на задачи от № 6 до № 12. „Любословие“, 12. клас, 2014 г., ІІ кръг, с. 48 от PDF.",
+      "usage": "published"
+    },
+    {
+      "id": "lyub-2014-second-12-paper-p49.png",
+      "path": "assets/LYUB/2014/lyub-2014-second-12-paper-p49.png",
+      "sha256": "313a0c7dcf8d72cd7f6db2a10225befd34968f32c91619773fcf695a65605143",
+      "size": 202090,
+      "width": 1190,
+      "height": 1684,
+      "alt": "Оригинално оформление на задачи от № 13 до № 15. „Любословие“, 12. клас, 2014 г., ІІ кръг, с. 49 от PDF.",
+      "usage": "published"
+    },
+    {
+      "id": "lyub-2014-second-12-paper-p50.png",
+      "path": "assets/LYUB/2014/lyub-2014-second-12-paper-p50.png",
+      "sha256": "d9a4ff2e8b7bb20411c065936e402309489c85056e4fe41badfad1f4e9ff1536",
+      "size": 287767,
+      "width": 1190,
+      "height": 1684,
+      "alt": "Оригинално оформление на задачи от № 16 до № 21. „Любословие“, 12. клас, 2014 г., ІІ кръг, с. 50 от PDF.",
+      "usage": "published"
+    },
+    {
+      "id": "lyub-2014-second-12-paper-p51.png",
+      "path": "assets/LYUB/2014/lyub-2014-second-12-paper-p51.png",
+      "sha256": "2d826fc237d65cd7257d290a9923c7bc2c2804be539a7e8dcd470ab7ef0ab1d8",
+      "size": 157516,
+      "width": 1190,
+      "height": 1684,
+      "alt": "Продължение на листа за отговор на задача № 21. „Любословие“, 12. клас, 2014 г., ІІ кръг, с. 51 от PDF.",
+      "usage": "published"
+    },
+    {
+      "id": "lyub-2013-first-1-paper-p1.png",
+      "path": "assets/LYUB/2013/lyub-2013-first-1-paper-p1.png",
+      "sha256": "1c633a01843ce8095c008168aa0aa3b8235cf5056b7926df57199eab0346af91",
+      "size": 285723,
+      "width": 1280,
+      "height": 1811,
+      "alt": "Лист със задачи за 1. клас, „Любословие“, І кръг, 2013 г., с. 1 от PDF. Задачи № 1–3. Облачета със срички, звукови модели и картинки на маса, влак, крава и лампа.",
+      "usage": "published"
+    },
+    {
+      "id": "lyub-2013-first-1-paper-p2.png",
+      "path": "assets/LYUB/2013/lyub-2013-first-1-paper-p2.png",
+      "sha256": "8791dfd0fe23131729eb337516e3ffb674c28f2fe9cbaf4aac490584a3c5bc42",
+      "size": 258793,
+      "width": 1280,
+      "height": 1811,
+      "alt": "Лист със задачи за 1. клас, „Любословие“, І кръг, 2013 г., с. 2 от PDF. Текст за четене. Задачи № 4–10. Модел на изречение, рисунка на деца на плажа и снимка на планина.",
+      "usage": "published"
+    },
+    {
+      "id": "lyub-2013-first-1-key-p1.png",
+      "path": "assets/LYUB/2013/lyub-2013-first-1-key-p1.png",
+      "sha256": "f47c1692e76840e9fb92bdcfa73b8c0a4c329701b3fd32c6c39d8eac1f57ee96",
+      "size": 28704,
+      "width": 1280,
+      "height": 1811,
+      "alt": "Ключ за 1. клас, „Любословие“, І кръг, 2013 г., с. 1 от PDF. Отговори № 1–10.",
+      "usage": "published"
+    },
+    {
+      "id": "lyub-2013-first-2-paper-p3.png",
+      "path": "assets/LYUB/2013/lyub-2013-first-2-paper-p3.png",
+      "sha256": "6143043c5701a768a3e0bd7fca90ff322513b1a62c78e6d9f82ece9dab4ae3d1",
+      "size": 341020,
+      "width": 1280,
+      "height": 1811,
+      "alt": "Лист със задачи за 2. клас, „Любословие“, І кръг, 2013 г., с. 3 от PDF. Задачи № 1–6. Рисунки на готвач, кон и цигулар до задачи с думи.",
+      "usage": "published"
+    },
+    {
+      "id": "lyub-2013-first-2-paper-p4.png",
+      "path": "assets/LYUB/2013/lyub-2013-first-2-paper-p4.png",
+      "sha256": "ecabd577062bbd3f37fd3b2b80d00bf014457b03f8e9fe002ccdd56adb99302a",
+      "size": 278166,
+      "width": 1280,
+      "height": 1811,
+      "alt": "Лист със задачи за 2. клас, „Любословие“, І кръг, 2013 г., с. 4 от PDF. Текст за четене. Задачи № 7–11. Рисунка на лисица и изречения с полета за номериране.",
+      "usage": "published"
+    },
+    {
+      "id": "lyub-2013-first-2-paper-p5.png",
+      "path": "assets/LYUB/2013/lyub-2013-first-2-paper-p5.png",
+      "sha256": "78896fcd8be36dda54f63b10b66c204c70a84d1223abcd0497c869edecc316fa",
+      "size": 33724,
+      "width": 1280,
+      "height": 1811,
+      "alt": "Лист със задачи за 2. клас, „Любословие“, І кръг, 2013 г., с. 5 от PDF. Задачи № 12. Рисунки на две козички до редове за писане.",
+      "usage": "published"
+    },
+    {
+      "id": "lyub-2013-first-2-key-p2.png",
+      "path": "assets/LYUB/2013/lyub-2013-first-2-key-p2.png",
+      "sha256": "b8f59c9f3f8862eaa4fe53396b1154db78347f9fe8221491e87cd0922d9ad013",
+      "size": 130567,
+      "width": 1280,
+      "height": 1811,
+      "alt": "Ключ за 2. клас, „Любословие“, І кръг, 2013 г., с. 2 от PDF. Отговори № 1–12.",
+      "usage": "published"
+    },
+    {
+      "id": "lyub-2013-first-3-paper-p6.png",
+      "path": "assets/LYUB/2013/lyub-2013-first-3-paper-p6.png",
+      "sha256": "89434270c647d00b15f12b0f52647f363424d33b980228bb2c09a5eb2d42806d",
+      "size": 406497,
+      "width": 1280,
+      "height": 1811,
+      "alt": "Лист със задачи за 3. клас, „Любословие“, І кръг, 2013 г., с. 6 от PDF. Текст за четене. Задачи № 1–3. Рисунка на два коня до въпросите за фермера.",
+      "usage": "published"
+    },
+    {
+      "id": "lyub-2013-first-3-paper-p7.png",
+      "path": "assets/LYUB/2013/lyub-2013-first-3-paper-p7.png",
+      "sha256": "37d01021bbf4f9da451819dd195edeadeaa58b195139bc5abd5b80d90137a6ff",
+      "size": 79762,
+      "width": 1280,
+      "height": 1811,
+      "alt": "Лист със задачи за 3. клас, „Любословие“, І кръг, 2013 г., с. 7 от PDF. Задачи № 4–9.",
+      "usage": "published"
+    },
+    {
+      "id": "lyub-2013-first-3-paper-p8.png",
+      "path": "assets/LYUB/2013/lyub-2013-first-3-paper-p8.png",
+      "sha256": "0845d97369b0951cc75f29005d283d099bc970d67d8ce1a4fee10ea4228f283e",
+      "size": 90150,
+      "width": 1280,
+      "height": 1811,
+      "alt": "Лист със задачи за 3. клас, „Любословие“, І кръг, 2013 г., с. 8 от PDF. Задачи № 10–14.",
+      "usage": "published"
+    },
+    {
+      "id": "lyub-2013-first-3-key-p3.png",
+      "path": "assets/LYUB/2013/lyub-2013-first-3-key-p3.png",
+      "sha256": "b66e3ed93917fe5b5c7305faa4448cd0ce82a33e96233d9bbf2346e2c96e2f4e",
+      "size": 128672,
+      "width": 1280,
+      "height": 1811,
+      "alt": "Ключ за 3. клас, „Любословие“, І кръг, 2013 г., с. 3 от PDF. Отговори № 1–14.",
+      "usage": "published"
+    },
+    {
+      "id": "lyub-2013-first-4-paper-p9.png",
+      "path": "assets/LYUB/2013/lyub-2013-first-4-paper-p9.png",
+      "sha256": "3b211d2675b1172935703a3106726579be69e55d7860aa32232a4817a0e88584",
+      "size": 358533,
+      "width": 1280,
+      "height": 1811,
+      "alt": "Лист със задачи за 4. клас, „Любословие“, І кръг, 2013 г., с. 9 от PDF. Текст за четене. „Синя приказка“ с подчертано начало.",
+      "usage": "published"
+    },
+    {
+      "id": "lyub-2013-first-4-paper-p10.png",
+      "path": "assets/LYUB/2013/lyub-2013-first-4-paper-p10.png",
+      "sha256": "0c2a4391d01433101c2f7e37641bb00871b3d4a48c58e82c92825eba9d7dbe5d",
+      "size": 74061,
+      "width": 1280,
+      "height": 1811,
+      "alt": "Лист със задачи за 4. клас, „Любословие“, І кръг, 2013 г., с. 10 от PDF. Задачи № 1–8. Две колони за качества и примери.",
+      "usage": "published"
+    },
+    {
+      "id": "lyub-2013-first-4-paper-p11.png",
+      "path": "assets/LYUB/2013/lyub-2013-first-4-paper-p11.png",
+      "sha256": "83d877d19138c9f52d5f42483afeab4b38565e6f21701b17f9cdec91bd38c5eb",
+      "size": 96477,
+      "width": 1280,
+      "height": 1811,
+      "alt": "Лист със задачи за 4. клас, „Любословие“, І кръг, 2013 г., с. 11 от PDF. Задачи № 8–16.",
+      "usage": "published"
+    },
+    {
+      "id": "lyub-2013-first-4-paper-p12.png",
+      "path": "assets/LYUB/2013/lyub-2013-first-4-paper-p12.png",
+      "sha256": "f7cf2a8fb91e78c20f17a5093e51ea04595df54de19d7b752442b079a46c6a90",
+      "size": 15418,
+      "width": 1280,
+      "height": 1811,
+      "alt": "Лист със задачи за 4. клас, „Любословие“, І кръг, 2013 г., с. 12 от PDF. Задачи № 16.",
+      "usage": "published"
+    },
+    {
+      "id": "lyub-2013-first-4-key-p4.png",
+      "path": "assets/LYUB/2013/lyub-2013-first-4-key-p4.png",
+      "sha256": "77c8e2b78a1be9982373cf5d6e3ee5c48c3c53f497a05a26e726311761f7fb1a",
+      "size": 242364,
+      "width": 1280,
+      "height": 1811,
+      "alt": "Ключ за 4. клас, „Любословие“, І кръг, 2013 г., с. 4 от PDF. Отговори № 1–16. Две колони за качества и примери.",
+      "usage": "published"
+    },
+    {
+      "id": "lyub-2013-first-4-key-p5.png",
+      "path": "assets/LYUB/2013/lyub-2013-first-4-key-p5.png",
+      "sha256": "7ece85e7283c3bd7ed1b63c26a2e7d59890b2181ffae6d8d44028544cb8537ac",
+      "size": 62326,
+      "width": 1280,
+      "height": 1811,
+      "alt": "Ключ за 4. клас, „Любословие“, І кръг, 2013 г., с. 5 от PDF. Отговори № 16.",
+      "usage": "published"
+    },
+    {
+      "id": "lyub-2013-first-g5-paper-p13.png",
+      "path": "assets/LYUB/2013/lyub-2013-first-g5-paper-p13.png",
+      "sha256": "3d8109f87590283779e281ed99217ec69be40179f146a2fa4c6686f2ee17b0c2",
+      "size": 515817,
+      "width": 1309,
+      "height": 1853,
+      "alt": "Текст за четене. Задачи № 1 – 3. „Любословие“, 5. клас, 2013 г., І кръг, с. 13 от PDF.",
+      "usage": "published"
+    },
+    {
+      "id": "lyub-2013-first-g5-paper-p14.png",
+      "path": "assets/LYUB/2013/lyub-2013-first-g5-paper-p14.png",
+      "sha256": "1adf0aeda40aa3a118cba4d150add0b64090c8bb502bc29ddb3749528ed10164",
+      "size": 302532,
+      "width": 1309,
+      "height": 1853,
+      "alt": "Задачи № 4 – 12. „Любословие“, 5. клас, 2013 г., І кръг, с. 14 от PDF.",
+      "usage": "published"
+    },
+    {
+      "id": "lyub-2013-first-g5-paper-p15.png",
+      "path": "assets/LYUB/2013/lyub-2013-first-g5-paper-p15.png",
+      "sha256": "afa9785e62c56ac611e5433acde40b1c6867b1d5d5a42a2e33ee0da28232c329",
+      "size": 213115,
+      "width": 1309,
+      "height": 1853,
+      "alt": "Задачи № 13 – 15. „Любословие“, 5. клас, 2013 г., І кръг, с. 15 от PDF.",
+      "usage": "published"
+    },
+    {
+      "id": "lyub-2013-first-g5-paper-p16.png",
+      "path": "assets/LYUB/2013/lyub-2013-first-g5-paper-p16.png",
+      "sha256": "521bf90ae8cd77cf1d437b4321476a04ff2349819ee5ced0f2c4cb3ffbe5e4eb",
+      "size": 173511,
+      "width": 1309,
+      "height": 1853,
+      "alt": "Задачи № 16 – 17. „Любословие“, 5. клас, 2013 г., І кръг, с. 16 от PDF.",
+      "usage": "published"
+    },
+    {
+      "id": "lyub-2013-first-g5-paper-p17.png",
+      "path": "assets/LYUB/2013/lyub-2013-first-g5-paper-p17.png",
+      "sha256": "4309a3a6c55bee461f63c961148ea5ca7eea03dd5397e839debd5fe12e4a319a",
+      "size": 39527,
+      "width": 1309,
+      "height": 1853,
+      "alt": "Задача № 18. „Любословие“, 5. клас, 2013 г., І кръг, с. 17 от PDF.",
+      "usage": "published"
+    },
+    {
+      "id": "lyub-2013-first-g5-key-p6.png",
+      "path": "assets/LYUB/2013/lyub-2013-first-g5-key-p6.png",
+      "sha256": "2c520da5bf95098ae7b2d3896396b9962df6220104a6dabfaffe6defc4c54fcb",
+      "size": 291684,
+      "width": 1309,
+      "height": 1853,
+      "alt": "Официален ключ, редове № 1 – 18. В ред 13 има глаголи с получер шрифт и подчертана форма. „Любословие“, 5. клас, 2013 г., І кръг, с. 6 от PDF.",
+      "usage": "published"
+    },
+    {
+      "id": "lyub-2013-first-g6-paper-p18.png",
+      "path": "assets/LYUB/2013/lyub-2013-first-g6-paper-p18.png",
+      "sha256": "2631838c3363bd0d530ca5825b12012b1cdf717ce8a6f2254715efc5044fb2c9",
+      "size": 523939,
+      "width": 1309,
+      "height": 1853,
+      "alt": "Текст за четене. Задачи № 1 – 2. „Любословие“, 6. клас, 2013 г., І кръг, с. 18 от PDF.",
+      "usage": "published"
+    },
+    {
+      "id": "lyub-2013-first-g6-paper-p19.png",
+      "path": "assets/LYUB/2013/lyub-2013-first-g6-paper-p19.png",
+      "sha256": "17ebaff6cca5cfd2f7c1d19dc53ad5169b5da2c5d7098dab7b9d04b020497ac6",
+      "size": 328691,
+      "width": 1309,
+      "height": 1853,
+      "alt": "Задачи № 3 – 11. „Любословие“, 6. клас, 2013 г., І кръг, с. 19 от PDF.",
+      "usage": "published"
+    },
+    {
+      "id": "lyub-2013-first-g6-paper-p20.png",
+      "path": "assets/LYUB/2013/lyub-2013-first-g6-paper-p20.png",
+      "sha256": "e4d8382ee03b36fa0a7298368522318c9f170e8262d096cefd9300a05bcd6b76",
+      "size": 304721,
+      "width": 1309,
+      "height": 1853,
+      "alt": "Задачи № 12 – 16. Схемата в задача 14 съдържа шест знака – две линии с две черти, единична линия, двойна линия, двойна с една черта, вълнообразна и двойна с една черта. „Любословие“, 6. клас, 2013 г., І кръг, с. 20 от PDF.",
+      "usage": "published"
+    },
+    {
+      "id": "lyub-2013-first-g6-paper-p21.png",
+      "path": "assets/LYUB/2013/lyub-2013-first-g6-paper-p21.png",
+      "sha256": "aa7888650bb1fb8bbf7d2fc0d559be399f81a3d4e31acd674591bb07a4839c41",
+      "size": 176821,
+      "width": 1309,
+      "height": 1853,
+      "alt": "Задачи № 17 – 19. „Любословие“, 6. клас, 2013 г., І кръг, с. 21 от PDF.",
+      "usage": "published"
+    },
+    {
+      "id": "lyub-2013-first-g6-paper-p22.png",
+      "path": "assets/LYUB/2013/lyub-2013-first-g6-paper-p22.png",
+      "sha256": "5e6ab26d278da529efcc63dbeb5456b3710587186c316f3735cc5c132f5f4f0d",
+      "size": 111211,
+      "width": 1309,
+      "height": 1853,
+      "alt": "Задача № 20. „Любословие“, 6. клас, 2013 г., І кръг, с. 22 от PDF.",
+      "usage": "published"
+    },
+    {
+      "id": "lyub-2013-first-g6-key-p7.png",
+      "path": "assets/LYUB/2013/lyub-2013-first-g6-key-p7.png",
+      "sha256": "2a20bf6daaa2118f2b8b82db040bdc88b3d8611621887b4c23400d4dfc06f5be",
+      "size": 243420,
+      "width": 1309,
+      "height": 1853,
+      "alt": "Официален ключ, редове № 1 – 20. В ред 12 е подчертана обособената част. „Любословие“, 6. клас, 2013 г., І кръг, с. 7 от PDF.",
+      "usage": "published"
+    },
+    {
+      "id": "lyub-2013-first-g7-paper-p23.png",
+      "path": "assets/LYUB/2013/lyub-2013-first-g7-paper-p23.png",
+      "sha256": "911d8a856b75372cd45816786e0f5956a38f6d55a2d90d0daa47f72f87dbbb77",
+      "size": 577926,
+      "width": 1309,
+      "height": 1853,
+      "alt": "Текст за четене. Задача № 1. „Любословие“, 7. клас, 2013 г., І кръг, с. 23 от PDF.",
+      "usage": "published"
+    },
+    {
+      "id": "lyub-2013-first-g7-paper-p24.png",
+      "path": "assets/LYUB/2013/lyub-2013-first-g7-paper-p24.png",
+      "sha256": "f9b077c67e1d8f11b738161acb017f41e6a9967cc153f5552029866f8b289d30",
+      "size": 299962,
+      "width": 1309,
+      "height": 1853,
+      "alt": "Задачи № 2 – 9. „Любословие“, 7. клас, 2013 г., І кръг, с. 24 от PDF.",
+      "usage": "published"
+    },
+    {
+      "id": "lyub-2013-first-g7-paper-p25.png",
+      "path": "assets/LYUB/2013/lyub-2013-first-g7-paper-p25.png",
+      "sha256": "65d677c1ebe877a82319f2d2e75f6491d4077aea9b0a317cb9d366ecb1c50535",
+      "size": 311998,
+      "width": 1309,
+      "height": 1853,
+      "alt": "Задачи № 10 – 15. При задача 13 първият и третият отговор са с буква В. „Любословие“, 7. клас, 2013 г., І кръг, с. 25 от PDF.",
+      "usage": "published"
+    },
+    {
+      "id": "lyub-2013-first-g7-paper-p26.png",
+      "path": "assets/LYUB/2013/lyub-2013-first-g7-paper-p26.png",
+      "sha256": "888fdf1238d8ca919a6a21a4350dc8ab54a6ef0a81977b7aa8b11667ec99ae87",
+      "size": 203907,
+      "width": 1309,
+      "height": 1853,
+      "alt": "Задачи № 15 – 18. „Любословие“, 7. клас, 2013 г., І кръг, с. 26 от PDF.",
+      "usage": "published"
+    },
+    {
+      "id": "lyub-2013-first-g7-paper-p27.png",
+      "path": "assets/LYUB/2013/lyub-2013-first-g7-paper-p27.png",
+      "sha256": "ea951df4f1402b100f243fd592553e0168b592e3201449369ceca523dfb9a978",
+      "size": 76340,
+      "width": 1309,
+      "height": 1853,
+      "alt": "Задачи № 19 – 20. „Любословие“, 7. клас, 2013 г., І кръг, с. 27 от PDF.",
+      "usage": "published"
+    },
+    {
+      "id": "lyub-2013-first-g7-key-p8.png",
+      "path": "assets/LYUB/2013/lyub-2013-first-g7-key-p8.png",
+      "sha256": "ff5c78292d2cd9c9e201d62295be31eff88462262fbf6a973d236aca69936e62",
+      "size": 388625,
+      "width": 1309,
+      "height": 1853,
+      "alt": "Официален ключ, редове № 1 – 20. „Любословие“, 7. клас, 2013 г., І кръг, с. 8 от PDF.",
+      "usage": "published"
+    },
+    {
+      "id": "lyub-2013-first-g8-paper-p28.png",
+      "path": "assets/LYUB/2013/lyub-2013-first-g8-paper-p28.png",
+      "sha256": "fb172f69432548413fd36fc499306c4a5ec7e093509c20b9f538cb12d4302bfe",
+      "size": 566743,
+      "width": 1309,
+      "height": 1853,
+      "alt": "Текст за четене. Задача № 1. „Любословие“, 8. клас, 2013 г., І кръг, с. 28 от PDF.",
+      "usage": "published"
+    },
+    {
+      "id": "lyub-2013-first-g8-paper-p29.png",
+      "path": "assets/LYUB/2013/lyub-2013-first-g8-paper-p29.png",
+      "sha256": "2dd8e92d1e1ac59c187fb066cb96b68f93c98816e37c2e03b0a6d5839a6457d1",
+      "size": 327036,
+      "width": 1309,
+      "height": 1853,
+      "alt": "Задачи № 2 – 9. „Любословие“, 8. клас, 2013 г., І кръг, с. 29 от PDF.",
+      "usage": "published"
+    },
+    {
+      "id": "lyub-2013-first-g8-paper-p30.png",
+      "path": "assets/LYUB/2013/lyub-2013-first-g8-paper-p30.png",
+      "sha256": "6329005832845f1db750b9a8111e4febde68fd62aae75c7f332707d15a55f0b5",
+      "size": 299408,
+      "width": 1309,
+      "height": 1853,
+      "alt": "Задачи № 10 – 14. „Любословие“, 8. клас, 2013 г., І кръг, с. 30 от PDF.",
+      "usage": "published"
+    },
+    {
+      "id": "lyub-2013-first-g8-paper-p31.png",
+      "path": "assets/LYUB/2013/lyub-2013-first-g8-paper-p31.png",
+      "sha256": "8f1cccb9f30e307fe288a5a98df02652b8ad33bc65ca2de730d986d602c63c2d",
+      "size": 251505,
+      "width": 1309,
+      "height": 1853,
+      "alt": "Задачи № 15 – 19. „Любословие“, 8. клас, 2013 г., І кръг, с. 31 от PDF.",
+      "usage": "published"
+    },
+    {
+      "id": "lyub-2013-first-g8-paper-p32.png",
+      "path": "assets/LYUB/2013/lyub-2013-first-g8-paper-p32.png",
+      "sha256": "f5d63d40f2d83add6a82993489b00845eaf20e33045ad996774ea66d8fcb0961",
+      "size": 153251,
+      "width": 1309,
+      "height": 1853,
+      "alt": "Задачи № 19 – 20. „Любословие“, 8. клас, 2013 г., І кръг, с. 32 от PDF.",
+      "usage": "published"
+    },
+    {
+      "id": "lyub-2013-first-g8-key-p9.png",
+      "path": "assets/LYUB/2013/lyub-2013-first-g8-key-p9.png",
+      "sha256": "fb9ab146daf070a81d580786de2f4a75c590b294af7ed5e03c360cd0ce6a75de",
+      "size": 267708,
+      "width": 1309,
+      "height": 1853,
+      "alt": "Официален ключ, редове № 1 – 20. „Любословие“, 8. клас, 2013 г., І кръг, с. 9 от PDF.",
+      "usage": "published"
+    },
+    {
+      "id": "lyub-2013-first-9-paper-p33.png",
+      "path": "assets/LYUB/2013/lyub-2013-first-9-paper-p33.png",
+      "sha256": "6a3e29304486cc6b5db0e7120fc5cd44d1a3f84b694c18ab7857f69b1ba02fc7",
+      "size": 496522,
+      "width": 1190,
+      "height": 1684,
+      "alt": "Текст за четене и задача № 1. „Любословие“, 9. клас, 2013 г., І кръг, с. 33 от PDF.",
+      "usage": "published"
+    },
+    {
+      "id": "lyub-2013-first-9-key-p10.png",
+      "path": "assets/LYUB/2013/lyub-2013-first-9-key-p10.png",
+      "sha256": "7b3f867b6b6abb1154196a37f6cd9c43f874e2c5ebf6ba6398415e962f356b6e",
+      "size": 279481,
+      "width": 1190,
+      "height": 1684,
+      "alt": "Официален ключ с отговори и означения за проверка. „Любословие“, 9. клас, 2013 г., І кръг, с. 10 от PDF.",
+      "usage": "published"
+    },
+    {
+      "id": "lyub-2013-first-9-paper-p34.png",
+      "path": "assets/LYUB/2013/lyub-2013-first-9-paper-p34.png",
+      "sha256": "45e020e3f1ee9a5862595f24ea095c65cf5650e3a8a2c467168b15dc8f44b7e0",
+      "size": 283180,
+      "width": 1190,
+      "height": 1684,
+      "alt": "Оригинално оформление на задачи от № 2 до № 8. „Любословие“, 9. клас, 2013 г., І кръг, с. 34 от PDF.",
+      "usage": "published"
+    },
+    {
+      "id": "lyub-2013-first-9-paper-p35.png",
+      "path": "assets/LYUB/2013/lyub-2013-first-9-paper-p35.png",
+      "sha256": "54759887566236418791c0cf88ce9bf8536398ed58cd1740a9e7ff80318cb9c1",
+      "size": 360666,
+      "width": 1190,
+      "height": 1684,
+      "alt": "Оригинално оформление на задачи от № 9 до № 14. „Любословие“, 9. клас, 2013 г., І кръг, с. 35 от PDF.",
+      "usage": "published"
+    },
+    {
+      "id": "lyub-2013-first-9-paper-p36.png",
+      "path": "assets/LYUB/2013/lyub-2013-first-9-paper-p36.png",
+      "sha256": "b5990d0a5a691adcba0210b9158ade0ad17a52effc32f6bfe3a32e537b72a38d",
+      "size": 146615,
+      "width": 1190,
+      "height": 1684,
+      "alt": "Оригинално оформление на задачи от № 14 до № 18. „Любословие“, 9. клас, 2013 г., І кръг, с. 36 от PDF.",
+      "usage": "published"
+    },
+    {
+      "id": "lyub-2013-first-9-paper-p37.png",
+      "path": "assets/LYUB/2013/lyub-2013-first-9-paper-p37.png",
+      "sha256": "efa4e06d80665df922df50e5fc2b29eb244820ef4d39c3c44964db6b59e24796",
+      "size": 85507,
+      "width": 1190,
+      "height": 1684,
+      "alt": "Оригинално оформление на задачи от № 19 до № 20. „Любословие“, 9. клас, 2013 г., І кръг, с. 37 от PDF.",
+      "usage": "published"
+    },
+    {
+      "id": "lyub-2013-first-10-paper-p38.png",
+      "path": "assets/LYUB/2013/lyub-2013-first-10-paper-p38.png",
+      "sha256": "69c38015d9cab1ace382d737c5fd86e10206600718bfc641cd8af9336f2fd6eb",
+      "size": 570809,
+      "width": 1190,
+      "height": 1684,
+      "alt": "Текст за четене и задача № 1. „Любословие“, 10. клас, 2013 г., І кръг, с. 38 от PDF.",
+      "usage": "published"
+    },
+    {
+      "id": "lyub-2013-first-10-key-p11.png",
+      "path": "assets/LYUB/2013/lyub-2013-first-10-key-p11.png",
+      "sha256": "968b916e9f5c52279bb3460c1c116a4f831bace2fc82089876dc04965d9617b8",
+      "size": 276385,
+      "width": 1190,
+      "height": 1684,
+      "alt": "Официален ключ с отговори и означения за проверка. „Любословие“, 10. клас, 2013 г., І кръг, с. 11 от PDF.",
+      "usage": "published"
+    },
+    {
+      "id": "lyub-2013-first-10-paper-p39.png",
+      "path": "assets/LYUB/2013/lyub-2013-first-10-paper-p39.png",
+      "sha256": "ed222057629b88434ae96b466b8d925d0d42fe0a07f31a325e859b18f92ee45a",
+      "size": 330214,
+      "width": 1190,
+      "height": 1684,
+      "alt": "Оригинално оформление на задачи от № 2 до № 8. „Любословие“, 10. клас, 2013 г., І кръг, с. 39 от PDF.",
+      "usage": "published"
+    },
+    {
+      "id": "lyub-2013-first-10-paper-p40.png",
+      "path": "assets/LYUB/2013/lyub-2013-first-10-paper-p40.png",
+      "sha256": "d5517cfedc0be880137eab93bd1a99b4dcd83e6c259fa5fabb122ffcfcc287fe",
+      "size": 342191,
+      "width": 1190,
+      "height": 1684,
+      "alt": "Оригинално оформление на задачи от № 9 до № 15. „Любословие“, 10. клас, 2013 г., І кръг, с. 40 от PDF.",
+      "usage": "published"
+    },
+    {
+      "id": "lyub-2013-first-10-paper-p41.png",
+      "path": "assets/LYUB/2013/lyub-2013-first-10-paper-p41.png",
+      "sha256": "a9d46c75f60ee306235a2f0b6fe0adaf3de7fa4d0898b339cca5a17089bb15bf",
+      "size": 219271,
+      "width": 1190,
+      "height": 1684,
+      "alt": "Оригинално оформление на задачи от № 15 до № 19. „Любословие“, 10. клас, 2013 г., І кръг, с. 41 от PDF.",
+      "usage": "published"
+    },
+    {
+      "id": "lyub-2013-first-10-paper-p42.png",
+      "path": "assets/LYUB/2013/lyub-2013-first-10-paper-p42.png",
+      "sha256": "e4f6044c3580811b001919aaf51ee0c76712a7c692080ba1e8aaf7e5a3ccf164",
+      "size": 76405,
+      "width": 1190,
+      "height": 1684,
+      "alt": "Оригинално оформление на задачи от № 19 до № 20. „Любословие“, 10. клас, 2013 г., І кръг, с. 42 от PDF.",
+      "usage": "published"
+    },
+    {
+      "id": "lyub-2013-first-11-paper-p43.png",
+      "path": "assets/LYUB/2013/lyub-2013-first-11-paper-p43.png",
+      "sha256": "8dc8e02fd255b2837f976153b04441fd53bc91e4ca9764828a39ca04336f8d8d",
+      "size": 506853,
+      "width": 1190,
+      "height": 1684,
+      "alt": "Текст за четене и задача № 1. „Любословие“, 11. клас, 2013 г., І кръг, с. 43 от PDF.",
+      "usage": "published"
+    },
+    {
+      "id": "lyub-2013-first-11-key-p12.png",
+      "path": "assets/LYUB/2013/lyub-2013-first-11-key-p12.png",
+      "sha256": "f57628aa12a3802ecf4e7f146d49a1a7d5dd565faed6a9ea5762de96e1434eb5",
+      "size": 351268,
+      "width": 1190,
+      "height": 1684,
+      "alt": "Официален ключ с отговори и означения за проверка. „Любословие“, 11. клас, 2013 г., І кръг, с. 12 от PDF.",
+      "usage": "published"
+    },
+    {
+      "id": "lyub-2013-first-11-paper-p44.png",
+      "path": "assets/LYUB/2013/lyub-2013-first-11-paper-p44.png",
+      "sha256": "14e8d39cf8e8031539d1ca130483981d8fed770dc242ec4d5487e8aa19171cfb",
+      "size": 344374,
+      "width": 1190,
+      "height": 1684,
+      "alt": "Оригинално оформление на задачи от № 2 до № 9. „Любословие“, 11. клас, 2013 г., І кръг, с. 44 от PDF.",
+      "usage": "published"
+    },
+    {
+      "id": "lyub-2013-first-11-paper-p45.png",
+      "path": "assets/LYUB/2013/lyub-2013-first-11-paper-p45.png",
+      "sha256": "5644215dbab1170f99a20a7be7519e0d0af5ba971356edc018e9e265b33c6230",
+      "size": 382354,
+      "width": 1190,
+      "height": 1684,
+      "alt": "Оригинално оформление на задачи от № 10 до № 15. „Любословие“, 11. клас, 2013 г., І кръг, с. 45 от PDF.",
+      "usage": "published"
+    },
+    {
+      "id": "lyub-2013-first-11-paper-p46.png",
+      "path": "assets/LYUB/2013/lyub-2013-first-11-paper-p46.png",
+      "sha256": "37aae88aa3f40e5fdd44050d390d2fdce2108b921d313228d4bda524273292ee",
+      "size": 138276,
+      "width": 1190,
+      "height": 1684,
+      "alt": "Оригинално оформление на задачи от № 15 до № 18. „Любословие“, 11. клас, 2013 г., І кръг, с. 46 от PDF.",
+      "usage": "published"
+    },
+    {
+      "id": "lyub-2013-first-11-paper-p47.png",
+      "path": "assets/LYUB/2013/lyub-2013-first-11-paper-p47.png",
+      "sha256": "9f88a0a03f7764cddce0d621ff8906df39d527e1b378294ec409c473fa06d2e9",
+      "size": 162453,
+      "width": 1190,
+      "height": 1684,
+      "alt": "Оригинално оформление на задачи от № 18 до № 21. „Любословие“, 11. клас, 2013 г., І кръг, с. 47 от PDF.",
+      "usage": "published"
+    },
+    {
+      "id": "lyub-2013-first-12-paper-p48.png",
+      "path": "assets/LYUB/2013/lyub-2013-first-12-paper-p48.png",
+      "sha256": "8d53477512d54604d3926851a41e3a7a17bdcafe02a8332e92a1caaa4f64c043",
+      "size": 466706,
+      "width": 1190,
+      "height": 1684,
+      "alt": "Общ текст и указания за работа. „Любословие“, 12. клас, 2013 г., І кръг, с. 48 от PDF.",
+      "usage": "published"
+    },
+    {
+      "id": "lyub-2013-first-12-paper-p49.png",
+      "path": "assets/LYUB/2013/lyub-2013-first-12-paper-p49.png",
+      "sha256": "918940a243796042421197e4af2a6c35468440772bf430ae5fc40ec9ce43fbc5",
+      "size": 342925,
+      "width": 1190,
+      "height": 1684,
+      "alt": "Оригинално оформление на задачи от № 1 до № 5. „Любословие“, 12. клас, 2013 г., І кръг, с. 49 от PDF.",
+      "usage": "published"
+    },
+    {
+      "id": "lyub-2013-first-12-key-p13.png",
+      "path": "assets/LYUB/2013/lyub-2013-first-12-key-p13.png",
+      "sha256": "0501ce3b90a54d53b34e0f709e02ccc5d3742875b107c20633f9dc741ea56ad6",
+      "size": 317136,
+      "width": 1190,
+      "height": 1684,
+      "alt": "Официален ключ с отговори и означения за проверка. „Любословие“, 12. клас, 2013 г., І кръг, с. 13 от PDF.",
+      "usage": "published"
+    },
+    {
+      "id": "lyub-2013-first-12-paper-p50.png",
+      "path": "assets/LYUB/2013/lyub-2013-first-12-paper-p50.png",
+      "sha256": "eea786cd8d35e0c9ab6a2bc716cb6e2b8f45ad4684c6cf0c4eefab78bfabfe6e",
+      "size": 264598,
+      "width": 1190,
+      "height": 1684,
+      "alt": "Оригинално оформление на задачи от № 6 до № 12. „Любословие“, 12. клас, 2013 г., І кръг, с. 50 от PDF.",
+      "usage": "published"
+    },
+    {
+      "id": "lyub-2013-first-12-paper-p51.png",
+      "path": "assets/LYUB/2013/lyub-2013-first-12-paper-p51.png",
+      "sha256": "864598f029c7aa241dc3ef336561030e43e088f821df94254e322ff7082ca9fe",
+      "size": 160868,
+      "width": 1190,
+      "height": 1684,
+      "alt": "Оригинално оформление на задачи от № 12 до № 13. „Любословие“, 12. клас, 2013 г., І кръг, с. 51 от PDF.",
+      "usage": "published"
+    },
+    {
+      "id": "lyub-2013-first-12-paper-p52.png",
+      "path": "assets/LYUB/2013/lyub-2013-first-12-paper-p52.png",
+      "sha256": "ba242faf8be0825d4b82734b3997b542ba630cec12f99efff260e98808037b9d",
+      "size": 266759,
+      "width": 1190,
+      "height": 1684,
+      "alt": "Оригинално оформление на задачи от № 14 до № 20. „Любословие“, 12. клас, 2013 г., І кръг, с. 52 от PDF.",
+      "usage": "published"
+    },
+    {
+      "id": "lyub-2013-first-12-paper-p53.png",
+      "path": "assets/LYUB/2013/lyub-2013-first-12-paper-p53.png",
+      "sha256": "e095a3375822af6b6b1130c8dba09157a11adc02426076ee19b9db2d4e4aa6f8",
+      "size": 266999,
+      "width": 1190,
+      "height": 1684,
+      "alt": "Оригинално оформление на задачи от № 20 до № 21. „Любословие“, 12. клас, 2013 г., І кръг, с. 53 от PDF.",
+      "usage": "published"
+    },
+    {
+      "id": "obr-2019-main-1-circus.png",
+      "path": "assets/OBR/2019/obr-2019-main-1-circus.png",
+      "sha256": "055cf302f3a66cbc313aee09aa70b5520d86dc3acdea7f580535c55d5664ee10",
+      "size": 568433,
+      "width": 1347,
+      "height": 1743,
+      "alt": "Текст „Цирк“ с вълнообразни редове, художник, циркова шатра и клоуни. Задачи 1–5 с полета за отговор.",
+      "usage": "published"
+    },
+    {
+      "id": "obr-2019-main-1-6.png",
+      "path": "assets/OBR/2019/obr-2019-main-1-6.png",
+      "sha256": "e13d2d1285b177a838000ec61ceba61578d73c145c2eb0e11a5a1f9c70261799",
+      "size": 103680,
+      "width": 538,
+      "height": 421,
+      "alt": "Костенурка със срички в черупката и четири групи празни кръгчета.",
+      "usage": "published"
+    },
+    {
+      "id": "obr-2019-main-1-8.png",
+      "path": "assets/OBR/2019/obr-2019-main-1-8.png",
+      "sha256": "45b501ba6d9947cfc0e4c0322af1a078ffe168da825970e902801ff6fa50159d",
+      "size": 146929,
+      "width": 971,
+      "height": 416,
+      "alt": "Осем думи в две колони с кръгове за попълване на йо или ьо.",
+      "usage": "published"
+    },
+    {
+      "id": "obr-2019-main-1-9.png",
+      "path": "assets/OBR/2019/obr-2019-main-1-9.png",
+      "sha256": "93551a92341a937eb15caf33be252d542e45858ec4c7ad56ee5a541738a90335",
+      "size": 150405,
+      "width": 1219,
+      "height": 484,
+      "alt": "Три схеми за изречения с мечка и гора, слънце, птица и къщичка. Редове за писане.",
+      "usage": "published"
+    },
+    {
+      "id": "obr-2019-main-1-10.png",
+      "path": "assets/OBR/2019/obr-2019-main-1-10.png",
+      "sha256": "5d113eb577cf04323debfaef29479c92e4c7e8e79fd652554a098f7c44ba1359",
+      "size": 48817,
+      "width": 1114,
+      "height": 203,
+      "alt": "Въпрос за проверка на думата МРАВКА с рисунка на мравка.",
+      "usage": "published"
+    },
+    {
+      "id": "obr-2019-main-1-11.png",
+      "path": "assets/OBR/2019/obr-2019-main-1-11.png",
+      "sha256": "2f0b7599b5dba94d549cdeb25d8ee50adea262ff58dac86c741d30b150c5e462",
+      "size": 59308,
+      "width": 958,
+      "height": 250,
+      "alt": "Задача с подчертани думи и скакалец.",
+      "usage": "published"
+    },
+    {
+      "id": "obr-2019-main-1-13.png",
+      "path": "assets/OBR/2019/obr-2019-main-1-13.png",
+      "sha256": "3be50e4218688027039470bff4925aa70f47933a9c94d2d59797125c512e5114",
+      "size": 110836,
+      "width": 1116,
+      "height": 221,
+      "alt": "Три изречения с предлози, рисунки на делфин с топка и влак.",
+      "usage": "published"
+    },
+    {
+      "id": "obr-2019-main-1-14.png",
+      "path": "assets/OBR/2019/obr-2019-main-1-14.png",
+      "sha256": "4928656818d108e70a9100a2e3602f38816d8603080f80b65683ddcbb2fd295d",
+      "size": 47036,
+      "width": 1111,
+      "height": 489,
+      "alt": "Въпрос с три изречения, мече и редове за препис.",
+      "usage": "published"
+    },
+    {
+      "id": "obr-2019-main-1-15-key.png",
+      "path": "assets/OBR/2019/obr-2019-main-1-15-key.png",
+      "sha256": "049a6b3ef220e3c17abb6241ba8047672d60bc2b6fdb90a340323bea7a9b8866",
+      "size": 55645,
+      "width": 945,
+      "height": 590,
+      "alt": "Подредени стихове, отговор и пет критерия с по две точки.",
+      "usage": "published"
+    },
+    {
+      "id": "obr-2019-main-1-15.png",
+      "path": "assets/OBR/2019/obr-2019-main-1-15.png",
+      "sha256": "c098e7d417a4d8a9ea3be5b4fbd3c77e57f3c32289770ff5baf27e9ee112168f",
+      "size": 108740,
+      "width": 1145,
+      "height": 1316,
+      "alt": "Гатанка с два издухани по диагонал стиха, облак и редове за писане.",
+      "usage": "published"
+    },
+    {
+      "id": "obr-2019-main-1-table-key.png",
+      "path": "assets/OBR/2019/obr-2019-main-1-table-key.png",
+      "sha256": "b26da2724494156e26f28b046e1a9ce4023b04fb9b34e9a364b9d94de6cca36b",
+      "size": 50259,
+      "width": 878,
+      "height": 687,
+      "alt": "Таблица от ключа с оригиналната номерация на редове 1–14, отговорите и точките. В теста няма задача с номер 7.",
+      "usage": "published"
+    },
+    {
+      "id": "obr-2019-main-7-instructions.png",
+      "path": "assets/OBR/2019/obr-2019-main-7-instructions.png",
+      "sha256": "45093f073020fd4f8759c832586b0442f1e4b2e2a911238e0e8fb4dedb5ce033",
+      "size": 231890,
+      "width": 1347,
+      "height": 1743,
+      "alt": "Указания за работа и примери за отбелязване и промяна на отговорите.",
+      "usage": "published"
+    },
+    {
+      "id": "obr-2019-main-7-complex.png",
+      "path": "assets/OBR/2019/obr-2019-main-7-complex.png",
+      "sha256": "7d0b70dba93df6920cc4755120d8b0b34b6168e8bb08c30859863520a6b26d96",
+      "size": 779854,
+      "width": 1347,
+      "height": 1743,
+      "alt": "Подчертани думи и речник. Под текста има две рисунки и снимка. Надписът под втората рисунка описва снимка, а този под снимката описва рисунка.",
+      "usage": "published"
+    },
+    {
+      "id": "obr-2019-main-7-11-key.png",
+      "path": "assets/OBR/2019/obr-2019-main-7-11-key.png",
+      "sha256": "c11b903566cf77e7d2229295d3b425a39acb2462c2c905b470065caa2df5a9cb",
+      "size": 22038,
+      "width": 1039,
+      "height": 96,
+      "alt": "В ключа са откроени преизказните форми.",
+      "usage": "published"
+    },
+    {
+      "id": "obr-2019-main-7-17-key.png",
+      "path": "assets/OBR/2019/obr-2019-main-7-17-key.png",
+      "sha256": "80fd9be5de552e09e33f0a48132fc9de31f278cf73d942cf1f7a5c8b25e78966",
+      "size": 74759,
+      "width": 1084,
+      "height": 324,
+      "alt": "Оригиналът на ключа с отбелязани 15 поправки.",
+      "usage": "published"
+    },
+    {
+      "id": "obr-2019-main-7-25-key.png",
+      "path": "assets/OBR/2019/obr-2019-main-7-25-key.png",
+      "sha256": "c110ac81b09caeb29f56870acf60820d45c8fa1c829029c6d961c4157f698b46",
+      "size": 55186,
+      "width": 1044,
+      "height": 317,
+      "alt": "Насоки за размисъл върху стиховете от „Българският език“.",
+      "usage": "published"
+    },
+    {
+      "id": "obr-2019-main-7-retelling.png",
+      "path": "assets/OBR/2019/obr-2019-main-7-retelling.png",
+      "sha256": "9be4341a8dedb621a255e17e832dc881ebe91cb91bd5af768bf68193e7dbc300",
+      "size": 302379,
+      "width": 1347,
+      "height": 1743,
+      "alt": "Неномерирана дидактическа задача и изходен текст за преразказ.",
+      "usage": "published"
     }
   ]
 }

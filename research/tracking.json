@@ -121,13 +121,13 @@
     "LYUB": {
       "series": "LYUB",
       "url": "https://lyuboslovie2011.wixsite.com/sustezanie/blank-1",
-      "note": "The 2015–25 grade sections are reviewed. Review 2013–14 next. Check the flagged errors, including the 2021 grade 11 date, grade 6 and 9 editing marks in 2026 and incomplete answers in the keys. Seek official writing criteria where absent. Revisit the April 2013 paper and key when available.",
+      "note": "All grades in the 19 archived historical bundles from November 2013 through 2025 are reviewed. Check the flagged errors, including the 2021 grade 11 date, grade 6 and 9 editing marks in 2026 and incomplete answers in the keys. Seek official writing criteria where absent. Revisit the April 2013 paper and key when available.",
       "nextCheck": "2027-01-04"
     },
     "OBR": {
       "series": "OBR",
       "url": "https://elinpelin-burgas.com/състезателни-теми-и-отговори-на-обича/",
-      "note": "Grades 2–5 are reviewed. Review grades 1 and 7. Obtain the missing grade 6 test before using its key. Check any remaining retelling and writing guidance for grades 3, 5 and 7.",
+      "note": "Grades 1–5 and 7 are reviewed. Confirm grade 1 key alignment at tasks 8–14 and check the grade 7 captions. Obtain the missing grade 6 test before using its key. Check any remaining retelling and writing guidance for grades 3, 5 and 7.",
       "nextCheck": "2027-01-05"
     },
     "OBEL": {
@@ -150,64 +150,6 @@
     }
   },
   "queue": {
-    "OBR-2019-MAIN-1": {
-      "paperId": "OBR-2019-MAIN-1",
-      "series": "OBR",
-      "round": "MAIN",
-      "collectionIds": [
-        1
-      ],
-      "period": "24 March 2019",
-      "url": "https://elinpelin-burgas.com/sites/default/files/documents/1%20клас%202019.pdf",
-      "status": "incomplete",
-      "reason": "The grade 1 paper skips 7. The two recorded rows are the printed positions with a known alignment issue.",
-      "next": "Compare the complete grade 1 paper and key with any school erratum before extending the register.",
-      "pending": [
-        "8",
-        "9"
-      ],
-      "positions": [
-        {
-          "position": "8",
-          "status": "ambiguous",
-          "reason": "Page 2 labels the eight йо/ьо blanks as 8. The eight half-point entries appear under key row 7.",
-          "next": "Confirm the mapping with the school or a corrected key. Keep both printed labels.",
-          "checkedUrls": [
-            "https://elinpelin-burgas.com/sites/default/files/documents/1%20клас%202019.pdf",
-            "https://elinpelin-burgas.com/sites/default/files/documents/отговори%20-%201%20клас.pdf"
-          ],
-          "questionUrl": "https://elinpelin-burgas.com/sites/default/files/documents/1%20клас%202019.pdf",
-          "keyUrl": "https://elinpelin-burgas.com/sites/default/files/documents/отговори%20-%201%20клас.pdf"
-        },
-        {
-          "position": "9",
-          "status": "ambiguous",
-          "reason": "The sentences from paper task 9 appear at key row 8.",
-          "next": "Verify the sentences individually and check where numbering resumes before pairing later rows.",
-          "checkedUrls": [
-            "https://elinpelin-burgas.com/sites/default/files/documents/1%20клас%202019.pdf",
-            "https://elinpelin-burgas.com/sites/default/files/documents/отговори%20-%201%20клас.pdf"
-          ],
-          "questionUrl": "https://elinpelin-burgas.com/sites/default/files/documents/1%20клас%202019.pdf",
-          "keyUrl": "https://elinpelin-burgas.com/sites/default/files/documents/отговори%20-%201%20клас.pdf"
-        }
-      ]
-    },
-    "OBR-2019-MAIN-7": {
-      "paperId": "OBR-2019-MAIN-7",
-      "series": "OBR",
-      "round": "MAIN",
-      "collectionIds": [
-        7
-      ],
-      "period": "24 March 2019",
-      "url": "https://elinpelin-burgas.com/sites/default/files/documents/7клас%202019.pdf",
-      "status": "incomplete",
-      "reason": "The grade 7 key gives six points and guidance at 25. The separate retelling on page 7 has no corresponding row in that key.",
-      "next": "Find the separate retelling guide and verify its printed identifier and source text before adding positions.",
-      "pending": [],
-      "positions": []
-    },
     "OBEL-2012-REG-7": {
       "paperId": "OBEL-2012-REG-7",
       "series": "OBEL",

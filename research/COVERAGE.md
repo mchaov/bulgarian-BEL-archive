@@ -9,8 +9,8 @@ Select the competition for the research brief or the paper count for its registe
 | Competition | Status | Papers | Published years | Primary | Repeats | Missing statements | Ambiguous | Queue | Next check |
 | --- | --- | ---: | --- | ---: | ---: | ---: | ---: | ---: | --- |
 | [ASB · Аз съм българче](competitions/ASB.md) | active | [8](../sources/papers/ASB.json) | 2023–2026 | 188 | 4 | 0 | 0 | 0 | 2027-01-04 |
-| [LYUB · Любословие](competitions/LYUB.md) | active | [204](../sources/papers/LYUB.json) | 2015–2026 | 3,796 | 61 | 0 | 0 | 0 | 2027-01-04 |
-| [OBR · Обичам те, българска реч!](competitions/OBR.md) | active | [6](../sources/papers/OBR.json) | 2019 | 84 | 0 | 0 | 2 | 2 | 2027-01-05 |
+| [LYUB · Любословие](competitions/LYUB.md) | active | [240](../sources/papers/LYUB.json) | 2013–2026 | 4,382 | 120 | 0 | 0 | 0 | 2027-01-04 |
+| [OBR · Обичам те, българска реч!](competitions/OBR.md) | active | [6](../sources/papers/OBR.json) | 2019 | 124 | 0 | 0 | 0 | 0 | 2027-01-05 |
 | [OBEL · Олимпиада по български език и литература](competitions/OBEL.md) | active | [1](../sources/papers/OBEL.json) | — | 0 | 0 | 0 | 0 | 1 | 2027-01-05 |
 | [AB · Аз и буквите](competitions/AB.md) | active | [2](../sources/papers/AB.json) | 2024–2025 | 23 | 0 | 0 | 0 | 0 | 2027-01-06 |
 | [SN · Стъпала на знанието. Български език и литература](competitions/SN.md) | active | [4](../sources/papers/SN.json) | 2025–2026 | 95 | 0 | 0 | 0 | 0 | 2027-01-07 |
@@ -22,6 +22,8 @@ Grades come from each published paper’s collections. A shared paper contribute
 | Grade | Series | Year | Papers | Distinct questions | Appearances | With maximum | Unknown maximum | Known points |
 | ---: | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
 | 1 | AB | 2025 | 1 | 11 | 11 | 0 | 11 | — |
+| 1 | LYUB | 2013 | 1 | 10 | 10 | 0 | 10 | — |
+| 1 | LYUB | 2014 | 2 | 22 | 22 | 0 | 22 | — |
 | 1 | LYUB | 2015 | 2 | 21 | 21 | 0 | 21 | — |
 | 1 | LYUB | 2016 | 2 | 23 | 23 | 0 | 23 | — |
 | 1 | LYUB | 2017 | 2 | 24 | 24 | 0 | 24 | — |
@@ -34,6 +36,9 @@ Grades come from each published paper’s collections. A shared paper contribute
 | 1 | LYUB | 2024 | 1 | 18 | 18 | 0 | 18 | — |
 | 1 | LYUB | 2025 | 1 | 17 | 17 | 0 | 17 | — |
 | 1 | LYUB | 2026 | 1 | 16 | 16 | 0 | 16 | — |
+| 1 | OBR | 2019 | 1 | 14 | 14 | 12 | 2 | 22.5 |
+| 2 | LYUB | 2013 | 1 | 12 | 12 | 0 | 12 | — |
+| 2 | LYUB | 2014 | 2 | 28 | 28 | 0 | 28 | — |
 | 2 | LYUB | 2015 | 2 | 24 | 24 | 0 | 24 | — |
 | 2 | LYUB | 2016 | 2 | 26 | 26 | 0 | 26 | — |
 | 2 | LYUB | 2017 | 2 | 27 | 27 | 0 | 27 | — |
@@ -52,6 +57,8 @@ Grades come from each published paper’s collections. A shared paper contribute
 | 3 | ASB | 2024 | 1 | 24 | 24 | 24 | 0 | 60 |
 | 3 | ASB | 2025 | 1 | 25 | 25 | 25 | 0 | 100 |
 | 3 | ASB | 2026 | 1 | 25 | 25 | 25 | 0 | 100 |
+| 3 | LYUB | 2013 | 1 | 14 | 14 | 0 | 14 | — |
+| 3 | LYUB | 2014 | 2 | 29 | 29 | 0 | 29 | — |
 | 3 | LYUB | 2015 | 2 | 26 | 26 | 0 | 26 | — |
 | 3 | LYUB | 2016 | 2 | 28 | 28 | 0 | 28 | — |
 | 3 | LYUB | 2017 | 2 | 29 | 29 | 0 | 29 | — |
@@ -69,6 +76,8 @@ Grades come from each published paper’s collections. A shared paper contribute
 | 4 | ASB | 2024 | 1 | 24 | 24 | 24 | 0 | 60 |
 | 4 | ASB | 2025 | 1 | 25 | 25 | 25 | 0 | 100 |
 | 4 | ASB | 2026 | 1 | 25 | 25 | 25 | 0 | 100 |
+| 4 | LYUB | 2013 | 1 | 16 | 16 | 0 | 16 | — |
+| 4 | LYUB | 2014 | 2 | 33 | 33 | 0 | 33 | — |
 | 4 | LYUB | 2015 | 2 | 31 | 31 | 0 | 31 | — |
 | 4 | LYUB | 2016 | 2 | 32 | 32 | 0 | 32 | — |
 | 4 | LYUB | 2017 | 2 | 29 | 29 | 0 | 29 | — |
@@ -82,6 +91,8 @@ Grades come from each published paper’s collections. A shared paper contribute
 | 4 | LYUB | 2025 | 1 | 26 | 26 | 0 | 26 | — |
 | 4 | LYUB | 2026 | 1 | 24 | 24 | 0 | 24 | — |
 | 4 | OBR | 2019 | 1 | 21 | 21 | 21 | 0 | 40 |
+| 5 | LYUB | 2013 | 1 | 18 | 18 | 0 | 18 | — |
+| 5 | LYUB | 2014 | 2 | 37 | 37 | 0 | 37 | — |
 | 5 | LYUB | 2015 | 2 | 36 | 36 | 0 | 36 | — |
 | 5 | LYUB | 2016 | 2 | 36 | 36 | 0 | 36 | — |
 | 5 | LYUB | 2017 | 2 | 36 | 36 | 0 | 36 | — |
@@ -96,6 +107,8 @@ Grades come from each published paper’s collections. A shared paper contribute
 | 5 | LYUB | 2026 | 1 | 21 | 21 | 0 | 21 | — |
 | 5 | OBR | 2019 | 1 | 26 | 26 | 25 | 1 | 70 |
 | 5 | SN | 2025 | 1 | 20 | 20 | 0 | 20 | — |
+| 6 | LYUB | 2013 | 1 | 20 | 20 | 0 | 20 | — |
+| 6 | LYUB | 2014 | 2 | 40 | 40 | 0 | 40 | — |
 | 6 | LYUB | 2015 | 2 | 40 | 40 | 0 | 40 | — |
 | 6 | LYUB | 2016 | 2 | 40 | 40 | 0 | 40 | — |
 | 6 | LYUB | 2017 | 2 | 40 | 40 | 0 | 40 | — |
@@ -108,6 +121,8 @@ Grades come from each published paper’s collections. A shared paper contribute
 | 6 | LYUB | 2024 | 1 | 21 | 21 | 0 | 21 | — |
 | 6 | LYUB | 2025 | 1 | 21 | 21 | 0 | 21 | — |
 | 6 | LYUB | 2026 | 1 | 21 | 21 | 0 | 21 | — |
+| 7 | LYUB | 2013 | 1 | 20 | 20 | 0 | 20 | — |
+| 7 | LYUB | 2014 | 2 | 40 | 40 | 0 | 40 | — |
 | 7 | LYUB | 2015 | 2 | 40 | 40 | 0 | 40 | — |
 | 7 | LYUB | 2016 | 2 | 40 | 40 | 0 | 40 | — |
 | 7 | LYUB | 2017 | 2 | 40 | 40 | 0 | 40 | — |
@@ -120,7 +135,10 @@ Grades come from each published paper’s collections. A shared paper contribute
 | 7 | LYUB | 2024 | 1 | 21 | 21 | 0 | 21 | — |
 | 7 | LYUB | 2025 | 1 | 21 | 21 | 0 | 21 | — |
 | 7 | LYUB | 2026 | 1 | 21 | 21 | 0 | 21 | — |
+| 7 | OBR | 2019 | 1 | 26 | 26 | 25 | 1 | 65 |
 | 7 | SN | 2026 | 1 | 25 | 25 | 0 | 25 | — |
+| 8 | LYUB | 2013 | 1 | 20 | 20 | 0 | 20 | — |
+| 8 | LYUB | 2014 | 2 | 40 | 40 | 0 | 40 | — |
 | 8 | LYUB | 2015 | 2 | 40 | 40 | 0 | 40 | — |
 | 8 | LYUB | 2016 | 2 | 40 | 40 | 0 | 40 | — |
 | 8 | LYUB | 2017 | 2 | 41 | 41 | 0 | 41 | — |
@@ -133,6 +151,8 @@ Grades come from each published paper’s collections. A shared paper contribute
 | 8 | LYUB | 2024 | 1 | 21 | 21 | 0 | 21 | — |
 | 8 | LYUB | 2025 | 1 | 21 | 21 | 0 | 21 | — |
 | 8 | LYUB | 2026 | 1 | 21 | 21 | 0 | 21 | — |
+| 9 | LYUB | 2013 | 1 | 20 | 20 | 0 | 20 | — |
+| 9 | LYUB | 2014 | 2 | 40 | 40 | 0 | 40 | — |
 | 9 | LYUB | 2015 | 2 | 40 | 40 | 0 | 40 | — |
 | 9 | LYUB | 2016 | 2 | 40 | 40 | 0 | 40 | — |
 | 9 | LYUB | 2017 | 2 | 41 | 41 | 0 | 41 | — |
@@ -146,6 +166,8 @@ Grades come from each published paper’s collections. A shared paper contribute
 | 9 | LYUB | 2025 | 1 | 21 | 21 | 0 | 21 | — |
 | 9 | LYUB | 2026 | 1 | 21 | 21 | 0 | 21 | — |
 | 9 | SN | 2026 | 1 | 25 | 25 | 0 | 25 | — |
+| 10 | LYUB | 2013 | 1 | 20 | 20 | 0 | 20 | — |
+| 10 | LYUB | 2014 | 2 | 40 | 40 | 0 | 40 | — |
 | 10 | LYUB | 2015 | 2 | 40 | 40 | 0 | 40 | — |
 | 10 | LYUB | 2016 | 2 | 40 | 40 | 0 | 40 | — |
 | 10 | LYUB | 2017 | 2 | 41 | 41 | 0 | 41 | — |
@@ -158,6 +180,8 @@ Grades come from each published paper’s collections. A shared paper contribute
 | 10 | LYUB | 2024 | 1 | 21 | 21 | 0 | 21 | — |
 | 10 | LYUB | 2025 | 1 | 21 | 21 | 0 | 21 | — |
 | 10 | LYUB | 2026 | 1 | 21 | 21 | 0 | 21 | — |
+| 11 | LYUB | 2013 | 1 | 21 | 21 | 0 | 21 | — |
+| 11 | LYUB | 2014 | 2 | 42 | 42 | 0 | 42 | — |
 | 11 | LYUB | 2015 | 2 | 42 | 42 | 0 | 42 | — |
 | 11 | LYUB | 2016 | 2 | 41 | 41 | 0 | 41 | — |
 | 11 | LYUB | 2017 | 2 | 41 | 41 | 0 | 41 | — |
@@ -171,6 +195,8 @@ Grades come from each published paper’s collections. A shared paper contribute
 | 11 | LYUB | 2025 | 1 | 21 | 21 | 0 | 21 | — |
 | 11 | LYUB | 2026 | 1 | 21 | 21 | 0 | 21 | — |
 | 11 | SN | 2026 | 1 | 25 | 25 | 0 | 25 | — |
+| 12 | LYUB | 2013 | 1 | 21 | 21 | 0 | 21 | — |
+| 12 | LYUB | 2014 | 2 | 42 | 42 | 0 | 42 | — |
 | 12 | LYUB | 2015 | 2 | 42 | 42 | 0 | 42 | — |
 | 12 | LYUB | 2016 | 2 | 41 | 41 | 0 | 41 | — |
 | 12 | LYUB | 2017 | 2 | 41 | 41 | 0 | 41 | — |
@@ -191,8 +217,6 @@ Counts refer to positions except where numbering is unknown. A position may occu
 | Series | Status | Register | Review queue |
 | --- | --- | ---: | ---: |
 | OBEL | Unnumbered papers | 1 | 1 |
-| OBR | ambiguous | 2 | 2 |
-| OBR | Unnumbered papers | 1 | 1 |
 
 ## Collections
 
@@ -200,17 +224,17 @@ A shared question contributes once to each eligible collection. Each school coll
 
 | ID | Collection | Grade | Distinct questions |
 | ---: | --- | ---: | ---: |
-| 1 | Първи клас | 1 | 243 |
-| 2 | Втори клас | 2 | 274 |
-| 3 | Трети клас | 3 | 412 |
-| 4 | Четвърти клас | 4 | 419 |
-| 5 | Пети клас | 5 | 378 |
-| 6 | Шести клас | 6 | 344 |
-| 7 | Седми клас | 7 | 369 |
-| 8 | Осми клас | 8 | 349 |
-| 9 | Девети клас | 9 | 356 |
-| 10 | Десети клас | 10 | 350 |
-| 11 | Единадесети клас | 11 | 377 |
-| 12 | Дванадесети клас | 12 | 333 |
+| 1 | Първи клас | 1 | 287 |
+| 2 | Втори клас | 2 | 304 |
+| 3 | Трети клас | 3 | 443 |
+| 4 | Четвърти клас | 4 | 459 |
+| 5 | Пети клас | 5 | 433 |
+| 6 | Шести клас | 6 | 404 |
+| 7 | Седми клас | 7 | 455 |
+| 8 | Осми клас | 8 | 406 |
+| 9 | Девети клас | 9 | 411 |
+| 10 | Десети клас | 10 | 407 |
+| 11 | Единадесети клас | 11 | 436 |
+| 12 | Дванадесети клас | 12 | 391 |
 
-4,204 question and collection pairs across 12 collections.
+4,836 question and collection pairs across 12 collections.

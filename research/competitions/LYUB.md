@@ -18,6 +18,14 @@ For grades 5–12, row 21 only identifies a writing task. Look for separate mark
 
 ## Earlier bundles
 
+The archived grade papers from November 2013 through 2025 have been reviewed. The [coverage table](../COVERAGE.md) lists the published grade totals. Check the grade boundaries in each paper and key separately. A grade can occupy several key pages and a calendar year can include two rounds.
+
+The [November 2014 grade 11 key](../../raw/LYUB/2014/grades-1-12-first-keys.pdf#page=11) at task 12 and [February 2018 grade 7 key](../../raw/LYUB/2018/grades-1-12-second-keys.pdf#page=8) at task 8 explicitly accept any answer.
+
+The November 2018 grade 12 paper shares all 21 problem IDs with the 2021 grade 12 sitting. Each sitting retains its own grading evidence.
+
+The November 2013 grade 11 and November 2017 grade 10 papers use the same passage about San Marco. For tasks 3, 7 and 8 in [2013](../../raw/LYUB/2013/grades-1-12-first-keys.pdf#page=12) and tasks 2, 7 and 8 in [2017](../../raw/LYUB/2017/grades-1-12-first-keys.pdf#page=14), use the separate problem IDs and the official answers for that sitting.
+
 The [document inventory](../../sources/documents.json) lists 19 additional paper and key pairs from November 2013 through 2025, including the first PDF page for each grade in both files. Use the event year on the paper. The first and second rounds in a single school year can fall in different calendar years. The April 2013 pair still needs direct inspection.
 
 The [2021 bundle](../../raw/LYUB/2021/grades-1-12-papers.pdf) contains several dates. Match the [key](../../raw/LYUB/2021/grades-1-12-keys.pdf) by grade.

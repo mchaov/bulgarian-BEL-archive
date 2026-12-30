@@ -4,13 +4,13 @@
 
 Generated from the Bulgarian language and literature catalogs and research records. Run npm run report after review.
 
-The [paper registers](../sources/papers/) identify 2 unpublished positions and 2 papers without confirmed numbering. Closed investigations remain documented.
+The [paper registers](../sources/papers/) identify 0 unpublished positions and 1 paper without confirmed numbering. Closed investigations remain documented.
 
-The [review queue](tracking.json) contains 3 papers and 2 known positions. The registers also list 2 of these positions. See [gaps by status](COVERAGE.md#register-and-queue-gaps) and [active totals](LEDGER.md#where-you-can-help).
+The [review queue](tracking.json) contains 1 paper and 0 known positions. The registers also list 0 of these positions. See [gaps by status](COVERAGE.md#register-and-queue-gaps) and [active totals](LEDGER.md#where-you-can-help).
 
 ## Published questions needing review
 
-Please check **433 published positions** for a correction or official grading evidence. These positions are separate from unpublished gaps. Select the paper ID to inspect its edition.
+Please check **476 published positions** for a correction or official grading evidence. These positions are separate from unpublished gaps. Select the paper ID to inspect its edition.
 
 | Paper | Position | Evidence needed |
 | --- | --- | --- |
@@ -53,6 +53,39 @@ Please check **433 published positions** for a correction or official grading ev
 | [ASB-2025-MAIN-3](../compiled/ASB/2025.json) | 14 | Conflict — The key gives В, which places the oxen in the yard (двора). The story says they entered the barn (обора). Only choice А names the barn, but it describes them as „окапани“. Verify the wording and key with the organizer. |
 | [ASB-2026-MAIN-4](../compiled/ASB/2026.json) | 12 | Conflict — The key selects А. The corresponding answer on page 2 is printed as „подпудително“. Confirm the intended wording before scoring. |
 | [ASB-2026-MAIN-4](../compiled/ASB/2026.json) | 24 | Conflict — The paper prints „краи“ on page 3. The fourth entry in the editing key on page 6 reads „карЙ“, reversing two letters. Preserve both forms pending an official correction. |
+| [LYUB-2013-FIRST-5](../compiled/LYUB/2013.json) | 18 | Unavailable — The key labels this row „Задача за създаване на текст“ and supplies no model answer or grading criteria. |
+| [LYUB-2013-FIRST-6](../compiled/LYUB/2013.json) | 20 | Unavailable — The key labels this row „Задача за създаване на текст“ and supplies no model answer or grading criteria. |
+| [LYUB-2013-FIRST-7](../compiled/LYUB/2013.json) | 13 | Conflict — The paper prints В, Б, В, Г. The two occurrences of В are distinguished by order in the choices. The key gives Б. |
+| [LYUB-2013-FIRST-7](../compiled/LYUB/2013.json) | 20 | Unavailable — The key labels this row „Задача за създаване на текст“ and supplies no model answer or grading criteria. |
+| [LYUB-2013-FIRST-8](../compiled/LYUB/2013.json) | 20 | Unavailable — The key labels this row „Задача за създаване на текст“ and supplies no model answer or grading criteria. |
+| [LYUB-2013-FIRST-9](../compiled/LYUB/2013.json) | 20 | Unavailable — The key gives only “Задача за създаване на текст” for this task. It supplies no answer, example or criteria. |
+| [LYUB-2013-FIRST-10](../compiled/LYUB/2013.json) | 20 | Unavailable — The key gives only “Задача за създаване на текст” for this task. It supplies no answer, example or criteria. |
+| [LYUB-2013-FIRST-11](../compiled/LYUB/2013.json) | 21 | Unavailable — The key gives only “Задача за създаване на текст” for this task. It supplies no answer, example or criteria. |
+| [LYUB-2013-FIRST-12](../compiled/LYUB/2013.json) | 12 | Unavailable — The key gives only “Резюме” for this task. It supplies no answer, example or criteria. |
+| [LYUB-2013-FIRST-12](../compiled/LYUB/2013.json) | 21 | Unavailable — The key gives only “Задача за създаване на текст” for this task. It supplies no answer, example or criteria. |
+| [LYUB-2014-FIRST-5](../compiled/LYUB/2014.json) | 18 | Unavailable — The key labels this row „Задача за създаване на текст“ and supplies no model answer or grading criteria. |
+| [LYUB-2014-FIRST-6](../compiled/LYUB/2014.json) | 20 | Unavailable — The key labels this row „Задача за създаване на текст“ and supplies no model answer or grading criteria. |
+| [LYUB-2014-FIRST-7](../compiled/LYUB/2014.json) | 20 | Unavailable — The key labels this row „Задача за създаване на текст“ and supplies no model answer or grading criteria. |
+| [LYUB-2014-FIRST-8](../compiled/LYUB/2014.json) | 20 | Unavailable — The key labels this row „Задача за създаване на текст“ and supplies no model answer or grading criteria. |
+| [LYUB-2014-FIRST-9](../compiled/LYUB/2014.json) | 20 | Unavailable — The key gives only “Задача за създаване на текст” for this task. It supplies no answer, example or criteria. |
+| [LYUB-2014-FIRST-10](../compiled/LYUB/2014.json) | 20 | Unavailable — The key gives only “Задача за създаване на текст” for this task. It supplies no answer, example or criteria. |
+| [LYUB-2014-FIRST-11](../compiled/LYUB/2014.json) | 12 | Conflict — The organizer explicitly accepts all four answers because of a technical error in the prompt. |
+| [LYUB-2014-FIRST-11](../compiled/LYUB/2014.json) | 21 | Unavailable — The key gives only “Задача за създаване на текст” for this task. It supplies no answer, example or criteria. |
+| [LYUB-2014-FIRST-12](../compiled/LYUB/2014.json) | 12 | Unavailable — The key gives only “Резюме” for this task. It supplies no answer, example or criteria. |
+| [LYUB-2014-FIRST-12](../compiled/LYUB/2014.json) | 21 | Unavailable — The key gives only “Задача за създаване на текст” for this task. It supplies no answer, example or criteria. |
+| [LYUB-2014-SECOND-5](../compiled/LYUB/2014.json) | 18 | Conflict — The key leaves this row unnumbered between 17 and 19. Its three labeled responses correspond to the passage, the nonstandard form „тесно“ and the rule in task 18. |
+| [LYUB-2014-SECOND-5](../compiled/LYUB/2014.json) | 19 | Unavailable — The key labels this row „Задача за създаване на текст“ and supplies no model answer or grading criteria. |
+| [LYUB-2014-SECOND-6](../compiled/LYUB/2014.json) | 20 | Unavailable — The key labels this row „Задача за създаване на текст“ and supplies no model answer or grading criteria. |
+| [LYUB-2014-SECOND-7](../compiled/LYUB/2014.json) | 12 | Conflict — The sentence in the paper prints „тези предмети“. The key transcribes „тези предмет“. |
+| [LYUB-2014-SECOND-7](../compiled/LYUB/2014.json) | 20 | Unavailable — The key labels this row „Задача за създаване на текст“ and supplies no model answer or grading criteria. |
+| [LYUB-2014-SECOND-8](../compiled/LYUB/2014.json) | 20 | Unavailable — The key labels this row „Задача за създаване на текст“ and supplies no model answer or grading criteria. |
+| [LYUB-2014-SECOND-9](../compiled/LYUB/2014.json) | 20 | Unavailable — The key gives only “Задача за създаване на текст” for this task. It supplies no answer, example or criteria. |
+| [LYUB-2014-SECOND-10](../compiled/LYUB/2014.json) | 20 | Unavailable — The key gives only “Задача за създаване на текст” for this task. It supplies no answer, example or criteria. |
+| [LYUB-2014-SECOND-11](../compiled/LYUB/2014.json) | 21 | Unavailable — The key gives only “Задача за създаване на текст” for this task. It supplies no answer, example or criteria. |
+| [LYUB-2014-SECOND-12](../compiled/LYUB/2014.json) | 9 | Conflict — The eighth printed option is labeled 3. The last label supplied in the key is the Cyrillic letter З. |
+| [LYUB-2014-SECOND-12](../compiled/LYUB/2014.json) | 12 | Unavailable — The key gives only “Резюме” for this task. It supplies no answer, example or criteria. |
+| [LYUB-2014-SECOND-12](../compiled/LYUB/2014.json) | 14 | Conflict — The list of authors gives Алеко Константинов. The key spells the surname Константнов. |
+| [LYUB-2014-SECOND-12](../compiled/LYUB/2014.json) | 21 | Unavailable — The key gives only “Задача за създаване на текст” for this task. It supplies no answer, example or criteria. |
 | [LYUB-2015-FIRST-4](../compiled/LYUB/2015.json) | 15 | Conflict — The prompt requests one sentence and one epithet. The key gives both Б and В without a rule for a single selection. |
 | [LYUB-2015-FIRST-5](../compiled/LYUB/2015.json) | 18 | Unavailable — The key labels this row „Задача за създаване на текст“ and supplies no model answer or grading criteria. |
 | [LYUB-2015-FIRST-6](../compiled/LYUB/2015.json) | 18 | Conflict — The key lists occasions for blessings, without addressing the requested purpose. |
@@ -352,6 +385,16 @@ Please check **433 published positions** for a correction or official grading ev
 | [LYUB-2026-MAIN-12](../compiled/LYUB/2026.json) | 21 | Unavailable — The official key only says „Задача за създаване на текст“. It supplies no answer, example or scoring criteria. |
 | [OBR-2019-MAIN-3](../compiled/OBR/2019.json) | 21 | Conflict — The rubric mentions a foreign language in its preamble. Its specific heading names „Малкият магьосник“, the exact topic printed on this Bulgarian paper. |
 | [OBR-2019-MAIN-5](../compiled/OBR/2019.json) | retelling | Unavailable — The grade key covers tasks 1–25 only. No official rubric is supplied for the unnumbered retelling. |
+| [OBR-2019-MAIN-1](../compiled/OBR/2019.json) | 8 | Conflict — The paper jumps from 6 to 8. Key row 7 contains eight йо or ьо words and row 8 contains three sentences. · Unavailable — The test and key numbering cannot be matched reliably. Seek a corrected school key. |
+| [OBR-2019-MAIN-1](../compiled/OBR/2019.json) | 9 | Conflict — The three sentences at key row 8 fit the diagrams. Row 9 gives В for 0.5 points even though the task offers no choice of letters. · Unavailable — The test and key numbering cannot be matched reliably. Seek a corrected school key. |
+| [OBR-2019-MAIN-1](../compiled/OBR/2019.json) | 10 | Conflict — Key alignment after the jump from 6 to 8 remains uncertain. The key prints Б in row 10. |
+| [OBR-2019-MAIN-1](../compiled/OBR/2019.json) | 11 | Conflict — Key alignment after the jump from 6 to 8 remains uncertain. The key prints В in row 11. |
+| [OBR-2019-MAIN-1](../compiled/OBR/2019.json) | 12 | Conflict — Key alignment after the jump from 6 to 8 remains uncertain. The key prints В in row 12. |
+| [OBR-2019-MAIN-1](../compiled/OBR/2019.json) | 13 | Conflict — Key alignment after the jump from 6 to 8 remains uncertain. The key prints А in row 13. |
+| [OBR-2019-MAIN-1](../compiled/OBR/2019.json) | 14 | Conflict — Key alignment after the jump from 6 to 8 remains uncertain. The key prints Б in row 14 and supplies no rewritten sentence. |
+| [OBR-2019-MAIN-7](../compiled/OBR/2019.json) | 2 | Conflict — Captions 2 and 3 appear reversed relative to the illustrations. The original order is preserved. |
+| [OBR-2019-MAIN-7](../compiled/OBR/2019.json) | 3 | Conflict — Captions 2 and 3 appear reversed relative to the illustrations. The original order is preserved. |
+| [OBR-2019-MAIN-7](../compiled/OBR/2019.json) | retelling | Unavailable — The grade key covers tasks 1–25 only. No official rubric is supplied for the unnumbered retelling. |
 | [SN-2025-FIRST-5](../compiled/SN/2025.json) | 1 | Unavailable — The first-round grade 5 paper contains no grading evidence. A matching organizer key has not been verified. |
 | [SN-2025-FIRST-5](../compiled/SN/2025.json) | 2 | Unavailable — The first-round grade 5 paper contains no grading evidence. A matching organizer key has not been verified. |
 | [SN-2025-FIRST-5](../compiled/SN/2025.json) | 3 | Unavailable — The first-round grade 5 paper contains no grading evidence. A matching organizer key has not been verified. |
@@ -476,5 +519,3 @@ Use each competition brief to find the source. The [queue](tracking.json) gives 
 | Paper | State | Pending numbers | Gaps | Next action |
 | --- | --- | --- | --- | --- |
 | [OBEL-2012-REG-7](competitions/OBEL.md) | inaccessible | Unconfirmed | Unconfirmed numbering | Obtain the ministry originals for grade 7 and check for a guide to the literary question on page 7 before assigning any further number. |
-| [OBR-2019-MAIN-1](competitions/OBR.md) | incomplete | 8, 9 | ambiguous | Compare the complete grade 1 paper and key with any school erratum before extending the register. |
-| [OBR-2019-MAIN-7](competitions/OBR.md) | incomplete | Unconfirmed | Unconfirmed numbering | Find the separate retelling guide and verify its printed identifier and source text before adding positions. |
