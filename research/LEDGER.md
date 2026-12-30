@@ -4,12 +4,12 @@ One answer key can help verify an entire paper. Start with an example below or [
 
 ## Where you can help
 
-More evidence is needed for **4 papers** covering **4 numbered questions or subparts**.
+More evidence is needed for **6 papers** covering **6 numbered questions or subparts**.
 
 | What you can help with | Papers | Questions or subparts | Competition brief and example paper ID |
 | --- | ---: | ---: | --- |
 | Find the original wording and choices | 0 | 0 | — |
-| Find the passage or poem used in the paper | 4 | 4 | [Олимпиада по български език и литература](competitions/OBEL.md) · `OBEL-2012-REG-6` |
+| Find the passage or poem used in the paper | 6 | 6 | [НВО по БЕЛ](competitions/NVO.md) · `NVO-2013-MAIN-4` |
 | Find the original image, diagram or answer layout | 0 | 0 | — |
 | Confirm the event date or period from an organizer’s notice | 0 | 0 | — |
 | Find an official answer key for the exact paper | 0 | 0 | — |
@@ -23,7 +23,7 @@ A paper can appear in several rows. Each question or subpart counts once per pap
 
 - **Missing or unclear questions.** Look up the paper ID in the [paper registers](../sources/papers/) or the `queue` in [tracking.json](tracking.json). The `reason` and `next` fields explain the gap and what would resolve it. Browse [pending numbers](OUTSTANDING.md#pending-paper-numbers) by competition.
 - **Upcoming work.** The [event calendar](events.json) tracks 0 announcements and 8 other follow-ups. Check the [next review dates](COVERAGE.md) and share a new paper, key or correction from the organizer.
-- **Source leads.** The [tracking file](tracking.json) holds 0 leads under `unreviewed`. Check [past decisions](../sources/scouting.json) before suggesting a link. The follow-up report lists [2 pages to inspect](OUTSTANDING.md#sources-to-inspect) and [106 queued documents](OUTSTANDING.md#queued-documents).
+- **Source leads.** The [tracking file](tracking.json) holds 0 leads under `unreviewed`. Check [past decisions](../sources/scouting.json) before suggesting a link. The follow-up report lists [0 pages to inspect](OUTSTANDING.md#sources-to-inspect) and [6 queued documents](OUTSTANDING.md#queued-documents).
 - **Published questions.** The [evidence summary](OVERVIEW.md#grading-evidence) covers keys, examples and marking criteria. The [external citations](OUTSTANDING.md#external-citations) list covers 0 URLs without a confirmed local copy.
 
 ## Share a lead
@@ -63,6 +63,41 @@ These questions are complete. Select a paper to read the assessment and source n
 | [ASB-2024-MAIN-4](../compiled/ASB/2024.json) | 0 | 0 | 6, 9, 13, 14, 24 |
 | [ASB-2025-MAIN-3](../compiled/ASB/2025.json) | 0 | 0 | 14 |
 | [ASB-2026-MAIN-4](../compiled/ASB/2026.json) | 0 | 0 | 12, 24 |
+| [DZI-2007-SAMPLE-12](../compiled/DZI/2007.json) | 1 | 0 | — |
+| [DZI-2009-AUG-12](../compiled/DZI/2009.json) | 1 | 0 | — |
+| [DZI-2010-AUG-12](../compiled/DZI/2010.json) | 1 | 0 | — |
+| [DZI-2010-MAY-12](../compiled/DZI/2010.json) | 1 | 0 | — |
+| [DZI-2011-AUG-12](../compiled/DZI/2011.json) | 1 | 0 | — |
+| [DZI-2011-MAY-12](../compiled/DZI/2011.json) | 1 | 0 | — |
+| [DZI-2012-AUG-12](../compiled/DZI/2012.json) | 3 | 0 | — |
+| [DZI-2012-MAY-12](../compiled/DZI/2012.json) | 3 | 0 | — |
+| [DZI-2012-SAMPLE-12](../compiled/DZI/2012.json) | 4 | 0 | — |
+| [DZI-2013-MAY-12](../compiled/DZI/2013.json) | 3 | 0 | — |
+| [DZI-2014-MAY-12](../compiled/DZI/2014.json) | 3 | 0 | — |
+| [DZI-2015-AUG-12](../compiled/DZI/2015.json) | 3 | 0 | — |
+| [DZI-2015-MAY-12](../compiled/DZI/2015.json) | 3 | 0 | — |
+| [DZI-2016-AUG-12](../compiled/DZI/2016.json) | 3 | 0 | — |
+| [DZI-2016-MAY-12](../compiled/DZI/2016.json) | 3 | 0 | — |
+| [DZI-2017-AUG-12](../compiled/DZI/2017.json) | 3 | 0 | — |
+| [DZI-2017-MAY-12](../compiled/DZI/2017.json) | 3 | 0 | — |
+| [DZI-2018-AUG-12](../compiled/DZI/2018.json) | 3 | 0 | — |
+| [DZI-2018-MAY-12](../compiled/DZI/2018.json) | 3 | 0 | — |
+| [DZI-2019-AUG-12](../compiled/DZI/2019.json) | 3 | 0 | — |
+| [DZI-2019-MAY-12](../compiled/DZI/2019.json) | 3 | 0 | — |
+| [DZI-2020-AUG-12](../compiled/DZI/2020.json) | 3 | 0 | — |
+| [DZI-2020-MAY-12](../compiled/DZI/2020.json) | 3 | 0 | — |
+| [DZI-2021-AUG-12](../compiled/DZI/2021.json) | 3 | 0 | — |
+| [DZI-2021-MAY-12](../compiled/DZI/2021.json) | 3 | 0 | — |
+| [DZI-2022-AUG-12](../compiled/DZI/2022.json) | 3 | 0 | — |
+| [DZI-2022-MAY-12](../compiled/DZI/2022.json) | 3 | 0 | — |
+| [DZI-2022-SAMPLE-12-OOP](../compiled/DZI/2022.json) | 20 | 0 | — |
+| [DZI-2022-SAMPLE-12-PP](../compiled/DZI/2022.json) | 10 | 0 | — |
+| [DZI-2023-AUG-12](../compiled/DZI/2023.json) | 3 | 0 | — |
+| [DZI-2023-MAY-12](../compiled/DZI/2023.json) | 3 | 0 | — |
+| [DZI-2024-AUG-12](../compiled/DZI/2024.json) | 3 | 0 | — |
+| [DZI-2024-MAY-12](../compiled/DZI/2024.json) | 3 | 0 | — |
+| [DZI-2025-AUG-12](../compiled/DZI/2025.json) | 3 | 0 | — |
+| [DZI-2025-MAY-12](../compiled/DZI/2025.json) | 3 | 0 | — |
 | [LYUB-2013-FIRST-5](../compiled/LYUB/2013.json) | 1 | 0 | — |
 | [LYUB-2013-FIRST-6](../compiled/LYUB/2013.json) | 1 | 0 | — |
 | [LYUB-2013-FIRST-7](../compiled/LYUB/2013.json) | 1 | 0 | 13 |
@@ -256,6 +291,58 @@ These questions are complete. Select a paper to read the assessment and source n
 | [LYUB-2026-MAIN-12](../compiled/LYUB/2026.json) | 1 | 0 | 11, 15 |
 | [NTBEL-2010-MUN-7-BURGAS](../compiled/NTBEL/2010.json) | 60 | 0 | — |
 | [NTBEL-2010-MUN-7-PLOVDIV](../compiled/NTBEL/2010.json) | 60 | 0 | — |
+| [NVO-2008-MAIN-4](../compiled/NVO/2008.json) | 1 | 0 | — |
+| [NVO-2009-MAIN-4](../compiled/NVO/2009.json) | 1 | 0 | — |
+| [NVO-2010-MAIN-7](../compiled/NVO/2010.json) | 1 | 0 | — |
+| [NVO-2011-MAIN-4](../compiled/NVO/2011.json) | 2 | 0 | — |
+| [NVO-2011-MAIN-7](../compiled/NVO/2011.json) | 1 | 0 | — |
+| [NVO-2012-MAIN-4](../compiled/NVO/2012.json) | 1 | 0 | — |
+| [NVO-2012-MAIN-7](../compiled/NVO/2012.json) | 1 | 0 | — |
+| [NVO-2013-MAIN-4](../compiled/NVO/2013.json) | 11 | 0 | — |
+| [NVO-2013-MAIN-7](../compiled/NVO/2013.json) | 1 | 0 | — |
+| [NVO-2014-MAIN-4](../compiled/NVO/2014.json) | 7 | 0 | — |
+| [NVO-2014-MAIN-7](../compiled/NVO/2014.json) | 1 | 0 | — |
+| [NVO-2015-MAIN-4](../compiled/NVO/2015.json) | 1 | 0 | 11 |
+| [NVO-2015-MAIN-7](../compiled/NVO/2015.json) | 1 | 0 | — |
+| [NVO-2016-MAIN-4](../compiled/NVO/2016.json) | 1 | 0 | — |
+| [NVO-2016-MAIN-7](../compiled/NVO/2016.json) | 1 | 0 | — |
+| [NVO-2017-MAIN-4](../compiled/NVO/2017.json) | 1 | 0 | — |
+| [NVO-2017-MAIN-7](../compiled/NVO/2017.json) | 1 | 0 | — |
+| [NVO-2018-MAIN-4](../compiled/NVO/2018.json) | 0 | 0 | dictation |
+| [NVO-2018-MAIN-7](../compiled/NVO/2018.json) | 1 | 0 | — |
+| [NVO-2019-MAIN-4](../compiled/NVO/2019.json) | 0 | 0 | dictation |
+| [NVO-2019-MAIN-7](../compiled/NVO/2019.json) | 1 | 0 | — |
+| [NVO-2020-MAIN-7](../compiled/NVO/2020.json) | 1 | 0 | — |
+| [NVO-2021-MAIN-7](../compiled/NVO/2021.json) | 1 | 0 | — |
+| [NVO-2021-MAIN-10](../compiled/NVO/2021.json) | 2 | 0 | — |
+| [NVO-2022-MAIN-4](../compiled/NVO/2022.json) | 6 | 0 | — |
+| [NVO-2022-MAIN-7](../compiled/NVO/2022.json) | 1 | 0 | — |
+| [NVO-2022-MAIN-10](../compiled/NVO/2022.json) | 2 | 0 | — |
+| [NVO-2023-MAIN-4](../compiled/NVO/2023.json) | 0 | 0 | 21 |
+| [NVO-2023-MAIN-7](../compiled/NVO/2023.json) | 1 | 0 | — |
+| [NVO-2023-MAIN-10](../compiled/NVO/2023.json) | 2 | 0 | — |
+| [NVO-2023-MODEL-4](../compiled/NVO/2023.json) | 3 | 0 | — |
+| [NVO-2023-MODEL-7](../compiled/NVO/2023.json) | 3 | 0 | — |
+| [NVO-2023-MODEL-10](../compiled/NVO/2023.json) | 4 | 0 | — |
+| [NVO-2024-MAIN-4](../compiled/NVO/2024.json) | 0 | 0 | dictation |
+| [NVO-2024-MAIN-7](../compiled/NVO/2024.json) | 1 | 0 | — |
+| [NVO-2024-MAIN-10](../compiled/NVO/2024.json) | 2 | 0 | — |
+| [NVO-2024-MODEL-4](../compiled/NVO/2024.json) | 3 | 0 | — |
+| [NVO-2024-MODEL-7](../compiled/NVO/2024.json) | 3 | 0 | — |
+| [NVO-2024-MODEL-10](../compiled/NVO/2024.json) | 4 | 0 | — |
+| [NVO-2025-MAIN-7](../compiled/NVO/2025.json) | 1 | 0 | — |
+| [NVO-2025-MAIN-10](../compiled/NVO/2025.json) | 2 | 0 | — |
+| [NVO-2025-MODEL-4](../compiled/NVO/2025.json) | 4 | 0 | — |
+| [NVO-2025-MODEL-7](../compiled/NVO/2025.json) | 3 | 0 | — |
+| [NVO-2025-MODEL-10](../compiled/NVO/2025.json) | 4 | 0 | — |
+| [NVO-2026-MAIN-7](../compiled/NVO/2026.json) | 1 | 0 | — |
+| [NVO-2026-MAIN-10](../compiled/NVO/2026.json) | 2 | 0 | — |
+| [NVO-2026-MODEL-4](../compiled/NVO/2026.json) | 4 | 0 | — |
+| [NVO-2026-MODEL-7](../compiled/NVO/2026.json) | 3 | 0 | — |
+| [NVO-2026-MODEL-10](../compiled/NVO/2026.json) | 4 | 0 | — |
+| [NVO-2027-MODEL-4](../compiled/NVO/2027.json) | 4 | 0 | — |
+| [NVO-2027-MODEL-7](../compiled/NVO/2027.json) | 3 | 0 | — |
+| [NVO-2027-MODEL-10](../compiled/NVO/2027.json) | 11 | 0 | — |
 | [OBEL-2010-REG-5](../compiled/OBEL/2010.json) | 1 | 0 | — |
 | [OBEL-2010-REG-6](../compiled/OBEL/2010.json) | 1 | 0 | — |
 | [OBEL-2010-REG-7](../compiled/OBEL/2010.json) | 1 | 0 | — |

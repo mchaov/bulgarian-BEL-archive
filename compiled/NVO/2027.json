@@ -1,0 +1,873 @@
+{
+  "$schema": "../../schemas/edition.schema.json",
+  "version": 1,
+  "language": "bg",
+  "competitionId": "NVO",
+  "year": 2027,
+  "materials": [
+    {
+      "id": "NVO-2027-MODEL-4-editing",
+      "text": "Красиво е през пролетта. Въздухът е свеш. Вятърът играе в клоните на дарветата. Купчинки останал сняк се борят бестрашно със слънцето. Слънчевите лачи милват детските учи. Децата обичът да се расхождат на спокойствие и хлат. Но днес те трябва да четът и пишът, защото са на испит.",
+      "documentId": "539fc80382c6c8ef0ad10cd3d435eeeadf9eddf5fca958d4a1af63e8a15b7e9c",
+      "pages": [
+        3
+      ],
+      "images": [
+        "nvo-2027-model-4-page-p3.png"
+      ]
+    },
+    {
+      "id": "NVO-2027-MODEL-4-passage",
+      "text": "Ако някой те попита от какво се прави хартията, как би отговорил? От дърво, разбира се! И ще бъдеш напълно прав, защото обикновената хартия, която използваме, се произвежда именно от дървесни влакна. Всичко започва от отсеченото дърво, което се изпраща във фабриката. Там след преработка се превръща в малки дървесни парченца. Към тях се добавя вода и се получава каша. Тази смес се разстила и когато влакната изсъхнат, те се превръщат в лист хартия. И така хартията се изработва от близо 2000 години.\nДнес обаче хартия се произвежда и от... камък. „От камък?!“ – ще възкликнеш. Да, вече и от камък.\nПреди около 30 години след много усилия китайските учени първи открили как да произвеждат хартия от камък. Първо камъкът (варовик – вид мека скала) се стрива на фин прах. После се смесва с вещество, което слепва като лепило частиците на камъка.\nКаменната хартия е много бяла, трудно се разкъсва и е водоустойчива. Но това, с което най-много превъзхожда обикновената, е начинът, по който се произвежда. Направата на каменната хартия не застрашава околната среда. Необходимо е много по-малко количество електроенергия. Не се изсичат дървета, не се използва вода, не се изхвърлят отпадъчни води и не се отделят вредни газове. За направата ѝ се използват каменни остатъци от други производства. Тя може да се рециклира многократно, докато обикновената хартия – само седем пъти.\nНедостатъкът на каменната хартия е свързан с мекотата ѝ. Тя е много по-мека и еластична от обикновената хартия. Понякога това създава главоболие на печатарите.\nВ България има много каменни остатъци. А след като имаме материал на разположение, то може да произвеждаме евтина и качествена хартия.\nПо материали от интернет",
+      "credit": "По материали от интернет",
+      "documentId": "539fc80382c6c8ef0ad10cd3d435eeeadf9eddf5fca958d4a1af63e8a15b7e9c",
+      "pages": [
+        3
+      ],
+      "images": [
+        "nvo-2027-model-4-page-p3.png"
+      ]
+    },
+    {
+      "id": "NVO-2027-MODEL-4-length",
+      "text": "Речевата задача е с творчески характер и предполага създаване на кратък текст (от 3 до 7 изречения) с помощта на словесна и/или визуална опора.",
+      "documentId": "539fc80382c6c8ef0ad10cd3d435eeeadf9eddf5fca958d4a1af63e8a15b7e9c",
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "NVO-2027-MODEL-7-format",
+      "documentId": "bb74c22832571353c317633c8f6c2b44b00890c12ed749368d557275137fb63c",
+      "pages": [
+        2,
+        3
+      ],
+      "text": "3. Вид и времетраене на изпита\n‒ Изпитът от НВО е писмен.\n‒ Равнището на компетентностите на седмокласниците се проверява чрез тест с общо 26 задачи.\n‒ Времетраенето:\n• Първа част – 75 мин.\n• Втора част – 90 мин.\n4. Видове задачи:\n‒ 18 задачи с избираем отговор;\n‒ 6 задачи с кратък свободен отговор;\n‒ 1 задача с разширен свободен отговор;\n‒ 1 задача за създаване на текст.\nПримерни задачи",
+      "images": [
+        "nvo-2027-model-7-paper-p2.png",
+        "nvo-2027-model-7-paper-p3.png"
+      ]
+    },
+    {
+      "id": "NVO-2027-MODEL-10-text1",
+      "text": "Прочетете Текст 1, запознайте се със съдържанието на таблицата и изпълнете задачите от\n1. до 5. включително.\nТЕКСТ 1\nУченето днес – дигитално или аналогово?\nВ ерата на дигиталната трансформация образованието преминава през фундаментална\nпромяна. Навлизането на таблети и лаптопи в класните стаи постави началото на дебат за това\nкак мозъкът усвоява информация най-ефективно.\nТезата на привържениците на дигитализацията е, че технологиите подобряват учебния\nпроцес, осигурявайки по-висока интерактивност и достъпност. Според редица изследвания в\nобластта на образователните технологии мултимедийното съдържание стимулира едновременно\nвизуалните и слуховите рецептори, което води до по-бързо разбиране на сложни концепции.\nДигиталните платформи позволяват учене, при което учениците напредват със собствено темпо.\nОсвен това възможността за мигновен достъп до огромни бази данни развива уменията за\nтърсене и подбор на информация – ключов компонент от функционалната грамотност в 21. век.\nОт друга страна, психолозите, които изследват познавателните способности, и\nневробиолозите предупреждават за негативните последици от дигиталното четене. Проучвания\nсочат, че при четене от екран се появява така нареченият „ефект на повърхностното\nпрелистване“. Мозъкът свиква да сканира текста в търсене на ключови думи, вместо да се\nзадълбочава в линейно разположеното съдържание. Синята светлина и постоянните известия\nразсейват вниманието и това пречи на преминаването на информацията от кратковременната в\nдълговременната памет. За разлика от екрана хартията осигурява пространствени ориентири.\nФиксираното място на думите и физическото усещане за страниците помагат на паметта да\nизгради по-стабилни мисловни карти.\nВъпросът не е в избора между един от двата начина на четене, а в тяхното съчетаване.\nДигиталните инструменти са незаменими за бърза справка. Класическото четене на хартиен\nносител – т.е. аналоговото четене, създава предпоставки за критически анализ и дълбоко\nосмисляне на информацията. Ето защо балансът между иновация и традиция е ключът към\nуспешното изграждане на умения за учене.\nТаблица за начините на учене\nКРИТЕРИИ | ДИГИТАЛНО УЧЕНЕ | АНАЛОГОВО УЧЕНЕ\nДостъп до информация | Неограничен (чрез глобални мрежи) | Ограничен (до наличните ресурси на хартия)\nЧетене | Повърхностно | Задълбочено\nЗапаметяване | Краткосрочно | Дългосрочно\nИнтерактивност | Висока (видео, мултимедии, симулации) | Ниска (статично съдържание)",
+      "documentId": "81b06cda14cc7ee2fe4f8669407e4b743c26059993df51283252f9d4eafb51ec",
+      "pages": [
+        1
+      ],
+      "images": [
+        "nvo-2026-main-10-p1.png"
+      ],
+      "credit": "НВО по БЕЛ в X клас, 17 юни 2026 г."
+    },
+    {
+      "id": "NVO-2027-MODEL-10-text2",
+      "text": "Прочетете Текст 2 и изпълнете задачите от 6. до 10. включително.\nТЕКСТ 2\nШофьорска книжка на 17 години?\nПарламентът прие на първо четене промени в Закона за движението по пътищата, според\nкоито 17-годишните ще могат да шофират с придружител. Предложението, внесено от\nправителството, предизвика вълна от коментари за това каква трябва да бъде подготовката на\nновите водачи и доколко обсъжданите промени ще подобрят безопасността на пътя.\nСпоред вносителите на предложението идеята е младите водачи да трупат опит под\nнаблюдение. Смята се, че по този начин, когато навършат 18 години, те вече ще имат изградени\nнавици за шофиране в реална градска среда. В много европейски държави този модел работи\nуспешно. Целта е младият шофьор да има до себе си човек с опит, който да му помага при\nвземането на решения в критични ситуации. Предвижда се у нас придружителят да бъде на\nвъзраст над 25 години, да има шофьорски стаж от поне пет години и да не е санкциониран за\nупотреба на алкохол или наркотици.\nМного автоинструктори обаче изразяват сериозни опасения относно практическото\nприложение на предложените промени. Те обръщат внимание, че тези промени не определят\nотговорностите на по-опитния водач. „Ние не сме против младите да се учат, но кой гарантира,\nче придружителят няма да предаде своите грешни навици на ученика?“– пита Христо Петров,\nексперт по пътна безопасност. Според него рискът е голям, тъй като често опитните шофьори\nпроявяват агресия или пренебрегват правилата, което може да се окаже пагубно за възпитанието\nна новия водач. Експертът и колегите му от бранша настояват за повече часове в автошколите и\nза по-високи критерии за придобиване на правоспособност, вместо механично да се сваля\nвъзрастта, на която може да се седне зад волана.",
+      "documentId": "81b06cda14cc7ee2fe4f8669407e4b743c26059993df51283252f9d4eafb51ec",
+      "pages": [
+        2,
+        3
+      ],
+      "images": [
+        "nvo-2026-main-10-p2.png",
+        "nvo-2026-main-10-p3.png"
+      ],
+      "credit": "НВО по БЕЛ в X клас, 17 юни 2026 г."
+    }
+  ],
+  "problems": [
+    {
+      "id": "NVO-2027-MODEL-4-5.1",
+      "title": "Редактиране на текст за пролетта",
+      "skills": [
+        "editing",
+        "spelling"
+      ],
+      "statement": "Примерен обем на текста за редактиране",
+      "responseType": "correction",
+      "images": [
+        "nvo-2027-model-4-page-p3.png"
+      ],
+      "materialIds": [
+        "NVO-2027-MODEL-4-editing"
+      ]
+    },
+    {
+      "id": "NVO-2027-MODEL-10-4-1-2",
+      "title": "Кое произведение представя живота на българите в последните години на Възраждането?",
+      "skills": [
+        "literature",
+        "interpretation"
+      ],
+      "statement": "Кое произведение представя живота на българите в последните години на Възраждането?",
+      "responseType": "choice",
+      "images": [
+        "nvo-2027-model-10-p5.png"
+      ],
+      "choices": [
+        {
+          "label": "А",
+          "text": "Дим. Димов, „Тютюн“",
+          "image": "nvo-2027-model-10-cover-1.png"
+        },
+        {
+          "label": "Б",
+          "text": "Иван Вазов, „Под игото“",
+          "image": "nvo-2027-model-10-cover-2.png"
+        },
+        {
+          "label": "В",
+          "text": "Гео Милев, „Септември“",
+          "image": "nvo-2027-model-10-cover-3.png"
+        },
+        {
+          "label": "Г",
+          "text": "Елин Пелин, „Гераците“",
+          "image": "nvo-2027-model-10-cover-4.png"
+        }
+      ]
+    },
+    {
+      "id": "NVO-2027-MODEL-10-4-1-3",
+      "title": "Запишете в листа за отговори едно от предложените словосъчетания, така че твърдението да стане вярно:…",
+      "skills": [
+        "reading"
+      ],
+      "statement": "Запишете в листа за отговори едно от предложените словосъчетания, така че твърдението да стане вярно: националното самосъзнание; религиозното противопоставяне; политическата активност. Основната цел на Паисий Хилендарски е да събуди ……………………. на българите.",
+      "responseType": "short",
+      "images": [
+        "nvo-2027-model-10-p5.png"
+      ]
+    },
+    {
+      "id": "NVO-2027-MODEL-10-4-1-4",
+      "title": "Твърдението: „Това е процес на отслабване на влиянието на религиозните институции и религиозната вяра“, описва:",
+      "skills": [
+        "reading"
+      ],
+      "statement": "Твърдението: „Това е процес на отслабване на влиянието на религиозните институции и религиозната вяра“, описва:",
+      "responseType": "choice",
+      "images": [
+        "nvo-2027-model-10-p5.png"
+      ],
+      "choices": [
+        {
+          "label": "А",
+          "text": "секуларизацията"
+        },
+        {
+          "label": "Б",
+          "text": "догматизма"
+        },
+        {
+          "label": "В",
+          "text": "идеологията"
+        },
+        {
+          "label": "Г",
+          "text": "схоластиката"
+        }
+      ]
+    },
+    {
+      "id": "NVO-2027-MODEL-10-4-1-5",
+      "title": "Разгледайте изображенията и в листа за отговори определете истинността на всяко от твърденията (1. и 2.) с…",
+      "skills": [
+        "reading"
+      ],
+      "statement": "Разгледайте изображенията и в листа за отговори определете истинността на всяко от твърденията (1. и 2.) с ВЯРНО или НЕВЯРНО.\nА. Казимир Малевич, „Черен квадрат“\nБ. Сандро Ботичели, „Раждането на Венера“\n1. Изображение А е пример за произведение на изкуството, което НЕ е създадено на принципа подражание на природата.\n2. Изображение Б е пример за произведение на изкуството, в което подражанието на природата е отречено чрез абстрактни форми, цветове и прости геометрични фигури.",
+      "responseType": "short",
+      "images": [
+        "nvo-2027-model-10-p5.png"
+      ]
+    },
+    {
+      "id": "NVO-2027-MODEL-10-4-2-1",
+      "title": "Преобразувайте изречението, като използвате страдателен залог. Запишете ЦЯЛОТО преобразувано изречение в…",
+      "skills": [
+        "reading",
+        "syntax"
+      ],
+      "statement": "Преобразувайте изречението, като използвате страдателен залог. Запишете ЦЯЛОТО преобразувано изречение в листа за отговори. Много автоинструктори обаче изразяват сериозни опасения относно практическото приложение на предложените промени.",
+      "responseType": "short",
+      "images": [
+        "nvo-2027-model-10-p6.png"
+      ],
+      "materialIds": [
+        "NVO-2027-MODEL-10-text2"
+      ]
+    },
+    {
+      "id": "NVO-2027-MODEL-10-4-2-2",
+      "title": "В своето „Отворено писмо до г. Борис Вазов“ Гео Милев споделя за поемата си „Септември“: „Аз съм се помъчил…",
+      "skills": [
+        "literature",
+        "interpretation"
+      ],
+      "statement": "В своето „Отворено писмо до г. Борис Вазов“ Гео Милев споделя за поемата си „Септември“: „Аз съм се помъчил да излея в моята поема ужаса на човека пред събитие като това, което съм си избрал за тема, и вярата му във възможността за едно по-друго бъдеще“1. Посочете ЕДИН исторически факт, свързан със събитията от септември 1923 г., и ЕДИН негов художествен отзвук в творбата „Септември“.\n1 Цитатът е по: Отворено писмо до г. Борис Вазов. – В: Гео Милев. Произведения в два тома. Т. 1. Поезия. Преводи. Есета. Критика. Публицистика. Писма. София: Христо Ботев, 1995, 228 – 233, с. 232.",
+      "responseType": "short",
+      "images": [
+        "nvo-2027-model-10-p6.png"
+      ]
+    },
+    {
+      "id": "NVO-2027-MODEL-10-4-2-3",
+      "title": "Прочетете откъса и отговорете на въпросите: Брацигово падна подир славни битви. (…) Батак се предаде, уви,…",
+      "skills": [
+        "literature",
+        "interpretation"
+      ],
+      "statement": "Прочетете откъса и отговорете на въпросите:\nБрацигово падна подир славни битви.\n(…)\nБатак се предаде, уви, пълзешком.\nКопривщица легна при първата бура,\nтопът черешови не спаси Клисура\n(…)\nПанагюрци храбри след десет дни горди\nоткриха вратите на мръсните орди;\nКаблешков-героят, таз душа вулкан,\nбиде фанат пленник чрез един аркан\nот селяне прости и лъвът Бенковски,\n(…)\nзагина юнашки въз една река,\nиздаден, не казвам от коя ръка…\nИз „Епопея на забравените“, Иван Вазов\nА) Кое историческо събитие е представено в откъса?\nБ) Опишете в 2 – 3 изречения ролята в това събитие на личността, чието име е подчертано в текста.",
+      "responseType": "short",
+      "images": [
+        "nvo-2027-model-10-p6.png"
+      ]
+    },
+    {
+      "id": "NVO-2027-MODEL-10-4-2-4",
+      "title": "Запишете трите елемента на човешката психика според психоаналитичната теория на Зигмунд Фройд.",
+      "skills": [
+        "reading"
+      ],
+      "statement": "Запишете трите елемента на човешката психика според психоаналитичната теория на Зигмунд Фройд.",
+      "responseType": "short",
+      "images": [
+        "nvo-2027-model-10-p6.png"
+      ]
+    }
+  ],
+  "appearances": [
+    {
+      "paperId": "NVO-2027-MODEL-4",
+      "problemId": "NVO-2027-MODEL-4-5.1",
+      "position": "5.1",
+      "number": "5.1",
+      "primary": true,
+      "citations": [
+        {
+          "url": "https://www.mon.bg/nfs/2026/09/nvo_4kl_bel_model-2026-rr-21092026.pdf#page=3",
+          "documentId": "539fc80382c6c8ef0ad10cd3d435eeeadf9eddf5fca958d4a1af63e8a15b7e9c",
+          "pages": [
+            3
+          ],
+          "roles": [
+            "question"
+          ],
+          "label": "НВО по БЕЛ, 4. клас, 2027 г., модел, №5.1, с. 3"
+        },
+        {
+          "url": "https://www.mon.bg/nfs/2026/09/nvo_4kl_bel_model-2026-rr-21092026.pdf#page=2",
+          "documentId": "539fc80382c6c8ef0ad10cd3d435eeeadf9eddf5fca958d4a1af63e8a15b7e9c",
+          "pages": [
+            2
+          ],
+          "roles": [
+            "guidance"
+          ],
+          "label": "НВО по БЕЛ, 4. клас, 2027 г., модел, проверявани умения към №5.1, с. 2"
+        }
+      ],
+      "assessment": {
+        "basis": "unavailable",
+        "mode": "human-assessment",
+        "note": "The ministry model illustrates this task type without an answer key or item-specific rubric. Its general maximum applies to the complete exam. No mark is transferred from a previous sitting. Page 2 describes the skill checked. Редактиране на чужд текст.",
+        "missingEvidence": "The ministry model illustrates this task type without an answer key or item-specific rubric. Its general maximum applies to the complete exam. No mark is transferred from a previous sitting.",
+        "checkedUrls": [
+          "https://www.mon.bg/nfs/2026/09/nvo_4kl_bel_model-2026-rr-21092026.pdf"
+        ]
+      }
+    },
+    {
+      "paperId": "NVO-2027-MODEL-4",
+      "problemId": "NVO-2025-MAIN-4-13",
+      "position": "6.1",
+      "number": "6.1",
+      "primary": false,
+      "citations": [
+        {
+          "url": "https://www.mon.bg/nfs/2026/09/nvo_4kl_bel_model-2026-rr-21092026.pdf#page=3",
+          "documentId": "539fc80382c6c8ef0ad10cd3d435eeeadf9eddf5fca958d4a1af63e8a15b7e9c",
+          "pages": [
+            3
+          ],
+          "roles": [
+            "question"
+          ],
+          "label": "НВО по БЕЛ, 4. клас, 2027 г., модел, №6.1, с. 3"
+        }
+      ],
+      "assessment": {
+        "basis": "unavailable",
+        "mode": "human-assessment",
+        "note": "The ministry model illustrates this task type without an answer key or item-specific rubric. Its general maximum applies to the complete exam. No mark is transferred from a previous sitting.",
+        "missingEvidence": "The ministry model illustrates this task type without an answer key or item-specific rubric. Its general maximum applies to the complete exam. No mark is transferred from a previous sitting.",
+        "checkedUrls": [
+          "https://www.mon.bg/nfs/2026/09/nvo_4kl_bel_model-2026-rr-21092026.pdf"
+        ]
+      },
+      "presentation": {
+        "statement": "Колко съществителни имена има в изречението?\nНа първия ред бяха седнали осемнадесет ученици.",
+        "responseType": "choice",
+        "images": [
+          "nvo-2027-model-4-page-p3.png"
+        ],
+        "choices": [
+          {
+            "label": "А",
+            "text": "едно"
+          },
+          {
+            "label": "Б",
+            "text": "две"
+          },
+          {
+            "label": "В",
+            "text": "три"
+          }
+        ]
+      }
+    },
+    {
+      "paperId": "NVO-2027-MODEL-4",
+      "problemId": "NVO-2024-MAIN-4-16",
+      "position": "6.2",
+      "number": "6.2",
+      "primary": false,
+      "citations": [
+        {
+          "url": "https://www.mon.bg/nfs/2026/09/nvo_4kl_bel_model-2026-rr-21092026.pdf#page=3",
+          "documentId": "539fc80382c6c8ef0ad10cd3d435eeeadf9eddf5fca958d4a1af63e8a15b7e9c",
+          "pages": [
+            3
+          ],
+          "roles": [
+            "question"
+          ],
+          "label": "НВО по БЕЛ, 4. клас, 2027 г., модел, №6.2, с. 3"
+        }
+      ],
+      "assessment": {
+        "basis": "unavailable",
+        "mode": "human-assessment",
+        "note": "The ministry model illustrates this task type without an answer key or item-specific rubric. Its general maximum applies to the complete exam. No mark is transferred from a previous sitting.",
+        "missingEvidence": "The ministry model illustrates this task type without an answer key or item-specific rubric. Its general maximum applies to the complete exam. No mark is transferred from a previous sitting.",
+        "checkedUrls": [
+          "https://www.mon.bg/nfs/2026/09/nvo_4kl_bel_model-2026-rr-21092026.pdf"
+        ]
+      },
+      "presentation": {
+        "statement": "По какво каменната хартия се различава от обикновената? Запиши три неща.",
+        "responseType": "short",
+        "images": [
+          "nvo-2027-model-4-page-p3.png"
+        ],
+        "materialIds": [
+          "NVO-2027-MODEL-4-passage"
+        ]
+      }
+    },
+    {
+      "paperId": "NVO-2027-MODEL-4",
+      "problemId": "ASB-2026-3-25",
+      "position": "6.3",
+      "number": "6.3",
+      "primary": false,
+      "citations": [
+        {
+          "url": "https://www.mon.bg/nfs/2026/09/nvo_4kl_bel_model-2026-rr-21092026.pdf#page=4",
+          "documentId": "539fc80382c6c8ef0ad10cd3d435eeeadf9eddf5fca958d4a1af63e8a15b7e9c",
+          "pages": [
+            4
+          ],
+          "roles": [
+            "question"
+          ],
+          "label": "НВО по БЕЛ, 4. клас, 2027 г., модел, №6.3, с. 4"
+        },
+        {
+          "url": "https://www.mon.bg/nfs/2026/09/nvo_4kl_bel_model-2026-rr-21092026.pdf#page=1",
+          "documentId": "539fc80382c6c8ef0ad10cd3d435eeeadf9eddf5fca958d4a1af63e8a15b7e9c",
+          "pages": [
+            1
+          ],
+          "roles": [
+            "question"
+          ],
+          "label": "НВО по БЕЛ, 4. клас, 2027 г., модел, материали към №6.3, с. 1"
+        }
+      ],
+      "assessment": {
+        "basis": "unavailable",
+        "mode": "human-assessment",
+        "note": "The ministry model illustrates this task type without an answer key or item-specific rubric. Its general maximum applies to the complete exam. No mark is transferred from a previous sitting.",
+        "missingEvidence": "The ministry model illustrates this task type without an answer key or item-specific rubric. Its general maximum applies to the complete exam. No mark is transferred from a previous sitting.",
+        "checkedUrls": [
+          "https://www.mon.bg/nfs/2026/09/nvo_4kl_bel_model-2026-rr-21092026.pdf"
+        ]
+      },
+      "presentation": {
+        "statement": "Състави кратък текст по серията от картини, като си помагаш с опорните думи и с въпросите. Постави заглавие..\n• Защо героят е тъжен?\n• Какво занимание си намира?\n• Как книгата помага на детето да се чувства по-добре?\nОпорни думи и изрази:\nболен, хрумва, интересни истории",
+        "responseType": "extended",
+        "images": [
+          "nvo-2027-model-4-page-p4.png"
+        ],
+        "materialIds": [
+          "NVO-2027-MODEL-4-length"
+        ]
+      }
+    },
+    {
+      "paperId": "NVO-2027-MODEL-7",
+      "problemId": "NVO-2026-MAIN-7-18",
+      "position": "4.1",
+      "number": "4.1",
+      "primary": false,
+      "citations": [
+        {
+          "label": "НВО по БЕЛ, 7. клас, 2027 г., модел, задача № 4.1, с. 3",
+          "url": "https://www.mon.bg/nfs/2026/09/7klas-bel-model-nvo_2027-21092026.pdf#page=3",
+          "roles": [
+            "question"
+          ],
+          "documentId": "bb74c22832571353c317633c8f6c2b44b00890c12ed749368d557275137fb63c",
+          "pages": [
+            3
+          ]
+        }
+      ],
+      "assessment": {
+        "basis": "unavailable",
+        "mode": "human-assessment",
+        "note": "The model gives illustrative tasks and a maximum for the full exam only. It does not supply answers or criteria for this example.",
+        "checkedUrls": [
+          "https://www.mon.bg/nfs/2026/09/7klas-bel-model-nvo_2027-21092026.pdf"
+        ]
+      },
+      "presentation": {
+        "statement": "В кои две творби проявите на благородство са мотивирани от състрадание?",
+        "responseType": "choice",
+        "images": [
+          "nvo-2027-model-7-paper-p3.png"
+        ],
+        "materialIds": [
+          "NVO-2027-MODEL-7-format"
+        ],
+        "choices": [
+          {
+            "label": "А",
+            "text": "„Неразделни“ и „Една българка“"
+          },
+          {
+            "label": "Б",
+            "text": "„По жицата“ и „Серафим“"
+          },
+          {
+            "label": "В",
+            "text": "„Хайдути“ и „Косачи“"
+          },
+          {
+            "label": "Г",
+            "text": "„Художник“ и „Вятър ечи, Балкан стене“"
+          }
+        ]
+      }
+    },
+    {
+      "paperId": "NVO-2027-MODEL-7",
+      "problemId": "NVO-2026-MAIN-7-13",
+      "position": "4.2",
+      "number": "4.2",
+      "primary": false,
+      "citations": [
+        {
+          "label": "НВО по БЕЛ, 7. клас, 2027 г., модел, задача № 4.2, с. 3",
+          "url": "https://www.mon.bg/nfs/2026/09/7klas-bel-model-nvo_2027-21092026.pdf#page=3",
+          "roles": [
+            "question"
+          ],
+          "documentId": "bb74c22832571353c317633c8f6c2b44b00890c12ed749368d557275137fb63c",
+          "pages": [
+            3
+          ]
+        }
+      ],
+      "assessment": {
+        "basis": "unavailable",
+        "mode": "human-assessment",
+        "note": "The model gives illustrative tasks and a maximum for the full exam only. It does not supply answers or criteria for this example.",
+        "checkedUrls": [
+          "https://www.mon.bg/nfs/2026/09/7klas-bel-model-nvo_2027-21092026.pdf"
+        ]
+      },
+      "presentation": {
+        "statement": "Запишете съставното сказуемо, употребено в изречението:\n„Старопланински легенди“ включва творби, които първоначално писателят започва да публикува като самостоятелни произведения, а по-късно ги обединява в цикъл.",
+        "responseType": "short",
+        "images": [
+          "nvo-2027-model-7-paper-p3.png"
+        ],
+        "materialIds": [
+          "NVO-2027-MODEL-7-format"
+        ]
+      }
+    },
+    {
+      "paperId": "NVO-2027-MODEL-7",
+      "problemId": "NVO-2026-MAIN-7-25",
+      "position": "4.3",
+      "number": "4.3",
+      "primary": false,
+      "citations": [
+        {
+          "label": "НВО по БЕЛ, 7. клас, 2027 г., модел, задача № 4.3, с. 3",
+          "url": "https://www.mon.bg/nfs/2026/09/7klas-bel-model-nvo_2027-21092026.pdf#page=3",
+          "roles": [
+            "question"
+          ],
+          "documentId": "bb74c22832571353c317633c8f6c2b44b00890c12ed749368d557275137fb63c",
+          "pages": [
+            3
+          ]
+        }
+      ],
+      "assessment": {
+        "basis": "unavailable",
+        "mode": "human-assessment",
+        "note": "The model gives illustrative tasks and a maximum for the full exam only. It does not supply answers or criteria for this example.",
+        "checkedUrls": [
+          "https://www.mon.bg/nfs/2026/09/7klas-bel-model-nvo_2027-21092026.pdf"
+        ]
+      },
+      "presentation": {
+        "statement": "Запишете в текст от 3 – 4 изречения какво внушават думите на Лазо към Благолажа от „Косачи“:\nАми тия чудновати работи, дето ми ги разправяш, защо ми са?",
+        "responseType": "extended",
+        "images": [
+          "nvo-2027-model-7-paper-p3.png"
+        ],
+        "materialIds": [
+          "NVO-2027-MODEL-7-format"
+        ]
+      }
+    },
+    {
+      "problemId": "NVO-2026-MAIN-10-02",
+      "paperId": "NVO-2027-MODEL-10",
+      "number": "4.1.1",
+      "position": "4.1.1",
+      "primary": false,
+      "citations": [
+        {
+          "label": "10.-klas-bel-model-nvo-2027.pdf · пример 4.1.1, с. 4",
+          "url": "https://www.mon.bg/nfs/2026/09/10.-klas-bel-model-nvo-2027.pdf#page=4",
+          "roles": [
+            "question"
+          ],
+          "documentId": "9f57b9eeb46f488fc3b512becb1334f848bb69b2e7027e69a80dc30dbcb35a5e",
+          "pages": [
+            4
+          ]
+        }
+      ],
+      "assessment": {
+        "basis": "unavailable",
+        "mode": "human-assessment",
+        "note": "В модела не е публикуван отговор или критерий за тази примерна задача."
+      },
+      "presentation": {
+        "statement": "В коя от следните двойки думи са съотнесени родово и видово понятие?",
+        "responseType": "choice",
+        "images": [
+          "nvo-2027-model-10-p4.png"
+        ],
+        "choices": [
+          {
+            "label": "А",
+            "text": "дигитално четене – аналогово четене"
+          },
+          {
+            "label": "Б",
+            "text": "хартиен носител – задълбочено четене"
+          },
+          {
+            "label": "В",
+            "text": "екран – синя светлина"
+          },
+          {
+            "label": "Г",
+            "text": "рецептори – визуални рецептори"
+          }
+        ],
+        "materialIds": [
+          "NVO-2027-MODEL-10-text1"
+        ]
+      }
+    },
+    {
+      "problemId": "NVO-2027-MODEL-10-4-1-2",
+      "paperId": "NVO-2027-MODEL-10",
+      "number": "4.1.2",
+      "position": "4.1.2",
+      "primary": true,
+      "citations": [
+        {
+          "label": "10.-klas-bel-model-nvo-2027.pdf · пример 4.1.2, с. 5",
+          "url": "https://www.mon.bg/nfs/2026/09/10.-klas-bel-model-nvo-2027.pdf#page=5",
+          "roles": [
+            "question"
+          ],
+          "documentId": "9f57b9eeb46f488fc3b512becb1334f848bb69b2e7027e69a80dc30dbcb35a5e",
+          "pages": [
+            5
+          ]
+        }
+      ],
+      "assessment": {
+        "basis": "unavailable",
+        "mode": "human-assessment",
+        "note": "В модела не е публикуван отговор или критерий за тази примерна задача."
+      }
+    },
+    {
+      "problemId": "NVO-2027-MODEL-10-4-1-3",
+      "paperId": "NVO-2027-MODEL-10",
+      "number": "4.1.3",
+      "position": "4.1.3",
+      "primary": true,
+      "citations": [
+        {
+          "label": "10.-klas-bel-model-nvo-2027.pdf · пример 4.1.3, с. 5",
+          "url": "https://www.mon.bg/nfs/2026/09/10.-klas-bel-model-nvo-2027.pdf#page=5",
+          "roles": [
+            "question"
+          ],
+          "documentId": "9f57b9eeb46f488fc3b512becb1334f848bb69b2e7027e69a80dc30dbcb35a5e",
+          "pages": [
+            5
+          ]
+        }
+      ],
+      "assessment": {
+        "basis": "unavailable",
+        "mode": "human-assessment",
+        "note": "В модела не е публикуван отговор или критерий за тази примерна задача."
+      }
+    },
+    {
+      "problemId": "NVO-2027-MODEL-10-4-1-4",
+      "paperId": "NVO-2027-MODEL-10",
+      "number": "4.1.4",
+      "position": "4.1.4",
+      "primary": true,
+      "citations": [
+        {
+          "label": "10.-klas-bel-model-nvo-2027.pdf · пример 4.1.4, с. 5",
+          "url": "https://www.mon.bg/nfs/2026/09/10.-klas-bel-model-nvo-2027.pdf#page=5",
+          "roles": [
+            "question"
+          ],
+          "documentId": "9f57b9eeb46f488fc3b512becb1334f848bb69b2e7027e69a80dc30dbcb35a5e",
+          "pages": [
+            5
+          ]
+        }
+      ],
+      "assessment": {
+        "basis": "unavailable",
+        "mode": "human-assessment",
+        "note": "В модела не е публикуван отговор или критерий за тази примерна задача."
+      }
+    },
+    {
+      "problemId": "NVO-2027-MODEL-10-4-1-5",
+      "paperId": "NVO-2027-MODEL-10",
+      "number": "4.1.5",
+      "position": "4.1.5",
+      "primary": true,
+      "citations": [
+        {
+          "label": "10.-klas-bel-model-nvo-2027.pdf · пример 4.1.5, с. 5",
+          "url": "https://www.mon.bg/nfs/2026/09/10.-klas-bel-model-nvo-2027.pdf#page=5",
+          "roles": [
+            "question"
+          ],
+          "documentId": "9f57b9eeb46f488fc3b512becb1334f848bb69b2e7027e69a80dc30dbcb35a5e",
+          "pages": [
+            5
+          ]
+        }
+      ],
+      "assessment": {
+        "basis": "unavailable",
+        "mode": "human-assessment",
+        "note": "В модела не е публикуван отговор или критерий за тази примерна задача."
+      }
+    },
+    {
+      "problemId": "NVO-2027-MODEL-10-4-2-1",
+      "paperId": "NVO-2027-MODEL-10",
+      "number": "4.2.1",
+      "position": "4.2.1",
+      "primary": true,
+      "citations": [
+        {
+          "label": "10.-klas-bel-model-nvo-2027.pdf · пример 4.2.1, с. 6",
+          "url": "https://www.mon.bg/nfs/2026/09/10.-klas-bel-model-nvo-2027.pdf#page=6",
+          "roles": [
+            "question"
+          ],
+          "documentId": "9f57b9eeb46f488fc3b512becb1334f848bb69b2e7027e69a80dc30dbcb35a5e",
+          "pages": [
+            6
+          ]
+        }
+      ],
+      "assessment": {
+        "basis": "unavailable",
+        "mode": "human-assessment",
+        "note": "В модела не е публикуван отговор или критерий за тази примерна задача."
+      }
+    },
+    {
+      "problemId": "NVO-2027-MODEL-10-4-2-2",
+      "paperId": "NVO-2027-MODEL-10",
+      "number": "4.2.2",
+      "position": "4.2.2",
+      "primary": true,
+      "citations": [
+        {
+          "label": "10.-klas-bel-model-nvo-2027.pdf · пример 4.2.2, с. 6",
+          "url": "https://www.mon.bg/nfs/2026/09/10.-klas-bel-model-nvo-2027.pdf#page=6",
+          "roles": [
+            "question"
+          ],
+          "documentId": "9f57b9eeb46f488fc3b512becb1334f848bb69b2e7027e69a80dc30dbcb35a5e",
+          "pages": [
+            6
+          ]
+        }
+      ],
+      "assessment": {
+        "basis": "unavailable",
+        "mode": "human-assessment",
+        "note": "В модела не е публикуван отговор или критерий за тази примерна задача."
+      }
+    },
+    {
+      "problemId": "NVO-2027-MODEL-10-4-2-3",
+      "paperId": "NVO-2027-MODEL-10",
+      "number": "4.2.3",
+      "position": "4.2.3",
+      "primary": true,
+      "citations": [
+        {
+          "label": "10.-klas-bel-model-nvo-2027.pdf · пример 4.2.3, с. 6",
+          "url": "https://www.mon.bg/nfs/2026/09/10.-klas-bel-model-nvo-2027.pdf#page=6",
+          "roles": [
+            "question"
+          ],
+          "documentId": "9f57b9eeb46f488fc3b512becb1334f848bb69b2e7027e69a80dc30dbcb35a5e",
+          "pages": [
+            6
+          ]
+        }
+      ],
+      "assessment": {
+        "basis": "unavailable",
+        "mode": "human-assessment",
+        "note": "В модела не е публикуван отговор или критерий за тази примерна задача."
+      }
+    },
+    {
+      "problemId": "NVO-2027-MODEL-10-4-2-4",
+      "paperId": "NVO-2027-MODEL-10",
+      "number": "4.2.4",
+      "position": "4.2.4",
+      "primary": true,
+      "citations": [
+        {
+          "label": "10.-klas-bel-model-nvo-2027.pdf · пример 4.2.4, с. 6",
+          "url": "https://www.mon.bg/nfs/2026/09/10.-klas-bel-model-nvo-2027.pdf#page=6",
+          "roles": [
+            "question"
+          ],
+          "documentId": "9f57b9eeb46f488fc3b512becb1334f848bb69b2e7027e69a80dc30dbcb35a5e",
+          "pages": [
+            6
+          ]
+        }
+      ],
+      "assessment": {
+        "basis": "unavailable",
+        "mode": "human-assessment",
+        "note": "В модела не е публикуван отговор или критерий за тази примерна задача."
+      }
+    },
+    {
+      "problemId": "NVO-2026-MAIN-10-20",
+      "paperId": "NVO-2027-MODEL-10",
+      "number": "4.3",
+      "position": "4.3",
+      "primary": false,
+      "citations": [
+        {
+          "label": "10.-klas-bel-model-nvo-2027.pdf · пример 4.3, с. 6",
+          "url": "https://www.mon.bg/nfs/2026/09/10.-klas-bel-model-nvo-2027.pdf#page=6",
+          "roles": [
+            "question"
+          ],
+          "documentId": "9f57b9eeb46f488fc3b512becb1334f848bb69b2e7027e69a80dc30dbcb35a5e",
+          "pages": [
+            6
+          ]
+        }
+      ],
+      "assessment": {
+        "basis": "unavailable",
+        "mode": "human-assessment",
+        "note": "В модела не е публикуван отговор или критерий за тази примерна задача."
+      },
+      "presentation": {
+        "statement": "Формулирайте и запишете в текст от 3 – 4 изречения СОБСТВЕНА теза на тема: Родина и чужбина.",
+        "responseType": "extended",
+        "images": [
+          "nvo-2027-model-10-p6.png"
+        ]
+      }
+    },
+    {
+      "problemId": "NVO-2026-MAIN-10-21",
+      "paperId": "NVO-2027-MODEL-10",
+      "number": "4.4",
+      "position": "4.4",
+      "primary": false,
+      "citations": [
+        {
+          "label": "10.-klas-bel-model-nvo-2027.pdf · пример 4.4, с. 6",
+          "url": "https://www.mon.bg/nfs/2026/09/10.-klas-bel-model-nvo-2027.pdf#page=6",
+          "roles": [
+            "question"
+          ],
+          "documentId": "9f57b9eeb46f488fc3b512becb1334f848bb69b2e7027e69a80dc30dbcb35a5e",
+          "pages": [
+            6
+          ]
+        }
+      ],
+      "assessment": {
+        "basis": "unavailable",
+        "mode": "human-assessment",
+        "note": "В модела не е публикуван отговор или критерий за тази примерна задача."
+      },
+      "presentation": {
+        "statement": "Предайте в резюме съдържанието на Текст 1 „Ученето днес – дигитално или аналогово?“.",
+        "responseType": "extended",
+        "images": [
+          "nvo-2027-model-10-p6.png"
+        ],
+        "materialIds": [
+          "NVO-2027-MODEL-10-text1"
+        ]
+      }
+    }
+  ]
+}

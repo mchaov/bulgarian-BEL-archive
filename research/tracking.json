@@ -126,6 +126,24 @@
         "reviewed": true,
         "note": "Reviewed the ministry listing and the 13 supplied grade 7 national test PDFs for 2008–11, covering 11 papers. Verified the archived originals against the download receipts. The contributor confirmed the subject index as the source."
       }
+    },
+    "NVO": {
+      "https://github.com/ivandavidov/nvo/blob/main/data/mon/exam-tests.csv": {
+        "date": "2026-12-30",
+        "status": "checked",
+        "lastSuccess": "2026-12-30",
+        "note": "ivandavidov/nvo at 1d6333cd08e0b07d4c15dd1445f8c1ae991a8515. 60 BEL links, 0 revised.",
+        "sha256": "2637dae33ea1b2f8d226b7225d47e2b676ae57b9c8e7199ceb2ab15095a439ba"
+      }
+    },
+    "DZI": {
+      "https://github.com/ivandavidov/nvo/blob/main/data/mon/exam-tests.csv": {
+        "date": "2026-12-30",
+        "status": "checked",
+        "lastSuccess": "2026-12-30",
+        "note": "ivandavidov/nvo at 1d6333cd08e0b07d4c15dd1445f8c1ae991a8515. 46 BEL links, 0 revised.",
+        "sha256": "2637dae33ea1b2f8d226b7225d47e2b676ae57b9c8e7199ceb2ab15095a439ba"
+      }
     }
   },
   "latest": {
@@ -170,6 +188,18 @@
       "url": "https://www.mon.bg/dyasno-menyu/olimpiadi-i-sastezaniya/izpitni-materiali-i-resheniya/arhiv-izpitni-materiali-i-resheniya-po-predmeti-za-olimpiadi-i-natsionalni-sastezaniya/balgarski-ezik-i-literatura/",
       "nextCheck": "2027-01-05",
       "note": "The 11 supplied tests each have 60 positions. Seek keys for Burgas and Plovdiv and clarification of the 2011 regional 1/2 marking notation. Check for additional editions or corrections."
+    },
+    "DZI": {
+      "series": "DZI",
+      "url": "https://github.com/ivandavidov/nvo/blob/main/data/mon/exam-tests.csv",
+      "nextCheck": "2027-06-01",
+      "note": "Review the shared catalogue after the next sitting. Keep both grade 12 sessions separate from trial and specimen papers."
+    },
+    "NVO": {
+      "series": "NVO",
+      "url": "https://github.com/ivandavidov/nvo/blob/main/data/mon/exam-tests.csv",
+      "nextCheck": "2027-06-01",
+      "note": "Check the shared catalogue for new sittings and models. Keep examples separate from actual examinations and verify any replacements against the original."
     }
   },
   "queue": {
@@ -266,6 +296,50 @@
           "status": "missing-passage",
           "reason": "The grade 7 retelling names „Първият лов на баща ми“ by Дамян Калфов and says every participant receives the text. The linked Word file contains only the task and this note.",
           "next": "Find the exact organizer-supplied version of the passage and compare its boundaries with the grade 7 instructions."
+        }
+      ]
+    },
+    "NVO-2013-MAIN-4": {
+      "paperId": "NVO-2013-MAIN-4",
+      "series": "NVO",
+      "collectionIds": [
+        4
+      ],
+      "round": "MAIN",
+      "period": "09 май 2013 г.",
+      "url": "https://www.mon.bg/nfs/2018/01/2013_05_09_vo4kl_bel.pdf",
+      "status": "reviewed",
+      "pending": [
+        "dictation"
+      ],
+      "positions": [
+        {
+          "position": "dictation",
+          "status": "missing-passage",
+          "reason": "The unnumbered dictation instruction is printed on p. 1. No dictation script appears in the three-page paper.",
+          "next": "Find the official script for 9 May 2013. Keep the 2012/13 sample separate."
+        }
+      ]
+    },
+    "NVO-2021-MAIN-4": {
+      "paperId": "NVO-2021-MAIN-4",
+      "series": "NVO",
+      "collectionIds": [
+        4
+      ],
+      "round": "MAIN",
+      "period": "27 май 2021 г.",
+      "url": "https://www.mon.bg/nfs/2021/05/nvo_4kls-bel_270521.pdf",
+      "status": "reviewed",
+      "pending": [
+        "dictation"
+      ],
+      "positions": [
+        {
+          "position": "dictation",
+          "status": "missing-passage",
+          "reason": "The unnumbered dictation on p. 1 has a seven-part, 12-point rubric on p. 6. The PDF contains neither the script nor a recording.",
+          "next": "Locate the official dictation text or recording for 27 May 2021 and verify it against the seven criteria on p. 6."
         }
       ]
     }
@@ -1052,6 +1126,606 @@
       "url": "https://www.edu.10knigi.org/testove-i-temi-2019-2010/%D0%A2%D0%B5%D0%BC%D0%B0%2012%20%D0%BA%D0%BB%D0%B0%D1%81.docx",
       "date": "2026-12-30",
       "sha256": "66c451d202d0265d24c23663fc619ff366b4b51c26b2e996a90960bc5687dc48"
+    },
+    {
+      "series": "NVO",
+      "url": "https://www.mon.bg/nfs/2026/09/nvo_4kl_bel_model-2026-rr-21092026.pdf",
+      "date": "2026-12-30",
+      "sha256": "539fc80382c6c8ef0ad10cd3d435eeeadf9eddf5fca958d4a1af63e8a15b7e9c"
+    },
+    {
+      "series": "NVO",
+      "url": "https://www.mon.bg/nfs/2026/09/7klas-bel-model-nvo_2027-21092026.pdf",
+      "date": "2026-12-30",
+      "sha256": "bb74c22832571353c317633c8f6c2b44b00890c12ed749368d557275137fb63c"
+    },
+    {
+      "series": "NVO",
+      "url": "https://www.mon.bg/nfs/2026/09/10.-klas-bel-model-nvo-2027.pdf",
+      "date": "2026-12-30",
+      "sha256": "9f57b9eeb46f488fc3b512becb1334f848bb69b2e7027e69a80dc30dbcb35a5e"
+    },
+    {
+      "series": "NVO",
+      "url": "https://www.mon.bg/nfs/2026/06/4nvo26_bel_03062026.pdf",
+      "date": "2026-12-30",
+      "sha256": "2488b249e2fd96a26250981d7e1461554864357bc485a13f9479bf16702ae30e"
+    },
+    {
+      "series": "NVO",
+      "url": "https://www.mon.bg/nfs/2026/06/nvo26_bel_7klas-otgovori_17062026.pdf",
+      "date": "2026-12-30",
+      "sha256": "d7c4fa11570ad9bc86026d864ead484b18da3025cf4be45439a4e0cf0f37812e"
+    },
+    {
+      "series": "NVO",
+      "url": "https://www.mon.bg/nfs/2026/06/nvo26_bel_10klasotgovori_17062026.pdf",
+      "date": "2026-12-30",
+      "sha256": "81b06cda14cc7ee2fe4f8669407e4b743c26059993df51283252f9d4eafb51ec"
+    },
+    {
+      "series": "NVO",
+      "url": "https://www.mon.bg/nfs/2025/09/model-nvo_4kl_bel-2026_12092025.pdf",
+      "date": "2026-12-30",
+      "sha256": "7161becb412bd46f0353ef88240eb853c10173c6f7c6413646853fa31fe7e5ee"
+    },
+    {
+      "series": "NVO",
+      "url": "https://www.mon.bg/nfs/2025/09/model-nvo_7kl_bel-2026_12092025.pdf",
+      "date": "2026-12-30",
+      "sha256": "078a536b2b5f9b2aae33d6a92eede933021fa2b96bdd1bc42c5e35bf308a13c4"
+    },
+    {
+      "series": "NVO",
+      "url": "https://www.mon.bg/nfs/2025/09/model-nvo_10kl_bel-2026_12092025.pdf",
+      "date": "2026-12-30",
+      "sha256": "abf82911c6f5ee83913f82f86109f180daddf4583516d2095ab09e67d15538dd"
+    },
+    {
+      "series": "DZI",
+      "url": "https://www.mon.bg/nfs/2025/05/dzi-bel_21052025.pdf",
+      "date": "2026-12-30",
+      "sha256": "094bfdfdc7e6c5c4c8d291ad47808c9fb28cf24aa3bce24a89daecee7f1a77a8"
+    },
+    {
+      "series": "NVO",
+      "url": "https://www.mon.bg/nfs/2025/06/nvo4_bel_03062025.pdf",
+      "date": "2026-12-30",
+      "sha256": "7dd06ca3498adc5b8a982fb4654c4fc9a75ad06755ea4685297eb99ee50aa3b6"
+    },
+    {
+      "series": "NVO",
+      "url": "https://www.mon.bg/nfs/2025/06/nvo7-bel_18062025.pdf",
+      "date": "2026-12-30",
+      "sha256": "1f779a79abd02f01d426a123ecf0006327fbae436c10d1500714912544ac8a90"
+    },
+    {
+      "series": "NVO",
+      "url": "https://www.mon.bg/nfs/2025/06/nvo10-bel_13062025.pdf",
+      "date": "2026-12-30",
+      "sha256": "dd04c7c02dbb2df50cba9294d422a398cf3c55e8109351048f28759108d5632d"
+    },
+    {
+      "series": "DZI",
+      "url": "https://www.mon.bg/nfs/2025/08/dzi-bel-22.08.2025-otgovori.pdf",
+      "date": "2026-12-30",
+      "sha256": "3fcc13d9f29c3eddfea4d11e5431b2868139958e498f38e8cee6aa463a729e3a"
+    },
+    {
+      "series": "NVO",
+      "url": "https://www.mon.bg/nfs/2024/09/model-nvo_4kl_bel-2025-24092024.pdf",
+      "date": "2026-12-30",
+      "sha256": "1751fecda7d3385a10a583e53ddb078f1806433713f706e7590d999b3bc07a64"
+    },
+    {
+      "series": "NVO",
+      "url": "https://www.mon.bg/nfs/2024/09/model-nvo_7kl_bel-2025-24092024.pdf",
+      "date": "2026-12-30",
+      "sha256": "f317018283057b7ad2750ace2961aed9df60ef29d5ac0ec5777562073fefb07b"
+    },
+    {
+      "series": "NVO",
+      "url": "https://www.mon.bg/nfs/2024/09/model-nvo_10kl_bel-2025-24092024.pdf",
+      "date": "2026-12-30",
+      "sha256": "de8ad5e61811e93cb8d1130c64c6f4feae7af28e515e2ad14a5d7542efb3f660"
+    },
+    {
+      "series": "DZI",
+      "url": "https://www.mon.bg/nfs/2024/05/dzi-bel_17052024-otgovori.pdf",
+      "date": "2026-12-30",
+      "sha256": "774517d4b8009b78fd08ceb02f12e7d5bf21b6ad7c0eeec33325f5217bbb8cb2"
+    },
+    {
+      "series": "NVO",
+      "url": "https://www.mon.bg/nfs/2024/05/nvo_4kl_bel_27052024.pdf",
+      "date": "2026-12-30",
+      "sha256": "88336a83b0ba23063825473cbff2d6c716595c923f654845658f803107a654b7"
+    },
+    {
+      "series": "NVO",
+      "url": "https://www.mon.bg/nfs/2024/06/nvo_bel-7klotgovori_19062024.pdf",
+      "date": "2026-12-30",
+      "sha256": "ca0e9e9360123d33f0c143f87aff674d0e64d5d49568e0a1c2c007883dcf8ea9"
+    },
+    {
+      "series": "NVO",
+      "url": "https://www.mon.bg/nfs/2024/06/nvo_10kl_bel_10062024.pdf",
+      "date": "2026-12-30",
+      "sha256": "1f5e0d1d136ccc4d41a4d65f3acda54e2f0286d96fec43d3b12b9057b64c99e2"
+    },
+    {
+      "series": "DZI",
+      "url": "https://www.mon.bg/nfs/2024/08/dzi-bel-otgovori-22.08.2024.pdf",
+      "date": "2026-12-30",
+      "sha256": "d45eb48d18c58772fd88133ee88ab5c226fd4c08e6abfe9f28db88829e40e98b"
+    },
+    {
+      "series": "NVO",
+      "url": "https://www.mon.bg/nfs/2023/09/nvo_4kl_bel_model-2024_15092023.pdf",
+      "date": "2026-12-30",
+      "sha256": "5dd8b415579afcec9ca5c5f1f69f01d35fcd9e108314170114261403eb1e6479"
+    },
+    {
+      "series": "NVO",
+      "url": "https://www.mon.bg/nfs/2023/09/nvo_vii_bel_model_2023-24_15092023.pdf",
+      "date": "2026-12-30",
+      "sha256": "2a10fa88039ee5bd10ffa2a4fcd14363d4697f9f11ff08254cd7d122d78f4f12"
+    },
+    {
+      "series": "NVO",
+      "url": "https://www.mon.bg/nfs/2023/09/nvo_x_bel_model_2023-24_15092023.pdf",
+      "date": "2026-12-30",
+      "sha256": "9d44c0f858e35e7e78b5aa39a248ac8a6a1bb1b8f52731ccaaa874bbdbc99f8a"
+    },
+    {
+      "series": "DZI",
+      "url": "https://www.mon.bg/nfs/2023/05/dzi-bel-19052023.pdf",
+      "date": "2026-12-30",
+      "sha256": "10aa8b36212b2108eac59bbe3ce96406914d07363f815155091065acc5cd21a4"
+    },
+    {
+      "series": "NVO",
+      "url": "https://www.mon.bg/nfs/2023/05/nvo_4klas_bel_29052023.pdf",
+      "date": "2026-12-30",
+      "sha256": "5fdbe085759ab2c4d2209610a49e0d2edbe20ee8d356bdd7871ce3a3262bcf93"
+    },
+    {
+      "series": "NVO",
+      "url": "https://www.mon.bg/nfs/2023/06/nvo_bel_7klas_13062023.pdf",
+      "date": "2026-12-30",
+      "sha256": "9c7726aa029b1d9edd453efe86e04393553519c482391bd918528198a3235b64"
+    },
+    {
+      "series": "NVO",
+      "url": "https://www.mon.bg/nfs/2023/06/nvo_bel_10klas_13062023.pdf",
+      "date": "2026-12-30",
+      "sha256": "3883124d2454c07a258d95d8c0a887c09d427c4768b534742ce46bb6ba8fb62a"
+    },
+    {
+      "series": "DZI",
+      "url": "https://www.mon.bg/nfs/2023/08/dzi-bel_240082023+keys.pdf",
+      "date": "2026-12-30",
+      "sha256": "bcc147024d2efe7a3aacbc8298c8545e32eff71de658f86d6e3f03f06ab05e8c"
+    },
+    {
+      "series": "NVO",
+      "url": "https://www.mon.bg/nfs/2022/09/nvo_iv_bel_model_14092022.pdf",
+      "date": "2026-12-30",
+      "sha256": "8d1b96ff2f7e3c20203462ea8d1d4851dd56b6052b26fa95d50878e6b8379243"
+    },
+    {
+      "series": "NVO",
+      "url": "https://www.mon.bg/nfs/2022/09/model-nvo-7kl-bel_14092022.pdf",
+      "date": "2026-12-30",
+      "sha256": "7b99429bc1b385a986d6b8255310b6d1e37765f757d3042bc866b1ae7d1aae88"
+    },
+    {
+      "series": "NVO",
+      "url": "https://www.mon.bg/nfs/2022/09/model-nvo-10kl-bel_14092022.pdf",
+      "date": "2026-12-30",
+      "sha256": "f834c02c98230dd08ae7691eb66b6cbd0ad8c067b467b113c96e37c7ed543608"
+    },
+    {
+      "series": "DZI",
+      "url": "https://www.mon.bg/nfs/2022/05/dzi_bel_18_05_2022.pdf",
+      "date": "2026-12-30",
+      "sha256": "073c8ff13a53b22f34424f27be4401360ba9c304b470e7ba2a8e81d9001ca2b6"
+    },
+    {
+      "series": "NVO",
+      "url": "https://www.mon.bg/nfs/2022/05/nvo_4klas_bel_26052022.pdf",
+      "date": "2026-12-30",
+      "sha256": "aa50bf7207c223149ec5d9bbeeb08db607f58e9e3e1b1f462f70bdf1f5f01a84"
+    },
+    {
+      "series": "NVO",
+      "url": "https://www.mon.bg/nfs/2022/06/7kl_nvo_bel_14062022.pdf",
+      "date": "2026-12-30",
+      "sha256": "6afb6d4e77132b670049322cfee6bc74889eda6dfecf172e59f6202dd0a72ce4"
+    },
+    {
+      "series": "NVO",
+      "url": "https://www.mon.bg/nfs/2022/06/10kl_nvo_bel_14062022.pdf",
+      "date": "2026-12-30",
+      "sha256": "c53b79849bdf107f29231a8fd0ae1894955ee1f6a6e128fba8a6124f1fd9cc54"
+    },
+    {
+      "series": "DZI",
+      "url": "https://www.mon.bg/nfs/2022/08/dzibel-25082022.pdf",
+      "date": "2026-12-30",
+      "sha256": "74330fd3cfacec3204a1a6daff6aed54512b98de38828630729f061c38bccb93"
+    },
+    {
+      "series": "NVO",
+      "url": "https://www.mon.bg/nfs/2021/05/nvo_4kls-bel_270521.pdf",
+      "date": "2026-12-30",
+      "sha256": "d3b753a903778878e223b034f8e1383a0b705ddab7405e4bc2df17cde29c7a11"
+    },
+    {
+      "series": "NVO",
+      "url": "https://www.mon.bg/nfs/2021/06/nvo-bel_7kl_1606201.pdf",
+      "date": "2026-12-30",
+      "sha256": "6c410a8adfb06901fe44873bd8595150a2c2b59ebc98eec5a955cdfdfd675edf"
+    },
+    {
+      "series": "NVO",
+      "url": "https://www.mon.bg/nfs/2021/06/nvo-bel_10kl_1606201.pdf",
+      "date": "2026-12-30",
+      "sha256": "cd03dddef7821c2a0def321e1d863e4cab18fee3c25b168657929ff284482c36"
+    },
+    {
+      "series": "DZI",
+      "url": "https://www.mon.bg/nfs/2021/09/bel_oop_16092021.pdf",
+      "date": "2026-12-30",
+      "sha256": "a1178730e6db0d8a975ed3b878c18edc91b1e2538077655600366a80863816b1"
+    },
+    {
+      "series": "NVO",
+      "url": "https://www.mon.bg/nfs/2019/05/nvo-bel4kl_090519.pdf",
+      "date": "2026-12-30",
+      "sha256": "009494cd36d71e7a53c7c99c300f141b642bb95f97d7d1e674b7195e48ce869c"
+    },
+    {
+      "series": "NVO",
+      "url": "https://www.mon.bg/nfs/2020/06/nvo-viikl-bel_15062020.pdf",
+      "date": "2026-12-30",
+      "sha256": "49249a7dfa4a734354af2c00465bf20dd8b2161976fdf8ccf75dbef1119a9dd5"
+    },
+    {
+      "series": "DZI",
+      "url": "https://www.mon.bg/nfs/2021/09/bel_pp_16092021.pdf",
+      "date": "2026-12-30",
+      "sha256": "e323caf651edf2d6b30c985f9de68333599fb1a5ea262d77b742c2618c78cfd6"
+    },
+    {
+      "series": "NVO",
+      "url": "https://www.mon.bg/nfs/2018/05/nvo4kl_bel_100518.pdf",
+      "date": "2026-12-30",
+      "sha256": "d70a060f31f9d3ce3524353ce77e24f4187c77a72fab1274196ae2caaf191c15"
+    },
+    {
+      "series": "NVO",
+      "url": "https://www.mon.bg/nfs/2019/06/7klas-bel_17062019.pdf",
+      "date": "2026-12-30",
+      "sha256": "33440cae9b061833b47eb11af79fd6b98a782afd82a2edded7543e665c1a27f3"
+    },
+    {
+      "series": "DZI",
+      "url": "https://www.mon.bg/nfs/2021/05/dzi-bel_19052021.pdf",
+      "date": "2026-12-30",
+      "sha256": "45515e678b3499d303bcfb202a612bdf639547d9476f8b4520b02103172403f1"
+    },
+    {
+      "series": "NVO",
+      "url": "https://www.mon.bg/nfs/2018/01/bel4_10052017.pdf",
+      "date": "2026-12-30",
+      "sha256": "54a894788ab4e49734ab5d3f3c1f64bf8e534bde246d11399901fd66827acc70"
+    },
+    {
+      "series": "NVO",
+      "url": "https://www.mon.bg/nfs/2018/05/7kl-bel_210518.pdf",
+      "date": "2026-12-30",
+      "sha256": "6662439f9ef04e2637569972f7f0833053e3fab38356fbdeaa8ca3e4b03ad127"
+    },
+    {
+      "series": "DZI",
+      "url": "https://www.mon.bg/nfs/2021/08/dzi_bel+otgovori.pdf",
+      "date": "2026-12-30",
+      "sha256": "99b4adcb5ea732c5b5c7f95697412110835ed25e28ee3f5ac35f7d49298c4441"
+    },
+    {
+      "series": "NVO",
+      "url": "https://www.mon.bg/nfs/2018/01/vo_4kl_bel_12may2016.pdf",
+      "date": "2026-12-30",
+      "sha256": "24ee1ee196b4aa98cfc6408c01e46f5f2d536ba2016a359ce860ce0ad43c38ff"
+    },
+    {
+      "series": "NVO",
+      "url": "https://www.mon.bg/nfs/2018/01/7kl_bel_19052017.pdf",
+      "date": "2026-12-30",
+      "sha256": "c6bf36695a433b739f62ae7c944dd7c29cd9f9b930ba4920c1fc008f22d61087"
+    },
+    {
+      "series": "DZI",
+      "url": "https://www.mon.bg/nfs/2020/06/bel_1-vi-2020.pdf",
+      "date": "2026-12-30",
+      "sha256": "05be36d3180f0e3d0b02ccfa17e38af2bfb2cd12723594190cdc1f1f30394e4d"
+    },
+    {
+      "series": "NVO",
+      "url": "https://www.mon.bg/nfs/2018/01/bel_vo_4kl_07.05.2015.pdf",
+      "date": "2026-12-30",
+      "sha256": "27a03c8effde5ad9affeb2492c7b3452881186090b8bb32b68ea6a94cb8726f4"
+    },
+    {
+      "series": "NVO",
+      "url": "https://www.mon.bg/nfs/2018/01/vo_7kl_bel_18052016.pdf",
+      "date": "2026-12-30",
+      "sha256": "f536771660b5899e11e53b4fbb758d490ddef1941b7b91a644e54ae17110dd7e"
+    },
+    {
+      "series": "DZI",
+      "url": "https://www.mon.bg/nfs/2020/08/dzi-bel-27avgust2020.pdf",
+      "date": "2026-12-30",
+      "sha256": "4d98840f13ccd1a23e549a6df3d964ef076ef3f04f41cf7f393af98f99b48b50"
+    },
+    {
+      "series": "NVO",
+      "url": "https://www.mon.bg/nfs/2018/01/2013_14_bel_4klas.pdf",
+      "date": "2026-12-30",
+      "sha256": "1dd296cdaed7b4d2dcdbe46973f8311fb697d45ddad46d7e015919e32b25789f"
+    },
+    {
+      "series": "NVO",
+      "url": "https://www.mon.bg/nfs/2018/01/primerni_zadachi_bel_nvo_10.08.2015.pdf",
+      "date": "2026-12-30",
+      "sha256": "e5ec0b5b2fe552544f42e8c05fbaf458501e028291fc5a879fda4d46dc6bb64b"
+    },
+    {
+      "series": "DZI",
+      "url": "https://www.mon.bg/nfs/2019/05/bel_21052019+key.pdf",
+      "date": "2026-12-30",
+      "sha256": "1f38a5d886c542d561387736b05dad7a2c3c7a79b17e2a41bf473e20723da507"
+    },
+    {
+      "series": "NVO",
+      "url": "https://www.mon.bg/nfs/2018/01/2013_05_09_vo4kl_bel.pdf",
+      "date": "2026-12-30",
+      "sha256": "92893adddfb4a314d527fb9d28c94dc7811e96a07295cc43eb0eadff84ceac2c"
+    },
+    {
+      "series": "NVO",
+      "url": "https://www.mon.bg/nfs/2018/01/bel_7kl_20.05.2015.pdf",
+      "date": "2026-12-30",
+      "sha256": "9c47f3642bc8e4c9e4acadd05dcd3fa068f8c125f6d07c5c4d124d8fd789a6e5"
+    },
+    {
+      "series": "DZI",
+      "url": "https://www.mon.bg/nfs/2019/08/dzi-bel_avgust_2019.pdf",
+      "date": "2026-12-30",
+      "sha256": "62099b5fc2e655f52cee0f82ea4e7b23c9092a590f8ec586aba6d19812faf836"
+    },
+    {
+      "series": "NVO",
+      "url": "https://www.mon.bg/nfs/2018/01/img_28_09_12_bel.pdf",
+      "date": "2026-12-30",
+      "sha256": "91e6787e3eb336c0f0bc23a68c0f89c79c1c6ad75cc2974d804ce57470a25ff6"
+    },
+    {
+      "series": "NVO",
+      "url": "https://www.mon.bg/nfs/2018/01/nvo_7klas_bel_21_05_2014.pdf",
+      "date": "2026-12-30",
+      "sha256": "d258e4b29b1123b5f728be1e70a540e281d1df5128f87d88aa22b10f748102ad"
+    },
+    {
+      "series": "DZI",
+      "url": "https://www.mon.bg/nfs/2018/05/dzibel_210518.pdf",
+      "date": "2026-12-30",
+      "sha256": "985d93e0260ca6bd497d7bcc474804bfada6d91bdef926ce95c92d7a6da5f7cc"
+    },
+    {
+      "series": "NVO",
+      "url": "https://www.mon.bg/nfs/2018/01/2012_bel_vo_4kl.pdf",
+      "date": "2026-12-30",
+      "sha256": "ff380361030a822c71e22ed128041bf15feab64f65da9dc8f6d8db5ae9c59e9b"
+    },
+    {
+      "series": "NVO",
+      "url": "https://www.mon.bg/nfs/2018/01/bel_7klas_21_05_2013.pdf",
+      "date": "2026-12-30",
+      "sha256": "93ebdba81e7e2807d87770dec6ea3b7ceceefb08bdd25495dc558610c4e5e911"
+    },
+    {
+      "series": "DZI",
+      "url": "https://www.mon.bg/nfs/2018/08/dzibel_280818.pdf",
+      "date": "2026-12-30",
+      "sha256": "d8c6e6e86775be003b71bef0a9f50974224053ff32240566853e4db3bdcfe1eb"
+    },
+    {
+      "series": "NVO",
+      "url": "https://www.mon.bg/nfs/2018/01/2011_bel_4kl.pdf",
+      "date": "2026-12-30",
+      "sha256": "684c67af0f68e491e35c5e30e5195a93cd9308beeab5e05e0182080da5bcd8e3"
+    },
+    {
+      "series": "NVO",
+      "url": "https://www.mon.bg/nfs/2018/01/2012_bel_21_mai_7kl.pdf",
+      "date": "2026-12-30",
+      "sha256": "46a3e9a46bd70685ac93dda564efa03e64a73177c70abece9b873c7c21200610"
+    },
+    {
+      "series": "DZI",
+      "url": "https://www.mon.bg/nfs/2018/01/dzi_bel_19052017.pdf",
+      "date": "2026-12-30",
+      "sha256": "68839bbf71bab63b402a057a20ea7e2c228d17f288b70786561f55f78bd4243c"
+    },
+    {
+      "series": "NVO",
+      "url": "https://www.mon.bg/nfs/2018/01/bel_4_kl_10_maj_2010_test_klyuchove.pdf",
+      "date": "2026-12-30",
+      "sha256": "e4406753298d5a8abedd9f16df70eeb0989ce3650a85827e066290412fe93d92"
+    },
+    {
+      "series": "NVO",
+      "url": "https://www.mon.bg/nfs/2018/01/test_bel_7kl_26may2011.pdf",
+      "date": "2026-12-30",
+      "sha256": "aa58331f2fd5ad4c419af64dc11f1f3b799e57fcc1946163800cea9c61c7877e"
+    },
+    {
+      "series": "DZI",
+      "url": "https://www.mon.bg/nfs/2018/01/dzi_bel_28082017.pdf",
+      "date": "2026-12-30",
+      "sha256": "7109377e681a93b1a21d9e1bd979600ab3eb1e6b3fb0d3909800d731bbb6d24a"
+    },
+    {
+      "series": "NVO",
+      "url": "https://www.mon.bg/nfs/2018/01/09_05_11_bel_test_4kl.pdf",
+      "date": "2026-12-30",
+      "sha256": "513934521e8fdbc71f14b6c586d7c6e14a35fb5dadacd7ae5dd369374a94a4fc"
+    },
+    {
+      "series": "NVO",
+      "url": "https://www.mon.bg/nfs/2018/01/7kl_bel_27may2010_key.pdf",
+      "date": "2026-12-30",
+      "sha256": "f5ed95ed82a09623ca44d0b202f783f19dc9fe82f5fb62843fccc76b40d5d3b3"
+    },
+    {
+      "series": "DZI",
+      "url": "https://www.mon.bg/nfs/2018/01/zdzi_bel_18052016.pdf",
+      "date": "2026-12-30",
+      "sha256": "397b5cd68b0cd03094b9408a9bfb184c63287eb8e5433896c99a9ef9283fea72"
+    },
+    {
+      "series": "NVO",
+      "url": "https://www.mon.bg/nfs/2018/01/4kl_bel_test_2008.pdf",
+      "date": "2026-12-30",
+      "sha256": "f094dfe046ed6d535f5c406789d1a66c85c255c8ced6caf1188277fdc9353894"
+    },
+    {
+      "series": "NVO",
+      "url": "https://www.mon.bg/nfs/2018/01/test_bel_2010_2011.pdf",
+      "date": "2026-12-30",
+      "sha256": "c76705ac8636a09b098d54596aeef2c8b047d0e023e5e7df0d6b3661a53e2d42"
+    },
+    {
+      "series": "DZI",
+      "url": "https://www.mon.bg/nfs/2018/01/dzi_bel_29082016_.pdf",
+      "date": "2026-12-30",
+      "sha256": "c4f3bcdcd2f63bc6adf88cf1402d426e152579b26b58edd9816d20804347285d"
+    },
+    {
+      "series": "NVO",
+      "url": "https://www.mon.bg/nfs/2018/01/test_answers_bel_4kl_2007.pdf",
+      "date": "2026-12-30",
+      "sha256": "5f542b2254563212123906afc17c3949c32a95545c5f13d598b5efb2b967bde3"
+    },
+    {
+      "series": "DZI",
+      "url": "https://www.mon.bg/nfs/2018/01/dzi_bel_1vi_modul.pdf",
+      "date": "2026-12-30",
+      "sha256": "f9b5ae77b5a75ac71dad8c801cfaa05f1e3f36810f2091240825fa2328693f84"
+    },
+    {
+      "series": "DZI",
+      "url": "https://www.mon.bg/nfs/2018/01/dzi_bel_2ri_modul.pdf",
+      "date": "2026-12-30",
+      "sha256": "380b205f0ed897a0512a70f3f3d36f5221d39c6708b75cd1b5225937cebad0f1"
+    },
+    {
+      "series": "DZI",
+      "url": "https://www.mon.bg/nfs/2018/01/dzi_bel_3ti_modul.pdf",
+      "date": "2026-12-30",
+      "sha256": "f38efe66e5c515c2d4040adc3cbf7d2d2709e83a0da48df4c4e4631a112d80e3"
+    },
+    {
+      "series": "DZI",
+      "url": "https://www.mon.bg/nfs/2018/01/dzi_bel_29082016_key.pdf",
+      "date": "2026-12-30",
+      "sha256": "1b156d26b3bee951e9b6e697216a03604d7467c9807d2001991ab25a35acad35"
+    },
+    {
+      "series": "DZI",
+      "url": "https://www.mon.bg/nfs/2018/01/bel_dzi_05.2015.pdf",
+      "date": "2026-12-30",
+      "sha256": "9fd7da8328f5f894c031d3217f19bc8b263e2fd27464810f67d6147095670cf2"
+    },
+    {
+      "series": "DZI",
+      "url": "https://www.mon.bg/nfs/2018/01/bel_dzi_27.08.2015.pdf",
+      "date": "2026-12-30",
+      "sha256": "b150f85586f908eda1532237cd176efeb8d433d21e19db6b7e3e769607c5de64"
+    },
+    {
+      "series": "DZI",
+      "url": "https://www.mon.bg/nfs/2018/01/dzi_bel_21_05_2014.pdf",
+      "date": "2026-12-30",
+      "sha256": "8031c8702f2dadec454847480257d02e21048356eb0034702bac075a7aa12cc2"
+    },
+    {
+      "series": "DZI",
+      "url": "https://www.mon.bg/nfs/2018/01/13_05_21_dzi_bel.pdf",
+      "date": "2026-12-30",
+      "sha256": "19aadcb2969fc3c27a8d7cb4357c140acc79fe743d6f785dd078d2e9baf401b2"
+    },
+    {
+      "series": "DZI",
+      "url": "https://www.mon.bg/nfs/2018/01/2012_bel_21_mai.pdf",
+      "date": "2026-12-30",
+      "sha256": "334de6050dffe41d047bb2ed8a36d35fc3d93a97fcaafc4a6dffb88473ab81fa"
+    },
+    {
+      "series": "DZI",
+      "url": "https://www.mon.bg/nfs/2018/01/2012_08_30_dzi_bel_.pdf",
+      "date": "2026-12-30",
+      "sha256": "d92939043cb6e01ef88c0b1503b1a8339249694280286f93a2cf1eb417034069"
+    },
+    {
+      "series": "DZI",
+      "url": "https://www.mon.bg/nfs/2018/01/primeren_test_bel_2011_2012.pdf",
+      "date": "2026-12-30",
+      "sha256": "040217a7f172ee2babfa1428191c1096bb57f65894e238b2aab62946fde25925"
+    },
+    {
+      "series": "DZI",
+      "url": "https://www.mon.bg/nfs/2018/01/dzi_bel_17mai_2011.pdf",
+      "date": "2026-12-30",
+      "sha256": "775e1e1d0acc1121118e16980ba0404d08a0ce3159f0f7a99db31617922935a2"
+    },
+    {
+      "series": "DZI",
+      "url": "https://www.mon.bg/nfs/2018/01/2011_bel.pdf",
+      "date": "2026-12-30",
+      "sha256": "273fcc83ed27059f4f42046c512acbdb84e71f47c0f828b3f4c0ba4c0c12f764"
+    },
+    {
+      "series": "DZI",
+      "url": "https://www.mon.bg/nfs/2018/01/2_bel_dzi_14_may_2010_key.pdf",
+      "date": "2026-12-30",
+      "sha256": "da67abf4f46d351ca601a83a62dc1baedd12bbbaf668316d2daa1d81c1bff78b"
+    },
+    {
+      "series": "DZI",
+      "url": "https://www.mon.bg/nfs/2018/01/2010_sept_bel_var2_dzi.pdf",
+      "date": "2026-12-30",
+      "sha256": "6cd3debed8cf7592192f8c33eb3dd2ea96c2c9060d0b8b9b1a6fd945d4876c54"
+    },
+    {
+      "series": "DZI",
+      "url": "https://www.mon.bg/nfs/2018/01/09_08_31_dzi_bel.pdf",
+      "date": "2026-12-30",
+      "sha256": "295873df374e356c66851e208b0c1004d82dd12b269153a4588010502a3f059b"
+    },
+    {
+      "series": "DZI",
+      "url": "https://www.mon.bg/nfs/2018/01/bel.pdf",
+      "date": "2026-12-30",
+      "sha256": "b300768eb085431bb0b91cb22f1958a6fadd29e604f69ddb1b740eca0082dc82"
+    },
+    {
+      "series": "DZI",
+      "url": "https://www.mon.bg/nfs/2018/01/answers_bel.pdf",
+      "date": "2026-12-30",
+      "sha256": "16e632ac3c9126f81ac74a8448bcd5a33f6415f0bade4b882708cd0b6aec745f"
     }
   ]
 }

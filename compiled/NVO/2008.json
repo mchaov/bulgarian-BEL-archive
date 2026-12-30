@@ -1,0 +1,1302 @@
+{
+  "$schema": "../../schemas/edition.schema.json",
+  "version": 1,
+  "language": "bg",
+  "competitionId": "NVO",
+  "year": 2008,
+  "materials": [
+    {
+      "id": "NVO-2008-MAIN-4-teacher",
+      "text": "ИНСТРУКЦИЯ ЗА УЧИТЕЛЯ, КОЙТО ЧЕТЕ ДИКТОВКАТА\nУважаеми колега,\nСлед като получите от квестора текста за диктовката, прочетете го на учениците без коментар. Четете отчетливо и с нормалното за възможностите на класа темпо.\nСлед първия прочит на текста продиктувайте всяко изречение по смислови части.\nКогато учениците са записали целия текст, прочетете го отново, за да може всеки да си направи проверка.\nПожелайте успех на учениците си!",
+      "documentId": "f094dfe046ed6d535f5c406789d1a66c85c255c8ced6caf1188277fdc9353894",
+      "pages": [
+        3
+      ]
+    },
+    {
+      "id": "NVO-2008-MAIN-4-dictation",
+      "text": "Костенурка и заек спорели кой е по-бърз. Решили да се състезават. Те определили мястото и разстоянието и се разделили. Заекът се осланял на вродената си пъргавина и не се постарал да бяга бързо, а легнал край пътя и заспал. Костенурката била наясно, че се движи бавно, затова тичала без почивка. Така надминала спящия заек и победила.",
+      "documentId": "f094dfe046ed6d535f5c406789d1a66c85c255c8ced6caf1188277fdc9353894",
+      "pages": [
+        3
+      ],
+      "images": [
+        "nvo-2008-main-4-page-p3.png"
+      ]
+    },
+    {
+      "id": "NVO-2008-MAIN-4-instructions",
+      "text": "Прочети внимателно всеки въпрос. Отговори, като оградиш с кръгче само правилния отговор!",
+      "documentId": "f094dfe046ed6d535f5c406789d1a66c85c255c8ced6caf1188277fdc9353894",
+      "pages": [
+        1
+      ]
+    }
+  ],
+  "problems": [
+    {
+      "id": "NVO-2008-MAIN-4-dictation",
+      "title": "Диктовка за състезанието на костенурката и заека",
+      "skills": [
+        "spelling",
+        "punctuation"
+      ],
+      "statement": "Слушай внимателно текста и го запиши под диктовка.",
+      "responseType": "extended",
+      "images": [
+        "nvo-2008-main-4-page-p1.png"
+      ],
+      "materialIds": [
+        "NVO-2008-MAIN-4-teacher",
+        "NVO-2008-MAIN-4-dictation"
+      ]
+    },
+    {
+      "id": "NVO-2008-MAIN-4-01",
+      "title": "Заглавие на баснята",
+      "skills": [
+        "reading"
+      ],
+      "statement": "Кое е най-подходящото заглавие на текста?",
+      "responseType": "choice",
+      "images": [
+        "nvo-2008-main-4-page-p1.png"
+      ],
+      "materialIds": [
+        "NVO-2008-MAIN-4-dictation",
+        "NVO-2008-MAIN-4-instructions"
+      ],
+      "choices": [
+        {
+          "label": "а",
+          "text": "Костенурката и заекът"
+        },
+        {
+          "label": "б",
+          "text": "На разходка"
+        },
+        {
+          "label": "в",
+          "text": "Костенурката"
+        }
+      ]
+    },
+    {
+      "id": "NVO-2008-MAIN-4-02",
+      "title": "Вид на текста в баснята",
+      "skills": [
+        "reading",
+        "genres"
+      ],
+      "statement": "Какво преобладава в баснята?",
+      "responseType": "choice",
+      "images": [
+        "nvo-2008-main-4-page-p1.png"
+      ],
+      "materialIds": [
+        "NVO-2008-MAIN-4-dictation",
+        "NVO-2008-MAIN-4-instructions"
+      ],
+      "choices": [
+        {
+          "label": "а",
+          "text": "разсъждение"
+        },
+        {
+          "label": "б",
+          "text": "описание"
+        },
+        {
+          "label": "в",
+          "text": "повествование"
+        }
+      ]
+    },
+    {
+      "id": "NVO-2008-MAIN-4-03",
+      "title": "Значение на „пъргавина“",
+      "skills": [
+        "reading",
+        "vocabulary"
+      ],
+      "statement": "Какво е значението на думата пъргавина в текста?",
+      "responseType": "choice",
+      "images": [
+        "nvo-2008-main-4-page-p1.png"
+      ],
+      "materialIds": [
+        "NVO-2008-MAIN-4-dictation",
+        "NVO-2008-MAIN-4-instructions"
+      ],
+      "choices": [
+        {
+          "label": "а",
+          "text": "работливост"
+        },
+        {
+          "label": "б",
+          "text": "спешност"
+        },
+        {
+          "label": "в",
+          "text": "бързина"
+        }
+      ]
+    },
+    {
+      "id": "NVO-2008-MAIN-4-04",
+      "title": "Синоним на „определили“",
+      "skills": [
+        "reading",
+        "vocabulary"
+      ],
+      "statement": "Коя от изброените думи е синоним на определили?",
+      "responseType": "choice",
+      "images": [
+        "nvo-2008-main-4-page-p1.png"
+      ],
+      "materialIds": [
+        "NVO-2008-MAIN-4-dictation",
+        "NVO-2008-MAIN-4-instructions"
+      ],
+      "choices": [
+        {
+          "label": "а",
+          "text": "обсъждали"
+        },
+        {
+          "label": "б",
+          "text": "уточнили"
+        },
+        {
+          "label": "в",
+          "text": "обяснили"
+        }
+      ]
+    },
+    {
+      "id": "NVO-2008-MAIN-4-05",
+      "title": "Поуката от баснята",
+      "skills": [
+        "reading",
+        "interpretation"
+      ],
+      "statement": "Кое от изреченията най-точно изразява поуката от баснята?",
+      "responseType": "choice",
+      "images": [
+        "nvo-2008-main-4-page-p1.png"
+      ],
+      "materialIds": [
+        "NVO-2008-MAIN-4-dictation",
+        "NVO-2008-MAIN-4-instructions"
+      ],
+      "choices": [
+        {
+          "label": "а",
+          "text": "Човек може да постигне всичко, като разчита само на възможностите си."
+        },
+        {
+          "label": "б",
+          "text": "Често с труда си човек побеждава този, който разчита само на природните си дарби."
+        },
+        {
+          "label": "в",
+          "text": "Човек може винаги да побеждава, ако разчита на силата и бързината си."
+        }
+      ]
+    },
+    {
+      "id": "NVO-2008-MAIN-4-06",
+      "title": "Антоним на „висок“",
+      "skills": [
+        "vocabulary"
+      ],
+      "statement": "Коя дума е антоним на думата висок?",
+      "responseType": "choice",
+      "images": [
+        "nvo-2008-main-4-page-p2.png"
+      ],
+      "materialIds": [
+        "NVO-2008-MAIN-4-instructions"
+      ],
+      "choices": [
+        {
+          "label": "а",
+          "text": "дребен"
+        },
+        {
+          "label": "б",
+          "text": "слаб"
+        },
+        {
+          "label": "в",
+          "text": "нисък"
+        }
+      ]
+    },
+    {
+      "id": "NVO-2008-MAIN-4-07",
+      "title": "Употреба на дума в преносно значение",
+      "skills": [
+        "vocabulary"
+      ],
+      "statement": "В кое изречение има дума, употребена в преносно значение?",
+      "responseType": "choice",
+      "images": [
+        "nvo-2008-main-4-page-p2.png"
+      ],
+      "materialIds": [
+        "NVO-2008-MAIN-4-instructions"
+      ],
+      "choices": [
+        {
+          "label": "а",
+          "text": "Майката нежно се усмихна на чедото си."
+        },
+        {
+          "label": "б",
+          "text": "Слънцето се подаде иззад облаците и се усмихна."
+        },
+        {
+          "label": "в",
+          "text": "Учителят се усмихна на децата в класната стая."
+        }
+      ]
+    },
+    {
+      "id": "NVO-2008-MAIN-4-08",
+      "title": "Ред с глаголи",
+      "skills": [
+        "morphology"
+      ],
+      "statement": "В кой ред всички думи са глаголи?",
+      "responseType": "choice",
+      "images": [
+        "nvo-2008-main-4-page-p2.png"
+      ],
+      "materialIds": [
+        "NVO-2008-MAIN-4-instructions"
+      ],
+      "choices": [
+        {
+          "label": "а",
+          "text": "писаха, пиша, писател"
+        },
+        {
+          "label": "б",
+          "text": "четем, четеше, ще четат"
+        },
+        {
+          "label": "в",
+          "text": "играят, играч, игрище"
+        }
+      ]
+    },
+    {
+      "id": "NVO-2008-MAIN-4-09",
+      "title": "Време на глагола „играя“",
+      "skills": [
+        "morphology"
+      ],
+      "statement": "В кое време е глаголът играя?",
+      "responseType": "choice",
+      "images": [
+        "nvo-2008-main-4-page-p2.png"
+      ],
+      "materialIds": [
+        "NVO-2008-MAIN-4-instructions"
+      ],
+      "choices": [
+        {
+          "label": "а",
+          "text": "сегашно време"
+        },
+        {
+          "label": "б",
+          "text": "минало свършено време"
+        },
+        {
+          "label": "в",
+          "text": "бъдеще време"
+        }
+      ]
+    },
+    {
+      "id": "NVO-2008-MAIN-4-10",
+      "title": "Съществителни имена от женски род",
+      "skills": [
+        "morphology"
+      ],
+      "statement": "В кой ред съществителните имена са от женски род?",
+      "responseType": "choice",
+      "images": [
+        "nvo-2008-main-4-page-p2.png"
+      ],
+      "materialIds": [
+        "NVO-2008-MAIN-4-instructions"
+      ],
+      "choices": [
+        {
+          "label": "а",
+          "text": "картина, изложба, библиотека"
+        },
+        {
+          "label": "б",
+          "text": "баща, поставка, слънце"
+        },
+        {
+          "label": "в",
+          "text": "луна, филм, езеро"
+        }
+      ]
+    },
+    {
+      "id": "NVO-2008-MAIN-4-11",
+      "title": "Три сказуеми в изречение",
+      "skills": [
+        "syntax"
+      ],
+      "statement": "В кое изречение има три сказуеми?",
+      "responseType": "choice",
+      "images": [
+        "nvo-2008-main-4-page-p2.png"
+      ],
+      "materialIds": [
+        "NVO-2008-MAIN-4-instructions"
+      ],
+      "choices": [
+        {
+          "label": "а",
+          "text": "Момичето взе книгата, разтвори я и зачете приказката."
+        },
+        {
+          "label": "б",
+          "text": "Режисьорът на филма и операторът разговаряха с актьорите."
+        },
+        {
+          "label": "в",
+          "text": "Старецът се умори и спря за кратка почивка."
+        }
+      ]
+    },
+    {
+      "id": "NVO-2008-MAIN-4-12",
+      "title": "Просто изречение",
+      "skills": [
+        "syntax"
+      ],
+      "statement": "Кое от изреченията е просто?",
+      "responseType": "choice",
+      "images": [
+        "nvo-2008-main-4-page-p2.png"
+      ],
+      "materialIds": [
+        "NVO-2008-MAIN-4-instructions"
+      ],
+      "choices": [
+        {
+          "label": "а",
+          "text": "Щом звънецът иззвъня, училищният двор се изпълни с весели деца."
+        },
+        {
+          "label": "б",
+          "text": "Заекът се стресна от шума на счупеното клонче и побягна."
+        },
+        {
+          "label": "в",
+          "text": "През деня зимната пързалка се огласяше от весел детски смях."
+        }
+      ]
+    },
+    {
+      "id": "NVO-2008-MAIN-4-13",
+      "title": "Знак в края на изречението за уплахата",
+      "skills": [
+        "punctuation"
+      ],
+      "statement": "С какъв препинателен знак трябва да завърши изречението?\nУх, колко ме стресна",
+      "responseType": "choice",
+      "images": [
+        "nvo-2008-main-4-page-p2.png"
+      ],
+      "materialIds": [
+        "NVO-2008-MAIN-4-instructions"
+      ],
+      "choices": [
+        {
+          "label": "а",
+          "text": "точка"
+        },
+        {
+          "label": "б",
+          "text": "въпросителен знак"
+        },
+        {
+          "label": "в",
+          "text": "удивителен знак"
+        }
+      ]
+    },
+    {
+      "id": "NVO-2008-MAIN-4-14",
+      "title": "Жанр на откъса за рибаря",
+      "skills": [
+        "genres"
+      ],
+      "statement": "От какво литературно произведение е откъсът?\n„Имало едно време един рибар. Той имал жена и три деца. Всеки ден рибарят отивал да лови риба…”",
+      "responseType": "choice",
+      "images": [
+        "nvo-2008-main-4-page-p2.png"
+      ],
+      "materialIds": [
+        "NVO-2008-MAIN-4-instructions"
+      ],
+      "choices": [
+        {
+          "label": "а",
+          "text": "приказка"
+        },
+        {
+          "label": "б",
+          "text": "стихотворение"
+        },
+        {
+          "label": "в",
+          "text": "разказ"
+        }
+      ]
+    },
+    {
+      "id": "NVO-2008-MAIN-4-15",
+      "title": "Автор на „Аз съм българче”",
+      "skills": [
+        "literature"
+      ],
+      "statement": "Кой е авторът на стихотворението „Аз съм българче”?",
+      "responseType": "choice",
+      "images": [
+        "nvo-2008-main-4-page-p2.png"
+      ],
+      "materialIds": [
+        "NVO-2008-MAIN-4-instructions"
+      ],
+      "choices": [
+        {
+          "label": "а",
+          "text": "Емилиян Станев"
+        },
+        {
+          "label": "б",
+          "text": "Иван Вазов"
+        },
+        {
+          "label": "в",
+          "text": "Дора Габе"
+        }
+      ]
+    }
+  ],
+  "appearances": [
+    {
+      "paperId": "NVO-2008-MAIN-4",
+      "problemId": "NVO-2008-MAIN-4-dictation",
+      "position": "dictation",
+      "number": "без номер",
+      "primary": true,
+      "citations": [
+        {
+          "url": "https://www.mon.bg/nfs/2018/01/4kl_bel_test_2008.pdf#page=1",
+          "documentId": "f094dfe046ed6d535f5c406789d1a66c85c255c8ced6caf1188277fdc9353894",
+          "pages": [
+            1
+          ],
+          "roles": [
+            "question"
+          ],
+          "label": "НВО по БЕЛ, 4. клас, 2008 г., Диктовка за състезанието на костенурката и заека (без номер), с. 1"
+        },
+        {
+          "url": "https://www.mon.bg/nfs/2018/01/4kl_bel_test_2008.pdf#page=3",
+          "documentId": "f094dfe046ed6d535f5c406789d1a66c85c255c8ced6caf1188277fdc9353894",
+          "pages": [
+            3
+          ],
+          "roles": [
+            "question"
+          ],
+          "label": "НВО по БЕЛ, 4. клас, 2008 г., материали към Диктовка за състезанието на костенурката и заека (без номер), с. 3"
+        },
+        {
+          "url": "https://www.mon.bg/nfs/2018/01/4kl_bel_test_2008.pdf#page=3",
+          "documentId": "f094dfe046ed6d535f5c406789d1a66c85c255c8ced6caf1188277fdc9353894",
+          "pages": [
+            3
+          ],
+          "roles": [
+            "guidance"
+          ],
+          "label": "НВО по БЕЛ, 4. клас, 2008 г., указания за Диктовка за състезанието на костенурката и заека (без номер), с. 3"
+        }
+      ],
+      "assessment": {
+        "basis": "unavailable",
+        "mode": "human-assessment",
+        "note": "The script is on p. 3. The key on p. 4 covers only the numbered questions and gives no dictation criteria or weight.",
+        "missingEvidence": "The script is on p. 3. The key on p. 4 covers only the numbered questions and gives no dictation criteria or weight.",
+        "checkedUrls": [
+          "https://www.mon.bg/nfs/2018/01/4kl_bel_test_2008.pdf"
+        ]
+      }
+    },
+    {
+      "paperId": "NVO-2008-MAIN-4",
+      "problemId": "NVO-2008-MAIN-4-01",
+      "position": "1",
+      "number": "1",
+      "primary": true,
+      "citations": [
+        {
+          "url": "https://www.mon.bg/nfs/2018/01/4kl_bel_test_2008.pdf#page=1",
+          "documentId": "f094dfe046ed6d535f5c406789d1a66c85c255c8ced6caf1188277fdc9353894",
+          "pages": [
+            1
+          ],
+          "roles": [
+            "question"
+          ],
+          "label": "НВО по БЕЛ, 4. клас, 2008 г., №1, с. 1"
+        },
+        {
+          "url": "https://www.mon.bg/nfs/2018/01/4kl_bel_test_2008.pdf#page=3",
+          "documentId": "f094dfe046ed6d535f5c406789d1a66c85c255c8ced6caf1188277fdc9353894",
+          "pages": [
+            3
+          ],
+          "roles": [
+            "question"
+          ],
+          "label": "НВО по БЕЛ, 4. клас, 2008 г., материали към №1, с. 3"
+        },
+        {
+          "url": "https://www.mon.bg/nfs/2018/01/4kl_bel_test_2008.pdf#page=4",
+          "documentId": "f094dfe046ed6d535f5c406789d1a66c85c255c8ced6caf1188277fdc9353894",
+          "pages": [
+            4
+          ],
+          "roles": [
+            "key"
+          ],
+          "label": "НВО по БЕЛ, 4. клас, 2008 г., ключ за №1, с. 4"
+        }
+      ],
+      "assessment": {
+        "basis": "official-key",
+        "mode": "direct",
+        "answer": "а",
+        "maxPoints": 1,
+        "correctChoice": "а"
+      },
+      "dependsOn": [
+        "dictation"
+      ]
+    },
+    {
+      "paperId": "NVO-2008-MAIN-4",
+      "problemId": "NVO-2008-MAIN-4-02",
+      "position": "2",
+      "number": "2",
+      "primary": true,
+      "citations": [
+        {
+          "url": "https://www.mon.bg/nfs/2018/01/4kl_bel_test_2008.pdf#page=1",
+          "documentId": "f094dfe046ed6d535f5c406789d1a66c85c255c8ced6caf1188277fdc9353894",
+          "pages": [
+            1
+          ],
+          "roles": [
+            "question"
+          ],
+          "label": "НВО по БЕЛ, 4. клас, 2008 г., №2, с. 1"
+        },
+        {
+          "url": "https://www.mon.bg/nfs/2018/01/4kl_bel_test_2008.pdf#page=3",
+          "documentId": "f094dfe046ed6d535f5c406789d1a66c85c255c8ced6caf1188277fdc9353894",
+          "pages": [
+            3
+          ],
+          "roles": [
+            "question"
+          ],
+          "label": "НВО по БЕЛ, 4. клас, 2008 г., материали към №2, с. 3"
+        },
+        {
+          "url": "https://www.mon.bg/nfs/2018/01/4kl_bel_test_2008.pdf#page=4",
+          "documentId": "f094dfe046ed6d535f5c406789d1a66c85c255c8ced6caf1188277fdc9353894",
+          "pages": [
+            4
+          ],
+          "roles": [
+            "key"
+          ],
+          "label": "НВО по БЕЛ, 4. клас, 2008 г., ключ за №2, с. 4"
+        }
+      ],
+      "assessment": {
+        "basis": "official-key",
+        "mode": "direct",
+        "answer": "в",
+        "maxPoints": 1,
+        "correctChoice": "в"
+      },
+      "dependsOn": [
+        "dictation"
+      ]
+    },
+    {
+      "paperId": "NVO-2008-MAIN-4",
+      "problemId": "NVO-2008-MAIN-4-03",
+      "position": "3",
+      "number": "3",
+      "primary": true,
+      "citations": [
+        {
+          "url": "https://www.mon.bg/nfs/2018/01/4kl_bel_test_2008.pdf#page=1",
+          "documentId": "f094dfe046ed6d535f5c406789d1a66c85c255c8ced6caf1188277fdc9353894",
+          "pages": [
+            1
+          ],
+          "roles": [
+            "question"
+          ],
+          "label": "НВО по БЕЛ, 4. клас, 2008 г., №3, с. 1"
+        },
+        {
+          "url": "https://www.mon.bg/nfs/2018/01/4kl_bel_test_2008.pdf#page=3",
+          "documentId": "f094dfe046ed6d535f5c406789d1a66c85c255c8ced6caf1188277fdc9353894",
+          "pages": [
+            3
+          ],
+          "roles": [
+            "question"
+          ],
+          "label": "НВО по БЕЛ, 4. клас, 2008 г., материали към №3, с. 3"
+        },
+        {
+          "url": "https://www.mon.bg/nfs/2018/01/4kl_bel_test_2008.pdf#page=4",
+          "documentId": "f094dfe046ed6d535f5c406789d1a66c85c255c8ced6caf1188277fdc9353894",
+          "pages": [
+            4
+          ],
+          "roles": [
+            "key"
+          ],
+          "label": "НВО по БЕЛ, 4. клас, 2008 г., ключ за №3, с. 4"
+        }
+      ],
+      "assessment": {
+        "basis": "official-key",
+        "mode": "direct",
+        "answer": "в",
+        "maxPoints": 1,
+        "correctChoice": "в"
+      },
+      "dependsOn": [
+        "dictation"
+      ]
+    },
+    {
+      "paperId": "NVO-2008-MAIN-4",
+      "problemId": "NVO-2008-MAIN-4-04",
+      "position": "4",
+      "number": "4",
+      "primary": true,
+      "citations": [
+        {
+          "url": "https://www.mon.bg/nfs/2018/01/4kl_bel_test_2008.pdf#page=1",
+          "documentId": "f094dfe046ed6d535f5c406789d1a66c85c255c8ced6caf1188277fdc9353894",
+          "pages": [
+            1
+          ],
+          "roles": [
+            "question"
+          ],
+          "label": "НВО по БЕЛ, 4. клас, 2008 г., №4, с. 1"
+        },
+        {
+          "url": "https://www.mon.bg/nfs/2018/01/4kl_bel_test_2008.pdf#page=3",
+          "documentId": "f094dfe046ed6d535f5c406789d1a66c85c255c8ced6caf1188277fdc9353894",
+          "pages": [
+            3
+          ],
+          "roles": [
+            "question"
+          ],
+          "label": "НВО по БЕЛ, 4. клас, 2008 г., материали към №4, с. 3"
+        },
+        {
+          "url": "https://www.mon.bg/nfs/2018/01/4kl_bel_test_2008.pdf#page=4",
+          "documentId": "f094dfe046ed6d535f5c406789d1a66c85c255c8ced6caf1188277fdc9353894",
+          "pages": [
+            4
+          ],
+          "roles": [
+            "key"
+          ],
+          "label": "НВО по БЕЛ, 4. клас, 2008 г., ключ за №4, с. 4"
+        }
+      ],
+      "assessment": {
+        "basis": "official-key",
+        "mode": "direct",
+        "answer": "б",
+        "maxPoints": 1,
+        "correctChoice": "б"
+      },
+      "dependsOn": [
+        "dictation"
+      ]
+    },
+    {
+      "paperId": "NVO-2008-MAIN-4",
+      "problemId": "NVO-2008-MAIN-4-05",
+      "position": "5",
+      "number": "5",
+      "primary": true,
+      "citations": [
+        {
+          "url": "https://www.mon.bg/nfs/2018/01/4kl_bel_test_2008.pdf#page=1",
+          "documentId": "f094dfe046ed6d535f5c406789d1a66c85c255c8ced6caf1188277fdc9353894",
+          "pages": [
+            1
+          ],
+          "roles": [
+            "question"
+          ],
+          "label": "НВО по БЕЛ, 4. клас, 2008 г., №5, с. 1"
+        },
+        {
+          "url": "https://www.mon.bg/nfs/2018/01/4kl_bel_test_2008.pdf#page=3",
+          "documentId": "f094dfe046ed6d535f5c406789d1a66c85c255c8ced6caf1188277fdc9353894",
+          "pages": [
+            3
+          ],
+          "roles": [
+            "question"
+          ],
+          "label": "НВО по БЕЛ, 4. клас, 2008 г., материали към №5, с. 3"
+        },
+        {
+          "url": "https://www.mon.bg/nfs/2018/01/4kl_bel_test_2008.pdf#page=4",
+          "documentId": "f094dfe046ed6d535f5c406789d1a66c85c255c8ced6caf1188277fdc9353894",
+          "pages": [
+            4
+          ],
+          "roles": [
+            "key"
+          ],
+          "label": "НВО по БЕЛ, 4. клас, 2008 г., ключ за №5, с. 4"
+        }
+      ],
+      "assessment": {
+        "basis": "official-key",
+        "mode": "direct",
+        "answer": "б",
+        "maxPoints": 1,
+        "correctChoice": "б"
+      },
+      "dependsOn": [
+        "dictation"
+      ]
+    },
+    {
+      "paperId": "NVO-2008-MAIN-4",
+      "problemId": "NVO-2008-MAIN-4-06",
+      "position": "6",
+      "number": "6",
+      "primary": true,
+      "citations": [
+        {
+          "url": "https://www.mon.bg/nfs/2018/01/4kl_bel_test_2008.pdf#page=2",
+          "documentId": "f094dfe046ed6d535f5c406789d1a66c85c255c8ced6caf1188277fdc9353894",
+          "pages": [
+            2
+          ],
+          "roles": [
+            "question"
+          ],
+          "label": "НВО по БЕЛ, 4. клас, 2008 г., №6, с. 2"
+        },
+        {
+          "url": "https://www.mon.bg/nfs/2018/01/4kl_bel_test_2008.pdf#page=1",
+          "documentId": "f094dfe046ed6d535f5c406789d1a66c85c255c8ced6caf1188277fdc9353894",
+          "pages": [
+            1
+          ],
+          "roles": [
+            "question"
+          ],
+          "label": "НВО по БЕЛ, 4. клас, 2008 г., материали към №6, с. 1"
+        },
+        {
+          "url": "https://www.mon.bg/nfs/2018/01/4kl_bel_test_2008.pdf#page=4",
+          "documentId": "f094dfe046ed6d535f5c406789d1a66c85c255c8ced6caf1188277fdc9353894",
+          "pages": [
+            4
+          ],
+          "roles": [
+            "key"
+          ],
+          "label": "НВО по БЕЛ, 4. клас, 2008 г., ключ за №6, с. 4"
+        }
+      ],
+      "assessment": {
+        "basis": "official-key",
+        "mode": "direct",
+        "answer": "в",
+        "maxPoints": 1,
+        "correctChoice": "в"
+      }
+    },
+    {
+      "paperId": "NVO-2008-MAIN-4",
+      "problemId": "NVO-2008-MAIN-4-07",
+      "position": "7",
+      "number": "7",
+      "primary": true,
+      "citations": [
+        {
+          "url": "https://www.mon.bg/nfs/2018/01/4kl_bel_test_2008.pdf#page=2",
+          "documentId": "f094dfe046ed6d535f5c406789d1a66c85c255c8ced6caf1188277fdc9353894",
+          "pages": [
+            2
+          ],
+          "roles": [
+            "question"
+          ],
+          "label": "НВО по БЕЛ, 4. клас, 2008 г., №7, с. 2"
+        },
+        {
+          "url": "https://www.mon.bg/nfs/2018/01/4kl_bel_test_2008.pdf#page=1",
+          "documentId": "f094dfe046ed6d535f5c406789d1a66c85c255c8ced6caf1188277fdc9353894",
+          "pages": [
+            1
+          ],
+          "roles": [
+            "question"
+          ],
+          "label": "НВО по БЕЛ, 4. клас, 2008 г., материали към №7, с. 1"
+        },
+        {
+          "url": "https://www.mon.bg/nfs/2018/01/4kl_bel_test_2008.pdf#page=4",
+          "documentId": "f094dfe046ed6d535f5c406789d1a66c85c255c8ced6caf1188277fdc9353894",
+          "pages": [
+            4
+          ],
+          "roles": [
+            "key"
+          ],
+          "label": "НВО по БЕЛ, 4. клас, 2008 г., ключ за №7, с. 4"
+        }
+      ],
+      "assessment": {
+        "basis": "official-key",
+        "mode": "direct",
+        "answer": "б",
+        "maxPoints": 1,
+        "correctChoice": "б"
+      }
+    },
+    {
+      "paperId": "NVO-2008-MAIN-4",
+      "problemId": "NVO-2008-MAIN-4-08",
+      "position": "8",
+      "number": "8",
+      "primary": true,
+      "citations": [
+        {
+          "url": "https://www.mon.bg/nfs/2018/01/4kl_bel_test_2008.pdf#page=2",
+          "documentId": "f094dfe046ed6d535f5c406789d1a66c85c255c8ced6caf1188277fdc9353894",
+          "pages": [
+            2
+          ],
+          "roles": [
+            "question"
+          ],
+          "label": "НВО по БЕЛ, 4. клас, 2008 г., №8, с. 2"
+        },
+        {
+          "url": "https://www.mon.bg/nfs/2018/01/4kl_bel_test_2008.pdf#page=1",
+          "documentId": "f094dfe046ed6d535f5c406789d1a66c85c255c8ced6caf1188277fdc9353894",
+          "pages": [
+            1
+          ],
+          "roles": [
+            "question"
+          ],
+          "label": "НВО по БЕЛ, 4. клас, 2008 г., материали към №8, с. 1"
+        },
+        {
+          "url": "https://www.mon.bg/nfs/2018/01/4kl_bel_test_2008.pdf#page=4",
+          "documentId": "f094dfe046ed6d535f5c406789d1a66c85c255c8ced6caf1188277fdc9353894",
+          "pages": [
+            4
+          ],
+          "roles": [
+            "key"
+          ],
+          "label": "НВО по БЕЛ, 4. клас, 2008 г., ключ за №8, с. 4"
+        }
+      ],
+      "assessment": {
+        "basis": "official-key",
+        "mode": "direct",
+        "answer": "б",
+        "maxPoints": 1,
+        "correctChoice": "б"
+      }
+    },
+    {
+      "paperId": "NVO-2008-MAIN-4",
+      "problemId": "NVO-2008-MAIN-4-09",
+      "position": "9",
+      "number": "9",
+      "primary": true,
+      "citations": [
+        {
+          "url": "https://www.mon.bg/nfs/2018/01/4kl_bel_test_2008.pdf#page=2",
+          "documentId": "f094dfe046ed6d535f5c406789d1a66c85c255c8ced6caf1188277fdc9353894",
+          "pages": [
+            2
+          ],
+          "roles": [
+            "question"
+          ],
+          "label": "НВО по БЕЛ, 4. клас, 2008 г., №9, с. 2"
+        },
+        {
+          "url": "https://www.mon.bg/nfs/2018/01/4kl_bel_test_2008.pdf#page=1",
+          "documentId": "f094dfe046ed6d535f5c406789d1a66c85c255c8ced6caf1188277fdc9353894",
+          "pages": [
+            1
+          ],
+          "roles": [
+            "question"
+          ],
+          "label": "НВО по БЕЛ, 4. клас, 2008 г., материали към №9, с. 1"
+        },
+        {
+          "url": "https://www.mon.bg/nfs/2018/01/4kl_bel_test_2008.pdf#page=4",
+          "documentId": "f094dfe046ed6d535f5c406789d1a66c85c255c8ced6caf1188277fdc9353894",
+          "pages": [
+            4
+          ],
+          "roles": [
+            "key"
+          ],
+          "label": "НВО по БЕЛ, 4. клас, 2008 г., ключ за №9, с. 4"
+        }
+      ],
+      "assessment": {
+        "basis": "official-key",
+        "mode": "direct",
+        "answer": "а",
+        "maxPoints": 1,
+        "correctChoice": "а"
+      }
+    },
+    {
+      "paperId": "NVO-2008-MAIN-4",
+      "problemId": "NVO-2008-MAIN-4-10",
+      "position": "10",
+      "number": "10",
+      "primary": true,
+      "citations": [
+        {
+          "url": "https://www.mon.bg/nfs/2018/01/4kl_bel_test_2008.pdf#page=2",
+          "documentId": "f094dfe046ed6d535f5c406789d1a66c85c255c8ced6caf1188277fdc9353894",
+          "pages": [
+            2
+          ],
+          "roles": [
+            "question"
+          ],
+          "label": "НВО по БЕЛ, 4. клас, 2008 г., №10, с. 2"
+        },
+        {
+          "url": "https://www.mon.bg/nfs/2018/01/4kl_bel_test_2008.pdf#page=1",
+          "documentId": "f094dfe046ed6d535f5c406789d1a66c85c255c8ced6caf1188277fdc9353894",
+          "pages": [
+            1
+          ],
+          "roles": [
+            "question"
+          ],
+          "label": "НВО по БЕЛ, 4. клас, 2008 г., материали към №10, с. 1"
+        },
+        {
+          "url": "https://www.mon.bg/nfs/2018/01/4kl_bel_test_2008.pdf#page=4",
+          "documentId": "f094dfe046ed6d535f5c406789d1a66c85c255c8ced6caf1188277fdc9353894",
+          "pages": [
+            4
+          ],
+          "roles": [
+            "key"
+          ],
+          "label": "НВО по БЕЛ, 4. клас, 2008 г., ключ за №10, с. 4"
+        }
+      ],
+      "assessment": {
+        "basis": "official-key",
+        "mode": "direct",
+        "answer": "а",
+        "maxPoints": 1,
+        "correctChoice": "а"
+      }
+    },
+    {
+      "paperId": "NVO-2008-MAIN-4",
+      "problemId": "NVO-2008-MAIN-4-11",
+      "position": "11",
+      "number": "11",
+      "primary": true,
+      "citations": [
+        {
+          "url": "https://www.mon.bg/nfs/2018/01/4kl_bel_test_2008.pdf#page=2",
+          "documentId": "f094dfe046ed6d535f5c406789d1a66c85c255c8ced6caf1188277fdc9353894",
+          "pages": [
+            2
+          ],
+          "roles": [
+            "question"
+          ],
+          "label": "НВО по БЕЛ, 4. клас, 2008 г., №11, с. 2"
+        },
+        {
+          "url": "https://www.mon.bg/nfs/2018/01/4kl_bel_test_2008.pdf#page=1",
+          "documentId": "f094dfe046ed6d535f5c406789d1a66c85c255c8ced6caf1188277fdc9353894",
+          "pages": [
+            1
+          ],
+          "roles": [
+            "question"
+          ],
+          "label": "НВО по БЕЛ, 4. клас, 2008 г., материали към №11, с. 1"
+        },
+        {
+          "url": "https://www.mon.bg/nfs/2018/01/4kl_bel_test_2008.pdf#page=4",
+          "documentId": "f094dfe046ed6d535f5c406789d1a66c85c255c8ced6caf1188277fdc9353894",
+          "pages": [
+            4
+          ],
+          "roles": [
+            "key"
+          ],
+          "label": "НВО по БЕЛ, 4. клас, 2008 г., ключ за №11, с. 4"
+        }
+      ],
+      "assessment": {
+        "basis": "official-key",
+        "mode": "direct",
+        "answer": "а",
+        "maxPoints": 1,
+        "correctChoice": "а"
+      }
+    },
+    {
+      "paperId": "NVO-2008-MAIN-4",
+      "problemId": "NVO-2008-MAIN-4-12",
+      "position": "12",
+      "number": "12",
+      "primary": true,
+      "citations": [
+        {
+          "url": "https://www.mon.bg/nfs/2018/01/4kl_bel_test_2008.pdf#page=2",
+          "documentId": "f094dfe046ed6d535f5c406789d1a66c85c255c8ced6caf1188277fdc9353894",
+          "pages": [
+            2
+          ],
+          "roles": [
+            "question"
+          ],
+          "label": "НВО по БЕЛ, 4. клас, 2008 г., №12, с. 2"
+        },
+        {
+          "url": "https://www.mon.bg/nfs/2018/01/4kl_bel_test_2008.pdf#page=1",
+          "documentId": "f094dfe046ed6d535f5c406789d1a66c85c255c8ced6caf1188277fdc9353894",
+          "pages": [
+            1
+          ],
+          "roles": [
+            "question"
+          ],
+          "label": "НВО по БЕЛ, 4. клас, 2008 г., материали към №12, с. 1"
+        },
+        {
+          "url": "https://www.mon.bg/nfs/2018/01/4kl_bel_test_2008.pdf#page=4",
+          "documentId": "f094dfe046ed6d535f5c406789d1a66c85c255c8ced6caf1188277fdc9353894",
+          "pages": [
+            4
+          ],
+          "roles": [
+            "key"
+          ],
+          "label": "НВО по БЕЛ, 4. клас, 2008 г., ключ за №12, с. 4"
+        }
+      ],
+      "assessment": {
+        "basis": "official-key",
+        "mode": "direct",
+        "answer": "в",
+        "maxPoints": 1,
+        "correctChoice": "в"
+      }
+    },
+    {
+      "paperId": "NVO-2008-MAIN-4",
+      "problemId": "NVO-2008-MAIN-4-13",
+      "position": "13",
+      "number": "13",
+      "primary": true,
+      "citations": [
+        {
+          "url": "https://www.mon.bg/nfs/2018/01/4kl_bel_test_2008.pdf#page=2",
+          "documentId": "f094dfe046ed6d535f5c406789d1a66c85c255c8ced6caf1188277fdc9353894",
+          "pages": [
+            2
+          ],
+          "roles": [
+            "question"
+          ],
+          "label": "НВО по БЕЛ, 4. клас, 2008 г., №13, с. 2"
+        },
+        {
+          "url": "https://www.mon.bg/nfs/2018/01/4kl_bel_test_2008.pdf#page=1",
+          "documentId": "f094dfe046ed6d535f5c406789d1a66c85c255c8ced6caf1188277fdc9353894",
+          "pages": [
+            1
+          ],
+          "roles": [
+            "question"
+          ],
+          "label": "НВО по БЕЛ, 4. клас, 2008 г., материали към №13, с. 1"
+        },
+        {
+          "url": "https://www.mon.bg/nfs/2018/01/4kl_bel_test_2008.pdf#page=4",
+          "documentId": "f094dfe046ed6d535f5c406789d1a66c85c255c8ced6caf1188277fdc9353894",
+          "pages": [
+            4
+          ],
+          "roles": [
+            "key"
+          ],
+          "label": "НВО по БЕЛ, 4. клас, 2008 г., ключ за №13, с. 4"
+        }
+      ],
+      "assessment": {
+        "basis": "official-key",
+        "mode": "direct",
+        "answer": "в",
+        "maxPoints": 1,
+        "correctChoice": "в"
+      }
+    },
+    {
+      "paperId": "NVO-2008-MAIN-4",
+      "problemId": "NVO-2008-MAIN-4-14",
+      "position": "14",
+      "number": "14",
+      "primary": true,
+      "citations": [
+        {
+          "url": "https://www.mon.bg/nfs/2018/01/4kl_bel_test_2008.pdf#page=2",
+          "documentId": "f094dfe046ed6d535f5c406789d1a66c85c255c8ced6caf1188277fdc9353894",
+          "pages": [
+            2
+          ],
+          "roles": [
+            "question"
+          ],
+          "label": "НВО по БЕЛ, 4. клас, 2008 г., №14, с. 2"
+        },
+        {
+          "url": "https://www.mon.bg/nfs/2018/01/4kl_bel_test_2008.pdf#page=1",
+          "documentId": "f094dfe046ed6d535f5c406789d1a66c85c255c8ced6caf1188277fdc9353894",
+          "pages": [
+            1
+          ],
+          "roles": [
+            "question"
+          ],
+          "label": "НВО по БЕЛ, 4. клас, 2008 г., материали към №14, с. 1"
+        },
+        {
+          "url": "https://www.mon.bg/nfs/2018/01/4kl_bel_test_2008.pdf#page=4",
+          "documentId": "f094dfe046ed6d535f5c406789d1a66c85c255c8ced6caf1188277fdc9353894",
+          "pages": [
+            4
+          ],
+          "roles": [
+            "key"
+          ],
+          "label": "НВО по БЕЛ, 4. клас, 2008 г., ключ за №14, с. 4"
+        }
+      ],
+      "assessment": {
+        "basis": "official-key",
+        "mode": "direct",
+        "answer": "а",
+        "maxPoints": 1,
+        "correctChoice": "а"
+      }
+    },
+    {
+      "paperId": "NVO-2008-MAIN-4",
+      "problemId": "NVO-2008-MAIN-4-15",
+      "position": "15",
+      "number": "15",
+      "primary": true,
+      "citations": [
+        {
+          "url": "https://www.mon.bg/nfs/2018/01/4kl_bel_test_2008.pdf#page=2",
+          "documentId": "f094dfe046ed6d535f5c406789d1a66c85c255c8ced6caf1188277fdc9353894",
+          "pages": [
+            2
+          ],
+          "roles": [
+            "question"
+          ],
+          "label": "НВО по БЕЛ, 4. клас, 2008 г., №15, с. 2"
+        },
+        {
+          "url": "https://www.mon.bg/nfs/2018/01/4kl_bel_test_2008.pdf#page=1",
+          "documentId": "f094dfe046ed6d535f5c406789d1a66c85c255c8ced6caf1188277fdc9353894",
+          "pages": [
+            1
+          ],
+          "roles": [
+            "question"
+          ],
+          "label": "НВО по БЕЛ, 4. клас, 2008 г., материали към №15, с. 1"
+        },
+        {
+          "url": "https://www.mon.bg/nfs/2018/01/4kl_bel_test_2008.pdf#page=4",
+          "documentId": "f094dfe046ed6d535f5c406789d1a66c85c255c8ced6caf1188277fdc9353894",
+          "pages": [
+            4
+          ],
+          "roles": [
+            "key"
+          ],
+          "label": "НВО по БЕЛ, 4. клас, 2008 г., ключ за №15, с. 4"
+        }
+      ],
+      "assessment": {
+        "basis": "official-key",
+        "mode": "direct",
+        "answer": "б",
+        "maxPoints": 1,
+        "correctChoice": "б"
+      }
+    }
+  ]
+}
