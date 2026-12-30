@@ -1,0 +1,549 @@
+{
+  "$schema": "../../schemas/edition.schema.json",
+  "version": 1,
+  "language": "bg",
+  "competitionId": "OBEL",
+  "year": 2010,
+  "materials": [
+    {
+      "id": "OBEL-2010-REG-5-passage",
+      "documentId": "7b67de4a1eaf91fc97644cf4c044b1872a5e91798dcfca7c33ad046d08006c93",
+      "pages": [
+        2,
+        3,
+        4
+      ],
+      "text": "УРОК\nот\nИВАН ВАЗОВ\nКняжевският трамвай заобиколи с ухораздирателни скърцанета по релсите градинката на стария паметник на царя Освободителя и пак пое правата посока към югозапад.\nПред мене пак се откри във всичката си омайност чудната панорама на зеленото поле, на Витоша, с благородния и мощен израз в кръгозора.\nАз не свалях очи от тая вълшебна гледка, толкова пъти виждана и все тъй нова и драга на душата ми.\nКато един дисонанс в музиката на чувствата, що извикваше българската природа, прозвуча пред мене немски говор. Тогава чак аз обърнах внимание на дружината в открития вагон, която завземаше другите два чина от първия клас, обърнати със седалищата си един към други. На отсамния чин, гърбом към мене, седяха три дами: едната стара, двете млади: сухички, бледни, чернокоси българки, облечени в модни летни премени. Аз ги не познавах, но по изяществото на носията и обноските личаха, че са от доброто общество на столицата.\nНа срещния чин стоеше един млад господин, също изящно облечен, румен, синеок, с руси мустаци. Той беше немец, приятел или сродник някакъв техен, като се съди по близките и дружеските му отношения с тях. От късия му разговор с кондуктора видях, че той говори сносно български. Едно бяло кученце играеше палаво в краката им. Двете млади дами ветрено чуруликаха с кавалера си на немски език и това правеха с явна наслада, мятайки дръзки погледи наоколо си; изглеждаше или тъй ми се стори, че те изпитват някаква горда суета, като говорят на един образован език, чужд и непонятен на неколцината българи, що седяха на другите чинове. Те удостояваха с българския език само старата и кученцето, което не знаеше немски.\nВъв всичко това нямаше нищо необикновено. Но като ги слушах и ги гледах тъй самодоволни и надменни, не знам защо, у мене се пробуди едно неприятно чувство, някакво неразположение към тия поевропейчени българки, които пренебрегваха родния си език без нужда. Може би да не забележех това или да им го простях, ако бяха толкова хубави - уви, хубостта изкупува много недостатки! - колкото бяха суетни и модни. Нека ме простят великодушно за това грешно признание в случай, че тия редове паднат под очите им... ако четат български.\nТрамваят спря за минута насред полето, там, дето се захващат новите градини и летни колиби. Един българин тичешком се зададе оттам и едвам свари да се качи при немеца. Той беше възстар човек с почерняло от слънце, небръснато отскоро лице, облечен вехто и бедно. Прахчица от пръст по дрехата му показваше, че се е занимавал с полска работа.\nНемецът учтиво се поотмести. Младите българки се намръщиха от това неприятно съседство и едната от тях каза на кавалера по немски:\n- Елате седнете при нас!\nАз си въобразявах смущението на бедния българин, ако немецът би послушал дамата и побегнеше от него, но той се усмихна и каза:\n- Нали сме уж привърженици на демокрацията?\nИ не се премести.\nТоя лек укор, прикрит под формата на шега, причини мъничка досада на дамата, която направи кисела усмивка.\nДругата избъбра сопнато все по немски:\n- Вероятно тоя простак не знае, че тука е първи клас, а празни места има на втория...\n(…)\nБългаринът си стоеше безстрастно и мълчеше. Явно бе, че не разбираше немски и що приказват за него... Или пък просто усещаше? - Защото при първите недоброжелателни думи на дамата аз съгледах, едната му буза нервно-нервно че мръдна... А може би това бе случайност... Но подир това той вече гледаше настрана, към полето.\n(…)\nВеселият немски разговор, за минута нарушен, се продължи нататък до Павлово. Там трамваят спря. Българинът слезна, но в тоя миг дамата, що го бе нарекла \"простак\", изпусна червеното си чадърче, което падна на земята. Българинът го вдигна и й го подаде учтиво, като й каза натъртено по немски:\n- Fraeulein, bitte nehmen Sie ihren Schirm! (Госпожице, моля вземете си чадъра!)\nМладата българка пое чадъра си тресната и забрави да поблагодари, потънала в смущение и срам, както и другарката й. Немецът напразно се опитва, за да ги изтегли от това чогло положение, да завърже някакъв разговор: те до самото Княжево немееха със зачервенели лица.\nАз не срещнах досега непознатия тоя българин, за да му стисна сърдечно ръката за урока от человещина, който даде на тия \"цивилизовани\" българки.\nдисонас – несъгласуваност\nветрен – вятърничав\nчинове – седалки\nчогло – неприятно, неловко",
+      "images": [
+        "obel-2010-reg-5-passage-p2.png",
+        "obel-2010-reg-5-passage-p3.png",
+        "obel-2010-reg-5-passage-p4.png"
+      ],
+      "credit": "Иван Вазов, „Урок”"
+    },
+    {
+      "id": "OBEL-2010-REG-6-passage",
+      "documentId": "7b67de4a1eaf91fc97644cf4c044b1872a5e91798dcfca7c33ad046d08006c93",
+      "pages": [
+        5,
+        6
+      ],
+      "text": "МОСТЪТ\nот\nЕВГЕНИЯ ЙОРДАНОВА\nРазярената река се мъчеше да отнесе всичко по пътя си. Дъждовете не спираха да валят вече трети ден. На речното корито му се искаше да побере цялата тази вода, за да не може да стигне до кучето, което виеше от болка в предсмъртния си гърч. Клетото животно явно беше хвърлено от моста, след като беше малтретирано от озлобени хора. Минаващите по моста пешеходци, убити от сивото си ежедневие, стискаха чадърите и нямаха желание дори да погледнат откъде идва злокобният вой.\nНа ъгъла на моста се кипреше малък цветарски магазин, до който спря кола. Излезе мъж на средна възраст и забързано хлътна за цветя. Когато се появи с голям букет хризантеми, красиво аранжирани от цветарката, той спря до колата си и понечи да я отключи. Тогава чу злокобния кучешки вой. Ослуша се. Остави цветята на капака на колата и погледна към реката, която вече преливаше. Видя водата, която всеки момент щеше да погълне осакатеното куче. Настръхнал от кучешкия вой, заслиза по стълбичките към реката. Стъпи в калта, направи няколко крачки и клекна до раненото животно. Разбра каква е работата, свали палтото си, зави в него кучето и го вдигна на ръце. Заизкачва се обратно, нестабилен от полепналата кал по обувките му. Погледна нагоре и видя хора, привлечени от гледката. Любопитството беше ги накарало да се спрат. Тогава точно се случи, че политна назад към разярената река.\n- Глупак, хвърли кучето, ще се пребиеш! - чу вик от тълпата.\nУсети болка в цялото си тяло, но здраво стискаше уличния пес. Докато лежеше в калта, усети, че беше минало време, и слава богу, мътната вода се беше оттеглила малко назад.\nНякой го задърпа и той видя двама санитари, които искаха да го отделят от кучето. Той не го пускаше от прегръдката си. Зърна линейката на моста и единственото, което успя да каже, беше:\n- Ще ви платя, моля ви, погрижете се за моя приятел!\nСанитарите, изглежда, го познаха и той чу успокоен:\n- Г-н Павлов, не се притеснявайте. Ще направим всичко и за двама ви.\nШест месеца по-късно двамата с кучето решиха да си припомнят неприятната случка. Щом стигнаха до стълбите, кучето не пожела да слезе долу.\n- Хайде приятел, нали съм с теб! Край реката е приятно за разходка.\nОт цветарския магазин излезе цветарката с малка саксия цъфнали теменуги.\n- Господине, това е за вас. Преди време си забравихте тук букета.\nТой понечи да плати, но тя усмихнато му подаде саксията, погали кучето по челото и свенливо каза: \"Довиждане!\"",
+      "images": [
+        "obel-2010-reg-6-passage-p5.png",
+        "obel-2010-reg-6-passage-p6.png"
+      ],
+      "credit": "Евгения Йорданова, „Мостът”"
+    }
+  ],
+  "problems": [
+    {
+      "id": "OBEL-2010-REG-5-retelling",
+      "title": "Подробен преразказ на „Урок“",
+      "skills": [
+        "reading",
+        "literature",
+        "retelling",
+        "writing"
+      ],
+      "statement": "„Урок” от Иван Вазов\n(Подробен преразказ)",
+      "responseType": "extended",
+      "images": [
+        "obel-2010-reg-5-topic-p1.png"
+      ],
+      "materialIds": [
+        "OBEL-2010-REG-5-passage"
+      ]
+    },
+    {
+      "id": "OBEL-2010-REG-6-retelling",
+      "title": "Подробен преразказ на „Мостът“ от името на г-н Павлов",
+      "skills": [
+        "reading",
+        "literature",
+        "retelling",
+        "writing"
+      ],
+      "statement": "„Мостът” от Евгения Йорданова\n(Подробен преразказ от името на\nмъжа – г-н Павлов)\n\nДидактическа задача: Изслушайте двата последователни прочита на текста и напишете подробен преразказ от името на мъжа – г-н Павлов.",
+      "responseType": "extended",
+      "images": [
+        "obel-2010-reg-6-topic-p1.png"
+      ],
+      "materialIds": [
+        "OBEL-2010-REG-6-passage"
+      ]
+    },
+    {
+      "id": "OBEL-2010-REG-7-composition",
+      "title": "Паметта за героичното в „На прощаване“",
+      "skills": [
+        "literature",
+        "interpretation",
+        "writing"
+      ],
+      "statement": "„Но… стига ми тая награда -\nда каже нявга народът…”\nПаметта за героичното в\nстихотворението „На прощаване” от\nХристо Ботев\n(Съчинение разсъждение)",
+      "responseType": "extended",
+      "images": [
+        "obel-2010-reg-7-topic-p1.png"
+      ]
+    },
+    {
+      "id": "OBEL-2010-REG-8-interpretation",
+      "title": "Лирическото преживяване на природата в „Тихият пролетен дъжд“",
+      "skills": [
+        "literature",
+        "interpretation",
+        "writing"
+      ],
+      "statement": "Лирическото преживяване на\nприродата в стихотворението\n„Тихият пролетен дъжд” на\nНиколай Лилиев\n(Интерпретативно съчинение)",
+      "responseType": "extended",
+      "images": [
+        "obel-2010-reg-8-topic-p1.png"
+      ]
+    },
+    {
+      "id": "OBEL-2010-REG-8-essay",
+      "title": "Есе върху стихове от „Тихият пролетен дъжд“",
+      "skills": [
+        "literature",
+        "interpretation",
+        "writing"
+      ],
+      "statement": "„… с тихия пролетен дъжд\nколко надежди изгряха”\n(Есе върху стихотворението „Тихият\nпролетен дъжд” на Николай Лилиев)",
+      "responseType": "extended",
+      "images": [
+        "obel-2010-reg-8-topic-p1.png"
+      ]
+    },
+    {
+      "id": "OBEL-2010-REG-9-composition",
+      "title": "Власт и личен избор в „Антигона“",
+      "skills": [
+        "literature",
+        "interpretation",
+        "writing"
+      ],
+      "statement": "Власт и личен избор в драмата на\nСофокъл „Антигона”\n(Интерпретативно съчинение или есе –\nпо избор)",
+      "responseType": "extended",
+      "images": [
+        "obel-2010-reg-9-topic-p1.png"
+      ]
+    },
+    {
+      "id": "OBEL-2010-REG-10-composition",
+      "title": "„Безизходицата ме прави изобретателен“ в „Робинзон Крузо“",
+      "skills": [
+        "literature",
+        "interpretation",
+        "writing"
+      ],
+      "statement": "„Безизходицата ме прави\nизобретателен”\n(Интерпретативно съчинение или есе\nвърху романа „Робинзон Крузо” на\nДаниел Дефо – по избор)",
+      "responseType": "extended",
+      "images": [
+        "obel-2010-reg-10-topic-p1.png"
+      ]
+    },
+    {
+      "id": "OBEL-2010-REG-11-interpretation",
+      "title": "Слепотата в „Дядо Йоцо гледа“",
+      "skills": [
+        "literature",
+        "interpretation",
+        "writing"
+      ],
+      "statement": "Слепотата в разказа „Дядо Йоцо\nгледа” от Иван Вазов\n(Интерпретативно съчинение)",
+      "responseType": "extended",
+      "images": [
+        "obel-2010-reg-11-topic-p1.png"
+      ]
+    },
+    {
+      "id": "OBEL-2010-REG-11-essay",
+      "title": "Есе върху думите „Ще рече човек, че те са слепи, а аз гледам“",
+      "skills": [
+        "literature",
+        "interpretation",
+        "writing"
+      ],
+      "statement": "„Ще рече човек, че те са слепи, а аз\nгледам”\n(Есе върху разказа „Дядо Йоцо гледа” от\nИван Вазов)",
+      "responseType": "extended",
+      "images": [
+        "obel-2010-reg-11-topic-p1.png"
+      ]
+    },
+    {
+      "id": "OBEL-2010-REG-12-interpretation",
+      "title": "Участта на човека в творчеството на Христо Смирненски",
+      "skills": [
+        "literature",
+        "interpretation",
+        "writing"
+      ],
+      "statement": "Участта на човека в творчеството\nна Христо Смирненски\n(Интерпретативно съчинение)",
+      "responseType": "extended",
+      "images": [
+        "obel-2010-reg-12-topic-p1.png"
+      ]
+    },
+    {
+      "id": "OBEL-2010-REG-12-essay",
+      "title": "Есе върху стихове от „Три години“",
+      "skills": [
+        "literature",
+        "interpretation",
+        "writing"
+      ],
+      "statement": "„… ще грейне в чудно тържество\nедничкий бог на своя век –\nосвободеният човек”\n(Христо Смирненски, „Три години”)\n(Есе)",
+      "responseType": "extended",
+      "images": [
+        "obel-2010-reg-12-topic-p1.png"
+      ]
+    }
+  ],
+  "appearances": [
+    {
+      "paperId": "OBEL-2010-REG-5",
+      "problemId": "OBEL-2010-REG-5-retelling",
+      "position": "retelling",
+      "number": "без номер",
+      "primary": true,
+      "citations": [
+        {
+          "url": "https://www.mon.bg/nfs/2018/01/bel_2010o.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "label": "Олимпиада по БЕЛ, 2010 г., областен кръг, 5. клас, тема за преразказ без номер, bel_2010o.pdf, с. 1",
+          "pages": [
+            1
+          ],
+          "documentId": "7b67de4a1eaf91fc97644cf4c044b1872a5e91798dcfca7c33ad046d08006c93"
+        },
+        {
+          "url": "https://www.mon.bg/nfs/2018/01/bel_2010o.pdf#page=2",
+          "roles": [
+            "question"
+          ],
+          "label": "Олимпиада по БЕЛ, 2010 г., областен кръг, 5. клас, текст за преразказ и речникови пояснения, bel_2010o.pdf, с. 2, 3, 4",
+          "pages": [
+            2,
+            3,
+            4
+          ],
+          "documentId": "7b67de4a1eaf91fc97644cf4c044b1872a5e91798dcfca7c33ad046d08006c93"
+        }
+      ],
+      "assessment": {
+        "basis": "unavailable",
+        "mode": "human-assessment",
+        "note": "No official example, key or scoring criteria for this retelling accompany the supplied text.",
+        "checkedUrls": [
+          "https://www.mon.bg/nfs/2018/01/bel_2010o.pdf"
+        ]
+      },
+      "credit": "Иван Вазов, „Урок”"
+    },
+    {
+      "paperId": "OBEL-2010-REG-6",
+      "problemId": "OBEL-2010-REG-6-retelling",
+      "position": "retelling",
+      "number": "без номер",
+      "primary": true,
+      "citations": [
+        {
+          "url": "https://www.mon.bg/nfs/2018/01/bel_2010o.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "label": "Олимпиада по БЕЛ, 2010 г., областен кръг, 6. клас, тема за преразказ без номер, bel_2010o.pdf, с. 1",
+          "pages": [
+            1
+          ],
+          "documentId": "7b67de4a1eaf91fc97644cf4c044b1872a5e91798dcfca7c33ad046d08006c93"
+        },
+        {
+          "url": "https://www.mon.bg/nfs/2018/01/bel_2010o.pdf#page=5",
+          "roles": [
+            "question"
+          ],
+          "label": "Олимпиада по БЕЛ, 2010 г., областен кръг, 6. клас, текст за преразказ, bel_2010o.pdf, с. 5, 6",
+          "pages": [
+            5,
+            6
+          ],
+          "documentId": "7b67de4a1eaf91fc97644cf4c044b1872a5e91798dcfca7c33ad046d08006c93"
+        }
+      ],
+      "assessment": {
+        "basis": "unavailable",
+        "mode": "human-assessment",
+        "note": "No official example, key or scoring criteria for this retelling accompany the supplied text.",
+        "checkedUrls": [
+          "https://www.mon.bg/nfs/2018/01/bel_2010o.pdf"
+        ]
+      },
+      "credit": "Евгения Йорданова, „Мостът”"
+    },
+    {
+      "paperId": "OBEL-2010-REG-7",
+      "problemId": "OBEL-2010-REG-7-composition",
+      "position": "composition",
+      "number": "без номер",
+      "primary": true,
+      "citations": [
+        {
+          "url": "https://www.mon.bg/nfs/2018/01/bel_2010o.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "label": "Олимпиада по БЕЛ, 2010 г., областен кръг, 7. клас, тема за писмена работа без номер, bel_2010o.pdf, с. 1",
+          "pages": [
+            1
+          ],
+          "documentId": "7b67de4a1eaf91fc97644cf4c044b1872a5e91798dcfca7c33ad046d08006c93"
+        }
+      ],
+      "assessment": {
+        "basis": "unavailable",
+        "mode": "human-assessment",
+        "note": "The topic sheet supplies no model response or scoring criteria for this writing task.",
+        "checkedUrls": [
+          "https://www.mon.bg/nfs/2018/01/bel_2010o.pdf"
+        ]
+      },
+      "credit": "Христо Ботев, „На прощаване”"
+    },
+    {
+      "paperId": "OBEL-2010-REG-8",
+      "problemId": "OBEL-2010-REG-8-interpretation",
+      "position": "interpretation",
+      "number": "без номер",
+      "primary": true,
+      "citations": [
+        {
+          "url": "https://www.mon.bg/nfs/2018/01/bel_2010o.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "label": "Олимпиада по БЕЛ, 2010 г., областен кръг, 8. клас, интерпретативно съчинение без номер, bel_2010o.pdf, с. 1",
+          "pages": [
+            1
+          ],
+          "documentId": "7b67de4a1eaf91fc97644cf4c044b1872a5e91798dcfca7c33ad046d08006c93"
+        }
+      ],
+      "assessment": {
+        "basis": "unavailable",
+        "mode": "human-assessment",
+        "note": "The topic sheet supplies no model response or scoring criteria for this writing task.",
+        "checkedUrls": [
+          "https://www.mon.bg/nfs/2018/01/bel_2010o.pdf"
+        ]
+      },
+      "credit": "Николай Лилиев, „Тихият пролетен дъжд”"
+    },
+    {
+      "paperId": "OBEL-2010-REG-8",
+      "problemId": "OBEL-2010-REG-8-essay",
+      "position": "essay",
+      "number": "без номер",
+      "primary": true,
+      "citations": [
+        {
+          "url": "https://www.mon.bg/nfs/2018/01/bel_2010o.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "label": "Олимпиада по БЕЛ, 2010 г., областен кръг, 8. клас, есе без номер, bel_2010o.pdf, с. 1",
+          "pages": [
+            1
+          ],
+          "documentId": "7b67de4a1eaf91fc97644cf4c044b1872a5e91798dcfca7c33ad046d08006c93"
+        }
+      ],
+      "assessment": {
+        "basis": "unavailable",
+        "mode": "human-assessment",
+        "note": "The topic sheet supplies no model response or scoring criteria for this writing task.",
+        "checkedUrls": [
+          "https://www.mon.bg/nfs/2018/01/bel_2010o.pdf"
+        ]
+      },
+      "credit": "Николай Лилиев, „Тихият пролетен дъжд”"
+    },
+    {
+      "paperId": "OBEL-2010-REG-9",
+      "problemId": "OBEL-2010-REG-9-composition",
+      "position": "composition",
+      "number": "без номер",
+      "primary": true,
+      "citations": [
+        {
+          "url": "https://www.mon.bg/nfs/2018/01/bel_2010o.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "label": "Олимпиада по БЕЛ, 2010 г., областен кръг, 9. клас, тема за писмена работа без номер, bel_2010o.pdf, с. 1",
+          "pages": [
+            1
+          ],
+          "documentId": "7b67de4a1eaf91fc97644cf4c044b1872a5e91798dcfca7c33ad046d08006c93"
+        }
+      ],
+      "assessment": {
+        "basis": "unavailable",
+        "mode": "human-assessment",
+        "note": "The topic sheet supplies no model response or scoring criteria for this writing task.",
+        "checkedUrls": [
+          "https://www.mon.bg/nfs/2018/01/bel_2010o.pdf"
+        ]
+      },
+      "credit": "Софокъл, „Антигона”"
+    },
+    {
+      "paperId": "OBEL-2010-REG-10",
+      "problemId": "OBEL-2010-REG-10-composition",
+      "position": "composition",
+      "number": "без номер",
+      "primary": true,
+      "citations": [
+        {
+          "url": "https://www.mon.bg/nfs/2018/01/bel_2010o.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "label": "Олимпиада по БЕЛ, 2010 г., областен кръг, 10. клас, тема за писмена работа без номер, bel_2010o.pdf, с. 1",
+          "pages": [
+            1
+          ],
+          "documentId": "7b67de4a1eaf91fc97644cf4c044b1872a5e91798dcfca7c33ad046d08006c93"
+        }
+      ],
+      "assessment": {
+        "basis": "unavailable",
+        "mode": "human-assessment",
+        "note": "The topic sheet supplies no model response or scoring criteria for this writing task.",
+        "checkedUrls": [
+          "https://www.mon.bg/nfs/2018/01/bel_2010o.pdf"
+        ]
+      },
+      "credit": "Даниел Дефо, „Робинзон Крузо”"
+    },
+    {
+      "paperId": "OBEL-2010-REG-11",
+      "problemId": "OBEL-2010-REG-11-interpretation",
+      "position": "interpretation",
+      "number": "без номер",
+      "primary": true,
+      "citations": [
+        {
+          "url": "https://www.mon.bg/nfs/2018/01/bel_2010o.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "label": "Олимпиада по БЕЛ, 2010 г., областен кръг, 11. клас, интерпретативно съчинение без номер, bel_2010o.pdf, с. 1",
+          "pages": [
+            1
+          ],
+          "documentId": "7b67de4a1eaf91fc97644cf4c044b1872a5e91798dcfca7c33ad046d08006c93"
+        }
+      ],
+      "assessment": {
+        "basis": "unavailable",
+        "mode": "human-assessment",
+        "note": "The topic sheet supplies no model response or scoring criteria for this writing task.",
+        "checkedUrls": [
+          "https://www.mon.bg/nfs/2018/01/bel_2010o.pdf"
+        ]
+      },
+      "credit": "Иван Вазов, „Дядо Йоцо гледа”"
+    },
+    {
+      "paperId": "OBEL-2010-REG-11",
+      "problemId": "OBEL-2010-REG-11-essay",
+      "position": "essay",
+      "number": "без номер",
+      "primary": true,
+      "citations": [
+        {
+          "url": "https://www.mon.bg/nfs/2018/01/bel_2010o.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "label": "Олимпиада по БЕЛ, 2010 г., областен кръг, 11. клас, есе без номер, bel_2010o.pdf, с. 1",
+          "pages": [
+            1
+          ],
+          "documentId": "7b67de4a1eaf91fc97644cf4c044b1872a5e91798dcfca7c33ad046d08006c93"
+        }
+      ],
+      "assessment": {
+        "basis": "unavailable",
+        "mode": "human-assessment",
+        "note": "The topic sheet supplies no model response or scoring criteria for this writing task.",
+        "checkedUrls": [
+          "https://www.mon.bg/nfs/2018/01/bel_2010o.pdf"
+        ]
+      },
+      "credit": "Иван Вазов, „Дядо Йоцо гледа”"
+    },
+    {
+      "paperId": "OBEL-2010-REG-12",
+      "problemId": "OBEL-2010-REG-12-interpretation",
+      "position": "interpretation",
+      "number": "без номер",
+      "primary": true,
+      "citations": [
+        {
+          "url": "https://www.mon.bg/nfs/2018/01/bel_2010o.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "label": "Олимпиада по БЕЛ, 2010 г., областен кръг, 12. клас, интерпретативно съчинение без номер, bel_2010o.pdf, с. 1",
+          "pages": [
+            1
+          ],
+          "documentId": "7b67de4a1eaf91fc97644cf4c044b1872a5e91798dcfca7c33ad046d08006c93"
+        }
+      ],
+      "assessment": {
+        "basis": "unavailable",
+        "mode": "human-assessment",
+        "note": "The topic sheet supplies no model response or scoring criteria for this writing task.",
+        "checkedUrls": [
+          "https://www.mon.bg/nfs/2018/01/bel_2010o.pdf"
+        ]
+      },
+      "credit": "Христо Смирненски"
+    },
+    {
+      "paperId": "OBEL-2010-REG-12",
+      "problemId": "OBEL-2010-REG-12-essay",
+      "position": "essay",
+      "number": "без номер",
+      "primary": true,
+      "citations": [
+        {
+          "url": "https://www.mon.bg/nfs/2018/01/bel_2010o.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "label": "Олимпиада по БЕЛ, 2010 г., областен кръг, 12. клас, есе без номер, bel_2010o.pdf, с. 1",
+          "pages": [
+            1
+          ],
+          "documentId": "7b67de4a1eaf91fc97644cf4c044b1872a5e91798dcfca7c33ad046d08006c93"
+        }
+      ],
+      "assessment": {
+        "basis": "unavailable",
+        "mode": "human-assessment",
+        "note": "The topic sheet supplies no model response or scoring criteria for this writing task.",
+        "checkedUrls": [
+          "https://www.mon.bg/nfs/2018/01/bel_2010o.pdf"
+        ]
+      },
+      "credit": "Христо Смирненски, „Три години”"
+    }
+  ]
+}

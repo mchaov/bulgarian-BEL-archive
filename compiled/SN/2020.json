@@ -1,0 +1,257 @@
+{
+  "$schema": "../../schemas/edition.schema.json",
+  "version": 1,
+  "language": "bg",
+  "competitionId": "SN",
+  "year": 2020,
+  "materials": [],
+  "problems": [
+    {
+      "id": "SN-2020-SECOND-6-composition",
+      "title": "Родната природа – любов и грижа",
+      "statement": "6. клас - съчинение разсъждение върху житейски проблем\nРодната природа - любов и грижа",
+      "skills": [
+        "interpretation",
+        "writing"
+      ],
+      "responseType": "extended"
+    },
+    {
+      "id": "SN-2020-SECOND-8-composition",
+      "title": "Справедливостта на боговете в „Илиада“",
+      "statement": "8. клас - есе по морален проблем, интерпретиран в изучен литературен текст\nСправедливи ли са боговете в \"Илиада\" на Омир?",
+      "skills": [
+        "literature",
+        "interpretation",
+        "writing"
+      ],
+      "responseType": "extended"
+    },
+    {
+      "id": "SN-2020-SECOND-9-composition",
+      "title": "Пътуванията на Гъливер",
+      "statement": "9. клас\nКакво ме впечатлява от пътуванията на Гъливер (есе върху „Пътешествията на Гъливер” на Джонатан Суифт)",
+      "skills": [
+        "literature",
+        "interpretation",
+        "writing"
+      ],
+      "responseType": "extended"
+    },
+    {
+      "id": "SN-2020-SECOND-10-composition",
+      "title": "Какво е научил Бай Ганьо в Европа",
+      "statement": "10. клас\nКакво е научил бай Ганьо от пътуването си в Европа? (есе върху „Бай Ганьо се върна от Европа” на Алеко Константинов)",
+      "skills": [
+        "literature",
+        "interpretation",
+        "writing"
+      ],
+      "responseType": "extended"
+    },
+    {
+      "id": "SN-2020-SECOND-11-composition",
+      "title": "Дългът на Ботевия лирически герой",
+      "statement": "11. клас\nБотевият лирически герой – между дълга към ближния и дълга към родината (есе върху Ботевата поезия)",
+      "skills": [
+        "literature",
+        "interpretation",
+        "writing"
+      ],
+      "responseType": "extended"
+    },
+    {
+      "id": "SN-2020-SECOND-12-composition",
+      "title": "Жената и свободата в поезията на Елисавета Багряна",
+      "statement": "12. клас\nЖената в търсене на свободата (есе върху поезията на Елисавета Багряна)",
+      "skills": [
+        "literature",
+        "interpretation",
+        "writing"
+      ],
+      "responseType": "extended"
+    }
+  ],
+  "appearances": [
+    {
+      "problemId": "SN-2020-SECOND-6-composition",
+      "paperId": "SN-2020-SECOND-6",
+      "position": "composition",
+      "number": "без номер",
+      "primary": true,
+      "citations": [
+        {
+          "url": "https://www.edu.10knigi.org/testove-i-temi-2019-2010/%D0%A2%D0%B5%D0%BC%D0%B0%206%20%D0%BA%D0%BB%D0%B0%D1%81.docx",
+          "roles": [
+            "question"
+          ],
+          "pages": [
+            1
+          ],
+          "label": "Стъпала на знанието. Български език и литература, 6. клас, втори предварителен кръг, тема без номер, с. 1",
+          "documentId": "8f19bdb190339b5751efac7cfeaa0c1a17d9bb31d3597e3ce90960786a904eb4"
+        }
+      ],
+      "assessment": {
+        "basis": "unavailable",
+        "mode": "human-assessment",
+        "note": "The 2019/20 grade 6 second-round file contains no writing criteria. No matching official grading material was verified.",
+        "checkedUrls": [
+          "https://www.edu.10knigi.org/testove-i-temi-2019-2010/%D0%A2%D0%B5%D0%BC%D0%B0%206%20%D0%BA%D0%BB%D0%B0%D1%81.docx",
+          "https://www.edu.10knigi.org/bel/testove-i-temi-bel"
+        ],
+        "missingEvidence": "Official writing criteria for this grade and round."
+      }
+    },
+    {
+      "problemId": "SN-2020-SECOND-8-composition",
+      "paperId": "SN-2020-SECOND-8",
+      "position": "composition",
+      "number": "без номер",
+      "primary": true,
+      "citations": [
+        {
+          "url": "https://www.edu.10knigi.org/testove-i-temi-2019-2010/%D0%A2%D0%B5%D0%BC%D0%B0%208%20%D0%BA%D0%BB%D0%B0%D1%81.docx",
+          "roles": [
+            "question"
+          ],
+          "pages": [
+            1
+          ],
+          "label": "Стъпала на знанието. Български език и литература, 8. клас, втори предварителен кръг, тема без номер, с. 1",
+          "documentId": "528677d9515b1cbd1137b691a4ec5c5362cf2e1c2886be61368535d055ad787a"
+        }
+      ],
+      "assessment": {
+        "basis": "unavailable",
+        "mode": "human-assessment",
+        "note": "The 2019/20 grade 8 second-round file contains no writing criteria. No matching official grading material was verified.",
+        "checkedUrls": [
+          "https://www.edu.10knigi.org/testove-i-temi-2019-2010/%D0%A2%D0%B5%D0%BC%D0%B0%208%20%D0%BA%D0%BB%D0%B0%D1%81.docx",
+          "https://www.edu.10knigi.org/bel/testove-i-temi-bel"
+        ],
+        "missingEvidence": "Official writing criteria for this grade and round."
+      }
+    },
+    {
+      "problemId": "SN-2020-SECOND-9-composition",
+      "paperId": "SN-2020-SECOND-9",
+      "position": "composition",
+      "number": "без номер",
+      "primary": true,
+      "citations": [
+        {
+          "url": "https://www.edu.10knigi.org/testove-i-temi-2019-2010/%D0%A2%D0%B5%D0%BC%D0%B0%209%20%D0%BA%D0%BB%D0%B0%D1%81.docx",
+          "roles": [
+            "question"
+          ],
+          "pages": [
+            1
+          ],
+          "label": "Стъпала на знанието. Български език и литература, 9. клас, втори предварителен кръг, тема без номер, с. 1",
+          "documentId": "7b3370ac261a85c89e4daf1453303fa7a79e1472da33592dd7ff4afe4a0da3fe"
+        }
+      ],
+      "assessment": {
+        "basis": "unavailable",
+        "mode": "human-assessment",
+        "note": "The 2019/20 grade 9 second-round file contains no writing criteria. No matching official grading material was verified.",
+        "checkedUrls": [
+          "https://www.edu.10knigi.org/testove-i-temi-2019-2010/%D0%A2%D0%B5%D0%BC%D0%B0%209%20%D0%BA%D0%BB%D0%B0%D1%81.docx",
+          "https://www.edu.10knigi.org/bel/testove-i-temi-bel"
+        ],
+        "missingEvidence": "Official writing criteria for this grade and round."
+      }
+    },
+    {
+      "problemId": "SN-2020-SECOND-10-composition",
+      "paperId": "SN-2020-SECOND-10",
+      "position": "composition",
+      "number": "без номер",
+      "primary": true,
+      "citations": [
+        {
+          "url": "https://www.edu.10knigi.org/testove-i-temi-2019-2010/%D0%A2%D0%B5%D0%BC%D0%B0%2010%20%D0%BA%D0%BB%D0%B0%D1%81.docx",
+          "roles": [
+            "question"
+          ],
+          "pages": [
+            1
+          ],
+          "label": "Стъпала на знанието. Български език и литература, 10. клас, втори предварителен кръг, тема без номер, с. 1",
+          "documentId": "de6b2e693b3c1ea7e47ca70f6f25f646f34a3a33b3b30617ace4c32f4379ac41"
+        }
+      ],
+      "assessment": {
+        "basis": "unavailable",
+        "mode": "human-assessment",
+        "note": "The 2019/20 grade 10 second-round file contains no writing criteria. No matching official grading material was verified.",
+        "checkedUrls": [
+          "https://www.edu.10knigi.org/testove-i-temi-2019-2010/%D0%A2%D0%B5%D0%BC%D0%B0%2010%20%D0%BA%D0%BB%D0%B0%D1%81.docx",
+          "https://www.edu.10knigi.org/bel/testove-i-temi-bel"
+        ],
+        "missingEvidence": "Official writing criteria for this grade and round."
+      }
+    },
+    {
+      "problemId": "SN-2020-SECOND-11-composition",
+      "paperId": "SN-2020-SECOND-11",
+      "position": "composition",
+      "number": "без номер",
+      "primary": true,
+      "citations": [
+        {
+          "url": "https://www.edu.10knigi.org/testove-i-temi-2019-2010/%D0%A2%D0%B5%D0%BC%D0%B0%2011%20%D0%BA%D0%BB%D0%B0%D1%81.docx",
+          "roles": [
+            "question"
+          ],
+          "pages": [
+            1
+          ],
+          "label": "Стъпала на знанието. Български език и литература, 11. клас, втори предварителен кръг, тема без номер, с. 1",
+          "documentId": "33a5518e8ec5ea88bad6669ea13756bf7d4e56c8099f36d4c928056727f9b3a4"
+        }
+      ],
+      "assessment": {
+        "basis": "unavailable",
+        "mode": "human-assessment",
+        "note": "The 2019/20 grade 11 second-round file contains no writing criteria. No matching official grading material was verified.",
+        "checkedUrls": [
+          "https://www.edu.10knigi.org/testove-i-temi-2019-2010/%D0%A2%D0%B5%D0%BC%D0%B0%2011%20%D0%BA%D0%BB%D0%B0%D1%81.docx",
+          "https://www.edu.10knigi.org/bel/testove-i-temi-bel"
+        ],
+        "missingEvidence": "Official writing criteria for this grade and round."
+      }
+    },
+    {
+      "problemId": "SN-2020-SECOND-12-composition",
+      "paperId": "SN-2020-SECOND-12",
+      "position": "composition",
+      "number": "без номер",
+      "primary": true,
+      "citations": [
+        {
+          "url": "https://www.edu.10knigi.org/testove-i-temi-2019-2010/%D0%A2%D0%B5%D0%BC%D0%B0%2012%20%D0%BA%D0%BB%D0%B0%D1%81.docx",
+          "roles": [
+            "question"
+          ],
+          "pages": [
+            1
+          ],
+          "label": "Стъпала на знанието. Български език и литература, 12. клас, втори предварителен кръг, тема без номер, с. 1",
+          "documentId": "66c451d202d0265d24c23663fc619ff366b4b51c26b2e996a90960bc5687dc48"
+        }
+      ],
+      "assessment": {
+        "basis": "unavailable",
+        "mode": "human-assessment",
+        "note": "The 2019/20 grade 12 second-round file contains no writing criteria. No matching official grading material was verified.",
+        "checkedUrls": [
+          "https://www.edu.10knigi.org/testove-i-temi-2019-2010/%D0%A2%D0%B5%D0%BC%D0%B0%2012%20%D0%BA%D0%BB%D0%B0%D1%81.docx",
+          "https://www.edu.10knigi.org/bel/testove-i-temi-bel"
+        ],
+        "missingEvidence": "Official writing criteria for this grade and round."
+      }
+    }
+  ]
+}

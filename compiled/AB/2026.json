@@ -1,0 +1,2433 @@
+{
+  "$schema": "../../schemas/edition.schema.json",
+  "version": 1,
+  "language": "bg",
+  "competitionId": "AB",
+  "year": 2026,
+  "materials": [],
+  "problems": [
+    {
+      "id": "AB-2026-1-01",
+      "title": "Въпроси към текст за зимата",
+      "skills": [
+        "reading"
+      ],
+      "statement": "Прочети текста и отговори на въпросите.\n„Зима е. Вали сняг. Вее вятър.\nМечката спи зимен сън.\nКатеричката хрупа лешници.\nСамо гладен вълк вие в гората.\nИзплашен заек бяга през заснежените поля.“\nКой е сезонът в текста?\nКакво прави мечката\nпрез зимата?\nКой вие в гората??\nКое животно бяга през\nзаснежените поля?",
+      "responseType": "short",
+      "images": [
+        "ab-2026-g1-01.png"
+      ]
+    },
+    {
+      "id": "AB-2026-1-02",
+      "title": "Гласни звукове в КОЛА",
+      "skills": [
+        "phonetics"
+      ],
+      "statement": "Колко гласни звука има в думата КОЛА? Огради.",
+      "responseType": "choice",
+      "images": [
+        "ab-2026-g1-02.png"
+      ],
+      "choices": [
+        {
+          "label": "А",
+          "text": "1"
+        },
+        {
+          "label": "Б",
+          "text": "2"
+        },
+        {
+          "label": "В",
+          "text": "0"
+        }
+      ]
+    },
+    {
+      "id": "AB-2026-1-03",
+      "title": "Място на сричката ЧЕ",
+      "skills": [
+        "phonetics"
+      ],
+      "statement": "Запиши сричката ЧЕ на правилното място в модела.",
+      "responseType": "completion",
+      "images": [
+        "ab-2026-g1-03.png"
+      ]
+    },
+    {
+      "id": "AB-2026-1-04",
+      "title": "Гатанка за предмет с крака",
+      "skills": [
+        "genres"
+      ],
+      "statement": "Прочети гатанката и отговори.\nКрака има, а не ходи. Що е то?\nОтговор: → ____________________",
+      "responseType": "choice",
+      "images": [
+        "ab-2026-g1-04.png"
+      ],
+      "choices": [
+        {
+          "label": "А",
+          "text": "човекът"
+        },
+        {
+          "label": "Б",
+          "text": "масата"
+        },
+        {
+          "label": "В",
+          "text": "щъркелът"
+        }
+      ]
+    },
+    {
+      "id": "AB-2026-1-05",
+      "title": "Граници на думите",
+      "skills": [
+        "spelling"
+      ],
+      "statement": "Отдели думите в изречение и го запиши.\nВсичкибуквивечезная",
+      "responseType": "correction",
+      "images": [
+        "ab-2026-g1-05.png"
+      ]
+    },
+    {
+      "id": "AB-2026-1-06",
+      "title": "Букви на гласни звукове",
+      "skills": [
+        "phonetics"
+      ],
+      "statement": "Огради само буквите на гласните звукове.\nА Ж К Л Ъ М О Н У Р Е Й И З",
+      "responseType": "marking",
+      "images": [
+        "ab-2026-g1-06.png"
+      ]
+    },
+    {
+      "id": "AB-2026-1-07",
+      "title": "Подреждане на изречение",
+      "skills": [
+        "syntax"
+      ],
+      "statement": "Подреди думите така, че да образуват изречение.\nродина    България    е    моята",
+      "responseType": "ordering",
+      "images": [
+        "ab-2026-g1-07.png"
+      ]
+    },
+    {
+      "id": "AB-2026-1-08",
+      "title": "Числа и предмети с думи",
+      "skills": [
+        "morphology"
+      ],
+      "statement": "Запиши с думи, както е показано.\n7    Седем гуми\n2    ___\n3    ___\n5    ___",
+      "responseType": "short",
+      "images": [
+        "ab-2026-g1-08.png"
+      ]
+    },
+    {
+      "id": "AB-2026-1-09",
+      "title": "Нова дума от първи срички",
+      "skills": [
+        "phonetics"
+      ],
+      "statement": "С първата сричка от всяка дума на реда, образувай нова дума\nи я запиши.\nсело, метал, насам\nсънен, сено, диня\nтеле, радио, салон",
+      "responseType": "completion",
+      "images": [
+        "ab-2026-g1-09.png"
+      ]
+    },
+    {
+      "id": "AB-2026-1-10",
+      "title": "Различни букви в двойки думи",
+      "skills": [
+        "phonetics"
+      ],
+      "statement": "Огради различните букви в двойките думи.\nкалинка – малинка    маска – ласка    майски – райски\nкройка – тройка    камък – замък    майка – зайка",
+      "responseType": "marking",
+      "images": [
+        "ab-2026-g1-10.png"
+      ]
+    },
+    {
+      "id": "AB-2026-1-11",
+      "title": "Я или Ю",
+      "skills": [
+        "spelling"
+      ],
+      "statement": "Напиши буквата Я или буквата Ю на указаните места.\n□года    □йце    □тия    □фка    □нак",
+      "responseType": "completion",
+      "images": [
+        "ab-2026-g1-11.png"
+      ]
+    },
+    {
+      "id": "AB-2026-1-12",
+      "title": "Избор на предлог",
+      "skills": [
+        "spelling"
+      ],
+      "statement": "Огради С или СЪС, В или ВЪВ.\nАртистът играе   в / във   филма.\nИвета е   с / със   зелена пола.\nКалоян е приятел   с / със   Валентин.\nНие се разхождаме   в / във   гората.",
+      "responseType": "marking",
+      "images": [
+        "ab-2026-g1-12.png"
+      ]
+    },
+    {
+      "id": "AB-2026-2-01",
+      "title": "Проверка на съгласните",
+      "skills": [
+        "spelling"
+      ],
+      "statement": "Задраскай грешната буква и напиши дума за проверка.\nгара ж / ш  _______________\nмла т / д  _______________\nбър с / з  _______________\nло в / ф  _______________",
+      "responseType": "completion",
+      "images": [
+        "ab-2026-g2-01.png"
+      ]
+    },
+    {
+      "id": "AB-2026-2-02",
+      "title": "Части на речта в буквена редица",
+      "skills": [
+        "morphology"
+      ],
+      "statement": "Открий в буквената редица 2 прилагателни имена, 2 глагола\nи 2 съществителни имена. Напиши всяка дума в съответната\nколонка.\nАДОБРАШАПКАКРАПОМАГАГОНИТОПКАТСИНЬОМ\nприлагателни имена    глаголи    съществителни имена\n_________________    ______________    ________________\n_________________    ______________    ________________",
+      "responseType": "completion",
+      "images": [
+        "ab-2026-g2-02.png"
+      ]
+    },
+    {
+      "id": "AB-2026-2-03",
+      "title": "Йо или ьо",
+      "skills": [
+        "spelling"
+      ],
+      "statement": "Запиши -йо или -ьо.\nра_____н    сервит_____р    монт_____р    ма_____неза",
+      "responseType": "completion",
+      "images": [
+        "ab-2026-g2-03.png"
+      ]
+    },
+    {
+      "id": "AB-2026-2-04",
+      "title": "Случка в парка",
+      "skills": [
+        "reading"
+      ],
+      "statement": "Прочети текста и отговори на въпросите към него.\nКапитан Защо и неговият приятел\nМъглата отидоха в парка. Те видяха\nголям камион, който превозваше пясък\nза детската площадка. След играта\nдецата хапнаха вкусни сандвичи с майонеза. Беше един чудесен и слънчев ден.\nКои са героите в разказа? __________________________________\nС какво са сандвичите на момчетата? ____________________\nКакъв беше денят?  ________________________________________",
+      "responseType": "short",
+      "images": [
+        "ab-2026-g2-04.png"
+      ]
+    },
+    {
+      "id": "AB-2026-2-05",
+      "title": "Заглавия на приказки",
+      "skills": [
+        "literature"
+      ],
+      "statement": "Открий в текста поне 5 заглавия на приказки. Запиши ги.\nМалечко-Палечко и Червената шапчица тръгнали на път, но\nв омагьосаната гора срещнали вълкът и седемте козлета. С\nпомощта на котаракът в чизми те стигнали до двореца на\nспящата красавица, където ги очаквал магьосникът от Оз.\n1. _________________________________ 2. _________________________________\n3. _________________________________ 4. _________________________________\n5. _________________________________",
+      "responseType": "marking",
+      "images": [
+        "ab-2026-g2-05.png"
+      ]
+    },
+    {
+      "id": "AB-2026-2-06",
+      "title": "Въпросителни изречения",
+      "skills": [
+        "syntax"
+      ],
+      "statement": "Подреди думите във въпросителни изречения.\nживее    покрива    на    къща    кой    на\n___________________________________________________________________\nе    каква    къщата    Карлсон    на\n___________________________________________________________________",
+      "responseType": "ordering",
+      "images": [
+        "ab-2026-g2-06.png"
+      ]
+    },
+    {
+      "id": "AB-2026-2-07",
+      "title": "Преобразуване на съгласни в пословица",
+      "skills": [
+        "phonetics"
+      ],
+      "statement": "Замени звучните съгласни със съответните беззвучни, а беззвучните със съответните звучни и ще откриеш пословицата.\nплака тума шелесни\nфрада одфаря",
+      "responseType": "completion",
+      "images": [
+        "ab-2026-g2-07.png"
+      ]
+    },
+    {
+      "id": "AB-2026-2-08",
+      "title": "Умалителни съществителни",
+      "skills": [
+        "morphology"
+      ],
+      "statement": "В кой ред има САМО съществителни умалителни имена?",
+      "responseType": "choice",
+      "images": [
+        "ab-2026-g2-08.png"
+      ],
+      "choices": [
+        {
+          "label": "А",
+          "text": "ръчица, ръченица, росица"
+        },
+        {
+          "label": "Б",
+          "text": "сълзица, солница, вълчица"
+        },
+        {
+          "label": "В",
+          "text": "речица, косица, главица"
+        }
+      ]
+    },
+    {
+      "id": "AB-2026-2-09",
+      "title": "Правопис на глагол",
+      "skills": [
+        "spelling"
+      ],
+      "statement": "Кой глагол е написан вярно?",
+      "responseType": "choice",
+      "images": [
+        "ab-2026-g2-09.png"
+      ],
+      "choices": [
+        {
+          "label": "А",
+          "text": "Пееме"
+        },
+        {
+          "label": "Б",
+          "text": "Играеме"
+        },
+        {
+          "label": "В",
+          "text": "Гледаме"
+        }
+      ]
+    },
+    {
+      "id": "AB-2026-2-10",
+      "title": "Съществителни от среден род",
+      "skills": [
+        "morphology"
+      ],
+      "statement": "В кой ред и двете съществителни имена са в среден род?",
+      "responseType": "choice",
+      "images": [
+        "ab-2026-g2-10.png"
+      ],
+      "choices": [
+        {
+          "label": "А",
+          "text": "слънце, дърво"
+        },
+        {
+          "label": "Б",
+          "text": "кокиче, пролет"
+        },
+        {
+          "label": "В",
+          "text": "песен, дете"
+        }
+      ]
+    },
+    {
+      "id": "AB-2026-2-11",
+      "title": "Глаголи в изречение",
+      "skills": [
+        "morphology"
+      ],
+      "statement": "Кои са глаголите в даденото изречение? Огради.\n„Пъстрите пеперуди летят и танцуват над зелената ливада.“",
+      "responseType": "choice",
+      "images": [
+        "ab-2026-g2-11.png"
+      ],
+      "choices": [
+        {
+          "label": "А",
+          "text": "пъстрите и зелената"
+        },
+        {
+          "label": "Б",
+          "text": "пеперуди и ливада"
+        },
+        {
+          "label": "В",
+          "text": "летят и танцуват"
+        }
+      ]
+    },
+    {
+      "id": "AB-2026-2-12",
+      "title": "Цветя по азбучен ред",
+      "skills": [
+        "vocabulary"
+      ],
+      "statement": "Подреди имената на пролетните цветя по азбучен ред.\nминзухар    кокиче    лале\n______________________     ______________________     ______________________",
+      "responseType": "ordering",
+      "images": [
+        "ab-2026-g2-12.png"
+      ]
+    },
+    {
+      "id": "AB-2026-2-13",
+      "title": "Кръстословица",
+      "skills": [
+        "vocabulary"
+      ],
+      "statement": "Попълни кръстословицата.\n1. Най-студеният сезон, през който\nвали сняг.\n2. Вечнозелено дърво, което украсяваме с играчки за Коледа.\n3. Страхливо горско животно с дълги\nуши.\n4. Малко насекомо, което бръмчи и\nлети.",
+      "responseType": "completion",
+      "images": [
+        "ab-2026-g2-13.png"
+      ]
+    },
+    {
+      "id": "AB-2026-3-01",
+      "title": "Форми на глагола СЪМ",
+      "skills": [
+        "morphology"
+      ],
+      "statement": "Запиши на празните места подходящата форма на спомагателния глагол СЪМ.\nРени и Ива ______ приятелки.\nАз и Ивайло ______ на футболното игрище.\nВярно ли е, че ти и сестра ти ______ в трети клас?",
+      "responseType": "completion",
+      "images": [
+        "ab-2026-g3-01.png"
+      ]
+    },
+    {
+      "id": "AB-2026-3-02",
+      "title": "Грешки в текст за разходка",
+      "skills": [
+        "spelling"
+      ],
+      "statement": "Прочети текста и огради думите с правописна грешка.\nДнес решихме да се разходим в блиската гора. Набрахме си пресни гъпки.\nЛистата на дарветата бяха пъстри\nи красиви. Направихме си пикник. На\nтръгване сабрахме всички отпадъци.\nБеше много приятно!\nКолко правописни грешки откри?\nЗапиши ____",
+      "responseType": "marking",
+      "images": [
+        "ab-2026-g3-02.png"
+      ]
+    },
+    {
+      "id": "AB-2026-3-03",
+      "title": "Думи с представка",
+      "skills": [
+        "word-formation"
+      ],
+      "statement": "В кой ред всички думи са образувани с представка?",
+      "responseType": "choice",
+      "images": [
+        "ab-2026-g3-03.png"
+      ],
+      "choices": [
+        {
+          "label": "А",
+          "text": "тичам, пея, чета"
+        },
+        {
+          "label": "Б",
+          "text": "изтичам, пея, прочета"
+        },
+        {
+          "label": "В",
+          "text": "изтичам, попея, прочета"
+        }
+      ]
+    },
+    {
+      "id": "AB-2026-3-04",
+      "title": "Пропуснати думи в стихове на Дора Габе",
+      "skills": [
+        "literature"
+      ],
+      "statement": "Огради пропуснатите думи в стихотворението на Дора Габе.\nНашето небе е тъй _______,    безкрайна, големи, дълбоко\nнашите звезди са тъй _______    безкрайна, големи, дълбоко\nи земята наша е _______,    безкрайна, големи, дълбоко\nа се сбира цялата в сърце ми!",
+      "responseType": "marking",
+      "images": [
+        "ab-2026-g3-04.png"
+      ]
+    },
+    {
+      "id": "AB-2026-3-05",
+      "title": "Сродни глаголи с представки",
+      "skills": [
+        "word-formation"
+      ],
+      "statement": "Образувай по три сродни думи с представка от всеки глагол,\nкакто е показано.\nпея –   изпея, разпея, допея\nпиша – ___________________________________________\nказвам – __________________________________________",
+      "responseType": "short",
+      "images": [
+        "ab-2026-g3-05.png"
+      ]
+    },
+    {
+      "id": "AB-2026-3-06",
+      "title": "Изречение без преносно значение",
+      "skills": [
+        "vocabulary"
+      ],
+      "statement": "В кое изречение НЯМА глагол, употребен в преносно значение.",
+      "responseType": "choice",
+      "images": [
+        "ab-2026-g3-06.png"
+      ],
+      "choices": [
+        {
+          "label": "А",
+          "text": "Вятърът свири в полето."
+        },
+        {
+          "label": "Б",
+          "text": "Задуха силен вятър."
+        },
+        {
+          "label": "В",
+          "text": "Вятърът разпиля брашното на момчето."
+        }
+      ]
+    },
+    {
+      "id": "AB-2026-3-07",
+      "title": "Липсващи букви и проверка",
+      "skills": [
+        "spelling"
+      ],
+      "statement": "Постави липсващите букви и запиши дума за проверка.\nп___тешественик    _______________________\nпод___рявам    _______________________\nкр___стосвам    _______________________",
+      "responseType": "completion",
+      "images": [
+        "ab-2026-g3-07.png"
+      ]
+    },
+    {
+      "id": "AB-2026-3-08",
+      "title": "Промяна на числото на глаголи",
+      "skills": [
+        "morphology"
+      ],
+      "statement": "Запиши глаголите от изреченията като ги промениш от\n1 л., ед. ч. в 1 л., мн. ч.\nОбичам българската природа! → _______________________\nПързалям се с кънки. → _______________________\nЧета интересни приказки. → _______________________\nГледам с гордост моето училище. → _______________________",
+      "responseType": "completion",
+      "images": [
+        "ab-2026-g3-08.png"
+      ]
+    },
+    {
+      "id": "AB-2026-3-09",
+      "title": "Въпроси за малкото таласъмче",
+      "skills": [
+        "reading"
+      ],
+      "statement": "Прочети откъса от произведението на Никола Райков „Още\nпо-голямото приключение на малкото таласъмче“ и отговори\nна въпросите след него.\nВисоко в планината, дълбоко в гората, там покрай реката, в\nдупка в земята живееше таласъмче. То не беше кое да е таласъмче, а едно много известно таласъмче — за него бяха писали книги!\nЕдинствено по-известна от таласъмчето бе неговата опашка,\nкоято беше най-най-известната опашка в света на опашките.\nТова таласъмче наричаха Таласъмчо.\nКъде живее малкото таласъмче?\nА. в малка къщичка в гората\nБ.  в дупка в земята\nВ. в хралупа в елата\nКоя част от тялото на малкото\nталасъмче е по известна от него?\nА. неговата козина\nБ. неговите очи\nВ. неговата опашка",
+      "responseType": "marking",
+      "images": [
+        "ab-2026-g3-09.png"
+      ]
+    },
+    {
+      "id": "AB-2026-3-10",
+      "title": "Прилагателни без степенуване",
+      "skills": [
+        "morphology"
+      ],
+      "statement": "Огради прилагателните имена, които не могат да се\nстепенуват с частици ПО– и НАЙ– .\nбърз         дървен         висок         стъклен         красив",
+      "responseType": "marking",
+      "images": [
+        "ab-2026-g3-10.png"
+      ]
+    },
+    {
+      "id": "AB-2026-3-11",
+      "title": "Тире при степенуване",
+      "skills": [
+        "spelling"
+      ],
+      "statement": "Постави тире за степенуване, където е необходимо.\nТази задача е по трудна от вчерашната.\nРазходихме се по алеята край реката.\nТой е добър приятел, но ти си по добър от него.\nКнигата е по интересна от филма.\nПо пътя към училище видях красива пеперуда.",
+      "responseType": "correction",
+      "images": [
+        "ab-2026-g3-11.png"
+      ]
+    },
+    {
+      "id": "AB-2026-3-12",
+      "title": "Произведение по цитати",
+      "skills": [
+        "literature"
+      ],
+      "statement": "От кое произведение са цитатите?\n„Колкото повече, толкова повече!“\n„Как се пише любов? – Тя не се пише, тя се чувства...“",
+      "responseType": "choice",
+      "images": [
+        "ab-2026-g3-12.png"
+      ],
+      "choices": [
+        {
+          "label": "А",
+          "text": "„Малкият принц“"
+        },
+        {
+          "label": "Б",
+          "text": "„Мечо Пух“"
+        },
+        {
+          "label": "В",
+          "text": "„Трите прасенца“"
+        }
+      ]
+    },
+    {
+      "id": "AB-2026-3-13",
+      "title": "Премахване на лични местоимения",
+      "skills": [
+        "morphology"
+      ],
+      "statement": "Ако премахнеш всички лични местоимения, ще получиш\nизречение. Запиши го.\nНиеживописнататепролетаздойдевиеитиславейчетатойогласихатягоратато.\n_____________________________________________________________________\n_____________________________________________________________________\n_____________________________________________________________________",
+      "responseType": "short",
+      "images": [
+        "ab-2026-g3-13.png"
+      ]
+    },
+    {
+      "id": "AB-2026-4-01",
+      "title": "Правописни грешки в текст за Зайчо",
+      "skills": [
+        "spelling"
+      ],
+      "statement": "Огради думите с правописна грешка.\nВ събота Капитан Защо отиде в парка.\nТой се срештна с приателите си и започнаха\nда играят футбол. Слет малко зъваля дъжд и\nте си тръгнаха към къщи. По пътя момчето\nси купи котия сладолед и сок.",
+      "responseType": "marking",
+      "images": [
+        "ab-2026-g4-01.png"
+      ]
+    },
+    {
+      "id": "AB-2026-4-02",
+      "title": "Членуване на съществителни",
+      "skills": [
+        "morphology"
+      ],
+      "statement": "Членувай вярно съществителните имена, поставени в скоби.\n(Телефон) _____________ започна да звъни.\n(Път) _____________ се намира близо до река.\n(Кокиче)  _____________ е нежно цвете.\n(Пролет) _____________ е любимият сезон на Пинки.\n(Животни) _____________ се прибраха във фермата.",
+      "responseType": "completion",
+      "images": [
+        "ab-2026-g4-02.png"
+      ]
+    },
+    {
+      "id": "AB-2026-4-03",
+      "title": "Твърдения за синоними и словоред",
+      "skills": [
+        "syntax"
+      ],
+      "statement": "Огради ДА или НЕ.\nСинонимите са думи с противоположно значение.    ДА        НЕ\nРедът на думите в изречението се нарича словоред.         ДА        НЕ",
+      "responseType": "marking",
+      "images": [
+        "ab-2026-g4-03.png"
+      ]
+    },
+    {
+      "id": "AB-2026-4-04",
+      "title": "Пословици според смисъла",
+      "skills": [
+        "interpretation"
+      ],
+      "statement": "Свържи, за да е вярно.\nПословици за родината\nПословици за истината и лъжата\n\nЧовек има една родна майка и една родина.\nИстината море преплува.\nЛъжата корен не хваща.\nЛъжата далеч не отива.\nЧовек без родина е като дърво без корен.",
+      "responseType": "matching",
+      "images": [
+        "ab-2026-g4-04.png"
+      ]
+    },
+    {
+      "id": "AB-2026-4-05",
+      "title": "Епитети в текст за овчар",
+      "skills": [
+        "devices"
+      ],
+      "statement": "Открий и препиши епитетите, които откриваш в текста.\nПод скалите блестяло малко езеро, а във\nводите му се оглеждали кичести върби. Овчарят сядал до езерото, за да вижда овцете и\nсвирел на вълшебен кавал.\nЕдин ден той чул нежен глас, който му\nпригласял.\n___________________________________________________\n___________________________________________________\n___________________________________________________",
+      "responseType": "marking",
+      "images": [
+        "ab-2026-g4-05.png"
+      ]
+    },
+    {
+      "id": "AB-2026-4-06",
+      "title": "Антоними",
+      "skills": [
+        "vocabulary"
+      ],
+      "statement": "Срещу думите запиши техните антоними.\nмлад → ___________________\nрадост → ___________________\nвисок → ___________________\nдобър → ___________________",
+      "responseType": "short",
+      "images": [
+        "ab-2026-g4-06.png"
+      ]
+    },
+    {
+      "id": "AB-2026-4-07",
+      "title": "Четене на текст за енциклопедия",
+      "skills": [
+        "reading"
+      ],
+      "statement": "Прочети текста и отговори на въпросите.\nМъглата обичаше да чете книги за животни. Един ден в\nучилищната библиотека той откри енциклопедия за морските\nобитатели. Най-много го впечатли делфинът, защото е умен и\nобича да живее на групи. Момчето реши да разкаже на приятелите си Капитан Защо и Пинки какво е научил.\nКой е главният герой в текста?\nА. библиотекарката\nБ. Мъглата\nВ. делфинът\nЗащо Мъглата харесва делфина?\nА. Защото е най-голямото морско животно.\nБ. Защото плува най-бързо.\nВ. Защото е умен и живее на групи.\nКъде Мъглата открил енциклопедията за\nморските обитатели?\nА. В книжарницата\nБ. В училищната библиотека\nВ. В класната стая\nКакво решил да направи Мъглата, след като\nпрочел енциклопедията?\n_________________________________________________\n_________________________________________________",
+      "responseType": "marking",
+      "images": [
+        "ab-2026-g4-07.png"
+      ]
+    },
+    {
+      "id": "AB-2026-4-08",
+      "title": "Образуване на сложни думи",
+      "skills": [
+        "word-formation"
+      ],
+      "statement": "Образувай сложни думи от предложените двойки и ги запиши.\nостър / ум → ___________________\nриба / ловя → ___________________\nтъмна / коса → ___________________\nсладък / лед → ___________________",
+      "responseType": "short",
+      "images": [
+        "ab-2026-g4-08.png"
+      ]
+    },
+    {
+      "id": "AB-2026-4-09",
+      "title": "Ред от сложни думи",
+      "skills": [
+        "word-formation"
+      ],
+      "statement": "В кой ред всички думи са сложни?",
+      "responseType": "choice",
+      "images": [
+        "ab-2026-g4-09.png"
+      ],
+      "choices": [
+        {
+          "label": "А",
+          "text": "назидателен, творение, пожарогасител"
+        },
+        {
+          "label": "Б",
+          "text": "светлозелен, заместник-министър, петместен"
+        },
+        {
+          "label": "В",
+          "text": "сладолед, строителен, добронамерен"
+        }
+      ]
+    },
+    {
+      "id": "AB-2026-4-10",
+      "title": "Вид на изречението по състав",
+      "skills": [
+        "syntax"
+      ],
+      "statement": "Какво е изречението по състав?\nВ зеленчуковата градина баба отглежда чушки, домати и зеле.",
+      "responseType": "choice",
+      "images": [
+        "ab-2026-g4-10.png"
+      ],
+      "choices": [
+        {
+          "label": "А",
+          "text": "съобщително изречение"
+        },
+        {
+          "label": "Б",
+          "text": "просто изречение"
+        },
+        {
+          "label": "В",
+          "text": "сложно изречение"
+        }
+      ]
+    },
+    {
+      "id": "AB-2026-4-11",
+      "title": "Приписване на човешки качества",
+      "skills": [
+        "devices"
+      ],
+      "statement": "Приписване на човешки качества на\nживотни и предмети наричаме:",
+      "responseType": "choice",
+      "images": [
+        "ab-2026-g4-11.png"
+      ],
+      "choices": [
+        {
+          "label": "А",
+          "text": "епитет"
+        },
+        {
+          "label": "Б",
+          "text": "повторение"
+        },
+        {
+          "label": "В",
+          "text": "олицетворение"
+        }
+      ]
+    },
+    {
+      "id": "AB-2026-4-12",
+      "title": "Глаголи в множествено число",
+      "skills": [
+        "morphology"
+      ],
+      "statement": "Попълни таблицата.\n1 л., ед. ч    1 л., мн. ч.\nаз  играя    ние ________________\nаз  решавам    ние ________________\nаз  гледам    ние ________________\nаз  спя    ние ________________",
+      "responseType": "completion",
+      "images": [
+        "ab-2026-g4-12.png"
+      ]
+    }
+  ],
+  "appearances": [
+    {
+      "problemId": "AB-2026-1-01",
+      "paperId": "AB-2026-MAIN-1",
+      "position": "1",
+      "number": "1",
+      "primary": true,
+      "citations": [
+        {
+          "url": "https://www.sbnu.org/wp-content/uploads/2026/06/1.-Az-i-bukvite-2026-copy.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "pages": [
+            1
+          ],
+          "label": "Аз и буквите, 1. клас, №1, с. 1",
+          "documentId": "20cf2658e4b64652696cf248eca0891201781e194ad6938c79865af6b4405136"
+        }
+      ],
+      "assessment": {
+        "basis": "unavailable",
+        "mode": "human-assessment",
+        "note": "The СБНУ grade 1 paper for 2025/2026 contains no official answers or marking criteria. No separate key was found in the organizer’s archive.",
+        "checkedUrls": [
+          "https://www.sbnu.org/wp-content/uploads/2026/06/1.-Az-i-bukvite-2026-copy.pdf",
+          "https://www.sbnu.org/testove/",
+          "https://www.sbnu.org/az-i-bukvite/",
+          "https://www.sbnu.org/za-uchiteli-i-roditeli/reglament/"
+        ],
+        "missingEvidence": "Official answers or marking criteria for the grade 1 paper in 2025/2026."
+      }
+    },
+    {
+      "problemId": "AB-2026-1-02",
+      "paperId": "AB-2026-MAIN-1",
+      "position": "2",
+      "number": "2",
+      "primary": true,
+      "citations": [
+        {
+          "url": "https://www.sbnu.org/wp-content/uploads/2026/06/1.-Az-i-bukvite-2026-copy.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "pages": [
+            1
+          ],
+          "label": "Аз и буквите, 1. клас, №2, с. 1",
+          "documentId": "20cf2658e4b64652696cf248eca0891201781e194ad6938c79865af6b4405136"
+        }
+      ],
+      "assessment": {
+        "basis": "unavailable",
+        "mode": "human-assessment",
+        "note": "The СБНУ grade 1 paper for 2025/2026 contains no official answers or marking criteria. No separate key was found in the organizer’s archive.",
+        "checkedUrls": [
+          "https://www.sbnu.org/wp-content/uploads/2026/06/1.-Az-i-bukvite-2026-copy.pdf",
+          "https://www.sbnu.org/testove/",
+          "https://www.sbnu.org/az-i-bukvite/",
+          "https://www.sbnu.org/za-uchiteli-i-roditeli/reglament/"
+        ],
+        "missingEvidence": "Official answers or marking criteria for the grade 1 paper in 2025/2026."
+      }
+    },
+    {
+      "problemId": "AB-2026-1-03",
+      "paperId": "AB-2026-MAIN-1",
+      "position": "3",
+      "number": "3",
+      "primary": true,
+      "citations": [
+        {
+          "url": "https://www.sbnu.org/wp-content/uploads/2026/06/1.-Az-i-bukvite-2026-copy.pdf#page=2",
+          "roles": [
+            "question"
+          ],
+          "pages": [
+            2
+          ],
+          "label": "Аз и буквите, 1. клас, №3, с. 2",
+          "documentId": "20cf2658e4b64652696cf248eca0891201781e194ad6938c79865af6b4405136"
+        }
+      ],
+      "assessment": {
+        "basis": "unavailable",
+        "mode": "human-assessment",
+        "note": "The СБНУ grade 1 paper for 2025/2026 contains no official answers or marking criteria. No separate key was found in the organizer’s archive.",
+        "checkedUrls": [
+          "https://www.sbnu.org/wp-content/uploads/2026/06/1.-Az-i-bukvite-2026-copy.pdf",
+          "https://www.sbnu.org/testove/",
+          "https://www.sbnu.org/az-i-bukvite/",
+          "https://www.sbnu.org/za-uchiteli-i-roditeli/reglament/"
+        ],
+        "missingEvidence": "Official answers or marking criteria for the grade 1 paper in 2025/2026."
+      }
+    },
+    {
+      "problemId": "AB-2026-1-04",
+      "paperId": "AB-2026-MAIN-1",
+      "position": "4",
+      "number": "4",
+      "primary": true,
+      "citations": [
+        {
+          "url": "https://www.sbnu.org/wp-content/uploads/2026/06/1.-Az-i-bukvite-2026-copy.pdf#page=2",
+          "roles": [
+            "question"
+          ],
+          "pages": [
+            2
+          ],
+          "label": "Аз и буквите, 1. клас, №4, с. 2",
+          "documentId": "20cf2658e4b64652696cf248eca0891201781e194ad6938c79865af6b4405136"
+        }
+      ],
+      "assessment": {
+        "basis": "unavailable",
+        "mode": "human-assessment",
+        "note": "The СБНУ grade 1 paper for 2025/2026 contains no official answers or marking criteria. No separate key was found in the organizer’s archive.",
+        "checkedUrls": [
+          "https://www.sbnu.org/wp-content/uploads/2026/06/1.-Az-i-bukvite-2026-copy.pdf",
+          "https://www.sbnu.org/testove/",
+          "https://www.sbnu.org/az-i-bukvite/",
+          "https://www.sbnu.org/za-uchiteli-i-roditeli/reglament/"
+        ],
+        "missingEvidence": "Official answers or marking criteria for the grade 1 paper in 2025/2026."
+      }
+    },
+    {
+      "problemId": "AB-2026-1-05",
+      "paperId": "AB-2026-MAIN-1",
+      "position": "5",
+      "number": "5",
+      "primary": true,
+      "citations": [
+        {
+          "url": "https://www.sbnu.org/wp-content/uploads/2026/06/1.-Az-i-bukvite-2026-copy.pdf#page=2",
+          "roles": [
+            "question"
+          ],
+          "pages": [
+            2
+          ],
+          "label": "Аз и буквите, 1. клас, №5, с. 2",
+          "documentId": "20cf2658e4b64652696cf248eca0891201781e194ad6938c79865af6b4405136"
+        }
+      ],
+      "assessment": {
+        "basis": "unavailable",
+        "mode": "human-assessment",
+        "note": "The СБНУ grade 1 paper for 2025/2026 contains no official answers or marking criteria. No separate key was found in the organizer’s archive.",
+        "checkedUrls": [
+          "https://www.sbnu.org/wp-content/uploads/2026/06/1.-Az-i-bukvite-2026-copy.pdf",
+          "https://www.sbnu.org/testove/",
+          "https://www.sbnu.org/az-i-bukvite/",
+          "https://www.sbnu.org/za-uchiteli-i-roditeli/reglament/"
+        ],
+        "missingEvidence": "Official answers or marking criteria for the grade 1 paper in 2025/2026."
+      }
+    },
+    {
+      "problemId": "AB-2026-1-06",
+      "paperId": "AB-2026-MAIN-1",
+      "position": "6",
+      "number": "6",
+      "primary": true,
+      "citations": [
+        {
+          "url": "https://www.sbnu.org/wp-content/uploads/2026/06/1.-Az-i-bukvite-2026-copy.pdf#page=3",
+          "roles": [
+            "question"
+          ],
+          "pages": [
+            3
+          ],
+          "label": "Аз и буквите, 1. клас, №6, с. 3",
+          "documentId": "20cf2658e4b64652696cf248eca0891201781e194ad6938c79865af6b4405136"
+        }
+      ],
+      "assessment": {
+        "basis": "unavailable",
+        "mode": "human-assessment",
+        "note": "The СБНУ grade 1 paper for 2025/2026 contains no official answers or marking criteria. No separate key was found in the organizer’s archive.",
+        "checkedUrls": [
+          "https://www.sbnu.org/wp-content/uploads/2026/06/1.-Az-i-bukvite-2026-copy.pdf",
+          "https://www.sbnu.org/testove/",
+          "https://www.sbnu.org/az-i-bukvite/",
+          "https://www.sbnu.org/za-uchiteli-i-roditeli/reglament/"
+        ],
+        "missingEvidence": "Official answers or marking criteria for the grade 1 paper in 2025/2026."
+      }
+    },
+    {
+      "problemId": "AB-2026-1-07",
+      "paperId": "AB-2026-MAIN-1",
+      "position": "7",
+      "number": "7",
+      "primary": true,
+      "citations": [
+        {
+          "url": "https://www.sbnu.org/wp-content/uploads/2026/06/1.-Az-i-bukvite-2026-copy.pdf#page=3",
+          "roles": [
+            "question"
+          ],
+          "pages": [
+            3
+          ],
+          "label": "Аз и буквите, 1. клас, №7, с. 3",
+          "documentId": "20cf2658e4b64652696cf248eca0891201781e194ad6938c79865af6b4405136"
+        }
+      ],
+      "assessment": {
+        "basis": "unavailable",
+        "mode": "human-assessment",
+        "note": "The СБНУ grade 1 paper for 2025/2026 contains no official answers or marking criteria. No separate key was found in the organizer’s archive.",
+        "checkedUrls": [
+          "https://www.sbnu.org/wp-content/uploads/2026/06/1.-Az-i-bukvite-2026-copy.pdf",
+          "https://www.sbnu.org/testove/",
+          "https://www.sbnu.org/az-i-bukvite/",
+          "https://www.sbnu.org/za-uchiteli-i-roditeli/reglament/"
+        ],
+        "missingEvidence": "Official answers or marking criteria for the grade 1 paper in 2025/2026."
+      }
+    },
+    {
+      "problemId": "AB-2026-1-08",
+      "paperId": "AB-2026-MAIN-1",
+      "position": "8",
+      "number": "8",
+      "primary": true,
+      "citations": [
+        {
+          "url": "https://www.sbnu.org/wp-content/uploads/2026/06/1.-Az-i-bukvite-2026-copy.pdf#page=3",
+          "roles": [
+            "question"
+          ],
+          "pages": [
+            3
+          ],
+          "label": "Аз и буквите, 1. клас, №8, с. 3",
+          "documentId": "20cf2658e4b64652696cf248eca0891201781e194ad6938c79865af6b4405136"
+        }
+      ],
+      "assessment": {
+        "basis": "unavailable",
+        "mode": "human-assessment",
+        "note": "The СБНУ grade 1 paper for 2025/2026 contains no official answers or marking criteria. No separate key was found in the organizer’s archive.",
+        "checkedUrls": [
+          "https://www.sbnu.org/wp-content/uploads/2026/06/1.-Az-i-bukvite-2026-copy.pdf",
+          "https://www.sbnu.org/testove/",
+          "https://www.sbnu.org/az-i-bukvite/",
+          "https://www.sbnu.org/za-uchiteli-i-roditeli/reglament/"
+        ],
+        "missingEvidence": "Official answers or marking criteria for the grade 1 paper in 2025/2026."
+      }
+    },
+    {
+      "problemId": "AB-2026-1-09",
+      "paperId": "AB-2026-MAIN-1",
+      "position": "9",
+      "number": "9",
+      "primary": true,
+      "citations": [
+        {
+          "url": "https://www.sbnu.org/wp-content/uploads/2026/06/1.-Az-i-bukvite-2026-copy.pdf#page=4",
+          "roles": [
+            "question"
+          ],
+          "pages": [
+            4
+          ],
+          "label": "Аз и буквите, 1. клас, №9, с. 4",
+          "documentId": "20cf2658e4b64652696cf248eca0891201781e194ad6938c79865af6b4405136"
+        }
+      ],
+      "assessment": {
+        "basis": "unavailable",
+        "mode": "human-assessment",
+        "note": "The СБНУ grade 1 paper for 2025/2026 contains no official answers or marking criteria. No separate key was found in the organizer’s archive.",
+        "checkedUrls": [
+          "https://www.sbnu.org/wp-content/uploads/2026/06/1.-Az-i-bukvite-2026-copy.pdf",
+          "https://www.sbnu.org/testove/",
+          "https://www.sbnu.org/az-i-bukvite/",
+          "https://www.sbnu.org/za-uchiteli-i-roditeli/reglament/"
+        ],
+        "missingEvidence": "Official answers or marking criteria for the grade 1 paper in 2025/2026."
+      }
+    },
+    {
+      "problemId": "AB-2026-1-10",
+      "paperId": "AB-2026-MAIN-1",
+      "position": "10",
+      "number": "10",
+      "primary": true,
+      "citations": [
+        {
+          "url": "https://www.sbnu.org/wp-content/uploads/2026/06/1.-Az-i-bukvite-2026-copy.pdf#page=4",
+          "roles": [
+            "question"
+          ],
+          "pages": [
+            4
+          ],
+          "label": "Аз и буквите, 1. клас, №10, с. 4",
+          "documentId": "20cf2658e4b64652696cf248eca0891201781e194ad6938c79865af6b4405136"
+        }
+      ],
+      "assessment": {
+        "basis": "unavailable",
+        "mode": "human-assessment",
+        "note": "The СБНУ grade 1 paper for 2025/2026 contains no official answers or marking criteria. No separate key was found in the organizer’s archive.",
+        "checkedUrls": [
+          "https://www.sbnu.org/wp-content/uploads/2026/06/1.-Az-i-bukvite-2026-copy.pdf",
+          "https://www.sbnu.org/testove/",
+          "https://www.sbnu.org/az-i-bukvite/",
+          "https://www.sbnu.org/za-uchiteli-i-roditeli/reglament/"
+        ],
+        "missingEvidence": "Official answers or marking criteria for the grade 1 paper in 2025/2026."
+      }
+    },
+    {
+      "problemId": "AB-2026-1-11",
+      "paperId": "AB-2026-MAIN-1",
+      "position": "11",
+      "number": "11",
+      "primary": true,
+      "citations": [
+        {
+          "url": "https://www.sbnu.org/wp-content/uploads/2026/06/1.-Az-i-bukvite-2026-copy.pdf#page=4",
+          "roles": [
+            "question"
+          ],
+          "pages": [
+            4
+          ],
+          "label": "Аз и буквите, 1. клас, №11, с. 4",
+          "documentId": "20cf2658e4b64652696cf248eca0891201781e194ad6938c79865af6b4405136"
+        }
+      ],
+      "assessment": {
+        "basis": "unavailable",
+        "mode": "human-assessment",
+        "note": "The СБНУ grade 1 paper for 2025/2026 contains no official answers or marking criteria. No separate key was found in the organizer’s archive.",
+        "checkedUrls": [
+          "https://www.sbnu.org/wp-content/uploads/2026/06/1.-Az-i-bukvite-2026-copy.pdf",
+          "https://www.sbnu.org/testove/",
+          "https://www.sbnu.org/az-i-bukvite/",
+          "https://www.sbnu.org/za-uchiteli-i-roditeli/reglament/"
+        ],
+        "missingEvidence": "Official answers or marking criteria for the grade 1 paper in 2025/2026."
+      }
+    },
+    {
+      "problemId": "AB-2026-1-12",
+      "paperId": "AB-2026-MAIN-1",
+      "position": "12",
+      "number": "12",
+      "primary": true,
+      "citations": [
+        {
+          "url": "https://www.sbnu.org/wp-content/uploads/2026/06/1.-Az-i-bukvite-2026-copy.pdf#page=4",
+          "roles": [
+            "question"
+          ],
+          "pages": [
+            4
+          ],
+          "label": "Аз и буквите, 1. клас, №12, с. 4",
+          "documentId": "20cf2658e4b64652696cf248eca0891201781e194ad6938c79865af6b4405136"
+        }
+      ],
+      "assessment": {
+        "basis": "unavailable",
+        "mode": "human-assessment",
+        "note": "The СБНУ grade 1 paper for 2025/2026 contains no official answers or marking criteria. No separate key was found in the organizer’s archive.",
+        "checkedUrls": [
+          "https://www.sbnu.org/wp-content/uploads/2026/06/1.-Az-i-bukvite-2026-copy.pdf",
+          "https://www.sbnu.org/testove/",
+          "https://www.sbnu.org/az-i-bukvite/",
+          "https://www.sbnu.org/za-uchiteli-i-roditeli/reglament/"
+        ],
+        "missingEvidence": "Official answers or marking criteria for the grade 1 paper in 2025/2026."
+      }
+    },
+    {
+      "problemId": "AB-2026-2-01",
+      "paperId": "AB-2026-MAIN-2",
+      "position": "1",
+      "number": "1",
+      "primary": true,
+      "citations": [
+        {
+          "url": "https://www.sbnu.org/wp-content/uploads/2026/06/2.-Az-i-bukvite-2026-copy.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "pages": [
+            1
+          ],
+          "label": "Аз и буквите, 2. клас, №1, с. 1",
+          "documentId": "55af7b68188f71b1f55a9268e3716ce6429f034af8fa38a9632e2d4b8a437b6e"
+        }
+      ],
+      "assessment": {
+        "basis": "unavailable",
+        "mode": "human-assessment",
+        "note": "The СБНУ grade 2 paper for 2025/2026 contains no official answers or marking criteria. No separate key was found in the organizer’s archive.",
+        "checkedUrls": [
+          "https://www.sbnu.org/wp-content/uploads/2026/06/2.-Az-i-bukvite-2026-copy.pdf",
+          "https://www.sbnu.org/testove/",
+          "https://www.sbnu.org/az-i-bukvite/",
+          "https://www.sbnu.org/za-uchiteli-i-roditeli/reglament/"
+        ],
+        "missingEvidence": "Official answers or marking criteria for the grade 2 paper in 2025/2026."
+      }
+    },
+    {
+      "problemId": "AB-2026-2-02",
+      "paperId": "AB-2026-MAIN-2",
+      "position": "2",
+      "number": "2",
+      "primary": true,
+      "citations": [
+        {
+          "url": "https://www.sbnu.org/wp-content/uploads/2026/06/2.-Az-i-bukvite-2026-copy.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "pages": [
+            1
+          ],
+          "label": "Аз и буквите, 2. клас, №2, с. 1",
+          "documentId": "55af7b68188f71b1f55a9268e3716ce6429f034af8fa38a9632e2d4b8a437b6e"
+        }
+      ],
+      "assessment": {
+        "basis": "unavailable",
+        "mode": "human-assessment",
+        "note": "The СБНУ grade 2 paper for 2025/2026 contains no official answers or marking criteria. No separate key was found in the organizer’s archive.",
+        "checkedUrls": [
+          "https://www.sbnu.org/wp-content/uploads/2026/06/2.-Az-i-bukvite-2026-copy.pdf",
+          "https://www.sbnu.org/testove/",
+          "https://www.sbnu.org/az-i-bukvite/",
+          "https://www.sbnu.org/za-uchiteli-i-roditeli/reglament/"
+        ],
+        "missingEvidence": "Official answers or marking criteria for the grade 2 paper in 2025/2026."
+      }
+    },
+    {
+      "problemId": "AB-2026-2-03",
+      "paperId": "AB-2026-MAIN-2",
+      "position": "3",
+      "number": "3",
+      "primary": true,
+      "citations": [
+        {
+          "url": "https://www.sbnu.org/wp-content/uploads/2026/06/2.-Az-i-bukvite-2026-copy.pdf#page=2",
+          "roles": [
+            "question"
+          ],
+          "pages": [
+            2
+          ],
+          "label": "Аз и буквите, 2. клас, №3, с. 2",
+          "documentId": "55af7b68188f71b1f55a9268e3716ce6429f034af8fa38a9632e2d4b8a437b6e"
+        }
+      ],
+      "assessment": {
+        "basis": "unavailable",
+        "mode": "human-assessment",
+        "note": "The СБНУ grade 2 paper for 2025/2026 contains no official answers or marking criteria. No separate key was found in the organizer’s archive.",
+        "checkedUrls": [
+          "https://www.sbnu.org/wp-content/uploads/2026/06/2.-Az-i-bukvite-2026-copy.pdf",
+          "https://www.sbnu.org/testove/",
+          "https://www.sbnu.org/az-i-bukvite/",
+          "https://www.sbnu.org/za-uchiteli-i-roditeli/reglament/"
+        ],
+        "missingEvidence": "Official answers or marking criteria for the grade 2 paper in 2025/2026."
+      }
+    },
+    {
+      "problemId": "AB-2026-2-04",
+      "paperId": "AB-2026-MAIN-2",
+      "position": "4",
+      "number": "4",
+      "primary": true,
+      "citations": [
+        {
+          "url": "https://www.sbnu.org/wp-content/uploads/2026/06/2.-Az-i-bukvite-2026-copy.pdf#page=2",
+          "roles": [
+            "question"
+          ],
+          "pages": [
+            2
+          ],
+          "label": "Аз и буквите, 2. клас, №4, с. 2",
+          "documentId": "55af7b68188f71b1f55a9268e3716ce6429f034af8fa38a9632e2d4b8a437b6e"
+        }
+      ],
+      "assessment": {
+        "basis": "unavailable",
+        "mode": "human-assessment",
+        "note": "The СБНУ grade 2 paper for 2025/2026 contains no official answers or marking criteria. No separate key was found in the organizer’s archive.",
+        "checkedUrls": [
+          "https://www.sbnu.org/wp-content/uploads/2026/06/2.-Az-i-bukvite-2026-copy.pdf",
+          "https://www.sbnu.org/testove/",
+          "https://www.sbnu.org/az-i-bukvite/",
+          "https://www.sbnu.org/za-uchiteli-i-roditeli/reglament/"
+        ],
+        "missingEvidence": "Official answers or marking criteria for the grade 2 paper in 2025/2026."
+      }
+    },
+    {
+      "problemId": "AB-2026-2-05",
+      "paperId": "AB-2026-MAIN-2",
+      "position": "5",
+      "number": "5",
+      "primary": true,
+      "citations": [
+        {
+          "url": "https://www.sbnu.org/wp-content/uploads/2026/06/2.-Az-i-bukvite-2026-copy.pdf#page=2",
+          "roles": [
+            "question"
+          ],
+          "pages": [
+            2
+          ],
+          "label": "Аз и буквите, 2. клас, №5, с. 2",
+          "documentId": "55af7b68188f71b1f55a9268e3716ce6429f034af8fa38a9632e2d4b8a437b6e"
+        }
+      ],
+      "assessment": {
+        "basis": "unavailable",
+        "mode": "human-assessment",
+        "note": "The СБНУ grade 2 paper for 2025/2026 contains no official answers or marking criteria. No separate key was found in the organizer’s archive.",
+        "checkedUrls": [
+          "https://www.sbnu.org/wp-content/uploads/2026/06/2.-Az-i-bukvite-2026-copy.pdf",
+          "https://www.sbnu.org/testove/",
+          "https://www.sbnu.org/az-i-bukvite/",
+          "https://www.sbnu.org/za-uchiteli-i-roditeli/reglament/"
+        ],
+        "missingEvidence": "Official answers or marking criteria for the grade 2 paper in 2025/2026."
+      }
+    },
+    {
+      "problemId": "AB-2026-2-06",
+      "paperId": "AB-2026-MAIN-2",
+      "position": "6",
+      "number": "6",
+      "primary": true,
+      "citations": [
+        {
+          "url": "https://www.sbnu.org/wp-content/uploads/2026/06/2.-Az-i-bukvite-2026-copy.pdf#page=3",
+          "roles": [
+            "question"
+          ],
+          "pages": [
+            3
+          ],
+          "label": "Аз и буквите, 2. клас, №6, с. 3",
+          "documentId": "55af7b68188f71b1f55a9268e3716ce6429f034af8fa38a9632e2d4b8a437b6e"
+        }
+      ],
+      "assessment": {
+        "basis": "unavailable",
+        "mode": "human-assessment",
+        "note": "The СБНУ grade 2 paper for 2025/2026 contains no official answers or marking criteria. No separate key was found in the organizer’s archive.",
+        "checkedUrls": [
+          "https://www.sbnu.org/wp-content/uploads/2026/06/2.-Az-i-bukvite-2026-copy.pdf",
+          "https://www.sbnu.org/testove/",
+          "https://www.sbnu.org/az-i-bukvite/",
+          "https://www.sbnu.org/za-uchiteli-i-roditeli/reglament/"
+        ],
+        "missingEvidence": "Official answers or marking criteria for the grade 2 paper in 2025/2026."
+      }
+    },
+    {
+      "problemId": "AB-2026-2-07",
+      "paperId": "AB-2026-MAIN-2",
+      "position": "7",
+      "number": "7",
+      "primary": true,
+      "citations": [
+        {
+          "url": "https://www.sbnu.org/wp-content/uploads/2026/06/2.-Az-i-bukvite-2026-copy.pdf#page=3",
+          "roles": [
+            "question"
+          ],
+          "pages": [
+            3
+          ],
+          "label": "Аз и буквите, 2. клас, №7, с. 3",
+          "documentId": "55af7b68188f71b1f55a9268e3716ce6429f034af8fa38a9632e2d4b8a437b6e"
+        }
+      ],
+      "assessment": {
+        "basis": "unavailable",
+        "mode": "human-assessment",
+        "note": "The СБНУ grade 2 paper for 2025/2026 contains no official answers or marking criteria. No separate key was found in the organizer’s archive.",
+        "checkedUrls": [
+          "https://www.sbnu.org/wp-content/uploads/2026/06/2.-Az-i-bukvite-2026-copy.pdf",
+          "https://www.sbnu.org/testove/",
+          "https://www.sbnu.org/az-i-bukvite/",
+          "https://www.sbnu.org/za-uchiteli-i-roditeli/reglament/"
+        ],
+        "missingEvidence": "Official answers or marking criteria for the grade 2 paper in 2025/2026."
+      }
+    },
+    {
+      "problemId": "AB-2026-2-08",
+      "paperId": "AB-2026-MAIN-2",
+      "position": "8",
+      "number": "8",
+      "primary": true,
+      "citations": [
+        {
+          "url": "https://www.sbnu.org/wp-content/uploads/2026/06/2.-Az-i-bukvite-2026-copy.pdf#page=3",
+          "roles": [
+            "question"
+          ],
+          "pages": [
+            3
+          ],
+          "label": "Аз и буквите, 2. клас, №8, с. 3",
+          "documentId": "55af7b68188f71b1f55a9268e3716ce6429f034af8fa38a9632e2d4b8a437b6e"
+        }
+      ],
+      "assessment": {
+        "basis": "unavailable",
+        "mode": "human-assessment",
+        "note": "The СБНУ grade 2 paper for 2025/2026 contains no official answers or marking criteria. No separate key was found in the organizer’s archive.",
+        "checkedUrls": [
+          "https://www.sbnu.org/wp-content/uploads/2026/06/2.-Az-i-bukvite-2026-copy.pdf",
+          "https://www.sbnu.org/testove/",
+          "https://www.sbnu.org/az-i-bukvite/",
+          "https://www.sbnu.org/za-uchiteli-i-roditeli/reglament/"
+        ],
+        "missingEvidence": "Official answers or marking criteria for the grade 2 paper in 2025/2026."
+      }
+    },
+    {
+      "problemId": "AB-2026-2-09",
+      "paperId": "AB-2026-MAIN-2",
+      "position": "9",
+      "number": "9",
+      "primary": true,
+      "citations": [
+        {
+          "url": "https://www.sbnu.org/wp-content/uploads/2026/06/2.-Az-i-bukvite-2026-copy.pdf#page=3",
+          "roles": [
+            "question"
+          ],
+          "pages": [
+            3
+          ],
+          "label": "Аз и буквите, 2. клас, №9, с. 3",
+          "documentId": "55af7b68188f71b1f55a9268e3716ce6429f034af8fa38a9632e2d4b8a437b6e"
+        }
+      ],
+      "assessment": {
+        "basis": "unavailable",
+        "mode": "human-assessment",
+        "note": "The СБНУ grade 2 paper for 2025/2026 contains no official answers or marking criteria. No separate key was found in the organizer’s archive.",
+        "checkedUrls": [
+          "https://www.sbnu.org/wp-content/uploads/2026/06/2.-Az-i-bukvite-2026-copy.pdf",
+          "https://www.sbnu.org/testove/",
+          "https://www.sbnu.org/az-i-bukvite/",
+          "https://www.sbnu.org/za-uchiteli-i-roditeli/reglament/"
+        ],
+        "missingEvidence": "Official answers or marking criteria for the grade 2 paper in 2025/2026."
+      }
+    },
+    {
+      "problemId": "AB-2026-2-10",
+      "paperId": "AB-2026-MAIN-2",
+      "position": "10",
+      "number": "10",
+      "primary": true,
+      "citations": [
+        {
+          "url": "https://www.sbnu.org/wp-content/uploads/2026/06/2.-Az-i-bukvite-2026-copy.pdf#page=4",
+          "roles": [
+            "question"
+          ],
+          "pages": [
+            4
+          ],
+          "label": "Аз и буквите, 2. клас, №10, с. 4",
+          "documentId": "55af7b68188f71b1f55a9268e3716ce6429f034af8fa38a9632e2d4b8a437b6e"
+        }
+      ],
+      "assessment": {
+        "basis": "unavailable",
+        "mode": "human-assessment",
+        "note": "The СБНУ grade 2 paper for 2025/2026 contains no official answers or marking criteria. No separate key was found in the organizer’s archive.",
+        "checkedUrls": [
+          "https://www.sbnu.org/wp-content/uploads/2026/06/2.-Az-i-bukvite-2026-copy.pdf",
+          "https://www.sbnu.org/testove/",
+          "https://www.sbnu.org/az-i-bukvite/",
+          "https://www.sbnu.org/za-uchiteli-i-roditeli/reglament/"
+        ],
+        "missingEvidence": "Official answers or marking criteria for the grade 2 paper in 2025/2026."
+      }
+    },
+    {
+      "problemId": "AB-2026-2-11",
+      "paperId": "AB-2026-MAIN-2",
+      "position": "11",
+      "number": "11",
+      "primary": true,
+      "citations": [
+        {
+          "url": "https://www.sbnu.org/wp-content/uploads/2026/06/2.-Az-i-bukvite-2026-copy.pdf#page=4",
+          "roles": [
+            "question"
+          ],
+          "pages": [
+            4
+          ],
+          "label": "Аз и буквите, 2. клас, №11, с. 4",
+          "documentId": "55af7b68188f71b1f55a9268e3716ce6429f034af8fa38a9632e2d4b8a437b6e"
+        }
+      ],
+      "assessment": {
+        "basis": "unavailable",
+        "mode": "human-assessment",
+        "note": "The СБНУ grade 2 paper for 2025/2026 contains no official answers or marking criteria. No separate key was found in the organizer’s archive.",
+        "checkedUrls": [
+          "https://www.sbnu.org/wp-content/uploads/2026/06/2.-Az-i-bukvite-2026-copy.pdf",
+          "https://www.sbnu.org/testove/",
+          "https://www.sbnu.org/az-i-bukvite/",
+          "https://www.sbnu.org/za-uchiteli-i-roditeli/reglament/"
+        ],
+        "missingEvidence": "Official answers or marking criteria for the grade 2 paper in 2025/2026."
+      }
+    },
+    {
+      "problemId": "AB-2026-2-12",
+      "paperId": "AB-2026-MAIN-2",
+      "position": "12",
+      "number": "12",
+      "primary": true,
+      "citations": [
+        {
+          "url": "https://www.sbnu.org/wp-content/uploads/2026/06/2.-Az-i-bukvite-2026-copy.pdf#page=4",
+          "roles": [
+            "question"
+          ],
+          "pages": [
+            4
+          ],
+          "label": "Аз и буквите, 2. клас, №12, с. 4",
+          "documentId": "55af7b68188f71b1f55a9268e3716ce6429f034af8fa38a9632e2d4b8a437b6e"
+        }
+      ],
+      "assessment": {
+        "basis": "unavailable",
+        "mode": "human-assessment",
+        "note": "The СБНУ grade 2 paper for 2025/2026 contains no official answers or marking criteria. No separate key was found in the organizer’s archive.",
+        "checkedUrls": [
+          "https://www.sbnu.org/wp-content/uploads/2026/06/2.-Az-i-bukvite-2026-copy.pdf",
+          "https://www.sbnu.org/testove/",
+          "https://www.sbnu.org/az-i-bukvite/",
+          "https://www.sbnu.org/za-uchiteli-i-roditeli/reglament/"
+        ],
+        "missingEvidence": "Official answers or marking criteria for the grade 2 paper in 2025/2026."
+      }
+    },
+    {
+      "problemId": "AB-2026-2-13",
+      "paperId": "AB-2026-MAIN-2",
+      "position": "13",
+      "number": "13",
+      "primary": true,
+      "citations": [
+        {
+          "url": "https://www.sbnu.org/wp-content/uploads/2026/06/2.-Az-i-bukvite-2026-copy.pdf#page=4",
+          "roles": [
+            "question"
+          ],
+          "pages": [
+            4
+          ],
+          "label": "Аз и буквите, 2. клас, №13, с. 4",
+          "documentId": "55af7b68188f71b1f55a9268e3716ce6429f034af8fa38a9632e2d4b8a437b6e"
+        }
+      ],
+      "assessment": {
+        "basis": "unavailable",
+        "mode": "human-assessment",
+        "note": "The СБНУ grade 2 paper for 2025/2026 contains no official answers or marking criteria. No separate key was found in the organizer’s archive.",
+        "checkedUrls": [
+          "https://www.sbnu.org/wp-content/uploads/2026/06/2.-Az-i-bukvite-2026-copy.pdf",
+          "https://www.sbnu.org/testove/",
+          "https://www.sbnu.org/az-i-bukvite/",
+          "https://www.sbnu.org/za-uchiteli-i-roditeli/reglament/"
+        ],
+        "missingEvidence": "Official answers or marking criteria for the grade 2 paper in 2025/2026."
+      }
+    },
+    {
+      "problemId": "AB-2026-3-01",
+      "paperId": "AB-2026-MAIN-3",
+      "position": "1",
+      "number": "1",
+      "primary": true,
+      "citations": [
+        {
+          "url": "https://www.sbnu.org/wp-content/uploads/2026/06/3.-Az-i-bukvite-2026-copy.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "pages": [
+            1
+          ],
+          "label": "Аз и буквите, 3. клас, №1, с. 1",
+          "documentId": "fa47c5cbc163e0fd2855ba73f103f1ea3751ae5086c9e044e9a97484c61950da"
+        }
+      ],
+      "assessment": {
+        "basis": "unavailable",
+        "mode": "human-assessment",
+        "note": "The СБНУ grade 3 paper for 2025/2026 contains no official answers or marking criteria. No separate key was found in the organizer’s archive.",
+        "checkedUrls": [
+          "https://www.sbnu.org/wp-content/uploads/2026/06/3.-Az-i-bukvite-2026-copy.pdf",
+          "https://www.sbnu.org/testove/",
+          "https://www.sbnu.org/az-i-bukvite/",
+          "https://www.sbnu.org/za-uchiteli-i-roditeli/reglament/"
+        ],
+        "missingEvidence": "Official answers or marking criteria for the grade 3 paper in 2025/2026."
+      }
+    },
+    {
+      "problemId": "AB-2026-3-02",
+      "paperId": "AB-2026-MAIN-3",
+      "position": "2",
+      "number": "2",
+      "primary": true,
+      "citations": [
+        {
+          "url": "https://www.sbnu.org/wp-content/uploads/2026/06/3.-Az-i-bukvite-2026-copy.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "pages": [
+            1
+          ],
+          "label": "Аз и буквите, 3. клас, №2, с. 1",
+          "documentId": "fa47c5cbc163e0fd2855ba73f103f1ea3751ae5086c9e044e9a97484c61950da"
+        }
+      ],
+      "assessment": {
+        "basis": "unavailable",
+        "mode": "human-assessment",
+        "note": "The СБНУ grade 3 paper for 2025/2026 contains no official answers or marking criteria. No separate key was found in the organizer’s archive.",
+        "checkedUrls": [
+          "https://www.sbnu.org/wp-content/uploads/2026/06/3.-Az-i-bukvite-2026-copy.pdf",
+          "https://www.sbnu.org/testove/",
+          "https://www.sbnu.org/az-i-bukvite/",
+          "https://www.sbnu.org/za-uchiteli-i-roditeli/reglament/"
+        ],
+        "missingEvidence": "Official answers or marking criteria for the grade 3 paper in 2025/2026."
+      }
+    },
+    {
+      "problemId": "AB-2026-3-03",
+      "paperId": "AB-2026-MAIN-3",
+      "position": "3",
+      "number": "3",
+      "primary": true,
+      "citations": [
+        {
+          "url": "https://www.sbnu.org/wp-content/uploads/2026/06/3.-Az-i-bukvite-2026-copy.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "pages": [
+            1
+          ],
+          "label": "Аз и буквите, 3. клас, №3, с. 1",
+          "documentId": "fa47c5cbc163e0fd2855ba73f103f1ea3751ae5086c9e044e9a97484c61950da"
+        }
+      ],
+      "assessment": {
+        "basis": "unavailable",
+        "mode": "human-assessment",
+        "note": "The СБНУ grade 3 paper for 2025/2026 contains no official answers or marking criteria. No separate key was found in the organizer’s archive.",
+        "checkedUrls": [
+          "https://www.sbnu.org/wp-content/uploads/2026/06/3.-Az-i-bukvite-2026-copy.pdf",
+          "https://www.sbnu.org/testove/",
+          "https://www.sbnu.org/az-i-bukvite/",
+          "https://www.sbnu.org/za-uchiteli-i-roditeli/reglament/"
+        ],
+        "missingEvidence": "Official answers or marking criteria for the grade 3 paper in 2025/2026."
+      }
+    },
+    {
+      "problemId": "AB-2026-3-04",
+      "paperId": "AB-2026-MAIN-3",
+      "position": "4",
+      "number": "4",
+      "primary": true,
+      "citations": [
+        {
+          "url": "https://www.sbnu.org/wp-content/uploads/2026/06/3.-Az-i-bukvite-2026-copy.pdf#page=2",
+          "roles": [
+            "question"
+          ],
+          "pages": [
+            2
+          ],
+          "label": "Аз и буквите, 3. клас, №4, с. 2",
+          "documentId": "fa47c5cbc163e0fd2855ba73f103f1ea3751ae5086c9e044e9a97484c61950da"
+        }
+      ],
+      "assessment": {
+        "basis": "unavailable",
+        "mode": "human-assessment",
+        "note": "The СБНУ grade 3 paper for 2025/2026 contains no official answers or marking criteria. No separate key was found in the organizer’s archive.",
+        "checkedUrls": [
+          "https://www.sbnu.org/wp-content/uploads/2026/06/3.-Az-i-bukvite-2026-copy.pdf",
+          "https://www.sbnu.org/testove/",
+          "https://www.sbnu.org/az-i-bukvite/",
+          "https://www.sbnu.org/za-uchiteli-i-roditeli/reglament/"
+        ],
+        "missingEvidence": "Official answers or marking criteria for the grade 3 paper in 2025/2026."
+      }
+    },
+    {
+      "problemId": "AB-2026-3-05",
+      "paperId": "AB-2026-MAIN-3",
+      "position": "5",
+      "number": "5",
+      "primary": true,
+      "citations": [
+        {
+          "url": "https://www.sbnu.org/wp-content/uploads/2026/06/3.-Az-i-bukvite-2026-copy.pdf#page=2",
+          "roles": [
+            "question"
+          ],
+          "pages": [
+            2
+          ],
+          "label": "Аз и буквите, 3. клас, №5, с. 2",
+          "documentId": "fa47c5cbc163e0fd2855ba73f103f1ea3751ae5086c9e044e9a97484c61950da"
+        }
+      ],
+      "assessment": {
+        "basis": "unavailable",
+        "mode": "human-assessment",
+        "note": "The СБНУ grade 3 paper for 2025/2026 contains no official answers or marking criteria. No separate key was found in the organizer’s archive.",
+        "checkedUrls": [
+          "https://www.sbnu.org/wp-content/uploads/2026/06/3.-Az-i-bukvite-2026-copy.pdf",
+          "https://www.sbnu.org/testove/",
+          "https://www.sbnu.org/az-i-bukvite/",
+          "https://www.sbnu.org/za-uchiteli-i-roditeli/reglament/"
+        ],
+        "missingEvidence": "Official answers or marking criteria for the grade 3 paper in 2025/2026."
+      }
+    },
+    {
+      "problemId": "AB-2026-3-06",
+      "paperId": "AB-2026-MAIN-3",
+      "position": "6",
+      "number": "6",
+      "primary": true,
+      "citations": [
+        {
+          "url": "https://www.sbnu.org/wp-content/uploads/2026/06/3.-Az-i-bukvite-2026-copy.pdf#page=2",
+          "roles": [
+            "question"
+          ],
+          "pages": [
+            2
+          ],
+          "label": "Аз и буквите, 3. клас, №6, с. 2",
+          "documentId": "fa47c5cbc163e0fd2855ba73f103f1ea3751ae5086c9e044e9a97484c61950da"
+        }
+      ],
+      "assessment": {
+        "basis": "unavailable",
+        "mode": "human-assessment",
+        "note": "The СБНУ grade 3 paper for 2025/2026 contains no official answers or marking criteria. No separate key was found in the organizer’s archive.",
+        "checkedUrls": [
+          "https://www.sbnu.org/wp-content/uploads/2026/06/3.-Az-i-bukvite-2026-copy.pdf",
+          "https://www.sbnu.org/testove/",
+          "https://www.sbnu.org/az-i-bukvite/",
+          "https://www.sbnu.org/za-uchiteli-i-roditeli/reglament/"
+        ],
+        "missingEvidence": "Official answers or marking criteria for the grade 3 paper in 2025/2026."
+      }
+    },
+    {
+      "problemId": "AB-2026-3-07",
+      "paperId": "AB-2026-MAIN-3",
+      "position": "7",
+      "number": "7",
+      "primary": true,
+      "citations": [
+        {
+          "url": "https://www.sbnu.org/wp-content/uploads/2026/06/3.-Az-i-bukvite-2026-copy.pdf#page=2",
+          "roles": [
+            "question"
+          ],
+          "pages": [
+            2
+          ],
+          "label": "Аз и буквите, 3. клас, №7, с. 2",
+          "documentId": "fa47c5cbc163e0fd2855ba73f103f1ea3751ae5086c9e044e9a97484c61950da"
+        }
+      ],
+      "assessment": {
+        "basis": "unavailable",
+        "mode": "human-assessment",
+        "note": "The СБНУ grade 3 paper for 2025/2026 contains no official answers or marking criteria. No separate key was found in the organizer’s archive.",
+        "checkedUrls": [
+          "https://www.sbnu.org/wp-content/uploads/2026/06/3.-Az-i-bukvite-2026-copy.pdf",
+          "https://www.sbnu.org/testove/",
+          "https://www.sbnu.org/az-i-bukvite/",
+          "https://www.sbnu.org/za-uchiteli-i-roditeli/reglament/"
+        ],
+        "missingEvidence": "Official answers or marking criteria for the grade 3 paper in 2025/2026."
+      }
+    },
+    {
+      "problemId": "AB-2026-3-08",
+      "paperId": "AB-2026-MAIN-3",
+      "position": "8",
+      "number": "8",
+      "primary": true,
+      "citations": [
+        {
+          "url": "https://www.sbnu.org/wp-content/uploads/2026/06/3.-Az-i-bukvite-2026-copy.pdf#page=3",
+          "roles": [
+            "question"
+          ],
+          "pages": [
+            3
+          ],
+          "label": "Аз и буквите, 3. клас, №8, с. 3",
+          "documentId": "fa47c5cbc163e0fd2855ba73f103f1ea3751ae5086c9e044e9a97484c61950da"
+        }
+      ],
+      "assessment": {
+        "basis": "unavailable",
+        "mode": "human-assessment",
+        "note": "The СБНУ grade 3 paper for 2025/2026 contains no official answers or marking criteria. No separate key was found in the organizer’s archive.",
+        "checkedUrls": [
+          "https://www.sbnu.org/wp-content/uploads/2026/06/3.-Az-i-bukvite-2026-copy.pdf",
+          "https://www.sbnu.org/testove/",
+          "https://www.sbnu.org/az-i-bukvite/",
+          "https://www.sbnu.org/za-uchiteli-i-roditeli/reglament/"
+        ],
+        "missingEvidence": "Official answers or marking criteria for the grade 3 paper in 2025/2026."
+      }
+    },
+    {
+      "problemId": "AB-2026-3-09",
+      "paperId": "AB-2026-MAIN-3",
+      "position": "9",
+      "number": "9",
+      "primary": true,
+      "citations": [
+        {
+          "url": "https://www.sbnu.org/wp-content/uploads/2026/06/3.-Az-i-bukvite-2026-copy.pdf#page=3",
+          "roles": [
+            "question"
+          ],
+          "pages": [
+            3
+          ],
+          "label": "Аз и буквите, 3. клас, №9, с. 3",
+          "documentId": "fa47c5cbc163e0fd2855ba73f103f1ea3751ae5086c9e044e9a97484c61950da"
+        }
+      ],
+      "assessment": {
+        "basis": "unavailable",
+        "mode": "human-assessment",
+        "note": "The СБНУ grade 3 paper for 2025/2026 contains no official answers or marking criteria. No separate key was found in the organizer’s archive.",
+        "checkedUrls": [
+          "https://www.sbnu.org/wp-content/uploads/2026/06/3.-Az-i-bukvite-2026-copy.pdf",
+          "https://www.sbnu.org/testove/",
+          "https://www.sbnu.org/az-i-bukvite/",
+          "https://www.sbnu.org/za-uchiteli-i-roditeli/reglament/"
+        ],
+        "missingEvidence": "Official answers or marking criteria for the grade 3 paper in 2025/2026."
+      }
+    },
+    {
+      "problemId": "AB-2026-3-10",
+      "paperId": "AB-2026-MAIN-3",
+      "position": "10",
+      "number": "10",
+      "primary": true,
+      "citations": [
+        {
+          "url": "https://www.sbnu.org/wp-content/uploads/2026/06/3.-Az-i-bukvite-2026-copy.pdf#page=3",
+          "roles": [
+            "question"
+          ],
+          "pages": [
+            3
+          ],
+          "label": "Аз и буквите, 3. клас, №10, с. 3",
+          "documentId": "fa47c5cbc163e0fd2855ba73f103f1ea3751ae5086c9e044e9a97484c61950da"
+        }
+      ],
+      "assessment": {
+        "basis": "unavailable",
+        "mode": "human-assessment",
+        "note": "The СБНУ grade 3 paper for 2025/2026 contains no official answers or marking criteria. No separate key was found in the organizer’s archive.",
+        "checkedUrls": [
+          "https://www.sbnu.org/wp-content/uploads/2026/06/3.-Az-i-bukvite-2026-copy.pdf",
+          "https://www.sbnu.org/testove/",
+          "https://www.sbnu.org/az-i-bukvite/",
+          "https://www.sbnu.org/za-uchiteli-i-roditeli/reglament/"
+        ],
+        "missingEvidence": "Official answers or marking criteria for the grade 3 paper in 2025/2026."
+      }
+    },
+    {
+      "problemId": "AB-2026-3-11",
+      "paperId": "AB-2026-MAIN-3",
+      "position": "11",
+      "number": "11",
+      "primary": true,
+      "citations": [
+        {
+          "url": "https://www.sbnu.org/wp-content/uploads/2026/06/3.-Az-i-bukvite-2026-copy.pdf#page=4",
+          "roles": [
+            "question"
+          ],
+          "pages": [
+            4
+          ],
+          "label": "Аз и буквите, 3. клас, №11, с. 4",
+          "documentId": "fa47c5cbc163e0fd2855ba73f103f1ea3751ae5086c9e044e9a97484c61950da"
+        }
+      ],
+      "assessment": {
+        "basis": "unavailable",
+        "mode": "human-assessment",
+        "note": "The СБНУ grade 3 paper for 2025/2026 contains no official answers or marking criteria. No separate key was found in the organizer’s archive.",
+        "checkedUrls": [
+          "https://www.sbnu.org/wp-content/uploads/2026/06/3.-Az-i-bukvite-2026-copy.pdf",
+          "https://www.sbnu.org/testove/",
+          "https://www.sbnu.org/az-i-bukvite/",
+          "https://www.sbnu.org/za-uchiteli-i-roditeli/reglament/"
+        ],
+        "missingEvidence": "Official answers or marking criteria for the grade 3 paper in 2025/2026."
+      }
+    },
+    {
+      "problemId": "AB-2026-3-12",
+      "paperId": "AB-2026-MAIN-3",
+      "position": "12",
+      "number": "12",
+      "primary": true,
+      "citations": [
+        {
+          "url": "https://www.sbnu.org/wp-content/uploads/2026/06/3.-Az-i-bukvite-2026-copy.pdf#page=4",
+          "roles": [
+            "question"
+          ],
+          "pages": [
+            4
+          ],
+          "label": "Аз и буквите, 3. клас, №12, с. 4",
+          "documentId": "fa47c5cbc163e0fd2855ba73f103f1ea3751ae5086c9e044e9a97484c61950da"
+        }
+      ],
+      "assessment": {
+        "basis": "unavailable",
+        "mode": "human-assessment",
+        "note": "The СБНУ grade 3 paper for 2025/2026 contains no official answers or marking criteria. No separate key was found in the organizer’s archive.",
+        "checkedUrls": [
+          "https://www.sbnu.org/wp-content/uploads/2026/06/3.-Az-i-bukvite-2026-copy.pdf",
+          "https://www.sbnu.org/testove/",
+          "https://www.sbnu.org/az-i-bukvite/",
+          "https://www.sbnu.org/za-uchiteli-i-roditeli/reglament/"
+        ],
+        "missingEvidence": "Official answers or marking criteria for the grade 3 paper in 2025/2026."
+      }
+    },
+    {
+      "problemId": "AB-2026-3-13",
+      "paperId": "AB-2026-MAIN-3",
+      "position": "13",
+      "number": "13",
+      "primary": true,
+      "citations": [
+        {
+          "url": "https://www.sbnu.org/wp-content/uploads/2026/06/3.-Az-i-bukvite-2026-copy.pdf#page=4",
+          "roles": [
+            "question"
+          ],
+          "pages": [
+            4
+          ],
+          "label": "Аз и буквите, 3. клас, №13, с. 4",
+          "documentId": "fa47c5cbc163e0fd2855ba73f103f1ea3751ae5086c9e044e9a97484c61950da"
+        }
+      ],
+      "assessment": {
+        "basis": "unavailable",
+        "mode": "human-assessment",
+        "note": "The СБНУ grade 3 paper for 2025/2026 contains no official answers or marking criteria. No separate key was found in the organizer’s archive.",
+        "checkedUrls": [
+          "https://www.sbnu.org/wp-content/uploads/2026/06/3.-Az-i-bukvite-2026-copy.pdf",
+          "https://www.sbnu.org/testove/",
+          "https://www.sbnu.org/az-i-bukvite/",
+          "https://www.sbnu.org/za-uchiteli-i-roditeli/reglament/"
+        ],
+        "missingEvidence": "Official answers or marking criteria for the grade 3 paper in 2025/2026."
+      }
+    },
+    {
+      "problemId": "AB-2026-4-01",
+      "paperId": "AB-2026-MAIN-4",
+      "position": "1",
+      "number": "1",
+      "primary": true,
+      "citations": [
+        {
+          "url": "https://www.sbnu.org/wp-content/uploads/2026/06/4.-Az-i-bukvite-2026-copy.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "pages": [
+            1
+          ],
+          "label": "Аз и буквите, 4. клас, №1, с. 1",
+          "documentId": "ed83a859adcb76c162396afc308c84f5a758208593dd76ac9edbe25755b92d3e"
+        }
+      ],
+      "assessment": {
+        "basis": "unavailable",
+        "mode": "human-assessment",
+        "note": "The СБНУ grade 4 paper for 2025/2026 contains no official answers or marking criteria. No separate key was found in the organizer’s archive.",
+        "checkedUrls": [
+          "https://www.sbnu.org/wp-content/uploads/2026/06/4.-Az-i-bukvite-2026-copy.pdf",
+          "https://www.sbnu.org/testove/",
+          "https://www.sbnu.org/az-i-bukvite/",
+          "https://www.sbnu.org/za-uchiteli-i-roditeli/reglament/"
+        ],
+        "missingEvidence": "Official answers or marking criteria for the grade 4 paper in 2025/2026."
+      }
+    },
+    {
+      "problemId": "AB-2026-4-02",
+      "paperId": "AB-2026-MAIN-4",
+      "position": "2",
+      "number": "2",
+      "primary": true,
+      "citations": [
+        {
+          "url": "https://www.sbnu.org/wp-content/uploads/2026/06/4.-Az-i-bukvite-2026-copy.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "pages": [
+            1
+          ],
+          "label": "Аз и буквите, 4. клас, №2, с. 1",
+          "documentId": "ed83a859adcb76c162396afc308c84f5a758208593dd76ac9edbe25755b92d3e"
+        }
+      ],
+      "assessment": {
+        "basis": "unavailable",
+        "mode": "human-assessment",
+        "note": "The СБНУ grade 4 paper for 2025/2026 contains no official answers or marking criteria. No separate key was found in the organizer’s archive.",
+        "checkedUrls": [
+          "https://www.sbnu.org/wp-content/uploads/2026/06/4.-Az-i-bukvite-2026-copy.pdf",
+          "https://www.sbnu.org/testove/",
+          "https://www.sbnu.org/az-i-bukvite/",
+          "https://www.sbnu.org/za-uchiteli-i-roditeli/reglament/"
+        ],
+        "missingEvidence": "Official answers or marking criteria for the grade 4 paper in 2025/2026."
+      }
+    },
+    {
+      "problemId": "AB-2026-4-03",
+      "paperId": "AB-2026-MAIN-4",
+      "position": "3",
+      "number": "3",
+      "primary": true,
+      "citations": [
+        {
+          "url": "https://www.sbnu.org/wp-content/uploads/2026/06/4.-Az-i-bukvite-2026-copy.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "pages": [
+            1
+          ],
+          "label": "Аз и буквите, 4. клас, №3, с. 1",
+          "documentId": "ed83a859adcb76c162396afc308c84f5a758208593dd76ac9edbe25755b92d3e"
+        }
+      ],
+      "assessment": {
+        "basis": "unavailable",
+        "mode": "human-assessment",
+        "note": "The СБНУ grade 4 paper for 2025/2026 contains no official answers or marking criteria. No separate key was found in the organizer’s archive.",
+        "checkedUrls": [
+          "https://www.sbnu.org/wp-content/uploads/2026/06/4.-Az-i-bukvite-2026-copy.pdf",
+          "https://www.sbnu.org/testove/",
+          "https://www.sbnu.org/az-i-bukvite/",
+          "https://www.sbnu.org/za-uchiteli-i-roditeli/reglament/"
+        ],
+        "missingEvidence": "Official answers or marking criteria for the grade 4 paper in 2025/2026."
+      }
+    },
+    {
+      "problemId": "AB-2026-4-04",
+      "paperId": "AB-2026-MAIN-4",
+      "position": "4",
+      "number": "4",
+      "primary": true,
+      "citations": [
+        {
+          "url": "https://www.sbnu.org/wp-content/uploads/2026/06/4.-Az-i-bukvite-2026-copy.pdf#page=2",
+          "roles": [
+            "question"
+          ],
+          "pages": [
+            2
+          ],
+          "label": "Аз и буквите, 4. клас, №4, с. 2",
+          "documentId": "ed83a859adcb76c162396afc308c84f5a758208593dd76ac9edbe25755b92d3e"
+        }
+      ],
+      "assessment": {
+        "basis": "unavailable",
+        "mode": "human-assessment",
+        "note": "The СБНУ grade 4 paper for 2025/2026 contains no official answers or marking criteria. No separate key was found in the organizer’s archive.",
+        "checkedUrls": [
+          "https://www.sbnu.org/wp-content/uploads/2026/06/4.-Az-i-bukvite-2026-copy.pdf",
+          "https://www.sbnu.org/testove/",
+          "https://www.sbnu.org/az-i-bukvite/",
+          "https://www.sbnu.org/za-uchiteli-i-roditeli/reglament/"
+        ],
+        "missingEvidence": "Official answers or marking criteria for the grade 4 paper in 2025/2026."
+      }
+    },
+    {
+      "problemId": "AB-2026-4-05",
+      "paperId": "AB-2026-MAIN-4",
+      "position": "5",
+      "number": "5",
+      "primary": true,
+      "citations": [
+        {
+          "url": "https://www.sbnu.org/wp-content/uploads/2026/06/4.-Az-i-bukvite-2026-copy.pdf#page=2",
+          "roles": [
+            "question"
+          ],
+          "pages": [
+            2
+          ],
+          "label": "Аз и буквите, 4. клас, №5, с. 2",
+          "documentId": "ed83a859adcb76c162396afc308c84f5a758208593dd76ac9edbe25755b92d3e"
+        }
+      ],
+      "assessment": {
+        "basis": "unavailable",
+        "mode": "human-assessment",
+        "note": "The СБНУ grade 4 paper for 2025/2026 contains no official answers or marking criteria. No separate key was found in the organizer’s archive.",
+        "checkedUrls": [
+          "https://www.sbnu.org/wp-content/uploads/2026/06/4.-Az-i-bukvite-2026-copy.pdf",
+          "https://www.sbnu.org/testove/",
+          "https://www.sbnu.org/az-i-bukvite/",
+          "https://www.sbnu.org/za-uchiteli-i-roditeli/reglament/"
+        ],
+        "missingEvidence": "Official answers or marking criteria for the grade 4 paper in 2025/2026."
+      }
+    },
+    {
+      "problemId": "AB-2026-4-06",
+      "paperId": "AB-2026-MAIN-4",
+      "position": "6",
+      "number": "6",
+      "primary": true,
+      "citations": [
+        {
+          "url": "https://www.sbnu.org/wp-content/uploads/2026/06/4.-Az-i-bukvite-2026-copy.pdf#page=2",
+          "roles": [
+            "question"
+          ],
+          "pages": [
+            2
+          ],
+          "label": "Аз и буквите, 4. клас, №6, с. 2",
+          "documentId": "ed83a859adcb76c162396afc308c84f5a758208593dd76ac9edbe25755b92d3e"
+        }
+      ],
+      "assessment": {
+        "basis": "unavailable",
+        "mode": "human-assessment",
+        "note": "The СБНУ grade 4 paper for 2025/2026 contains no official answers or marking criteria. No separate key was found in the organizer’s archive.",
+        "checkedUrls": [
+          "https://www.sbnu.org/wp-content/uploads/2026/06/4.-Az-i-bukvite-2026-copy.pdf",
+          "https://www.sbnu.org/testove/",
+          "https://www.sbnu.org/az-i-bukvite/",
+          "https://www.sbnu.org/za-uchiteli-i-roditeli/reglament/"
+        ],
+        "missingEvidence": "Official answers or marking criteria for the grade 4 paper in 2025/2026."
+      }
+    },
+    {
+      "problemId": "AB-2026-4-07",
+      "paperId": "AB-2026-MAIN-4",
+      "position": "7",
+      "number": "7",
+      "primary": true,
+      "citations": [
+        {
+          "url": "https://www.sbnu.org/wp-content/uploads/2026/06/4.-Az-i-bukvite-2026-copy.pdf#page=3",
+          "roles": [
+            "question"
+          ],
+          "pages": [
+            3
+          ],
+          "label": "Аз и буквите, 4. клас, №7, с. 3",
+          "documentId": "ed83a859adcb76c162396afc308c84f5a758208593dd76ac9edbe25755b92d3e"
+        }
+      ],
+      "assessment": {
+        "basis": "unavailable",
+        "mode": "human-assessment",
+        "note": "The СБНУ grade 4 paper for 2025/2026 contains no official answers or marking criteria. No separate key was found in the organizer’s archive.",
+        "checkedUrls": [
+          "https://www.sbnu.org/wp-content/uploads/2026/06/4.-Az-i-bukvite-2026-copy.pdf",
+          "https://www.sbnu.org/testove/",
+          "https://www.sbnu.org/az-i-bukvite/",
+          "https://www.sbnu.org/za-uchiteli-i-roditeli/reglament/"
+        ],
+        "missingEvidence": "Official answers or marking criteria for the grade 4 paper in 2025/2026."
+      }
+    },
+    {
+      "problemId": "AB-2026-4-08",
+      "paperId": "AB-2026-MAIN-4",
+      "position": "8",
+      "number": "8",
+      "primary": true,
+      "citations": [
+        {
+          "url": "https://www.sbnu.org/wp-content/uploads/2026/06/4.-Az-i-bukvite-2026-copy.pdf#page=3",
+          "roles": [
+            "question"
+          ],
+          "pages": [
+            3
+          ],
+          "label": "Аз и буквите, 4. клас, №8, с. 3",
+          "documentId": "ed83a859adcb76c162396afc308c84f5a758208593dd76ac9edbe25755b92d3e"
+        }
+      ],
+      "assessment": {
+        "basis": "unavailable",
+        "mode": "human-assessment",
+        "note": "The СБНУ grade 4 paper for 2025/2026 contains no official answers or marking criteria. No separate key was found in the organizer’s archive.",
+        "checkedUrls": [
+          "https://www.sbnu.org/wp-content/uploads/2026/06/4.-Az-i-bukvite-2026-copy.pdf",
+          "https://www.sbnu.org/testove/",
+          "https://www.sbnu.org/az-i-bukvite/",
+          "https://www.sbnu.org/za-uchiteli-i-roditeli/reglament/"
+        ],
+        "missingEvidence": "Official answers or marking criteria for the grade 4 paper in 2025/2026."
+      }
+    },
+    {
+      "problemId": "AB-2026-4-09",
+      "paperId": "AB-2026-MAIN-4",
+      "position": "9",
+      "number": "9",
+      "primary": true,
+      "citations": [
+        {
+          "url": "https://www.sbnu.org/wp-content/uploads/2026/06/4.-Az-i-bukvite-2026-copy.pdf#page=4",
+          "roles": [
+            "question"
+          ],
+          "pages": [
+            4
+          ],
+          "label": "Аз и буквите, 4. клас, №9, с. 4",
+          "documentId": "ed83a859adcb76c162396afc308c84f5a758208593dd76ac9edbe25755b92d3e"
+        }
+      ],
+      "assessment": {
+        "basis": "unavailable",
+        "mode": "human-assessment",
+        "note": "The СБНУ grade 4 paper for 2025/2026 contains no official answers or marking criteria. No separate key was found in the organizer’s archive.",
+        "checkedUrls": [
+          "https://www.sbnu.org/wp-content/uploads/2026/06/4.-Az-i-bukvite-2026-copy.pdf",
+          "https://www.sbnu.org/testove/",
+          "https://www.sbnu.org/az-i-bukvite/",
+          "https://www.sbnu.org/za-uchiteli-i-roditeli/reglament/"
+        ],
+        "missingEvidence": "Official answers or marking criteria for the grade 4 paper in 2025/2026."
+      }
+    },
+    {
+      "problemId": "AB-2026-4-10",
+      "paperId": "AB-2026-MAIN-4",
+      "position": "10",
+      "number": "10",
+      "primary": true,
+      "citations": [
+        {
+          "url": "https://www.sbnu.org/wp-content/uploads/2026/06/4.-Az-i-bukvite-2026-copy.pdf#page=4",
+          "roles": [
+            "question"
+          ],
+          "pages": [
+            4
+          ],
+          "label": "Аз и буквите, 4. клас, №10, с. 4",
+          "documentId": "ed83a859adcb76c162396afc308c84f5a758208593dd76ac9edbe25755b92d3e"
+        }
+      ],
+      "assessment": {
+        "basis": "unavailable",
+        "mode": "human-assessment",
+        "note": "The СБНУ grade 4 paper for 2025/2026 contains no official answers or marking criteria. No separate key was found in the organizer’s archive.",
+        "checkedUrls": [
+          "https://www.sbnu.org/wp-content/uploads/2026/06/4.-Az-i-bukvite-2026-copy.pdf",
+          "https://www.sbnu.org/testove/",
+          "https://www.sbnu.org/az-i-bukvite/",
+          "https://www.sbnu.org/za-uchiteli-i-roditeli/reglament/"
+        ],
+        "missingEvidence": "Official answers or marking criteria for the grade 4 paper in 2025/2026."
+      }
+    },
+    {
+      "problemId": "AB-2026-4-11",
+      "paperId": "AB-2026-MAIN-4",
+      "position": "11",
+      "number": "11",
+      "primary": true,
+      "citations": [
+        {
+          "url": "https://www.sbnu.org/wp-content/uploads/2026/06/4.-Az-i-bukvite-2026-copy.pdf#page=4",
+          "roles": [
+            "question"
+          ],
+          "pages": [
+            4
+          ],
+          "label": "Аз и буквите, 4. клас, №11, с. 4",
+          "documentId": "ed83a859adcb76c162396afc308c84f5a758208593dd76ac9edbe25755b92d3e"
+        }
+      ],
+      "assessment": {
+        "basis": "unavailable",
+        "mode": "human-assessment",
+        "note": "The СБНУ grade 4 paper for 2025/2026 contains no official answers or marking criteria. No separate key was found in the organizer’s archive.",
+        "checkedUrls": [
+          "https://www.sbnu.org/wp-content/uploads/2026/06/4.-Az-i-bukvite-2026-copy.pdf",
+          "https://www.sbnu.org/testove/",
+          "https://www.sbnu.org/az-i-bukvite/",
+          "https://www.sbnu.org/za-uchiteli-i-roditeli/reglament/"
+        ],
+        "missingEvidence": "Official answers or marking criteria for the grade 4 paper in 2025/2026."
+      }
+    },
+    {
+      "problemId": "AB-2026-4-12",
+      "paperId": "AB-2026-MAIN-4",
+      "position": "12",
+      "number": "12",
+      "primary": true,
+      "citations": [
+        {
+          "url": "https://www.sbnu.org/wp-content/uploads/2026/06/4.-Az-i-bukvite-2026-copy.pdf#page=4",
+          "roles": [
+            "question"
+          ],
+          "pages": [
+            4
+          ],
+          "label": "Аз и буквите, 4. клас, №12, с. 4",
+          "documentId": "ed83a859adcb76c162396afc308c84f5a758208593dd76ac9edbe25755b92d3e"
+        }
+      ],
+      "assessment": {
+        "basis": "unavailable",
+        "mode": "human-assessment",
+        "note": "The СБНУ grade 4 paper for 2025/2026 contains no official answers or marking criteria. No separate key was found in the organizer’s archive.",
+        "checkedUrls": [
+          "https://www.sbnu.org/wp-content/uploads/2026/06/4.-Az-i-bukvite-2026-copy.pdf",
+          "https://www.sbnu.org/testove/",
+          "https://www.sbnu.org/az-i-bukvite/",
+          "https://www.sbnu.org/za-uchiteli-i-roditeli/reglament/"
+        ],
+        "missingEvidence": "Official answers or marking criteria for the grade 4 paper in 2025/2026."
+      }
+    },
+    {
+      "problemId": "AB-2023-4-11",
+      "paperId": "AB-2026-MAIN-4",
+      "position": "13",
+      "number": "13",
+      "primary": false,
+      "citations": [
+        {
+          "url": "https://www.sbnu.org/wp-content/uploads/2026/06/4.-Az-i-bukvite-2026-copy.pdf#page=4",
+          "roles": [
+            "question"
+          ],
+          "pages": [
+            4
+          ],
+          "label": "Аз и буквите, 4. клас, №13, с. 4",
+          "documentId": "ed83a859adcb76c162396afc308c84f5a758208593dd76ac9edbe25755b92d3e"
+        }
+      ],
+      "assessment": {
+        "basis": "unavailable",
+        "mode": "human-assessment",
+        "note": "The СБНУ grade 4 paper for 2025/2026 contains no official answers or marking criteria. No separate key was found in the organizer’s archive.",
+        "checkedUrls": [
+          "https://www.sbnu.org/wp-content/uploads/2026/06/4.-Az-i-bukvite-2026-copy.pdf",
+          "https://www.sbnu.org/testove/",
+          "https://www.sbnu.org/az-i-bukvite/",
+          "https://www.sbnu.org/za-uchiteli-i-roditeli/reglament/"
+        ],
+        "missingEvidence": "Official answers or marking criteria for the grade 4 paper in 2025/2026."
+      },
+      "presentation": {
+        "statement": "Огради името на автора, който е\nизвестен със своите басни.",
+        "responseType": "choice",
+        "images": [
+          "ab-2026-g4-13.png"
+        ],
+        "choices": [
+          {
+            "label": "А",
+            "text": "Езоп"
+          },
+          {
+            "label": "Б",
+            "text": "Ханс Кристиан Андерсен"
+          },
+          {
+            "label": "В",
+            "text": "Шарл Перо"
+          }
+        ]
+      }
+    }
+  ]
+}

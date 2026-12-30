@@ -127,44 +127,130 @@
     "OBR": {
       "series": "OBR",
       "url": "https://elinpelin-burgas.com/състезателни-теми-и-отговори-на-обича/",
-      "note": "Grades 1–5 and 7 are reviewed. Confirm grade 1 key alignment at tasks 8–14 and check the grade 7 captions. Obtain the missing grade 6 test before using its key. Check any remaining retelling and writing guidance for grades 3, 5 and 7.",
+      "note": "The public 2019 grade 6 test link served a verification page. The archived key is preserved. Obtain the matching paper before assigning prompts or numbers. Review grade 1 key alignment and the grade 7 captions.",
       "nextCheck": "2027-01-05"
     },
     "OBEL": {
       "series": "OBEL",
       "url": "https://www.mon.bg/dyasno-menyu/olimpiadi-i-sastezaniya/izpitni-materiali-i-resheniya/arhiv-izpitni-materiali-i-resheniya-po-predmeti-za-olimpiadi-i-natsionalni-sastezaniya/balgarski-ezik-i-literatura/",
-      "note": "The ministry index returned HTTP 403. Retry for the grade 7 regional test, key and literary guide. The Regalia 6 file host is approved for OBEL. Both mirror files remain deferred until comparison with ministry originals.",
+      "note": "Regional papers for 2010–14 are reviewed. Seek the 2012–14 grade 6 retelling texts, the 2014 grade 7 key and separate grading guidance for literary and writing tasks.",
       "nextCheck": "2027-01-05"
     },
     "AB": {
       "series": "AB",
       "url": "https://www.sbnu.org/testove/",
-      "note": "Both March papers have complete prompts. Seek the grade 3 key for 2024 tasks 1–12, especially 7–9, and the grade 1 key for 2025 tasks 1–11.",
+      "note": "All 20 grade papers in the 2021/22–2025/26 columns have prompts and layouts. Seek the dates for the first two campaigns and official marking evidence for each paper.",
       "nextCheck": "2027-01-06"
     },
     "SN": {
       "series": "SN",
       "url": "https://www.edu.10knigi.org/bel/testove-i-temi-bel",
-      "note": "The 2026 grade 7, 9 and 11 finals each print 25 tasks. Check the grade 7 count against the rules for this edition. Seek the dates and keys for the 2026 finals and 2025 grade 5 first round. Verify the second-round writing groups and inspect the 15 outstanding Word links when accessible.",
+      "note": "The 2019/20 archive repeats the grade 5 first-round test in the writing row. Find the grade 5 topic and grade 7 passage. Seek exact dates, keys and grades absent from the finals. The 2025/26 writing set includes all eight topics and the retelling text.",
       "nextCheck": "2027-01-07"
+    },
+    "NTBEL": {
+      "series": "NTBEL",
+      "url": "https://www.mon.bg/dyasno-menyu/olimpiadi-i-sastezaniya/izpitni-materiali-i-resheniya/arhiv-izpitni-materiali-i-resheniya-po-predmeti-za-olimpiadi-i-natsionalni-sastezaniya/balgarski-ezik-i-literatura/",
+      "nextCheck": "2027-01-05",
+      "note": "The 11 supplied tests each have 60 positions. Seek keys for Burgas and Plovdiv and clarification of the 2011 regional 1/2 marking notation. Check for additional editions or corrections."
     }
   },
   "queue": {
-    "OBEL-2012-REG-7": {
-      "paperId": "OBEL-2012-REG-7",
+    "OBEL-2012-REG-6": {
+      "paperId": "OBEL-2012-REG-6",
       "series": "OBEL",
+      "collectionIds": [
+        6
+      ],
       "round": "REG",
+      "period": "9 АПРИЛ 2012 ГОДИНА",
+      "url": "https://www.mon.bg/nfs/2018/01/2012bel_oblasten.pdf",
+      "status": "incomplete",
+      "reason": "The grade 6 topic names „Том се среща с принца“ from chapter III of Mark Twain’s „Принцът и просякът“. Page 2 contains the grade 5 story instead. The grade 6 passage for the concise retelling is absent.",
+      "next": "Locate the ministry’s exact grade 6 extract and instructions for 9 April 2012. Verify its beginning, end and credit before transcribing the retelling.",
+      "pending": [
+        "retelling"
+      ],
+      "positions": [
+        {
+          "position": "retelling",
+          "status": "missing-passage",
+          "reason": "The grade 6 topic names „Том се среща с принца“ from chapter III of Mark Twain’s „Принцът и просякът“. Page 2 contains the grade 5 story instead. The grade 6 passage for the concise retelling is absent.",
+          "next": "Locate the ministry’s exact grade 6 extract and instructions for 9 April 2012. Verify its beginning, end and credit before transcribing the retelling."
+        }
+      ]
+    },
+    "OBEL-2013-REG-6": {
+      "paperId": "OBEL-2013-REG-6",
+      "series": "OBEL",
+      "collectionIds": [
+        6
+      ],
+      "round": "REG",
+      "period": "29 МАРТ 2013 ГОДИНА",
+      "url": "https://www.mon.bg/dyasno-menyu/olimpiadi-i-sastezaniya/izpitni-materiali-i-resheniya/arhiv-izpitni-materiali-i-resheniya-po-predmeti-za-olimpiadi-i-natsionalni-sastezaniya/balgarski-ezik-i-literatura/",
+      "status": "incomplete",
+      "reason": "The topic sheet names Oscar Wilde’s „Щастливият принц“ and calls for a concise retelling. The supplied reading text is for grade 5. No matching grade 6 passage accompanies it.",
+      "next": "Locate the official grade 6 reading text for 29 March 2013. Confirm its boundaries, translation credit and instructions before transcribing the retelling.",
+      "pending": [
+        "retelling"
+      ],
+      "positions": [
+        {
+          "position": "retelling",
+          "status": "missing-passage",
+          "reason": "The topic sheet names Oscar Wilde’s „Щастливият принц“ and calls for a concise retelling. The supplied reading text is for grade 5. No matching grade 6 passage accompanies it.",
+          "next": "Locate the official grade 6 reading text for 29 March 2013. Confirm its boundaries, translation credit and instructions before transcribing the retelling."
+        }
+      ]
+    },
+    "OBEL-2014-REG-6": {
+      "paperId": "OBEL-2014-REG-6",
+      "series": "OBEL",
+      "collectionIds": [
+        6
+      ],
+      "round": "REG",
+      "period": "4 февруари 2014 година",
+      "url": "https://www.mon.bg/dyasno-menyu/olimpiadi-i-sastezaniya/izpitni-materiali-i-resheniya/arhiv-izpitni-materiali-i-resheniya-po-predmeti-za-olimpiadi-i-natsionalni-sastezaniya/balgarski-ezik-i-literatura/",
+      "status": "incomplete",
+      "reason": "The grade 6 topic gives the first and last sentences of an extract from Michael Ende’s „Приказка без край“. The intervening text needed for a concise retelling is missing.",
+      "next": "Obtain the ministry’s grade 6 excerpt for 4 February 2014. Confirm the full wording from „Момчето послушно и тихо затвори вратата.“ through „Нещо го задържаше, но не знаеше какво.“ and check the translation credit.",
+      "pending": [
+        "retelling"
+      ],
+      "positions": [
+        {
+          "position": "retelling",
+          "status": "missing-passage",
+          "reason": "The grade 6 topic gives the first and last sentences of an extract from Michael Ende’s „Приказка без край“. The intervening text needed for a concise retelling is missing.",
+          "next": "Obtain the ministry’s grade 6 excerpt for 4 February 2014. Confirm the full wording from „Момчето послушно и тихо затвори вратата.“ through „Нещо го задържаше, но не знаеше какво.“ and check the translation credit."
+        }
+      ]
+    },
+    "SN-2020-SECOND-7": {
+      "paperId": "SN-2020-SECOND-7",
+      "series": "SN",
       "collectionIds": [
         7
       ],
-      "period": "9 April 2012",
-      "url": "https://www.mon.bg/dyasno-menyu/olimpiadi-i-sastezaniya/izpitni-materiali-i-resheniya/arhiv-izpitni-materiali-i-resheniya-po-predmeti-za-olimpiadi-i-natsionalni-sastezaniya/balgarski-ezik-i-literatura/",
-      "status": "inaccessible",
-      "reason": "The ministry index surfaced in indexed results but returned HTTP 403 directly. The two mirror copies await host approval. The available key ends at 30.",
-      "next": "Obtain the ministry originals for grade 7 and check for a guide to the literary question on page 7 before assigning any further number.",
-      "pending": [],
-      "positions": [],
-      "mirrorAnswerUrl": "https://www.regalia6.com/olimpiads/olimpiads_files/bel/2012/oblasten/otg_7kl_2012bel_oblasten.pdf"
+      "round": "SECOND",
+      "period": "2019 – 2020 учебна година",
+      "url": "https://www.edu.10knigi.org/testove-i-temi-2019-2010/%D0%A2%D0%B5%D0%BC%D0%B0%207%20%D0%BA%D0%BB%D0%B0%D1%81.docx",
+      "status": "incomplete",
+      "reason": "The grade 7 retelling names „Първият лов на баща ми“ by Дамян Калфов and says every participant receives the text. The linked Word file contains only the task and this note.",
+      "next": "Find the exact organizer-supplied version of the passage and compare its boundaries with the grade 7 instructions.",
+      "pending": [
+        "retelling"
+      ],
+      "positions": [
+        {
+          "position": "retelling",
+          "status": "missing-passage",
+          "reason": "The grade 7 retelling names „Първият лов на баща ми“ by Дамян Калфов and says every participant receives the text. The linked Word file contains only the task and this note.",
+          "next": "Find the exact organizer-supplied version of the passage and compare its boundaries with the grade 7 instructions."
+        }
+      ]
     }
   },
   "closedAliases": {},
@@ -577,6 +663,378 @@
       "url": "https://elinpelin-burgas.com/sites/default/files/documents/%D0%BE%D1%82%D0%B3%D0%BE%D0%B2%D0%BE%D1%80%D0%B8%20-%206%20%D0%BA%D0%BB%D0%B0%D1%81.pdf",
       "date": "2026-12-30",
       "sha256": "f500be03604105e10cd61311d24a05dab18dcec98e802521a8405fd2fb563ec8"
+    },
+    {
+      "series": "NTBEL",
+      "url": "https://www.mon.bg/nfs/2018/01/2008_test_nac_sastezanie_bel_7kl.pdf",
+      "date": "2026-12-30",
+      "sha256": "b6cb845d23ad6986666ac2f2699fa34fa31217e5979c12eecf4decffb07a847b"
+    },
+    {
+      "series": "NTBEL",
+      "url": "https://www.mon.bg/nfs/2018/01/2009_test_nac_sastezanie_bel_7kl.pdf",
+      "date": "2026-12-30",
+      "sha256": "6ecf1b2cce12999ec478cc2568f25c0a56d5d2df22ae915b5bc7b3ff2d3a02c7"
+    },
+    {
+      "series": "NTBEL",
+      "url": "https://www.mon.bg/nfs/2018/01/2010_bel_7kl_nac.pdf",
+      "date": "2026-12-30",
+      "sha256": "7cdb33b8cec971d19b25082825f6ec9b6d39ce7cadc838c2ce36968f907dbb0b"
+    },
+    {
+      "series": "NTBEL",
+      "url": "https://www.mon.bg/nfs/2018/01/2010_bel_7kl_obl.pdf",
+      "date": "2026-12-30",
+      "sha256": "04724787b2159a7d16e33e6248745e9f675f5ab6f8be102682e41b2fc244717e"
+    },
+    {
+      "series": "NTBEL",
+      "url": "https://www.mon.bg/nfs/2018/01/2010_bel_7kl_rio_burgas.pdf",
+      "date": "2026-12-30",
+      "sha256": "1c3d2576992d9840c5f6e69688bfef8b178dd3084433ef247e6425469379cce9"
+    },
+    {
+      "series": "NTBEL",
+      "url": "https://www.mon.bg/nfs/2018/01/2010_bel_7kl_rio_kardzhali.pdf",
+      "date": "2026-12-30",
+      "sha256": "45e6ed549e713055ea0dade189e9f1a027bf82cf9567b91d131d3fe2d39821da"
+    },
+    {
+      "series": "NTBEL",
+      "url": "https://www.mon.bg/nfs/2018/01/2010_bel_7kl_rio_montana.pdf",
+      "date": "2026-12-30",
+      "sha256": "0e1a1055c3407ba4529aa437b549379edc215044b7cc8f7f2587a0ad17be66d3"
+    },
+    {
+      "series": "NTBEL",
+      "url": "https://www.mon.bg/nfs/2018/01/2010_bel_7kl_rio_plovdiv.pdf",
+      "date": "2026-12-30",
+      "sha256": "2cf5ae0c3a49d5f0e94628ee1eda135c9b1a9a322b73ec102c4a1782eb8fb3cf"
+    },
+    {
+      "series": "NTBEL",
+      "url": "https://www.mon.bg/nfs/2018/01/2010_bel_7kl_rio_ruse.pdf",
+      "date": "2026-12-30",
+      "sha256": "224b32b00899f1ba2c0c5aabd0e1c64578eefe219245c0c49900d6bd76a912a4"
+    },
+    {
+      "series": "NTBEL",
+      "url": "https://www.mon.bg/nfs/2018/01/2011n_bel_test_7kl.pdf",
+      "date": "2026-12-30",
+      "sha256": "3c84bd309c27a9c6b877ea5f2e982683b31b08763b70bbfa792d92e6bb6532dc"
+    },
+    {
+      "series": "OBEL",
+      "url": "https://www.mon.bg/dyasno-menyu/olimpiadi-i-sastezaniya/izpitni-materiali-i-resheniya/arhiv-izpitni-materiali-i-resheniya-po-predmeti-za-olimpiadi-i-natsionalni-sastezaniya/balgarski-ezik-i-literatura/",
+      "date": "2026-12-30",
+      "sha256": "f5f5ee2ccd1924ad204cfbc1bea868f2a56169f1c586d41ad53500375518653f"
+    },
+    {
+      "series": "OBEL",
+      "url": "https://www.mon.bg/dyasno-menyu/olimpiadi-i-sastezaniya/izpitni-materiali-i-resheniya/arhiv-izpitni-materiali-i-resheniya-po-predmeti-za-olimpiadi-i-natsionalni-sastezaniya/balgarski-ezik-i-literatura/",
+      "date": "2026-12-30",
+      "sha256": "e797170dac6cbe5686afc40e208575909263e582c4d103ad5a1bffd2f333af59"
+    },
+    {
+      "series": "OBEL",
+      "url": "https://www.mon.bg/dyasno-menyu/olimpiadi-i-sastezaniya/izpitni-materiali-i-resheniya/arhiv-izpitni-materiali-i-resheniya-po-predmeti-za-olimpiadi-i-natsionalni-sastezaniya/balgarski-ezik-i-literatura/",
+      "date": "2026-12-30",
+      "sha256": "4b7483495cd0bc89506ce6da7632493a8f9829247406881c7c9df996b9cc9da7"
+    },
+    {
+      "series": "NTBEL",
+      "url": "https://www.mon.bg/dyasno-menyu/olimpiadi-i-sastezaniya/izpitni-materiali-i-resheniya/arhiv-izpitni-materiali-i-resheniya-po-predmeti-za-olimpiadi-i-natsionalni-sastezaniya/balgarski-ezik-i-literatura/",
+      "date": "2026-12-30",
+      "sha256": "85e69c1949ce7ca097173bc03254d947e5a6e216dadf97c8dcdc03c6f7df8f55"
+    },
+    {
+      "series": "NTBEL",
+      "url": "https://www.mon.bg/dyasno-menyu/olimpiadi-i-sastezaniya/izpitni-materiali-i-resheniya/arhiv-izpitni-materiali-i-resheniya-po-predmeti-za-olimpiadi-i-natsionalni-sastezaniya/balgarski-ezik-i-literatura/",
+      "date": "2026-12-30",
+      "sha256": "8b917cd9ff128deaa2dc762ecbcf190af865c9c9427ae4b48aa07c816919e487"
+    },
+    {
+      "series": "NTBEL",
+      "url": "https://www.mon.bg/dyasno-menyu/olimpiadi-i-sastezaniya/izpitni-materiali-i-resheniya/arhiv-izpitni-materiali-i-resheniya-po-predmeti-za-olimpiadi-i-natsionalni-sastezaniya/balgarski-ezik-i-literatura/",
+      "date": "2026-12-30",
+      "sha256": "e9f6b82d5c80f8eb69bb9c774fd819b87f20e005d43e1773f82156a912412789"
+    },
+    {
+      "series": "OBEL",
+      "url": "https://www.mon.bg/nfs/2018/01/2012bel_oblasten.pdf",
+      "date": "2026-12-30",
+      "sha256": "b5214cfdf5fe69469b5d2f4894422b0e1d05b0c4412c9c9b356170d50d1438a4"
+    },
+    {
+      "series": "OBEL",
+      "url": "https://www.mon.bg/dyasno-menyu/olimpiadi-i-sastezaniya/izpitni-materiali-i-resheniya/arhiv-izpitni-materiali-i-resheniya-po-predmeti-za-olimpiadi-i-natsionalni-sastezaniya/balgarski-ezik-i-literatura/",
+      "date": "2026-12-30",
+      "sha256": "f1c768889916107d8cd975a0c7af7870c59236e9ef5ee54b6c1351ef6f617804"
+    },
+    {
+      "series": "OBEL",
+      "url": "https://www.mon.bg/dyasno-menyu/olimpiadi-i-sastezaniya/izpitni-materiali-i-resheniya/arhiv-izpitni-materiali-i-resheniya-po-predmeti-za-olimpiadi-i-natsionalni-sastezaniya/balgarski-ezik-i-literatura/",
+      "date": "2026-12-30",
+      "sha256": "2ac4997121bf2644e8a389ab7296d19e840d6e0dce2a49d410ba15fad3c605ed"
+    },
+    {
+      "series": "OBEL",
+      "url": "https://www.mon.bg/dyasno-menyu/olimpiadi-i-sastezaniya/izpitni-materiali-i-resheniya/arhiv-izpitni-materiali-i-resheniya-po-predmeti-za-olimpiadi-i-natsionalni-sastezaniya/balgarski-ezik-i-literatura/",
+      "date": "2026-12-30",
+      "sha256": "b612dc44436ec0e1bdc8bcaec7f8f026036707b80f932e7a46638b9ac90d73d6"
+    },
+    {
+      "series": "OBEL",
+      "url": "https://www.mon.bg/nfs/2018/01/2013_bel_test_7kl_otgovori_1.pdf",
+      "date": "2026-12-30",
+      "sha256": "e8fd81f11f2968d5d42713f59dc71972309724050287c50fb788735d7baccb2a"
+    },
+    {
+      "series": "OBEL",
+      "url": "https://www.mon.bg/dyasno-menyu/olimpiadi-i-sastezaniya/izpitni-materiali-i-resheniya/arhiv-izpitni-materiali-i-resheniya-po-predmeti-za-olimpiadi-i-natsionalni-sastezaniya/balgarski-ezik-i-literatura/",
+      "date": "2026-12-30",
+      "sha256": "fd6c9e5d4e1b5b8a4258b9cd15679572c5f71d243a595060b3c1542c1212cc3f"
+    },
+    {
+      "series": "OBEL",
+      "url": "https://www.mon.bg/dyasno-menyu/olimpiadi-i-sastezaniya/izpitni-materiali-i-resheniya/arhiv-izpitni-materiali-i-resheniya-po-predmeti-za-olimpiadi-i-natsionalni-sastezaniya/balgarski-ezik-i-literatura/",
+      "date": "2026-12-30",
+      "sha256": "b0ad506d7881f2b87976b2884accbd53f46525a5a2a85f1e09d916478086b9f8"
+    },
+    {
+      "series": "OBEL",
+      "url": "https://www.mon.bg/dyasno-menyu/olimpiadi-i-sastezaniya/izpitni-materiali-i-resheniya/arhiv-izpitni-materiali-i-resheniya-po-predmeti-za-olimpiadi-i-natsionalni-sastezaniya/balgarski-ezik-i-literatura/",
+      "date": "2026-12-30",
+      "sha256": "2c8f63da65f3267dd4422e161b73084f0acc6436c70adfbc5d257cfcd640a263"
+    },
+    {
+      "series": "OBEL",
+      "url": "https://www.mon.bg/nfs/2018/01/bel_2010o.pdf",
+      "date": "2026-12-30",
+      "sha256": "7b67de4a1eaf91fc97644cf4c044b1872a5e91798dcfca7c33ad046d08006c93"
+    },
+    {
+      "series": "AB",
+      "url": "https://www.sbnu.org/wp-content/uploads/2021/11/1.-klas-AB-2021.pdf",
+      "date": "2026-12-30",
+      "sha256": "62a0d33e88fc43ba9be30227670471175537f49e2fa128833bfb229ac481d92f"
+    },
+    {
+      "series": "AB",
+      "url": "https://www.sbnu.org/wp-content/uploads/2021/11/2.-klas-AB-2021.pdf",
+      "date": "2026-12-30",
+      "sha256": "4ad150551bc19a8e07f05175636833ba4d34e2d2927fa57ba4c117a6697504b5"
+    },
+    {
+      "series": "AB",
+      "url": "https://www.sbnu.org/wp-content/uploads/2021/11/3.-klas-AB-21-22.pdf",
+      "date": "2026-12-30",
+      "sha256": "4efcd1db3fb498068f877aec6a9d7cc23821873b2c1cd3eb1d81af55799e0899"
+    },
+    {
+      "series": "AB",
+      "url": "https://www.sbnu.org/wp-content/uploads/2021/11/4.-klas-AB-2021.pdf",
+      "date": "2026-12-30",
+      "sha256": "9bf09e2fe1fd02564f63a49e14d751cfe6b22c82f4840c0dcfff7f6c8b17633f"
+    },
+    {
+      "series": "AB",
+      "url": "https://www.sbnu.org/wp-content/uploads/2021/11/1.-klas-AB-22-23.pdf",
+      "date": "2026-12-30",
+      "sha256": "d5e6372873e1657567d6ef363ca85583954ff3f308be85a13e6a1cbe38ed66d4"
+    },
+    {
+      "series": "AB",
+      "url": "https://www.sbnu.org/wp-content/uploads/2021/11/2.-klas-AB-22-23.pdf",
+      "date": "2026-12-30",
+      "sha256": "92400a1acfb71f61b3b223d8f7e097d94e4f57e187e990d98bcaeae61dd35fe8"
+    },
+    {
+      "series": "AB",
+      "url": "https://www.sbnu.org/wp-content/uploads/2021/11/3.-klas-AB-22-23.pdf",
+      "date": "2026-12-30",
+      "sha256": "7b80f0a1087fb008405ecd5764532332ec30edc2b9646d81a76fc5d84474ba3a"
+    },
+    {
+      "series": "AB",
+      "url": "https://www.sbnu.org/wp-content/uploads/2021/11/4.-klas-AB-22-23.pdf",
+      "date": "2026-12-30",
+      "sha256": "2b631ed150743040e59279882f80129273d030789c440da7f66d037779babd7c"
+    },
+    {
+      "series": "AB",
+      "url": "https://www.sbnu.org/wp-content/uploads/2021/11/1.-AB-23-24.pdf",
+      "date": "2026-12-30",
+      "sha256": "49cd440225d928c538d062682653563cda68a4be22c6fe4a031ad6bc1d65c8c0"
+    },
+    {
+      "series": "AB",
+      "url": "https://www.sbnu.org/wp-content/uploads/2021/11/2.-AB-23-24.pdf",
+      "date": "2026-12-30",
+      "sha256": "a20fa00a2034f3d54556080a181c0bf253b002bf4e7c8bfbc4bc94d7fedf72bf"
+    },
+    {
+      "series": "AB",
+      "url": "https://www.sbnu.org/wp-content/uploads/2021/11/4.-AB-23-24.pdf",
+      "date": "2026-12-30",
+      "sha256": "bfddcf532a86dd7be8090febce9f9b3de50b670313600414446d30a6ac583ed6"
+    },
+    {
+      "series": "AB",
+      "url": "https://www.sbnu.org/wp-content/uploads/2025/06/2.-Az-i-bukvite-24-2025.pdf",
+      "date": "2026-12-30",
+      "sha256": "a54306710258d32296e56c5549b20b9294c00aa75d1f5c07122dda17c547b983"
+    },
+    {
+      "series": "AB",
+      "url": "https://www.sbnu.org/wp-content/uploads/2025/06/3.-Az-i-bukvite-24-2025.pdf",
+      "date": "2026-12-30",
+      "sha256": "18a9662f3a55e314b01da2399e5c71177a42e0feafb9d34b63dc2f6a137ff139"
+    },
+    {
+      "series": "AB",
+      "url": "https://www.sbnu.org/wp-content/uploads/2025/06/4.-Az-i-bukvite-24-2025.pdf",
+      "date": "2026-12-30",
+      "sha256": "4158c2344096a44488482aea81c969ffbfa87ea1efa420e60675aefd46a46a33"
+    },
+    {
+      "series": "AB",
+      "url": "https://www.sbnu.org/wp-content/uploads/2026/06/1.-Az-i-bukvite-2026-copy.pdf",
+      "date": "2026-12-30",
+      "sha256": "20cf2658e4b64652696cf248eca0891201781e194ad6938c79865af6b4405136"
+    },
+    {
+      "series": "AB",
+      "url": "https://www.sbnu.org/wp-content/uploads/2026/06/2.-Az-i-bukvite-2026-copy.pdf",
+      "date": "2026-12-30",
+      "sha256": "55af7b68188f71b1f55a9268e3716ce6429f034af8fa38a9632e2d4b8a437b6e"
+    },
+    {
+      "series": "AB",
+      "url": "https://www.sbnu.org/wp-content/uploads/2026/06/3.-Az-i-bukvite-2026-copy.pdf",
+      "date": "2026-12-30",
+      "sha256": "fa47c5cbc163e0fd2855ba73f103f1ea3751ae5086c9e044e9a97484c61950da"
+    },
+    {
+      "series": "AB",
+      "url": "https://www.sbnu.org/wp-content/uploads/2026/06/4.-Az-i-bukvite-2026-copy.pdf",
+      "date": "2026-12-30",
+      "sha256": "ed83a859adcb76c162396afc308c84f5a758208593dd76ac9edbe25755b92d3e"
+    },
+    {
+      "series": "SN",
+      "url": "https://www.edu.10knigi.org/testove-i-temi-2024-2025/final/5%20klas%2024-25_F.pdf",
+      "date": "2026-12-30",
+      "sha256": "68aee5f0390256e29def436a2e63158867b17743a2d759ba96db75dc2309f95d"
+    },
+    {
+      "series": "SN",
+      "url": "https://www.edu.10knigi.org/testove-i-temi-2024-2025/final/6%20klas%2024-25_F.pdf",
+      "date": "2026-12-30",
+      "sha256": "fbdab6992c5d0a74e5bf56ebeb7983561367313d3539be2315283213241387ff"
+    },
+    {
+      "series": "SN",
+      "url": "https://www.edu.10knigi.org/testove-i-temi-2024-2025/final/7%20klas%2024-25_F.pdf",
+      "date": "2026-12-30",
+      "sha256": "1b09b8d08f8c916f0505a04be7ec0236e901ae26c0328b23c71fbeaec5102b4a"
+    },
+    {
+      "series": "SN",
+      "url": "https://www.edu.10knigi.org/testove-i-temi-BEL-2025-2026/2-krag/BEL-Temi-2-krag.docx",
+      "date": "2026-12-30",
+      "sha256": "0edcaa599317a82c6a9444fc81146ae4d317e13c060d7f9ee0028dca7d7bf770"
+    },
+    {
+      "series": "SN",
+      "url": "https://www.edu.10knigi.org/testove-i-temi-2019-2010/5%20%D0%BA%D0%BB%D0%B0%D1%81.docx",
+      "date": "2026-12-30",
+      "sha256": "4936c7f49a65339f9aba52f7a393db78f4974b178bef90d805079593ded4b02f"
+    },
+    {
+      "series": "SN",
+      "url": "https://www.edu.10knigi.org/testove-i-temi-2019-2010/6%20%D0%BA%D0%BB%D0%B0%D1%81.docx",
+      "date": "2026-12-30",
+      "sha256": "67165a66e3b9b12a38c197015b07965e93ac58d60c0517fe852895c18a12ed52"
+    },
+    {
+      "series": "SN",
+      "url": "https://www.edu.10knigi.org/testove-i-temi-2019-2010/7%20%D0%BA%D0%BB%D0%B0%D1%81.docx",
+      "date": "2026-12-30",
+      "sha256": "d92dd68d385e4eb103787c34c9ec02dd0ae3ffd86fc23bb2884ae461d82a5e6b"
+    },
+    {
+      "series": "SN",
+      "url": "https://www.edu.10knigi.org/testove-i-temi-2019-2010/8%20%D0%BA%D0%BB%D0%B0%D1%81.docx",
+      "date": "2026-12-30",
+      "sha256": "27b6676459922fd1aeddfa6d4661657d751ba010eed7e1489c0b3d3f444feac7"
+    },
+    {
+      "series": "SN",
+      "url": "https://www.edu.10knigi.org/testove-i-temi-2019-2010/9%20%D0%BA%D0%BB%D0%B0%D1%81.docx",
+      "date": "2026-12-30",
+      "sha256": "a5216c93191e6006ac5da45d18ab4cdbbb96869f6ac02905f338372d1ad02d3e"
+    },
+    {
+      "series": "SN",
+      "url": "https://www.edu.10knigi.org/testove-i-temi-2019-2010/10%20%D0%BA%D0%BB%D0%B0%D1%81.docx",
+      "date": "2026-12-30",
+      "sha256": "984b34c74718f784e7f958ed696ab7c69850738f4abfe0ff2d170e1ae786a1c9"
+    },
+    {
+      "series": "SN",
+      "url": "https://www.edu.10knigi.org/testove-i-temi-2019-2010/11%20%D0%BA%D0%BB%D0%B0%D1%81.docx",
+      "date": "2026-12-30",
+      "sha256": "f10402084220bf29f9902a529b174bb47a056114eb0d4e8b5212c6bb64d24747"
+    },
+    {
+      "series": "SN",
+      "url": "https://www.edu.10knigi.org/testove-i-temi-2019-2010/12%20%D0%BA%D0%BB%D0%B0%D1%81.docx",
+      "date": "2026-12-30",
+      "sha256": "9eac416d622ccc8e8215e3bf62c8dcbc710235d4a1ce548de39445d8a4610c08"
+    },
+    {
+      "series": "SN",
+      "url": "https://www.edu.10knigi.org/testove-i-temi-2019-2010/%D0%A2%D0%B5%D0%BC%D0%B0%206%20%D0%BA%D0%BB%D0%B0%D1%81.docx",
+      "date": "2026-12-30",
+      "sha256": "8f19bdb190339b5751efac7cfeaa0c1a17d9bb31d3597e3ce90960786a904eb4"
+    },
+    {
+      "series": "SN",
+      "url": "https://www.edu.10knigi.org/testove-i-temi-2019-2010/%D0%A2%D0%B5%D0%BC%D0%B0%207%20%D0%BA%D0%BB%D0%B0%D1%81.docx",
+      "date": "2026-12-30",
+      "sha256": "2eb07d3bd7d454d5ceda16c2f45fbb4d3bad6644df5f748ee7c4522a0cc6b416"
+    },
+    {
+      "series": "SN",
+      "url": "https://www.edu.10knigi.org/testove-i-temi-2019-2010/%D0%A2%D0%B5%D0%BC%D0%B0%208%20%D0%BA%D0%BB%D0%B0%D1%81.docx",
+      "date": "2026-12-30",
+      "sha256": "528677d9515b1cbd1137b691a4ec5c5362cf2e1c2886be61368535d055ad787a"
+    },
+    {
+      "series": "SN",
+      "url": "https://www.edu.10knigi.org/testove-i-temi-2019-2010/%D0%A2%D0%B5%D0%BC%D0%B0%209%20%D0%BA%D0%BB%D0%B0%D1%81.docx",
+      "date": "2026-12-30",
+      "sha256": "7b3370ac261a85c89e4daf1453303fa7a79e1472da33592dd7ff4afe4a0da3fe"
+    },
+    {
+      "series": "SN",
+      "url": "https://www.edu.10knigi.org/testove-i-temi-2019-2010/%D0%A2%D0%B5%D0%BC%D0%B0%2010%20%D0%BA%D0%BB%D0%B0%D1%81.docx",
+      "date": "2026-12-30",
+      "sha256": "de6b2e693b3c1ea7e47ca70f6f25f646f34a3a33b3b30617ace4c32f4379ac41"
+    },
+    {
+      "series": "SN",
+      "url": "https://www.edu.10knigi.org/testove-i-temi-2019-2010/%D0%A2%D0%B5%D0%BC%D0%B0%2011%20%D0%BA%D0%BB%D0%B0%D1%81.docx",
+      "date": "2026-12-30",
+      "sha256": "33a5518e8ec5ea88bad6669ea13756bf7d4e56c8099f36d4c928056727f9b3a4"
+    },
+    {
+      "series": "SN",
+      "url": "https://www.edu.10knigi.org/testove-i-temi-2019-2010/%D0%A2%D0%B5%D0%BC%D0%B0%2012%20%D0%BA%D0%BB%D0%B0%D1%81.docx",
+      "date": "2026-12-30",
+      "sha256": "66c451d202d0265d24c23663fc619ff366b4b51c26b2e996a90960bc5687dc48"
     }
   ]
 }

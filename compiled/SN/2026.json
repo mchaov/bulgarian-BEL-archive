@@ -26,6 +26,15 @@
       "images": [
         "sn-2026-final-7-verse.png"
       ]
+    },
+    {
+      "id": "SN-2026-SECOND-7-reading",
+      "text": "Умният майстор\n\nИмало едно време прочут майстор на ножници. Ножниците му били толкова добре направени, че никакъв шум не се чувало, когато пъхали ножовете в тях. Майсторът бил не само много сръчен, но и много умен. Бедни и богати люде идвали да се съветват с него.\nЧул и царят за умния майстор. Поканил го в двореца. Сам се уверил, че е много умен, весел и духовит. Затова го направили съветник.\nПонеже царят бил много доволен от своя весел съветник, казал му един ден:\n— Ти си умен и весел съветник. Искам да те наградя богато. Кажи ми какво желаеш?\nПозасмял се майсторът и рекъл:\n— Една-едничка награда искам, царю честити. Тя ще ми донесе големи богатства и ще ти покаже с какви царедворци си заобиколен.\n— Кажи каква е наградата? — попитал царят.\nМайсторът отговорил:\n— Желая всеки път, когато дойда при тебе, да ми позволяваш да ти пошепвам на ухото: „Да си жив и здрав, царю честити!“.\n— Това е най-малката награда, която мога да ти дам.\nОт тоя ден винаги, когато майсторът отивал при царя, пошепнал му на ухото пожеланието. Това ставало, когато и другите царедворци били при царя. Те гледали как майсторът се доближавал до ухото на царя и нещо тихичко му прошепвал. Те мислели, че майсторът давал съвети на царя. И почнали всички царедворци, преди да отидат при царя, да носят подаръци на майстора. Мислели, че така царят винаги ще изпълни молбите им. И станал майсторът много богат.\nПопитал го един ден царят:\n— Кажи, майсторе, отгде си взел толкова много подаръци?\n— Ти се сещаш сам, царю честити. Но и аз ще ти кажа. Всички твои люде мислят, че когато ти шепна на ухото, съвети ти давам и за всичко все мене слушаш, затова ми носят подаръци. Смятат, че така ти по-лесно ще изпълниш молбата им.\nЗасмял се царят и рекъл:\n— Сега се уверих напълно, че си умен човек. Пък и разбрах какви са моите царедворци. Бъди ми и ти жив и здрав! И докато аз съм цар и докато син ми царува, ти ще бъдеш най-верният и най-умният съветник!",
+      "documentId": "0edcaa599317a82c6a9444fc81146ae4d317e13c060d7f9ee0028dca7d7bf770",
+      "pages": [
+        2
+      ],
+      "credit": "Ран Босилек"
     }
   ],
   "problems": [
@@ -1906,6 +1915,93 @@
       "images": [
         "sn-2026-final-11-q25.png"
       ]
+    },
+    {
+      "id": "SN-2026-SECOND-5-composition",
+      "title": "Пътешествие във времето",
+      "statement": "5. клас: Съчинение описание\nАко можех да пътешествам във времето, ще живея през…\n(посочете епохата и опишете как изглежда светът)",
+      "skills": [
+        "writing"
+      ],
+      "responseType": "extended"
+    },
+    {
+      "id": "SN-2026-SECOND-6-composition",
+      "title": "Значението на родовия произход",
+      "statement": "6. клас: Съчинение разсъждение по житейски проблем\nВажно ли е да познаваме произхода/рода си?",
+      "skills": [
+        "interpretation",
+        "writing"
+      ],
+      "responseType": "extended"
+    },
+    {
+      "id": "SN-2026-SECOND-7-retelling",
+      "title": "„Умният майстор“ от името на неутрален разказвач",
+      "statement": "7. клас: Подробен преразказ на непознат текст\n(от името на неутрален разказвач)",
+      "skills": [
+        "retelling",
+        "writing"
+      ],
+      "responseType": "extended",
+      "materialIds": [
+        "SN-2026-SECOND-7-reading"
+      ]
+    },
+    {
+      "id": "SN-2026-SECOND-8-composition",
+      "title": "Цената на свободата",
+      "statement": "8. клас: Есе по морален проблем, интерпретиран в изучен текст\nКаква е цената на свободата?\n(есе върху библейския сюжет за Моисей)",
+      "skills": [
+        "literature",
+        "interpretation",
+        "writing"
+      ],
+      "responseType": "extended"
+    },
+    {
+      "id": "SN-2026-SECOND-9-composition",
+      "title": "Любовта и Ема Бовари",
+      "statement": "9. клас: Есе с хуманитарна проблематика\nЕма Бовари – измама ли е любовта?\n(есе върху „Мадам Бовари“ на Гюстав Флобер)",
+      "skills": [
+        "literature",
+        "interpretation",
+        "writing"
+      ],
+      "responseType": "extended"
+    },
+    {
+      "id": "SN-2026-SECOND-10-composition",
+      "title": "Морал и политика",
+      "statement": "10. клас: Есе с хуманитарна проблематика\nСъвместими ли са моралът и политиката?\n(есе върху „Бай Ганьо се върна от Европа“ на Алеко Константинов)",
+      "skills": [
+        "literature",
+        "interpretation",
+        "writing"
+      ],
+      "responseType": "extended"
+    },
+    {
+      "id": "SN-2026-SECOND-11-composition",
+      "title": "Историята и съвременният читател",
+      "statement": "11. клас: Есе по поставен проблем\nКаква ни казват днес „пожълтелите страници“ на историята?\n(есе върху „История“ на Никола Вапцаров)",
+      "skills": [
+        "literature",
+        "interpretation",
+        "writing"
+      ],
+      "responseType": "extended"
+    },
+    {
+      "id": "SN-2026-SECOND-12-composition",
+      "title": "Вярата в чудеса днес",
+      "statement": "12. клас: Есе по поставен проблем\nДа вярваме ли в чудеса днес?\n(есе върху „Спасова могила“ на Елин Пелин)",
+      "skills": [
+        "literature",
+        "interpretation",
+        "writing"
+      ],
+      "responseType": "extended"
     }
   ],
   "appearances": [
@@ -4160,6 +4256,247 @@
           "https://www.edu.10knigi.org/bel/testove-i-temi-bel"
         ],
         "missingEvidence": "Official grading evidence for the 2026 final."
+      }
+    },
+    {
+      "problemId": "SN-2026-SECOND-5-composition",
+      "paperId": "SN-2026-SECOND-5",
+      "position": "composition",
+      "number": "без номер",
+      "primary": true,
+      "citations": [
+        {
+          "url": "https://www.edu.10knigi.org/testove-i-temi-BEL-2025-2026/2-krag/BEL-Temi-2-krag.docx",
+          "roles": [
+            "question"
+          ],
+          "pages": [
+            1
+          ],
+          "label": "Стъпала на знанието. Български език и литература, 5. клас, втори предварителен кръг, тема без номер, с. 1",
+          "documentId": "0edcaa599317a82c6a9444fc81146ae4d317e13c060d7f9ee0028dca7d7bf770"
+        }
+      ],
+      "assessment": {
+        "basis": "unavailable",
+        "mode": "human-assessment",
+        "note": "The 2025/26 grade 5 second-round file contains no writing criteria. No matching official grading material was verified.",
+        "checkedUrls": [
+          "https://www.edu.10knigi.org/testove-i-temi-BEL-2025-2026/2-krag/BEL-Temi-2-krag.docx",
+          "https://www.edu.10knigi.org/bel/testove-i-temi-bel"
+        ],
+        "missingEvidence": "Official writing criteria for this grade and round."
+      }
+    },
+    {
+      "problemId": "SN-2026-SECOND-6-composition",
+      "paperId": "SN-2026-SECOND-6",
+      "position": "composition",
+      "number": "без номер",
+      "primary": true,
+      "citations": [
+        {
+          "url": "https://www.edu.10knigi.org/testove-i-temi-BEL-2025-2026/2-krag/BEL-Temi-2-krag.docx",
+          "roles": [
+            "question"
+          ],
+          "pages": [
+            1
+          ],
+          "label": "Стъпала на знанието. Български език и литература, 6. клас, втори предварителен кръг, тема без номер, с. 1",
+          "documentId": "0edcaa599317a82c6a9444fc81146ae4d317e13c060d7f9ee0028dca7d7bf770"
+        }
+      ],
+      "assessment": {
+        "basis": "unavailable",
+        "mode": "human-assessment",
+        "note": "The 2025/26 grade 6 second-round file contains no writing criteria. No matching official grading material was verified.",
+        "checkedUrls": [
+          "https://www.edu.10knigi.org/testove-i-temi-BEL-2025-2026/2-krag/BEL-Temi-2-krag.docx",
+          "https://www.edu.10knigi.org/bel/testove-i-temi-bel"
+        ],
+        "missingEvidence": "Official writing criteria for this grade and round."
+      }
+    },
+    {
+      "problemId": "SN-2026-SECOND-7-retelling",
+      "paperId": "SN-2026-SECOND-7",
+      "position": "retelling",
+      "number": "без номер",
+      "primary": true,
+      "citations": [
+        {
+          "url": "https://www.edu.10knigi.org/testove-i-temi-BEL-2025-2026/2-krag/BEL-Temi-2-krag.docx",
+          "roles": [
+            "question"
+          ],
+          "pages": [
+            1,
+            2
+          ],
+          "label": "Стъпала на знанието. Български език и литература, 7. клас, втори предварителен кръг, преразказ без номер, с. 1–2",
+          "documentId": "0edcaa599317a82c6a9444fc81146ae4d317e13c060d7f9ee0028dca7d7bf770"
+        }
+      ],
+      "assessment": {
+        "basis": "unavailable",
+        "mode": "human-assessment",
+        "note": "The 2025/26 grade 7 second-round file contains no writing criteria. No matching official grading material was verified.",
+        "checkedUrls": [
+          "https://www.edu.10knigi.org/testove-i-temi-BEL-2025-2026/2-krag/BEL-Temi-2-krag.docx",
+          "https://www.edu.10knigi.org/bel/testove-i-temi-bel"
+        ],
+        "missingEvidence": "Official writing criteria for this grade and round."
+      }
+    },
+    {
+      "problemId": "SN-2026-SECOND-8-composition",
+      "paperId": "SN-2026-SECOND-8",
+      "position": "composition",
+      "number": "без номер",
+      "primary": true,
+      "citations": [
+        {
+          "url": "https://www.edu.10knigi.org/testove-i-temi-BEL-2025-2026/2-krag/BEL-Temi-2-krag.docx",
+          "roles": [
+            "question"
+          ],
+          "pages": [
+            1
+          ],
+          "label": "Стъпала на знанието. Български език и литература, 8. клас, втори предварителен кръг, тема без номер, с. 1",
+          "documentId": "0edcaa599317a82c6a9444fc81146ae4d317e13c060d7f9ee0028dca7d7bf770"
+        }
+      ],
+      "assessment": {
+        "basis": "unavailable",
+        "mode": "human-assessment",
+        "note": "The 2025/26 grade 8 second-round file contains no writing criteria. No matching official grading material was verified.",
+        "checkedUrls": [
+          "https://www.edu.10knigi.org/testove-i-temi-BEL-2025-2026/2-krag/BEL-Temi-2-krag.docx",
+          "https://www.edu.10knigi.org/bel/testove-i-temi-bel"
+        ],
+        "missingEvidence": "Official writing criteria for this grade and round."
+      }
+    },
+    {
+      "problemId": "SN-2026-SECOND-9-composition",
+      "paperId": "SN-2026-SECOND-9",
+      "position": "composition",
+      "number": "без номер",
+      "primary": true,
+      "citations": [
+        {
+          "url": "https://www.edu.10knigi.org/testove-i-temi-BEL-2025-2026/2-krag/BEL-Temi-2-krag.docx",
+          "roles": [
+            "question"
+          ],
+          "pages": [
+            1
+          ],
+          "label": "Стъпала на знанието. Български език и литература, 9. клас, втори предварителен кръг, тема без номер, с. 1",
+          "documentId": "0edcaa599317a82c6a9444fc81146ae4d317e13c060d7f9ee0028dca7d7bf770"
+        }
+      ],
+      "assessment": {
+        "basis": "unavailable",
+        "mode": "human-assessment",
+        "note": "The 2025/26 grade 9 second-round file contains no writing criteria. No matching official grading material was verified.",
+        "checkedUrls": [
+          "https://www.edu.10knigi.org/testove-i-temi-BEL-2025-2026/2-krag/BEL-Temi-2-krag.docx",
+          "https://www.edu.10knigi.org/bel/testove-i-temi-bel"
+        ],
+        "missingEvidence": "Official writing criteria for this grade and round."
+      }
+    },
+    {
+      "problemId": "SN-2026-SECOND-10-composition",
+      "paperId": "SN-2026-SECOND-10",
+      "position": "composition",
+      "number": "без номер",
+      "primary": true,
+      "citations": [
+        {
+          "url": "https://www.edu.10knigi.org/testove-i-temi-BEL-2025-2026/2-krag/BEL-Temi-2-krag.docx",
+          "roles": [
+            "question"
+          ],
+          "pages": [
+            1
+          ],
+          "label": "Стъпала на знанието. Български език и литература, 10. клас, втори предварителен кръг, тема без номер, с. 1",
+          "documentId": "0edcaa599317a82c6a9444fc81146ae4d317e13c060d7f9ee0028dca7d7bf770"
+        }
+      ],
+      "assessment": {
+        "basis": "unavailable",
+        "mode": "human-assessment",
+        "note": "The 2025/26 grade 10 second-round file contains no writing criteria. No matching official grading material was verified.",
+        "checkedUrls": [
+          "https://www.edu.10knigi.org/testove-i-temi-BEL-2025-2026/2-krag/BEL-Temi-2-krag.docx",
+          "https://www.edu.10knigi.org/bel/testove-i-temi-bel"
+        ],
+        "missingEvidence": "Official writing criteria for this grade and round."
+      }
+    },
+    {
+      "problemId": "SN-2026-SECOND-11-composition",
+      "paperId": "SN-2026-SECOND-11",
+      "position": "composition",
+      "number": "без номер",
+      "primary": true,
+      "citations": [
+        {
+          "url": "https://www.edu.10knigi.org/testove-i-temi-BEL-2025-2026/2-krag/BEL-Temi-2-krag.docx",
+          "roles": [
+            "question"
+          ],
+          "pages": [
+            1
+          ],
+          "label": "Стъпала на знанието. Български език и литература, 11. клас, втори предварителен кръг, тема без номер, с. 1",
+          "documentId": "0edcaa599317a82c6a9444fc81146ae4d317e13c060d7f9ee0028dca7d7bf770"
+        }
+      ],
+      "assessment": {
+        "basis": "unavailable",
+        "mode": "human-assessment",
+        "note": "The 2025/26 grade 11 second-round file contains no writing criteria. No matching official grading material was verified.",
+        "checkedUrls": [
+          "https://www.edu.10knigi.org/testove-i-temi-BEL-2025-2026/2-krag/BEL-Temi-2-krag.docx",
+          "https://www.edu.10knigi.org/bel/testove-i-temi-bel"
+        ],
+        "missingEvidence": "Official writing criteria for this grade and round."
+      }
+    },
+    {
+      "problemId": "SN-2026-SECOND-12-composition",
+      "paperId": "SN-2026-SECOND-12",
+      "position": "composition",
+      "number": "без номер",
+      "primary": true,
+      "citations": [
+        {
+          "url": "https://www.edu.10knigi.org/testove-i-temi-BEL-2025-2026/2-krag/BEL-Temi-2-krag.docx",
+          "roles": [
+            "question"
+          ],
+          "pages": [
+            1
+          ],
+          "label": "Стъпала на знанието. Български език и литература, 12. клас, втори предварителен кръг, тема без номер, с. 1",
+          "documentId": "0edcaa599317a82c6a9444fc81146ae4d317e13c060d7f9ee0028dca7d7bf770"
+        }
+      ],
+      "assessment": {
+        "basis": "unavailable",
+        "mode": "human-assessment",
+        "note": "The 2025/26 grade 12 second-round file contains no writing criteria. No matching official grading material was verified.",
+        "checkedUrls": [
+          "https://www.edu.10knigi.org/testove-i-temi-BEL-2025-2026/2-krag/BEL-Temi-2-krag.docx",
+          "https://www.edu.10knigi.org/bel/testove-i-temi-bel"
+        ],
+        "missingEvidence": "Official writing criteria for this grade and round."
       }
     }
   ]

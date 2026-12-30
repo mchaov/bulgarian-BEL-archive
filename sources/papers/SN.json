@@ -675,6 +675,2278 @@
       },
       "dateLabel": "2026 г.",
       "note": "Page 1 identifies the grade and the final round. Page 3 gives the year. The bounds represent calendar-year precision only. The exact sitting date and the key are unverified."
+    },
+    {
+      "id": "SN-2019-FIRST-5",
+      "year": 2019,
+      "roundCode": "FIRST",
+      "collectionIds": [
+        5
+      ],
+      "positions": [
+        {
+          "position": "1",
+          "status": "published",
+          "problemId": "SN-2019-FIRST-5-01",
+          "question": "Стъпала на знанието. Български език и литература, 5. клас, първи кръг, №1, с. 1"
+        },
+        {
+          "position": "2",
+          "status": "published",
+          "problemId": "SN-2019-FIRST-5-02",
+          "question": "Стъпала на знанието. Български език и литература, 5. клас, първи кръг, №2, с. 1"
+        },
+        {
+          "position": "3",
+          "status": "published",
+          "problemId": "SN-2019-FIRST-5-03",
+          "question": "Стъпала на знанието. Български език и литература, 5. клас, първи кръг, №3, с. 1"
+        },
+        {
+          "position": "4",
+          "status": "published",
+          "problemId": "SN-2019-FIRST-5-04",
+          "question": "Стъпала на знанието. Български език и литература, 5. клас, първи кръг, №4, с. 1"
+        },
+        {
+          "position": "5",
+          "status": "published",
+          "problemId": "SN-2019-FIRST-5-05",
+          "question": "Стъпала на знанието. Български език и литература, 5. клас, първи кръг, №5, с. 1"
+        },
+        {
+          "position": "6",
+          "status": "published",
+          "problemId": "SN-2019-FIRST-5-06",
+          "question": "Стъпала на знанието. Български език и литература, 5. клас, първи кръг, №6, с. 1"
+        },
+        {
+          "position": "7",
+          "status": "published",
+          "problemId": "SN-2019-FIRST-5-07",
+          "question": "Стъпала на знанието. Български език и литература, 5. клас, първи кръг, №7, с. 2"
+        },
+        {
+          "position": "8",
+          "status": "published",
+          "problemId": "SN-2019-FIRST-5-08",
+          "question": "Стъпала на знанието. Български език и литература, 5. клас, първи кръг, №8, с. 2"
+        },
+        {
+          "position": "9",
+          "status": "published",
+          "problemId": "SN-2019-FIRST-5-09",
+          "question": "Стъпала на знанието. Български език и литература, 5. клас, първи кръг, №9, с. 2"
+        },
+        {
+          "position": "10",
+          "status": "published",
+          "problemId": "SN-2019-FIRST-5-10",
+          "question": "Стъпала на знанието. Български език и литература, 5. клас, първи кръг, №10, с. 2"
+        },
+        {
+          "position": "11",
+          "status": "published",
+          "problemId": "SN-2019-FIRST-5-11",
+          "question": "Стъпала на знанието. Български език и литература, 5. клас, първи кръг, №11, с. 2"
+        },
+        {
+          "position": "12",
+          "status": "published",
+          "problemId": "SN-2019-FIRST-5-12",
+          "question": "Стъпала на знанието. Български език и литература, 5. клас, първи кръг, №12, с. 2"
+        },
+        {
+          "position": "13",
+          "status": "published",
+          "problemId": "SN-2019-FIRST-5-13",
+          "question": "Стъпала на знанието. Български език и литература, 5. клас, първи кръг, №13, с. 2"
+        },
+        {
+          "position": "14",
+          "status": "published",
+          "problemId": "SN-2019-FIRST-5-14",
+          "question": "Стъпала на знанието. Български език и литература, 5. клас, първи кръг, №14, с. 2"
+        },
+        {
+          "position": "15",
+          "status": "published",
+          "problemId": "SN-2019-FIRST-5-15",
+          "question": "Стъпала на знанието. Български език и литература, 5. клас, първи кръг, №15, с. 2"
+        },
+        {
+          "position": "16",
+          "status": "published",
+          "problemId": "SN-2019-FIRST-5-16",
+          "question": "Стъпала на знанието. Български език и литература, 5. клас, първи кръг, №16, с. 2"
+        },
+        {
+          "position": "17",
+          "status": "published",
+          "problemId": "SN-2019-FIRST-5-17",
+          "question": "Стъпала на знанието. Български език и литература, 5. клас, първи кръг, №17, с. 3"
+        },
+        {
+          "position": "18",
+          "status": "published",
+          "problemId": "SN-2019-FIRST-5-18",
+          "question": "Стъпала на знанието. Български език и литература, 5. клас, първи кръг, №18, с. 3"
+        },
+        {
+          "position": "19",
+          "status": "published",
+          "problemId": "SN-2019-FIRST-5-19",
+          "question": "Стъпала на знанието. Български език и литература, 5. клас, първи кръг, №19, с. 3"
+        },
+        {
+          "position": "20",
+          "status": "published",
+          "problemId": "SN-2019-FIRST-5-20",
+          "question": "Стъпала на знанието. Български език и литература, 5. клас, първи кръг, №20, с. 3"
+        }
+      ],
+      "title": "Стъпала на знанието. Български език и литература – 5. клас",
+      "credit": "Сдружение „10 книги“",
+      "documentIds": [
+        "4936c7f49a65339f9aba52f7a393db78f4974b178bef90d805079593ded4b02f"
+      ],
+      "urls": [
+        "https://www.edu.10knigi.org/testove-i-temi-2019-2010/5%20%D0%BA%D0%BB%D0%B0%D1%81.docx"
+      ],
+      "round": "Първи кръг",
+      "period": {
+        "year": 2019,
+        "start": "2019-09-01",
+        "end": "2020-08-31"
+      },
+      "dateLabel": "2019 – 2020 учебна година",
+      "note": "The organizer lists this file under 2019/20 in the first round. The bounds denote school-year precision. The actual sitting date remains unverified. The Word file prints the first-round heading. Saved pagination, page backgrounds and task numbers locate the exercises. Layout images are reflowed from the Word paragraphs, preserving underlining and paired columns. Task 4 uses a Latin B for the third choice."
+    },
+    {
+      "id": "SN-2019-FIRST-6",
+      "year": 2019,
+      "roundCode": "FIRST",
+      "collectionIds": [
+        6
+      ],
+      "positions": [
+        {
+          "position": "1",
+          "status": "published",
+          "problemId": "SN-2019-FIRST-6-01",
+          "question": "Стъпала на знанието. Български език и литература, 6. клас, първи кръг, №1, с. 1"
+        },
+        {
+          "position": "2",
+          "status": "published",
+          "problemId": "SN-2019-FIRST-6-02",
+          "question": "Стъпала на знанието. Български език и литература, 6. клас, първи кръг, №2, с. 1"
+        },
+        {
+          "position": "3",
+          "status": "published",
+          "problemId": "SN-2019-FIRST-6-03",
+          "question": "Стъпала на знанието. Български език и литература, 6. клас, първи кръг, №3, с. 1"
+        },
+        {
+          "position": "4",
+          "status": "published",
+          "problemId": "SN-2019-FIRST-6-04",
+          "question": "Стъпала на знанието. Български език и литература, 6. клас, първи кръг, №4, с. 1"
+        },
+        {
+          "position": "5",
+          "status": "published",
+          "problemId": "SN-2019-FIRST-6-05",
+          "question": "Стъпала на знанието. Български език и литература, 6. клас, първи кръг, №5, с. 2"
+        },
+        {
+          "position": "6",
+          "status": "published",
+          "problemId": "SN-2019-FIRST-6-06",
+          "question": "Стъпала на знанието. Български език и литература, 6. клас, първи кръг, №6, с. 2"
+        },
+        {
+          "position": "7",
+          "status": "published",
+          "problemId": "SN-2019-FIRST-6-07",
+          "question": "Стъпала на знанието. Български език и литература, 6. клас, първи кръг, №7, с. 2"
+        },
+        {
+          "position": "8",
+          "status": "published",
+          "problemId": "SN-2019-FIRST-6-08",
+          "question": "Стъпала на знанието. Български език и литература, 6. клас, първи кръг, №8, с. 2"
+        },
+        {
+          "position": "9",
+          "status": "published",
+          "problemId": "SN-2019-FIRST-6-09",
+          "question": "Стъпала на знанието. Български език и литература, 6. клас, първи кръг, №9, с. 2"
+        },
+        {
+          "position": "10",
+          "status": "published",
+          "problemId": "SN-2019-FIRST-6-10",
+          "question": "Стъпала на знанието. Български език и литература, 6. клас, първи кръг, №10, с. 2"
+        },
+        {
+          "position": "11",
+          "status": "published",
+          "problemId": "SN-2019-FIRST-6-11",
+          "question": "Стъпала на знанието. Български език и литература, 6. клас, първи кръг, №11, с. 2"
+        },
+        {
+          "position": "12",
+          "status": "published",
+          "problemId": "SN-2019-FIRST-6-12",
+          "question": "Стъпала на знанието. Български език и литература, 6. клас, първи кръг, №12, с. 2"
+        },
+        {
+          "position": "13",
+          "status": "published",
+          "problemId": "SN-2019-FIRST-6-13",
+          "question": "Стъпала на знанието. Български език и литература, 6. клас, първи кръг, №13, с. 3"
+        },
+        {
+          "position": "14",
+          "status": "published",
+          "problemId": "SN-2019-FIRST-6-14",
+          "question": "Стъпала на знанието. Български език и литература, 6. клас, първи кръг, №14, с. 3"
+        },
+        {
+          "position": "15",
+          "status": "published",
+          "problemId": "SN-2019-FIRST-6-15",
+          "question": "Стъпала на знанието. Български език и литература, 6. клас, първи кръг, №15, с. 3"
+        },
+        {
+          "position": "16",
+          "status": "published",
+          "problemId": "SN-2019-FIRST-6-16",
+          "question": "Стъпала на знанието. Български език и литература, 6. клас, първи кръг, №16, с. 3"
+        },
+        {
+          "position": "17",
+          "status": "published",
+          "problemId": "SN-2019-FIRST-6-17",
+          "question": "Стъпала на знанието. Български език и литература, 6. клас, първи кръг, №17, с. 3"
+        },
+        {
+          "position": "18",
+          "status": "published",
+          "problemId": "SN-2019-FIRST-6-18",
+          "question": "Стъпала на знанието. Български език и литература, 6. клас, първи кръг, №18, с. 3"
+        },
+        {
+          "position": "19",
+          "status": "published",
+          "problemId": "SN-2019-FIRST-6-19",
+          "question": "Стъпала на знанието. Български език и литература, 6. клас, първи кръг, №19, с. 3"
+        },
+        {
+          "position": "20",
+          "status": "published",
+          "problemId": "SN-2019-FIRST-6-20",
+          "question": "Стъпала на знанието. Български език и литература, 6. клас, първи кръг, №20, с. 4"
+        }
+      ],
+      "title": "Стъпала на знанието. Български език и литература – 6. клас",
+      "credit": "Сдружение „10 книги“",
+      "documentIds": [
+        "67165a66e3b9b12a38c197015b07965e93ac58d60c0517fe852895c18a12ed52"
+      ],
+      "urls": [
+        "https://www.edu.10knigi.org/testove-i-temi-2019-2010/6%20%D0%BA%D0%BB%D0%B0%D1%81.docx"
+      ],
+      "round": "Първи кръг",
+      "period": {
+        "year": 2019,
+        "start": "2019-09-01",
+        "end": "2020-08-31"
+      },
+      "dateLabel": "2019 – 2020 учебна година",
+      "note": "The organizer lists this file under 2019/20 in the first round. The bounds denote school-year precision. The actual sitting date remains unverified. The Word file prints the first-round heading. Saved pagination, page backgrounds and task numbers locate the exercises. Layout images are reflowed from the Word paragraphs, preserving underlining and paired columns."
+    },
+    {
+      "id": "SN-2019-FIRST-7",
+      "year": 2019,
+      "roundCode": "FIRST",
+      "collectionIds": [
+        7
+      ],
+      "positions": [
+        {
+          "position": "1",
+          "status": "published",
+          "problemId": "SN-2019-FIRST-7-01",
+          "question": "Стъпала на знанието. Български език и литература, 7. клас, първи кръг, №1, с. 1"
+        },
+        {
+          "position": "2",
+          "status": "published",
+          "problemId": "SN-2019-FIRST-7-02",
+          "question": "Стъпала на знанието. Български език и литература, 7. клас, първи кръг, №2, с. 1"
+        },
+        {
+          "position": "3",
+          "status": "published",
+          "problemId": "SN-2019-FIRST-7-03",
+          "question": "Стъпала на знанието. Български език и литература, 7. клас, първи кръг, №3, с. 1"
+        },
+        {
+          "position": "4",
+          "status": "published",
+          "problemId": "SN-2019-FIRST-7-04",
+          "question": "Стъпала на знанието. Български език и литература, 7. клас, първи кръг, №4, с. 1"
+        },
+        {
+          "position": "5",
+          "status": "published",
+          "problemId": "SN-2019-FIRST-7-05",
+          "question": "Стъпала на знанието. Български език и литература, 7. клас, първи кръг, №5, с. 1"
+        },
+        {
+          "position": "6",
+          "status": "published",
+          "problemId": "SN-2019-FIRST-7-06",
+          "question": "Стъпала на знанието. Български език и литература, 7. клас, първи кръг, №6, с. 2"
+        },
+        {
+          "position": "7",
+          "status": "published",
+          "problemId": "SN-2019-FIRST-7-07",
+          "question": "Стъпала на знанието. Български език и литература, 7. клас, първи кръг, №7, с. 2"
+        },
+        {
+          "position": "8",
+          "status": "published",
+          "problemId": "SN-2019-FIRST-7-08",
+          "question": "Стъпала на знанието. Български език и литература, 7. клас, първи кръг, №8, с. 2"
+        },
+        {
+          "position": "9",
+          "status": "published",
+          "problemId": "SN-2019-FIRST-7-09",
+          "question": "Стъпала на знанието. Български език и литература, 7. клас, първи кръг, №9, с. 2"
+        },
+        {
+          "position": "10",
+          "status": "published",
+          "problemId": "SN-2019-FIRST-7-10",
+          "question": "Стъпала на знанието. Български език и литература, 7. клас, първи кръг, №10, с. 2"
+        },
+        {
+          "position": "11",
+          "status": "published",
+          "problemId": "SN-2019-FIRST-7-11",
+          "question": "Стъпала на знанието. Български език и литература, 7. клас, първи кръг, №11, с. 2"
+        },
+        {
+          "position": "12",
+          "status": "published",
+          "problemId": "SN-2019-FIRST-7-12",
+          "question": "Стъпала на знанието. Български език и литература, 7. клас, първи кръг, №12, с. 2"
+        },
+        {
+          "position": "13",
+          "status": "published",
+          "problemId": "SN-2019-FIRST-7-13",
+          "question": "Стъпала на знанието. Български език и литература, 7. клас, първи кръг, №13, с. 2"
+        },
+        {
+          "position": "14",
+          "status": "published",
+          "problemId": "SN-2019-FIRST-7-14",
+          "question": "Стъпала на знанието. Български език и литература, 7. клас, първи кръг, №14, с. 2"
+        },
+        {
+          "position": "15",
+          "status": "published",
+          "problemId": "SN-2019-FIRST-7-15",
+          "question": "Стъпала на знанието. Български език и литература, 7. клас, първи кръг, №15, с. 3"
+        },
+        {
+          "position": "16",
+          "status": "published",
+          "problemId": "SN-2019-FIRST-7-16",
+          "question": "Стъпала на знанието. Български език и литература, 7. клас, първи кръг, №16, с. 3"
+        },
+        {
+          "position": "17",
+          "status": "published",
+          "problemId": "SN-2019-FIRST-7-17",
+          "question": "Стъпала на знанието. Български език и литература, 7. клас, първи кръг, №17, с. 3"
+        },
+        {
+          "position": "18",
+          "status": "published",
+          "problemId": "SN-2019-FIRST-7-18",
+          "question": "Стъпала на знанието. Български език и литература, 7. клас, първи кръг, №18, с. 3"
+        },
+        {
+          "position": "19",
+          "status": "published",
+          "problemId": "SN-2019-FIRST-7-19",
+          "question": "Стъпала на знанието. Български език и литература, 7. клас, първи кръг, №19, с. 3"
+        },
+        {
+          "position": "20",
+          "status": "published",
+          "problemId": "SN-2019-FIRST-7-20",
+          "question": "Стъпала на знанието. Български език и литература, 7. клас, първи кръг, №20, с. 3"
+        }
+      ],
+      "title": "Стъпала на знанието. Български език и литература – 7. клас",
+      "credit": "Сдружение „10 книги“",
+      "documentIds": [
+        "d92dd68d385e4eb103787c34c9ec02dd0ae3ffd86fc23bb2884ae461d82a5e6b"
+      ],
+      "urls": [
+        "https://www.edu.10knigi.org/testove-i-temi-2019-2010/7%20%D0%BA%D0%BB%D0%B0%D1%81.docx"
+      ],
+      "round": "Първи кръг",
+      "period": {
+        "year": 2019,
+        "start": "2019-09-01",
+        "end": "2020-08-31"
+      },
+      "dateLabel": "2019 – 2020 учебна година",
+      "note": "The organizer lists this file under 2019/20 in the first round. The bounds denote school-year precision. The actual sitting date remains unverified. The Word file prints the first-round heading. Saved pagination, page backgrounds and task numbers locate the exercises. Layout images are reflowed from the Word paragraphs, preserving underlining and paired columns."
+    },
+    {
+      "id": "SN-2019-FIRST-8",
+      "year": 2019,
+      "roundCode": "FIRST",
+      "collectionIds": [
+        8
+      ],
+      "positions": [
+        {
+          "position": "1",
+          "status": "published",
+          "problemId": "SN-2019-FIRST-8-01",
+          "question": "Стъпала на знанието. Български език и литература, 8. клас, първи кръг, №1, с. 1"
+        },
+        {
+          "position": "2",
+          "status": "published",
+          "problemId": "SN-2019-FIRST-8-02",
+          "question": "Стъпала на знанието. Български език и литература, 8. клас, първи кръг, №2, с. 1"
+        },
+        {
+          "position": "3",
+          "status": "published",
+          "problemId": "SN-2019-FIRST-8-03",
+          "question": "Стъпала на знанието. Български език и литература, 8. клас, първи кръг, №3, с. 1"
+        },
+        {
+          "position": "4",
+          "status": "published",
+          "problemId": "SN-2019-FIRST-8-04",
+          "question": "Стъпала на знанието. Български език и литература, 8. клас, първи кръг, №4, с. 1"
+        },
+        {
+          "position": "5",
+          "status": "published",
+          "problemId": "SN-2019-FIRST-8-05",
+          "question": "Стъпала на знанието. Български език и литература, 8. клас, първи кръг, №5, с. 1"
+        },
+        {
+          "position": "6",
+          "status": "published",
+          "problemId": "SN-2019-FIRST-8-06",
+          "question": "Стъпала на знанието. Български език и литература, 8. клас, първи кръг, №6, с. 1"
+        },
+        {
+          "position": "7",
+          "status": "published",
+          "problemId": "SN-2019-FIRST-8-07",
+          "question": "Стъпала на знанието. Български език и литература, 8. клас, първи кръг, №7, с. 1–2"
+        },
+        {
+          "position": "8",
+          "status": "published",
+          "problemId": "SN-2019-FIRST-8-08",
+          "question": "Стъпала на знанието. Български език и литература, 8. клас, първи кръг, №8, с. 2"
+        },
+        {
+          "position": "9",
+          "status": "published",
+          "problemId": "SN-2019-FIRST-8-09",
+          "question": "Стъпала на знанието. Български език и литература, 8. клас, първи кръг, №9, с. 2"
+        },
+        {
+          "position": "10",
+          "status": "published",
+          "problemId": "SN-2019-FIRST-8-10",
+          "question": "Стъпала на знанието. Български език и литература, 8. клас, първи кръг, №10, с. 2"
+        },
+        {
+          "position": "11",
+          "status": "published",
+          "problemId": "SN-2019-FIRST-8-11",
+          "question": "Стъпала на знанието. Български език и литература, 8. клас, първи кръг, №11, с. 2"
+        },
+        {
+          "position": "12",
+          "status": "published",
+          "problemId": "SN-2019-FIRST-8-12",
+          "question": "Стъпала на знанието. Български език и литература, 8. клас, първи кръг, №12, с. 2"
+        },
+        {
+          "position": "13",
+          "status": "published",
+          "problemId": "SN-2019-FIRST-8-13",
+          "question": "Стъпала на знанието. Български език и литература, 8. клас, първи кръг, №13, с. 2"
+        },
+        {
+          "position": "14",
+          "status": "published",
+          "problemId": "SN-2019-FIRST-8-14",
+          "question": "Стъпала на знанието. Български език и литература, 8. клас, първи кръг, №14, с. 2"
+        },
+        {
+          "position": "15",
+          "status": "published",
+          "problemId": "SN-2019-FIRST-8-15",
+          "question": "Стъпала на знанието. Български език и литература, 8. клас, първи кръг, №15, с. 2"
+        },
+        {
+          "position": "16",
+          "status": "published",
+          "problemId": "SN-2019-FIRST-8-16",
+          "question": "Стъпала на знанието. Български език и литература, 8. клас, първи кръг, №16, с. 3"
+        },
+        {
+          "position": "17",
+          "status": "published",
+          "problemId": "SN-2019-FIRST-8-17",
+          "question": "Стъпала на знанието. Български език и литература, 8. клас, първи кръг, №17, с. 3"
+        },
+        {
+          "position": "18",
+          "status": "published",
+          "problemId": "SN-2019-FIRST-8-18",
+          "question": "Стъпала на знанието. Български език и литература, 8. клас, първи кръг, №18, с. 3"
+        },
+        {
+          "position": "19",
+          "status": "published",
+          "problemId": "SN-2019-FIRST-8-19",
+          "question": "Стъпала на знанието. Български език и литература, 8. клас, първи кръг, №19, с. 3"
+        },
+        {
+          "position": "20",
+          "status": "published",
+          "problemId": "SN-2019-FIRST-8-20",
+          "question": "Стъпала на знанието. Български език и литература, 8. клас, първи кръг, №20, с. 3"
+        },
+        {
+          "position": "21",
+          "status": "published",
+          "problemId": "SN-2019-FIRST-8-21",
+          "question": "Стъпала на знанието. Български език и литература, 8. клас, първи кръг, №21, с. 3"
+        },
+        {
+          "position": "22",
+          "status": "published",
+          "problemId": "SN-2019-FIRST-8-22",
+          "question": "Стъпала на знанието. Български език и литература, 8. клас, първи кръг, №22, с. 3"
+        },
+        {
+          "position": "23",
+          "status": "published",
+          "problemId": "SN-2019-FIRST-8-23",
+          "question": "Стъпала на знанието. Български език и литература, 8. клас, първи кръг, №23, с. 3"
+        },
+        {
+          "position": "24",
+          "status": "published",
+          "problemId": "SN-2019-FIRST-8-24",
+          "question": "Стъпала на знанието. Български език и литература, 8. клас, първи кръг, №24, с. 4"
+        },
+        {
+          "position": "25",
+          "status": "published",
+          "problemId": "SN-2019-FIRST-8-25",
+          "question": "Стъпала на знанието. Български език и литература, 8. клас, първи кръг, №25, с. 4"
+        }
+      ],
+      "title": "Стъпала на знанието. Български език и литература – 8. клас",
+      "credit": "Сдружение „10 книги“",
+      "documentIds": [
+        "27b6676459922fd1aeddfa6d4661657d751ba010eed7e1489c0b3d3f444feac7"
+      ],
+      "urls": [
+        "https://www.edu.10knigi.org/testove-i-temi-2019-2010/8%20%D0%BA%D0%BB%D0%B0%D1%81.docx"
+      ],
+      "round": "Първи кръг",
+      "period": {
+        "year": 2019,
+        "start": "2019-09-01",
+        "end": "2020-08-31"
+      },
+      "dateLabel": "2019 – 2020 учебна година",
+      "note": "The organizer lists this file under 2019/20 in the first round. The bounds denote school-year precision. The actual sitting date remains unverified. The Word file prints the first-round heading. Saved pagination, page backgrounds and task numbers locate the exercises. Layout images are reflowed from the Word paragraphs, preserving underlining and paired columns. This edition has 25 numbered tasks despite the general rule of 20 for this grade."
+    },
+    {
+      "id": "SN-2019-FIRST-9",
+      "year": 2019,
+      "roundCode": "FIRST",
+      "collectionIds": [
+        9
+      ],
+      "positions": [
+        {
+          "position": "1",
+          "status": "published",
+          "problemId": "SN-2019-FIRST-9-01",
+          "question": "Стъпала на знанието. Български език и литература, 9. клас, първи кръг, №1, с. 1"
+        },
+        {
+          "position": "2",
+          "status": "published",
+          "problemId": "SN-2019-FIRST-9-02",
+          "question": "Стъпала на знанието. Български език и литература, 9. клас, първи кръг, №2, с. 1"
+        },
+        {
+          "position": "3",
+          "status": "published",
+          "problemId": "SN-2019-FIRST-9-03",
+          "question": "Стъпала на знанието. Български език и литература, 9. клас, първи кръг, №3, с. 1"
+        },
+        {
+          "position": "4",
+          "status": "published",
+          "problemId": "SN-2019-FIRST-9-04",
+          "question": "Стъпала на знанието. Български език и литература, 9. клас, първи кръг, №4, с. 1"
+        },
+        {
+          "position": "5",
+          "status": "published",
+          "problemId": "SN-2019-FIRST-9-05",
+          "question": "Стъпала на знанието. Български език и литература, 9. клас, първи кръг, №5, с. 1"
+        },
+        {
+          "position": "6",
+          "status": "published",
+          "problemId": "SN-2019-FIRST-9-06",
+          "question": "Стъпала на знанието. Български език и литература, 9. клас, първи кръг, №6, с. 2"
+        },
+        {
+          "position": "7",
+          "status": "published",
+          "problemId": "SN-2019-FIRST-9-07",
+          "question": "Стъпала на знанието. Български език и литература, 9. клас, първи кръг, №7, с. 2"
+        },
+        {
+          "position": "8",
+          "status": "published",
+          "problemId": "SN-2019-FIRST-9-08",
+          "question": "Стъпала на знанието. Български език и литература, 9. клас, първи кръг, №8, с. 2"
+        },
+        {
+          "position": "9",
+          "status": "published",
+          "problemId": "SN-2019-FIRST-9-09",
+          "question": "Стъпала на знанието. Български език и литература, 9. клас, първи кръг, №9, с. 2"
+        },
+        {
+          "position": "10",
+          "status": "published",
+          "problemId": "SN-2019-FIRST-9-10",
+          "question": "Стъпала на знанието. Български език и литература, 9. клас, първи кръг, №10, с. 2"
+        },
+        {
+          "position": "11",
+          "status": "published",
+          "problemId": "SN-2019-FIRST-9-11",
+          "question": "Стъпала на знанието. Български език и литература, 9. клас, първи кръг, №11, с. 2"
+        },
+        {
+          "position": "12",
+          "status": "published",
+          "problemId": "SN-2019-FIRST-9-12",
+          "question": "Стъпала на знанието. Български език и литература, 9. клас, първи кръг, №12, с. 2"
+        },
+        {
+          "position": "13",
+          "status": "published",
+          "problemId": "SN-2019-FIRST-9-13",
+          "question": "Стъпала на знанието. Български език и литература, 9. клас, първи кръг, №13, с. 2"
+        },
+        {
+          "position": "14",
+          "status": "published",
+          "problemId": "SN-2019-FIRST-9-14",
+          "question": "Стъпала на знанието. Български език и литература, 9. клас, първи кръг, №14, с. 3"
+        },
+        {
+          "position": "15",
+          "status": "published",
+          "problemId": "SN-2019-FIRST-9-15",
+          "question": "Стъпала на знанието. Български език и литература, 9. клас, първи кръг, №15, с. 3"
+        },
+        {
+          "position": "16",
+          "status": "published",
+          "problemId": "SN-2019-FIRST-9-16",
+          "question": "Стъпала на знанието. Български език и литература, 9. клас, първи кръг, №16, с. 3"
+        },
+        {
+          "position": "17",
+          "status": "published",
+          "problemId": "SN-2019-FIRST-9-17",
+          "question": "Стъпала на знанието. Български език и литература, 9. клас, първи кръг, №17, с. 3"
+        },
+        {
+          "position": "18",
+          "status": "published",
+          "problemId": "SN-2019-FIRST-9-18",
+          "question": "Стъпала на знанието. Български език и литература, 9. клас, първи кръг, №18, с. 3"
+        },
+        {
+          "position": "19",
+          "status": "published",
+          "problemId": "SN-2019-FIRST-9-19",
+          "question": "Стъпала на знанието. Български език и литература, 9. клас, първи кръг, №19, с. 3"
+        },
+        {
+          "position": "20",
+          "status": "published",
+          "problemId": "SN-2019-FIRST-9-20",
+          "question": "Стъпала на знанието. Български език и литература, 9. клас, първи кръг, №20, с. 3"
+        },
+        {
+          "position": "21",
+          "status": "published",
+          "problemId": "SN-2019-FIRST-9-21",
+          "question": "Стъпала на знанието. Български език и литература, 9. клас, първи кръг, №21, с. 3"
+        },
+        {
+          "position": "22",
+          "status": "published",
+          "problemId": "SN-2019-FIRST-9-22",
+          "question": "Стъпала на знанието. Български език и литература, 9. клас, първи кръг, №22, с. 4"
+        },
+        {
+          "position": "23",
+          "status": "published",
+          "problemId": "SN-2019-FIRST-9-23",
+          "question": "Стъпала на знанието. Български език и литература, 9. клас, първи кръг, №23, с. 4"
+        },
+        {
+          "position": "24",
+          "status": "published",
+          "problemId": "SN-2019-FIRST-9-24",
+          "question": "Стъпала на знанието. Български език и литература, 9. клас, първи кръг, №24, с. 4"
+        },
+        {
+          "position": "25",
+          "status": "published",
+          "problemId": "SN-2019-FIRST-9-25",
+          "question": "Стъпала на знанието. Български език и литература, 9. клас, първи кръг, №25, с. 4"
+        }
+      ],
+      "title": "Стъпала на знанието. Български език и литература – 9. клас",
+      "credit": "Сдружение „10 книги“",
+      "documentIds": [
+        "a5216c93191e6006ac5da45d18ab4cdbbb96869f6ac02905f338372d1ad02d3e"
+      ],
+      "urls": [
+        "https://www.edu.10knigi.org/testove-i-temi-2019-2010/9%20%D0%BA%D0%BB%D0%B0%D1%81.docx"
+      ],
+      "round": "Първи кръг",
+      "period": {
+        "year": 2019,
+        "start": "2019-09-01",
+        "end": "2020-08-31"
+      },
+      "dateLabel": "2019 – 2020 учебна година",
+      "note": "The organizer lists this file under 2019/20 in the first round. The bounds denote school-year precision. The actual sitting date remains unverified. The Word file prints the first-round heading. Saved pagination, page backgrounds and task numbers locate the exercises. Layout images are reflowed from the Word paragraphs, preserving underlining and paired columns."
+    },
+    {
+      "id": "SN-2019-FIRST-10",
+      "year": 2019,
+      "roundCode": "FIRST",
+      "collectionIds": [
+        10
+      ],
+      "positions": [
+        {
+          "position": "1",
+          "status": "published",
+          "problemId": "SN-2019-FIRST-10-01",
+          "question": "Стъпала на знанието. Български език и литература, 10. клас, първи кръг, №1, с. 1"
+        },
+        {
+          "position": "2",
+          "status": "published",
+          "problemId": "SN-2019-FIRST-10-02",
+          "question": "Стъпала на знанието. Български език и литература, 10. клас, първи кръг, №2, с. 1"
+        },
+        {
+          "position": "3",
+          "status": "published",
+          "problemId": "SN-2019-FIRST-10-03",
+          "question": "Стъпала на знанието. Български език и литература, 10. клас, първи кръг, №3, с. 1"
+        },
+        {
+          "position": "4",
+          "status": "published",
+          "problemId": "SN-2019-FIRST-10-04",
+          "question": "Стъпала на знанието. Български език и литература, 10. клас, първи кръг, №4, с. 1"
+        },
+        {
+          "position": "5",
+          "status": "published",
+          "problemId": "SN-2019-FIRST-10-05",
+          "question": "Стъпала на знанието. Български език и литература, 10. клас, първи кръг, №5, с. 1"
+        },
+        {
+          "position": "6",
+          "status": "published",
+          "problemId": "SN-2019-FIRST-10-06",
+          "question": "Стъпала на знанието. Български език и литература, 10. клас, първи кръг, №6, с. 2"
+        },
+        {
+          "position": "7",
+          "status": "published",
+          "problemId": "SN-2019-FIRST-10-07",
+          "question": "Стъпала на знанието. Български език и литература, 10. клас, първи кръг, №7, с. 2"
+        },
+        {
+          "position": "8",
+          "status": "published",
+          "problemId": "SN-2019-FIRST-10-08",
+          "question": "Стъпала на знанието. Български език и литература, 10. клас, първи кръг, №8, с. 2"
+        },
+        {
+          "position": "9",
+          "status": "published",
+          "problemId": "SN-2019-FIRST-10-09",
+          "question": "Стъпала на знанието. Български език и литература, 10. клас, първи кръг, №9, с. 2"
+        },
+        {
+          "position": "10",
+          "status": "published",
+          "problemId": "SN-2019-FIRST-10-10",
+          "question": "Стъпала на знанието. Български език и литература, 10. клас, първи кръг, №10, с. 2"
+        },
+        {
+          "position": "11",
+          "status": "published",
+          "problemId": "SN-2019-FIRST-10-11",
+          "question": "Стъпала на знанието. Български език и литература, 10. клас, първи кръг, №11, с. 2"
+        },
+        {
+          "position": "12",
+          "status": "published",
+          "problemId": "SN-2019-FIRST-10-12",
+          "question": "Стъпала на знанието. Български език и литература, 10. клас, първи кръг, №12, с. 2"
+        },
+        {
+          "position": "13",
+          "status": "published",
+          "problemId": "SN-2019-FIRST-10-13",
+          "question": "Стъпала на знанието. Български език и литература, 10. клас, първи кръг, №13, с. 2"
+        },
+        {
+          "position": "14",
+          "status": "published",
+          "problemId": "SN-2019-FIRST-10-14",
+          "question": "Стъпала на знанието. Български език и литература, 10. клас, първи кръг, №14, с. 3"
+        },
+        {
+          "position": "15",
+          "status": "published",
+          "problemId": "SN-2019-FIRST-10-15",
+          "question": "Стъпала на знанието. Български език и литература, 10. клас, първи кръг, №15, с. 3"
+        },
+        {
+          "position": "16",
+          "status": "published",
+          "problemId": "SN-2019-FIRST-10-16",
+          "question": "Стъпала на знанието. Български език и литература, 10. клас, първи кръг, №16, с. 3"
+        },
+        {
+          "position": "17",
+          "status": "published",
+          "problemId": "SN-2019-FIRST-10-17",
+          "question": "Стъпала на знанието. Български език и литература, 10. клас, първи кръг, №17, с. 3"
+        },
+        {
+          "position": "18",
+          "status": "published",
+          "problemId": "SN-2019-FIRST-10-18",
+          "question": "Стъпала на знанието. Български език и литература, 10. клас, първи кръг, №18, с. 3"
+        },
+        {
+          "position": "19",
+          "status": "published",
+          "problemId": "SN-2019-FIRST-10-19",
+          "question": "Стъпала на знанието. Български език и литература, 10. клас, първи кръг, №19, с. 3"
+        },
+        {
+          "position": "20",
+          "status": "published",
+          "problemId": "SN-2019-FIRST-10-20",
+          "question": "Стъпала на знанието. Български език и литература, 10. клас, първи кръг, №20, с. 3"
+        },
+        {
+          "position": "21",
+          "status": "published",
+          "problemId": "SN-2019-FIRST-10-21",
+          "question": "Стъпала на знанието. Български език и литература, 10. клас, първи кръг, №21, с. 4"
+        },
+        {
+          "position": "22",
+          "status": "published",
+          "problemId": "SN-2019-FIRST-10-22",
+          "question": "Стъпала на знанието. Български език и литература, 10. клас, първи кръг, №22, с. 4"
+        },
+        {
+          "position": "23",
+          "status": "published",
+          "problemId": "SN-2019-FIRST-10-23",
+          "question": "Стъпала на знанието. Български език и литература, 10. клас, първи кръг, №23, с. 4"
+        },
+        {
+          "position": "24",
+          "status": "published",
+          "problemId": "SN-2019-FIRST-10-24",
+          "question": "Стъпала на знанието. Български език и литература, 10. клас, първи кръг, №24, с. 4"
+        },
+        {
+          "position": "25",
+          "status": "published",
+          "problemId": "SN-2019-FIRST-10-25",
+          "question": "Стъпала на знанието. Български език и литература, 10. клас, първи кръг, №25, с. 4"
+        }
+      ],
+      "title": "Стъпала на знанието. Български език и литература – 10. клас",
+      "credit": "Сдружение „10 книги“",
+      "documentIds": [
+        "984b34c74718f784e7f958ed696ab7c69850738f4abfe0ff2d170e1ae786a1c9"
+      ],
+      "urls": [
+        "https://www.edu.10knigi.org/testove-i-temi-2019-2010/10%20%D0%BA%D0%BB%D0%B0%D1%81.docx"
+      ],
+      "round": "Първи кръг",
+      "period": {
+        "year": 2019,
+        "start": "2019-09-01",
+        "end": "2020-08-31"
+      },
+      "dateLabel": "2019 – 2020 учебна година",
+      "note": "The organizer lists this file under 2019/20 in the first round. The bounds denote school-year precision. The actual sitting date remains unverified. The Word file prints the first-round heading. Saved pagination, page backgrounds and task numbers locate the exercises. Layout images are reflowed from the Word paragraphs, preserving underlining and paired columns."
+    },
+    {
+      "id": "SN-2019-FIRST-11",
+      "year": 2019,
+      "roundCode": "FIRST",
+      "collectionIds": [
+        11
+      ],
+      "positions": [
+        {
+          "position": "1",
+          "status": "published",
+          "problemId": "SN-2019-FIRST-11-01",
+          "question": "Стъпала на знанието. Български език и литература, 11. клас, първи кръг, №1, с. 1"
+        },
+        {
+          "position": "2",
+          "status": "published",
+          "problemId": "SN-2019-FIRST-11-02",
+          "question": "Стъпала на знанието. Български език и литература, 11. клас, първи кръг, №2, с. 1"
+        },
+        {
+          "position": "3",
+          "status": "published",
+          "problemId": "SN-2019-FIRST-11-03",
+          "question": "Стъпала на знанието. Български език и литература, 11. клас, първи кръг, №3, с. 1"
+        },
+        {
+          "position": "4",
+          "status": "published",
+          "problemId": "SN-2019-FIRST-11-04",
+          "question": "Стъпала на знанието. Български език и литература, 11. клас, първи кръг, №4, с. 1"
+        },
+        {
+          "position": "5",
+          "status": "published",
+          "problemId": "SN-2019-FIRST-11-05",
+          "question": "Стъпала на знанието. Български език и литература, 11. клас, първи кръг, №5, с. 1"
+        },
+        {
+          "position": "6",
+          "status": "published",
+          "problemId": "SN-2019-FIRST-11-06",
+          "question": "Стъпала на знанието. Български език и литература, 11. клас, първи кръг, №6, с. 2"
+        },
+        {
+          "position": "7",
+          "status": "published",
+          "problemId": "SN-2019-FIRST-11-07",
+          "question": "Стъпала на знанието. Български език и литература, 11. клас, първи кръг, №7, с. 2"
+        },
+        {
+          "position": "8",
+          "status": "published",
+          "problemId": "SN-2019-FIRST-11-08",
+          "question": "Стъпала на знанието. Български език и литература, 11. клас, първи кръг, №8, с. 2"
+        },
+        {
+          "position": "9",
+          "status": "published",
+          "problemId": "SN-2019-FIRST-11-09",
+          "question": "Стъпала на знанието. Български език и литература, 11. клас, първи кръг, №9, с. 2"
+        },
+        {
+          "position": "10",
+          "status": "published",
+          "problemId": "SN-2019-FIRST-11-10",
+          "question": "Стъпала на знанието. Български език и литература, 11. клас, първи кръг, №10, с. 2"
+        },
+        {
+          "position": "11",
+          "status": "published",
+          "problemId": "SN-2019-FIRST-11-11",
+          "question": "Стъпала на знанието. Български език и литература, 11. клас, първи кръг, №11, с. 2"
+        },
+        {
+          "position": "12",
+          "status": "published",
+          "problemId": "SN-2019-FIRST-11-12",
+          "question": "Стъпала на знанието. Български език и литература, 11. клас, първи кръг, №12, с. 2"
+        },
+        {
+          "position": "13",
+          "status": "published",
+          "problemId": "SN-2019-FIRST-11-13",
+          "question": "Стъпала на знанието. Български език и литература, 11. клас, първи кръг, №13, с. 2"
+        },
+        {
+          "position": "14",
+          "status": "published",
+          "problemId": "SN-2019-FIRST-11-14",
+          "question": "Стъпала на знанието. Български език и литература, 11. клас, първи кръг, №14, с. 3"
+        },
+        {
+          "position": "15",
+          "status": "published",
+          "problemId": "SN-2019-FIRST-11-15",
+          "question": "Стъпала на знанието. Български език и литература, 11. клас, първи кръг, №15, с. 3"
+        },
+        {
+          "position": "16",
+          "status": "published",
+          "problemId": "SN-2019-FIRST-11-16",
+          "question": "Стъпала на знанието. Български език и литература, 11. клас, първи кръг, №16, с. 3"
+        },
+        {
+          "position": "17",
+          "status": "published",
+          "problemId": "SN-2019-FIRST-11-17",
+          "question": "Стъпала на знанието. Български език и литература, 11. клас, първи кръг, №17, с. 3"
+        },
+        {
+          "position": "18",
+          "status": "published",
+          "problemId": "SN-2019-FIRST-11-18",
+          "question": "Стъпала на знанието. Български език и литература, 11. клас, първи кръг, №18, с. 3"
+        },
+        {
+          "position": "19",
+          "status": "published",
+          "problemId": "SN-2019-FIRST-11-19",
+          "question": "Стъпала на знанието. Български език и литература, 11. клас, първи кръг, №19, с. 3"
+        },
+        {
+          "position": "20",
+          "status": "published",
+          "problemId": "SN-2019-FIRST-11-20",
+          "question": "Стъпала на знанието. Български език и литература, 11. клас, първи кръг, №20, с. 3"
+        },
+        {
+          "position": "21",
+          "status": "published",
+          "problemId": "SN-2019-FIRST-11-21",
+          "question": "Стъпала на знанието. Български език и литература, 11. клас, първи кръг, №21, с. 3"
+        },
+        {
+          "position": "22",
+          "status": "published",
+          "problemId": "SN-2019-FIRST-11-22",
+          "question": "Стъпала на знанието. Български език и литература, 11. клас, първи кръг, №22, с. 4"
+        },
+        {
+          "position": "23",
+          "status": "published",
+          "problemId": "SN-2019-FIRST-11-23",
+          "question": "Стъпала на знанието. Български език и литература, 11. клас, първи кръг, №23, с. 4"
+        },
+        {
+          "position": "24",
+          "status": "published",
+          "problemId": "SN-2019-FIRST-11-24",
+          "question": "Стъпала на знанието. Български език и литература, 11. клас, първи кръг, №24, с. 4"
+        },
+        {
+          "position": "25",
+          "status": "published",
+          "problemId": "SN-2019-FIRST-11-25",
+          "question": "Стъпала на знанието. Български език и литература, 11. клас, първи кръг, №25, с. 4"
+        }
+      ],
+      "title": "Стъпала на знанието. Български език и литература – 11. клас",
+      "credit": "Сдружение „10 книги“",
+      "documentIds": [
+        "f10402084220bf29f9902a529b174bb47a056114eb0d4e8b5212c6bb64d24747"
+      ],
+      "urls": [
+        "https://www.edu.10knigi.org/testove-i-temi-2019-2010/11%20%D0%BA%D0%BB%D0%B0%D1%81.docx"
+      ],
+      "round": "Първи кръг",
+      "period": {
+        "year": 2019,
+        "start": "2019-09-01",
+        "end": "2020-08-31"
+      },
+      "dateLabel": "2019 – 2020 учебна година",
+      "note": "The organizer lists this file under 2019/20 in the first round. The bounds denote school-year precision. The actual sitting date remains unverified. The Word file prints the first-round heading. Saved pagination, page backgrounds and task numbers locate the exercises. Layout images are reflowed from the Word paragraphs, preserving underlining and paired columns."
+    },
+    {
+      "id": "SN-2019-FIRST-12",
+      "year": 2019,
+      "roundCode": "FIRST",
+      "collectionIds": [
+        12
+      ],
+      "positions": [
+        {
+          "position": "1",
+          "status": "published",
+          "problemId": "SN-2019-FIRST-12-01",
+          "question": "Стъпала на знанието. Български език и литература, 12. клас, първи кръг, №1, с. 1"
+        },
+        {
+          "position": "2",
+          "status": "published",
+          "problemId": "SN-2019-FIRST-12-02",
+          "question": "Стъпала на знанието. Български език и литература, 12. клас, първи кръг, №2, с. 1"
+        },
+        {
+          "position": "3",
+          "status": "published",
+          "problemId": "SN-2019-FIRST-12-03",
+          "question": "Стъпала на знанието. Български език и литература, 12. клас, първи кръг, №3, с. 1"
+        },
+        {
+          "position": "4",
+          "status": "published",
+          "problemId": "SN-2019-FIRST-12-04",
+          "question": "Стъпала на знанието. Български език и литература, 12. клас, първи кръг, №4, с. 1"
+        },
+        {
+          "position": "5",
+          "status": "published",
+          "problemId": "SN-2019-FIRST-12-05",
+          "question": "Стъпала на знанието. Български език и литература, 12. клас, първи кръг, №5, с. 1"
+        },
+        {
+          "position": "6",
+          "status": "published",
+          "problemId": "SN-2019-FIRST-12-06",
+          "question": "Стъпала на знанието. Български език и литература, 12. клас, първи кръг, №6, с. 2"
+        },
+        {
+          "position": "7",
+          "status": "published",
+          "problemId": "SN-2019-FIRST-12-07",
+          "question": "Стъпала на знанието. Български език и литература, 12. клас, първи кръг, №7, с. 2"
+        },
+        {
+          "position": "8",
+          "status": "published",
+          "problemId": "SN-2019-FIRST-12-08",
+          "question": "Стъпала на знанието. Български език и литература, 12. клас, първи кръг, №8, с. 2"
+        },
+        {
+          "position": "9",
+          "status": "published",
+          "problemId": "SN-2019-FIRST-12-09",
+          "question": "Стъпала на знанието. Български език и литература, 12. клас, първи кръг, №9, с. 2"
+        },
+        {
+          "position": "10",
+          "status": "published",
+          "problemId": "SN-2019-FIRST-12-10",
+          "question": "Стъпала на знанието. Български език и литература, 12. клас, първи кръг, №10, с. 2"
+        },
+        {
+          "position": "11",
+          "status": "published",
+          "problemId": "SN-2019-FIRST-12-11",
+          "question": "Стъпала на знанието. Български език и литература, 12. клас, първи кръг, №11, с. 2"
+        },
+        {
+          "position": "12",
+          "status": "published",
+          "problemId": "SN-2019-FIRST-12-12",
+          "question": "Стъпала на знанието. Български език и литература, 12. клас, първи кръг, №12, с. 2"
+        },
+        {
+          "position": "13",
+          "status": "published",
+          "problemId": "SN-2019-FIRST-12-13",
+          "question": "Стъпала на знанието. Български език и литература, 12. клас, първи кръг, №13, с. 2"
+        },
+        {
+          "position": "14",
+          "status": "published",
+          "problemId": "SN-2019-FIRST-12-14",
+          "question": "Стъпала на знанието. Български език и литература, 12. клас, първи кръг, №14, с. 3"
+        },
+        {
+          "position": "15",
+          "status": "published",
+          "problemId": "SN-2019-FIRST-12-15",
+          "question": "Стъпала на знанието. Български език и литература, 12. клас, първи кръг, №15, с. 3"
+        },
+        {
+          "position": "16",
+          "status": "published",
+          "problemId": "SN-2019-FIRST-12-16",
+          "question": "Стъпала на знанието. Български език и литература, 12. клас, първи кръг, №16, с. 3"
+        },
+        {
+          "position": "17",
+          "status": "published",
+          "problemId": "SN-2019-FIRST-12-17",
+          "question": "Стъпала на знанието. Български език и литература, 12. клас, първи кръг, №17, с. 3"
+        },
+        {
+          "position": "18",
+          "status": "published",
+          "problemId": "SN-2019-FIRST-12-18",
+          "question": "Стъпала на знанието. Български език и литература, 12. клас, първи кръг, №18, с. 3"
+        },
+        {
+          "position": "19",
+          "status": "published",
+          "problemId": "SN-2019-FIRST-12-19",
+          "question": "Стъпала на знанието. Български език и литература, 12. клас, първи кръг, №19, с. 3"
+        },
+        {
+          "position": "20",
+          "status": "published",
+          "problemId": "SN-2019-FIRST-12-20",
+          "question": "Стъпала на знанието. Български език и литература, 12. клас, първи кръг, №20, с. 3"
+        },
+        {
+          "position": "21",
+          "status": "published",
+          "problemId": "SN-2019-FIRST-12-21",
+          "question": "Стъпала на знанието. Български език и литература, 12. клас, първи кръг, №21, с. 4"
+        },
+        {
+          "position": "22",
+          "status": "published",
+          "problemId": "SN-2019-FIRST-12-22",
+          "question": "Стъпала на знанието. Български език и литература, 12. клас, първи кръг, №22, с. 4"
+        },
+        {
+          "position": "23",
+          "status": "published",
+          "problemId": "SN-2019-FIRST-12-23",
+          "question": "Стъпала на знанието. Български език и литература, 12. клас, първи кръг, №23, с. 4"
+        },
+        {
+          "position": "24",
+          "status": "published",
+          "problemId": "SN-2019-FIRST-12-24",
+          "question": "Стъпала на знанието. Български език и литература, 12. клас, първи кръг, №24, с. 4"
+        },
+        {
+          "position": "25",
+          "status": "published",
+          "problemId": "SN-2019-FIRST-12-25",
+          "question": "Стъпала на знанието. Български език и литература, 12. клас, първи кръг, №25, с. 4"
+        }
+      ],
+      "title": "Стъпала на знанието. Български език и литература – 12. клас",
+      "credit": "Сдружение „10 книги“",
+      "documentIds": [
+        "9eac416d622ccc8e8215e3bf62c8dcbc710235d4a1ce548de39445d8a4610c08"
+      ],
+      "urls": [
+        "https://www.edu.10knigi.org/testove-i-temi-2019-2010/12%20%D0%BA%D0%BB%D0%B0%D1%81.docx"
+      ],
+      "round": "Първи кръг",
+      "period": {
+        "year": 2019,
+        "start": "2019-09-01",
+        "end": "2020-08-31"
+      },
+      "dateLabel": "2019 – 2020 учебна година",
+      "note": "The organizer lists this file under 2019/20 in the first round. The bounds denote school-year precision. The actual sitting date remains unverified. The Word file prints the first-round heading. Saved pagination, page backgrounds and task numbers locate the exercises. Layout images are reflowed from the Word paragraphs, preserving underlining and paired columns."
+    },
+    {
+      "id": "SN-2020-SECOND-6",
+      "year": 2020,
+      "roundCode": "SECOND",
+      "collectionIds": [
+        6
+      ],
+      "positions": [
+        {
+          "position": "composition",
+          "status": "published",
+          "problemId": "SN-2020-SECOND-6-composition",
+          "question": "Стъпала на знанието. Български език и литература, 6. клас, втори предварителен кръг, тема без номер, с. 1"
+        }
+      ],
+      "title": "Стъпала на знанието. Български език и литература – 6. клас",
+      "credit": "Сдружение „10 книги“",
+      "documentIds": [
+        "8f19bdb190339b5751efac7cfeaa0c1a17d9bb31d3597e3ce90960786a904eb4"
+      ],
+      "urls": [
+        "https://www.edu.10knigi.org/testove-i-temi-2019-2010/%D0%A2%D0%B5%D0%BC%D0%B0%206%20%D0%BA%D0%BB%D0%B0%D1%81.docx"
+      ],
+      "round": "Втори предварителен кръг",
+      "period": {
+        "year": 2020,
+        "start": "2019-09-01",
+        "end": "2020-08-31"
+      },
+      "dateLabel": "2019 – 2020 учебна година",
+      "note": "The organizer lists this file under 2019/20 in the second round. The bounds denote school-year precision. The actual sitting date remains unverified."
+    },
+    {
+      "id": "SN-2020-SECOND-7",
+      "year": 2020,
+      "roundCode": "SECOND",
+      "collectionIds": [
+        7
+      ],
+      "positions": [
+        {
+          "position": "retelling",
+          "status": "missing-passage",
+          "question": "Стъпала на знанието. Български език и литература, 7. клас, втори предварителен кръг, преразказ без номер, с. 1",
+          "reason": "The grade 7 retelling names „Първият лов на баща ми“ by Дамян Калфов and says every participant receives the text. The linked Word file contains only the task and this note.",
+          "next": "Find the exact organizer-supplied version of the passage and compare its boundaries with the grade 7 instructions.",
+          "checkedUrls": [
+            "https://www.edu.10knigi.org/testove-i-temi-2019-2010/%D0%A2%D0%B5%D0%BC%D0%B0%207%20%D0%BA%D0%BB%D0%B0%D1%81.docx",
+            "https://www.edu.10knigi.org/bel/testove-i-temi-bel"
+          ],
+          "missingEvidence": "The text handed out for the 2019/20 grade 7 retelling."
+        }
+      ],
+      "title": "Стъпала на знанието. Български език и литература – 7. клас",
+      "credit": "Сдружение „10 книги“",
+      "documentIds": [
+        "2eb07d3bd7d454d5ceda16c2f45fbb4d3bad6644df5f748ee7c4522a0cc6b416"
+      ],
+      "urls": [
+        "https://www.edu.10knigi.org/testove-i-temi-2019-2010/%D0%A2%D0%B5%D0%BC%D0%B0%207%20%D0%BA%D0%BB%D0%B0%D1%81.docx"
+      ],
+      "round": "Втори предварителен кръг",
+      "period": {
+        "year": 2020,
+        "start": "2019-09-01",
+        "end": "2020-08-31"
+      },
+      "dateLabel": "2019 – 2020 учебна година",
+      "note": "The organizer lists this file under 2019/20 in the second round. The bounds denote school-year precision. The actual sitting date remains unverified. The title and author are printed, but the passage distributed to pupils is missing."
+    },
+    {
+      "id": "SN-2020-SECOND-8",
+      "year": 2020,
+      "roundCode": "SECOND",
+      "collectionIds": [
+        8
+      ],
+      "positions": [
+        {
+          "position": "composition",
+          "status": "published",
+          "problemId": "SN-2020-SECOND-8-composition",
+          "question": "Стъпала на знанието. Български език и литература, 8. клас, втори предварителен кръг, тема без номер, с. 1"
+        }
+      ],
+      "title": "Стъпала на знанието. Български език и литература – 8. клас",
+      "credit": "Сдружение „10 книги“",
+      "documentIds": [
+        "528677d9515b1cbd1137b691a4ec5c5362cf2e1c2886be61368535d055ad787a"
+      ],
+      "urls": [
+        "https://www.edu.10knigi.org/testove-i-temi-2019-2010/%D0%A2%D0%B5%D0%BC%D0%B0%208%20%D0%BA%D0%BB%D0%B0%D1%81.docx"
+      ],
+      "round": "Втори предварителен кръг",
+      "period": {
+        "year": 2020,
+        "start": "2019-09-01",
+        "end": "2020-08-31"
+      },
+      "dateLabel": "2019 – 2020 учебна година",
+      "note": "The organizer lists this file under 2019/20 in the second round. The bounds denote school-year precision. The actual sitting date remains unverified."
+    },
+    {
+      "id": "SN-2020-SECOND-9",
+      "year": 2020,
+      "roundCode": "SECOND",
+      "collectionIds": [
+        9
+      ],
+      "positions": [
+        {
+          "position": "composition",
+          "status": "published",
+          "problemId": "SN-2020-SECOND-9-composition",
+          "question": "Стъпала на знанието. Български език и литература, 9. клас, втори предварителен кръг, тема без номер, с. 1"
+        }
+      ],
+      "title": "Стъпала на знанието. Български език и литература – 9. клас",
+      "credit": "Сдружение „10 книги“",
+      "documentIds": [
+        "7b3370ac261a85c89e4daf1453303fa7a79e1472da33592dd7ff4afe4a0da3fe"
+      ],
+      "urls": [
+        "https://www.edu.10knigi.org/testove-i-temi-2019-2010/%D0%A2%D0%B5%D0%BC%D0%B0%209%20%D0%BA%D0%BB%D0%B0%D1%81.docx"
+      ],
+      "round": "Втори предварителен кръг",
+      "period": {
+        "year": 2020,
+        "start": "2019-09-01",
+        "end": "2020-08-31"
+      },
+      "dateLabel": "2019 – 2020 учебна година",
+      "note": "The organizer lists this file under 2019/20 in the second round. The bounds denote school-year precision. The actual sitting date remains unverified."
+    },
+    {
+      "id": "SN-2020-SECOND-10",
+      "year": 2020,
+      "roundCode": "SECOND",
+      "collectionIds": [
+        10
+      ],
+      "positions": [
+        {
+          "position": "composition",
+          "status": "published",
+          "problemId": "SN-2020-SECOND-10-composition",
+          "question": "Стъпала на знанието. Български език и литература, 10. клас, втори предварителен кръг, тема без номер, с. 1"
+        }
+      ],
+      "title": "Стъпала на знанието. Български език и литература – 10. клас",
+      "credit": "Сдружение „10 книги“",
+      "documentIds": [
+        "de6b2e693b3c1ea7e47ca70f6f25f646f34a3a33b3b30617ace4c32f4379ac41"
+      ],
+      "urls": [
+        "https://www.edu.10knigi.org/testove-i-temi-2019-2010/%D0%A2%D0%B5%D0%BC%D0%B0%2010%20%D0%BA%D0%BB%D0%B0%D1%81.docx"
+      ],
+      "round": "Втори предварителен кръг",
+      "period": {
+        "year": 2020,
+        "start": "2019-09-01",
+        "end": "2020-08-31"
+      },
+      "dateLabel": "2019 – 2020 учебна година",
+      "note": "The organizer lists this file under 2019/20 in the second round. The bounds denote school-year precision. The actual sitting date remains unverified."
+    },
+    {
+      "id": "SN-2020-SECOND-11",
+      "year": 2020,
+      "roundCode": "SECOND",
+      "collectionIds": [
+        11
+      ],
+      "positions": [
+        {
+          "position": "composition",
+          "status": "published",
+          "problemId": "SN-2020-SECOND-11-composition",
+          "question": "Стъпала на знанието. Български език и литература, 11. клас, втори предварителен кръг, тема без номер, с. 1"
+        }
+      ],
+      "title": "Стъпала на знанието. Български език и литература – 11. клас",
+      "credit": "Сдружение „10 книги“",
+      "documentIds": [
+        "33a5518e8ec5ea88bad6669ea13756bf7d4e56c8099f36d4c928056727f9b3a4"
+      ],
+      "urls": [
+        "https://www.edu.10knigi.org/testove-i-temi-2019-2010/%D0%A2%D0%B5%D0%BC%D0%B0%2011%20%D0%BA%D0%BB%D0%B0%D1%81.docx"
+      ],
+      "round": "Втори предварителен кръг",
+      "period": {
+        "year": 2020,
+        "start": "2019-09-01",
+        "end": "2020-08-31"
+      },
+      "dateLabel": "2019 – 2020 учебна година",
+      "note": "The organizer lists this file under 2019/20 in the second round. The bounds denote school-year precision. The actual sitting date remains unverified."
+    },
+    {
+      "id": "SN-2020-SECOND-12",
+      "year": 2020,
+      "roundCode": "SECOND",
+      "collectionIds": [
+        12
+      ],
+      "positions": [
+        {
+          "position": "composition",
+          "status": "published",
+          "problemId": "SN-2020-SECOND-12-composition",
+          "question": "Стъпала на знанието. Български език и литература, 12. клас, втори предварителен кръг, тема без номер, с. 1"
+        }
+      ],
+      "title": "Стъпала на знанието. Български език и литература – 12. клас",
+      "credit": "Сдружение „10 книги“",
+      "documentIds": [
+        "66c451d202d0265d24c23663fc619ff366b4b51c26b2e996a90960bc5687dc48"
+      ],
+      "urls": [
+        "https://www.edu.10knigi.org/testove-i-temi-2019-2010/%D0%A2%D0%B5%D0%BC%D0%B0%2012%20%D0%BA%D0%BB%D0%B0%D1%81.docx"
+      ],
+      "round": "Втори предварителен кръг",
+      "period": {
+        "year": 2020,
+        "start": "2019-09-01",
+        "end": "2020-08-31"
+      },
+      "dateLabel": "2019 – 2020 учебна година",
+      "note": "The organizer lists this file under 2019/20 in the second round. The bounds denote school-year precision. The actual sitting date remains unverified."
+    },
+    {
+      "id": "SN-2025-FINAL-5",
+      "year": 2025,
+      "roundCode": "FINAL",
+      "collectionIds": [
+        5
+      ],
+      "positions": [
+        {
+          "position": "1",
+          "status": "published",
+          "problemId": "SN-2025-FINAL-5-01",
+          "question": "Стъпала на знанието. Български език и литература, 5. клас, финален кръг, №1, с. 1"
+        },
+        {
+          "position": "2",
+          "status": "published",
+          "problemId": "SN-2025-FINAL-5-02",
+          "question": "Стъпала на знанието. Български език и литература, 5. клас, финален кръг, №2, с. 1"
+        },
+        {
+          "position": "3",
+          "status": "published",
+          "problemId": "SN-2025-FINAL-5-03",
+          "question": "Стъпала на знанието. Български език и литература, 5. клас, финален кръг, №3, с. 1"
+        },
+        {
+          "position": "4",
+          "status": "published",
+          "problemId": "SN-2025-FINAL-5-04",
+          "question": "Стъпала на знанието. Български език и литература, 5. клас, финален кръг, №4, с. 2"
+        },
+        {
+          "position": "5",
+          "status": "published",
+          "problemId": "SN-2025-FINAL-5-05",
+          "question": "Стъпала на знанието. Български език и литература, 5. клас, финален кръг, №5, с. 2"
+        },
+        {
+          "position": "6",
+          "status": "published",
+          "problemId": "SN-2025-FINAL-5-06",
+          "question": "Стъпала на знанието. Български език и литература, 5. клас, финален кръг, №6, с. 2"
+        },
+        {
+          "position": "7",
+          "status": "published",
+          "problemId": "SN-2025-FINAL-5-07",
+          "question": "Стъпала на знанието. Български език и литература, 5. клас, финален кръг, №7, с. 2"
+        },
+        {
+          "position": "8",
+          "status": "published",
+          "problemId": "SN-2025-FINAL-5-08",
+          "question": "Стъпала на знанието. Български език и литература, 5. клас, финален кръг, №8, с. 2"
+        },
+        {
+          "position": "9",
+          "status": "published",
+          "problemId": "SN-2025-FINAL-5-09",
+          "question": "Стъпала на знанието. Български език и литература, 5. клас, финален кръг, №9, с. 2"
+        },
+        {
+          "position": "10",
+          "status": "published",
+          "problemId": "SN-2025-FINAL-5-10",
+          "question": "Стъпала на знанието. Български език и литература, 5. клас, финален кръг, №10, с. 2"
+        },
+        {
+          "position": "11",
+          "status": "published",
+          "problemId": "SN-2025-FINAL-5-11",
+          "question": "Стъпала на знанието. Български език и литература, 5. клас, финален кръг, №11, с. 2"
+        },
+        {
+          "position": "12",
+          "status": "published",
+          "problemId": "SN-2025-FINAL-5-12",
+          "question": "Стъпала на знанието. Български език и литература, 5. клас, финален кръг, №12, с. 2"
+        },
+        {
+          "position": "13",
+          "status": "published",
+          "problemId": "SN-2025-FINAL-5-13",
+          "question": "Стъпала на знанието. Български език и литература, 5. клас, финален кръг, №13, с. 2"
+        },
+        {
+          "position": "14",
+          "status": "published",
+          "problemId": "SN-2025-FINAL-5-14",
+          "question": "Стъпала на знанието. Български език и литература, 5. клас, финален кръг, №14, с. 2"
+        },
+        {
+          "position": "15",
+          "status": "published",
+          "problemId": "SN-2025-FINAL-5-15",
+          "question": "Стъпала на знанието. Български език и литература, 5. клас, финален кръг, №15, с. 2"
+        },
+        {
+          "position": "16",
+          "status": "published",
+          "problemId": "SN-2025-FINAL-5-16",
+          "question": "Стъпала на знанието. Български език и литература, 5. клас, финален кръг, №16, с. 3"
+        },
+        {
+          "position": "17",
+          "status": "published",
+          "problemId": "SN-2025-FINAL-5-17",
+          "question": "Стъпала на знанието. Български език и литература, 5. клас, финален кръг, №17, с. 3"
+        },
+        {
+          "position": "18",
+          "status": "published",
+          "problemId": "SN-2025-FINAL-5-18",
+          "question": "Стъпала на знанието. Български език и литература, 5. клас, финален кръг, №18, с. 3"
+        },
+        {
+          "position": "19",
+          "status": "published",
+          "problemId": "SN-2025-FINAL-5-19",
+          "question": "Стъпала на знанието. Български език и литература, 5. клас, финален кръг, №19, с. 3"
+        },
+        {
+          "position": "20",
+          "status": "published",
+          "problemId": "SN-2025-FINAL-5-20",
+          "question": "Стъпала на знанието. Български език и литература, 5. клас, финален кръг, №20, с. 3"
+        }
+      ],
+      "title": "Стъпала на знанието. Български език и литература – 5. клас",
+      "credit": "Сдружение „10 книги“",
+      "documentIds": [
+        "68aee5f0390256e29def436a2e63158867b17743a2d759ba96db75dc2309f95d"
+      ],
+      "urls": [
+        "https://www.edu.10knigi.org/testove-i-temi-2024-2025/final/5%20klas%2024-25_F.pdf"
+      ],
+      "round": "Финален кръг",
+      "period": {
+        "year": 2025,
+        "start": "2025-01-01",
+        "end": "2025-12-31"
+      },
+      "dateLabel": "2025 г.",
+      "note": "The first page names the competition, grade and final round. The year on page 3 sets the calendar-year bounds. The exact date and grading material remain unverified."
+    },
+    {
+      "id": "SN-2025-FINAL-6",
+      "year": 2025,
+      "roundCode": "FINAL",
+      "collectionIds": [
+        6
+      ],
+      "positions": [
+        {
+          "position": "1",
+          "status": "published",
+          "problemId": "SN-2025-FINAL-6-01",
+          "question": "Стъпала на знанието. Български език и литература, 6. клас, финален кръг, №1, с. 1"
+        },
+        {
+          "position": "2",
+          "status": "published",
+          "problemId": "SN-2025-FINAL-6-02",
+          "question": "Стъпала на знанието. Български език и литература, 6. клас, финален кръг, №2, с. 1"
+        },
+        {
+          "position": "3",
+          "status": "published",
+          "problemId": "SN-2025-FINAL-6-03",
+          "question": "Стъпала на знанието. Български език и литература, 6. клас, финален кръг, №3, с. 1"
+        },
+        {
+          "position": "4",
+          "status": "published",
+          "problemId": "SN-2025-FINAL-6-04",
+          "question": "Стъпала на знанието. Български език и литература, 6. клас, финален кръг, №4, с. 1"
+        },
+        {
+          "position": "5",
+          "status": "published",
+          "problemId": "SN-2025-FINAL-6-05",
+          "question": "Стъпала на знанието. Български език и литература, 6. клас, финален кръг, №5, с. 2"
+        },
+        {
+          "position": "6",
+          "status": "published",
+          "problemId": "SN-2025-FINAL-6-06",
+          "question": "Стъпала на знанието. Български език и литература, 6. клас, финален кръг, №6, с. 2"
+        },
+        {
+          "position": "7",
+          "status": "published",
+          "problemId": "SN-2025-FINAL-6-07",
+          "question": "Стъпала на знанието. Български език и литература, 6. клас, финален кръг, №7, с. 2"
+        },
+        {
+          "position": "8",
+          "status": "published",
+          "problemId": "SN-2025-FINAL-6-08",
+          "question": "Стъпала на знанието. Български език и литература, 6. клас, финален кръг, №8, с. 2"
+        },
+        {
+          "position": "9",
+          "status": "published",
+          "problemId": "SN-2025-FINAL-6-09",
+          "question": "Стъпала на знанието. Български език и литература, 6. клас, финален кръг, №9, с. 2"
+        },
+        {
+          "position": "10",
+          "status": "published",
+          "problemId": "SN-2025-FINAL-6-10",
+          "question": "Стъпала на знанието. Български език и литература, 6. клас, финален кръг, №10, с. 2"
+        },
+        {
+          "position": "11",
+          "status": "published",
+          "problemId": "SN-2025-FINAL-6-11",
+          "question": "Стъпала на знанието. Български език и литература, 6. клас, финален кръг, №11, с. 2"
+        },
+        {
+          "position": "12",
+          "status": "published",
+          "problemId": "SN-2025-FINAL-6-12",
+          "question": "Стъпала на знанието. Български език и литература, 6. клас, финален кръг, №12, с. 2"
+        },
+        {
+          "position": "13",
+          "status": "published",
+          "problemId": "SN-2025-FINAL-6-13",
+          "question": "Стъпала на знанието. Български език и литература, 6. клас, финален кръг, №13, с. 2"
+        },
+        {
+          "position": "14",
+          "status": "published",
+          "problemId": "SN-2025-FINAL-6-14",
+          "question": "Стъпала на знанието. Български език и литература, 6. клас, финален кръг, №14, с. 2"
+        },
+        {
+          "position": "15",
+          "status": "published",
+          "problemId": "SN-2025-FINAL-6-15",
+          "question": "Стъпала на знанието. Български език и литература, 6. клас, финален кръг, №15, с. 2"
+        },
+        {
+          "position": "16",
+          "status": "published",
+          "problemId": "SN-2025-FINAL-6-16",
+          "question": "Стъпала на знанието. Български език и литература, 6. клас, финален кръг, №16, с. 3"
+        },
+        {
+          "position": "17",
+          "status": "published",
+          "problemId": "SN-2025-FINAL-6-17",
+          "question": "Стъпала на знанието. Български език и литература, 6. клас, финален кръг, №17, с. 3"
+        },
+        {
+          "position": "18",
+          "status": "published",
+          "problemId": "SN-2025-FINAL-6-18",
+          "question": "Стъпала на знанието. Български език и литература, 6. клас, финален кръг, №18, с. 3"
+        },
+        {
+          "position": "19",
+          "status": "published",
+          "problemId": "SN-2025-FINAL-6-19",
+          "question": "Стъпала на знанието. Български език и литература, 6. клас, финален кръг, №19, с. 3"
+        },
+        {
+          "position": "20",
+          "status": "published",
+          "problemId": "SN-2025-FINAL-6-20",
+          "question": "Стъпала на знанието. Български език и литература, 6. клас, финален кръг, №20, с. 3"
+        }
+      ],
+      "title": "Стъпала на знанието. Български език и литература – 6. клас",
+      "credit": "Сдружение „10 книги“",
+      "documentIds": [
+        "fbdab6992c5d0a74e5bf56ebeb7983561367313d3539be2315283213241387ff"
+      ],
+      "urls": [
+        "https://www.edu.10knigi.org/testove-i-temi-2024-2025/final/6%20klas%2024-25_F.pdf"
+      ],
+      "round": "Финален кръг",
+      "period": {
+        "year": 2025,
+        "start": "2025-01-01",
+        "end": "2025-12-31"
+      },
+      "dateLabel": "2025 г.",
+      "note": "The first page names the competition, grade and final round. The year on page 3 sets the calendar-year bounds. The exact date and grading material remain unverified."
+    },
+    {
+      "id": "SN-2025-FINAL-7",
+      "year": 2025,
+      "roundCode": "FINAL",
+      "collectionIds": [
+        7
+      ],
+      "positions": [
+        {
+          "position": "1",
+          "status": "published",
+          "problemId": "SN-2025-FINAL-7-01",
+          "question": "Стъпала на знанието. Български език и литература, 7. клас, финален кръг, №1, с. 1"
+        },
+        {
+          "position": "2",
+          "status": "published",
+          "problemId": "SN-2025-FINAL-7-02",
+          "question": "Стъпала на знанието. Български език и литература, 7. клас, финален кръг, №2, с. 1"
+        },
+        {
+          "position": "3",
+          "status": "published",
+          "problemId": "SN-2025-FINAL-7-03",
+          "question": "Стъпала на знанието. Български език и литература, 7. клас, финален кръг, №3, с. 1"
+        },
+        {
+          "position": "4",
+          "status": "published",
+          "problemId": "SN-2025-FINAL-7-04",
+          "question": "Стъпала на знанието. Български език и литература, 7. клас, финален кръг, №4, с. 1"
+        },
+        {
+          "position": "5",
+          "status": "published",
+          "problemId": "SN-2025-FINAL-7-05",
+          "question": "Стъпала на знанието. Български език и литература, 7. клас, финален кръг, №5, с. 1"
+        },
+        {
+          "position": "6",
+          "status": "published",
+          "problemId": "SN-2025-FINAL-7-06",
+          "question": "Стъпала на знанието. Български език и литература, 7. клас, финален кръг, №6, с. 1"
+        },
+        {
+          "position": "7",
+          "status": "published",
+          "problemId": "SN-2025-FINAL-7-07",
+          "question": "Стъпала на знанието. Български език и литература, 7. клас, финален кръг, №7, с. 2"
+        },
+        {
+          "position": "8",
+          "status": "published",
+          "problemId": "SN-2025-FINAL-7-08",
+          "question": "Стъпала на знанието. Български език и литература, 7. клас, финален кръг, №8, с. 2"
+        },
+        {
+          "position": "9",
+          "status": "published",
+          "problemId": "SN-2025-FINAL-7-09",
+          "question": "Стъпала на знанието. Български език и литература, 7. клас, финален кръг, №9, с. 2"
+        },
+        {
+          "position": "10",
+          "status": "published",
+          "problemId": "SN-2025-FINAL-7-10",
+          "question": "Стъпала на знанието. Български език и литература, 7. клас, финален кръг, №10, с. 2"
+        },
+        {
+          "position": "11",
+          "status": "published",
+          "problemId": "SN-2025-FINAL-7-11",
+          "question": "Стъпала на знанието. Български език и литература, 7. клас, финален кръг, №11, с. 2"
+        },
+        {
+          "position": "12",
+          "status": "published",
+          "problemId": "SN-2025-FINAL-7-12",
+          "question": "Стъпала на знанието. Български език и литература, 7. клас, финален кръг, №12, с. 2"
+        },
+        {
+          "position": "13",
+          "status": "published",
+          "problemId": "SN-2025-FINAL-7-13",
+          "question": "Стъпала на знанието. Български език и литература, 7. клас, финален кръг, №13, с. 2"
+        },
+        {
+          "position": "14",
+          "status": "published",
+          "problemId": "SN-2025-FINAL-7-14",
+          "question": "Стъпала на знанието. Български език и литература, 7. клас, финален кръг, №14, с. 2"
+        },
+        {
+          "position": "15",
+          "status": "published",
+          "problemId": "SN-2025-FINAL-7-15",
+          "question": "Стъпала на знанието. Български език и литература, 7. клас, финален кръг, №15, с. 2"
+        },
+        {
+          "position": "16",
+          "status": "published",
+          "problemId": "SN-2025-FINAL-7-16",
+          "question": "Стъпала на знанието. Български език и литература, 7. клас, финален кръг, №16, с. 2"
+        },
+        {
+          "position": "17",
+          "status": "published",
+          "problemId": "SN-2025-FINAL-7-17",
+          "question": "Стъпала на знанието. Български език и литература, 7. клас, финален кръг, №17, с. 2"
+        },
+        {
+          "position": "18",
+          "status": "published",
+          "problemId": "SN-2025-FINAL-7-18",
+          "question": "Стъпала на знанието. Български език и литература, 7. клас, финален кръг, №18, с. 3"
+        },
+        {
+          "position": "19",
+          "status": "published",
+          "problemId": "SN-2025-FINAL-7-19",
+          "question": "Стъпала на знанието. Български език и литература, 7. клас, финален кръг, №19, с. 3"
+        },
+        {
+          "position": "20",
+          "status": "published",
+          "problemId": "SN-2025-FINAL-7-20",
+          "question": "Стъпала на знанието. Български език и литература, 7. клас, финален кръг, №20, с. 3"
+        },
+        {
+          "position": "21",
+          "status": "published",
+          "problemId": "SN-2025-FINAL-7-21",
+          "question": "Стъпала на знанието. Български език и литература, 7. клас, финален кръг, №21, с. 3"
+        },
+        {
+          "position": "22",
+          "status": "published",
+          "problemId": "SN-2025-FINAL-7-22",
+          "question": "Стъпала на знанието. Български език и литература, 7. клас, финален кръг, №22, с. 3"
+        },
+        {
+          "position": "23",
+          "status": "published",
+          "problemId": "SN-2025-FINAL-7-23",
+          "question": "Стъпала на знанието. Български език и литература, 7. клас, финален кръг, №23, с. 3"
+        },
+        {
+          "position": "24",
+          "status": "published",
+          "problemId": "SN-2025-FINAL-7-24",
+          "question": "Стъпала на знанието. Български език и литература, 7. клас, финален кръг, №24, с. 3"
+        },
+        {
+          "position": "25",
+          "status": "published",
+          "problemId": "SN-2025-FINAL-7-25",
+          "question": "Стъпала на знанието. Български език и литература, 7. клас, финален кръг, №25, с. 3"
+        }
+      ],
+      "title": "Стъпала на знанието. Български език и литература – 7. клас",
+      "credit": "Сдружение „10 книги“",
+      "documentIds": [
+        "1b09b8d08f8c916f0505a04be7ec0236e901ae26c0328b23c71fbeaec5102b4a"
+      ],
+      "urls": [
+        "https://www.edu.10knigi.org/testove-i-temi-2024-2025/final/7%20klas%2024-25_F.pdf"
+      ],
+      "round": "Финален кръг",
+      "period": {
+        "year": 2025,
+        "start": "2025-01-01",
+        "end": "2025-12-31"
+      },
+      "dateLabel": "2025 г.",
+      "note": "The first page names the competition, grade and final round. The year on page 3 sets the calendar-year bounds. The exact date and grading material remain unverified. This edition has 25 numbered tasks despite the general rule of 20 for this grade."
+    },
+    {
+      "id": "SN-2026-SECOND-5",
+      "year": 2026,
+      "roundCode": "SECOND",
+      "collectionIds": [
+        5
+      ],
+      "positions": [
+        {
+          "position": "composition",
+          "status": "published",
+          "problemId": "SN-2026-SECOND-5-composition",
+          "question": "Стъпала на знанието. Български език и литература, 5. клас, втори предварителен кръг, тема без номер, с. 1"
+        }
+      ],
+      "title": "Стъпала на знанието. Български език и литература – 5. клас",
+      "credit": "Сдружение „10 книги“",
+      "documentIds": [
+        "0edcaa599317a82c6a9444fc81146ae4d317e13c060d7f9ee0028dca7d7bf770"
+      ],
+      "urls": [
+        "https://www.edu.10knigi.org/testove-i-temi-BEL-2025-2026/2-krag/BEL-Temi-2-krag.docx"
+      ],
+      "round": "Втори предварителен кръг",
+      "period": {
+        "year": 2026,
+        "start": "2025-09-01",
+        "end": "2026-08-31"
+      },
+      "dateLabel": "2025 – 2026 учебна година",
+      "note": "The organizer lists this file under 2025/26 in the second round. The bounds denote school-year precision. The actual sitting date remains unverified."
+    },
+    {
+      "id": "SN-2026-SECOND-6",
+      "year": 2026,
+      "roundCode": "SECOND",
+      "collectionIds": [
+        6
+      ],
+      "positions": [
+        {
+          "position": "composition",
+          "status": "published",
+          "problemId": "SN-2026-SECOND-6-composition",
+          "question": "Стъпала на знанието. Български език и литература, 6. клас, втори предварителен кръг, тема без номер, с. 1"
+        }
+      ],
+      "title": "Стъпала на знанието. Български език и литература – 6. клас",
+      "credit": "Сдружение „10 книги“",
+      "documentIds": [
+        "0edcaa599317a82c6a9444fc81146ae4d317e13c060d7f9ee0028dca7d7bf770"
+      ],
+      "urls": [
+        "https://www.edu.10knigi.org/testove-i-temi-BEL-2025-2026/2-krag/BEL-Temi-2-krag.docx"
+      ],
+      "round": "Втори предварителен кръг",
+      "period": {
+        "year": 2026,
+        "start": "2025-09-01",
+        "end": "2026-08-31"
+      },
+      "dateLabel": "2025 – 2026 учебна година",
+      "note": "The organizer lists this file under 2025/26 in the second round. The bounds denote school-year precision. The actual sitting date remains unverified."
+    },
+    {
+      "id": "SN-2026-SECOND-7",
+      "year": 2026,
+      "roundCode": "SECOND",
+      "collectionIds": [
+        7
+      ],
+      "positions": [
+        {
+          "position": "retelling",
+          "status": "published",
+          "problemId": "SN-2026-SECOND-7-retelling",
+          "question": "Стъпала на знанието. Български език и литература, 7. клас, втори предварителен кръг, преразказ без номер, с. 1–2"
+        }
+      ],
+      "title": "Стъпала на знанието. Български език и литература – 7. клас",
+      "credit": "Сдружение „10 книги“",
+      "documentIds": [
+        "0edcaa599317a82c6a9444fc81146ae4d317e13c060d7f9ee0028dca7d7bf770"
+      ],
+      "urls": [
+        "https://www.edu.10knigi.org/testove-i-temi-BEL-2025-2026/2-krag/BEL-Temi-2-krag.docx"
+      ],
+      "round": "Втори предварителен кръг",
+      "period": {
+        "year": 2026,
+        "start": "2025-09-01",
+        "end": "2026-08-31"
+      },
+      "dateLabel": "2025 – 2026 учебна година",
+      "note": "The organizer lists this file under 2025/26 in the second round. The bounds denote school-year precision. The actual sitting date remains unverified."
+    },
+    {
+      "id": "SN-2026-SECOND-8",
+      "year": 2026,
+      "roundCode": "SECOND",
+      "collectionIds": [
+        8
+      ],
+      "positions": [
+        {
+          "position": "composition",
+          "status": "published",
+          "problemId": "SN-2026-SECOND-8-composition",
+          "question": "Стъпала на знанието. Български език и литература, 8. клас, втори предварителен кръг, тема без номер, с. 1"
+        }
+      ],
+      "title": "Стъпала на знанието. Български език и литература – 8. клас",
+      "credit": "Сдружение „10 книги“",
+      "documentIds": [
+        "0edcaa599317a82c6a9444fc81146ae4d317e13c060d7f9ee0028dca7d7bf770"
+      ],
+      "urls": [
+        "https://www.edu.10knigi.org/testove-i-temi-BEL-2025-2026/2-krag/BEL-Temi-2-krag.docx"
+      ],
+      "round": "Втори предварителен кръг",
+      "period": {
+        "year": 2026,
+        "start": "2025-09-01",
+        "end": "2026-08-31"
+      },
+      "dateLabel": "2025 – 2026 учебна година",
+      "note": "The organizer lists this file under 2025/26 in the second round. The bounds denote school-year precision. The actual sitting date remains unverified."
+    },
+    {
+      "id": "SN-2026-SECOND-9",
+      "year": 2026,
+      "roundCode": "SECOND",
+      "collectionIds": [
+        9
+      ],
+      "positions": [
+        {
+          "position": "composition",
+          "status": "published",
+          "problemId": "SN-2026-SECOND-9-composition",
+          "question": "Стъпала на знанието. Български език и литература, 9. клас, втори предварителен кръг, тема без номер, с. 1"
+        }
+      ],
+      "title": "Стъпала на знанието. Български език и литература – 9. клас",
+      "credit": "Сдружение „10 книги“",
+      "documentIds": [
+        "0edcaa599317a82c6a9444fc81146ae4d317e13c060d7f9ee0028dca7d7bf770"
+      ],
+      "urls": [
+        "https://www.edu.10knigi.org/testove-i-temi-BEL-2025-2026/2-krag/BEL-Temi-2-krag.docx"
+      ],
+      "round": "Втори предварителен кръг",
+      "period": {
+        "year": 2026,
+        "start": "2025-09-01",
+        "end": "2026-08-31"
+      },
+      "dateLabel": "2025 – 2026 учебна година",
+      "note": "The organizer lists this file under 2025/26 in the second round. The bounds denote school-year precision. The actual sitting date remains unverified."
+    },
+    {
+      "id": "SN-2026-SECOND-10",
+      "year": 2026,
+      "roundCode": "SECOND",
+      "collectionIds": [
+        10
+      ],
+      "positions": [
+        {
+          "position": "composition",
+          "status": "published",
+          "problemId": "SN-2026-SECOND-10-composition",
+          "question": "Стъпала на знанието. Български език и литература, 10. клас, втори предварителен кръг, тема без номер, с. 1"
+        }
+      ],
+      "title": "Стъпала на знанието. Български език и литература – 10. клас",
+      "credit": "Сдружение „10 книги“",
+      "documentIds": [
+        "0edcaa599317a82c6a9444fc81146ae4d317e13c060d7f9ee0028dca7d7bf770"
+      ],
+      "urls": [
+        "https://www.edu.10knigi.org/testove-i-temi-BEL-2025-2026/2-krag/BEL-Temi-2-krag.docx"
+      ],
+      "round": "Втори предварителен кръг",
+      "period": {
+        "year": 2026,
+        "start": "2025-09-01",
+        "end": "2026-08-31"
+      },
+      "dateLabel": "2025 – 2026 учебна година",
+      "note": "The organizer lists this file under 2025/26 in the second round. The bounds denote school-year precision. The actual sitting date remains unverified."
+    },
+    {
+      "id": "SN-2026-SECOND-11",
+      "year": 2026,
+      "roundCode": "SECOND",
+      "collectionIds": [
+        11
+      ],
+      "positions": [
+        {
+          "position": "composition",
+          "status": "published",
+          "problemId": "SN-2026-SECOND-11-composition",
+          "question": "Стъпала на знанието. Български език и литература, 11. клас, втори предварителен кръг, тема без номер, с. 1"
+        }
+      ],
+      "title": "Стъпала на знанието. Български език и литература – 11. клас",
+      "credit": "Сдружение „10 книги“",
+      "documentIds": [
+        "0edcaa599317a82c6a9444fc81146ae4d317e13c060d7f9ee0028dca7d7bf770"
+      ],
+      "urls": [
+        "https://www.edu.10knigi.org/testove-i-temi-BEL-2025-2026/2-krag/BEL-Temi-2-krag.docx"
+      ],
+      "round": "Втори предварителен кръг",
+      "period": {
+        "year": 2026,
+        "start": "2025-09-01",
+        "end": "2026-08-31"
+      },
+      "dateLabel": "2025 – 2026 учебна година",
+      "note": "The organizer lists this file under 2025/26 in the second round. The bounds denote school-year precision. The actual sitting date remains unverified. The printed „Каква ни казват“ is preserved."
+    },
+    {
+      "id": "SN-2026-SECOND-12",
+      "year": 2026,
+      "roundCode": "SECOND",
+      "collectionIds": [
+        12
+      ],
+      "positions": [
+        {
+          "position": "composition",
+          "status": "published",
+          "problemId": "SN-2026-SECOND-12-composition",
+          "question": "Стъпала на знанието. Български език и литература, 12. клас, втори предварителен кръг, тема без номер, с. 1"
+        }
+      ],
+      "title": "Стъпала на знанието. Български език и литература – 12. клас",
+      "credit": "Сдружение „10 книги“",
+      "documentIds": [
+        "0edcaa599317a82c6a9444fc81146ae4d317e13c060d7f9ee0028dca7d7bf770"
+      ],
+      "urls": [
+        "https://www.edu.10knigi.org/testove-i-temi-BEL-2025-2026/2-krag/BEL-Temi-2-krag.docx"
+      ],
+      "round": "Втори предварителен кръг",
+      "period": {
+        "year": 2026,
+        "start": "2025-09-01",
+        "end": "2026-08-31"
+      },
+      "dateLabel": "2025 – 2026 учебна година",
+      "note": "The organizer lists this file under 2025/26 in the second round. The bounds denote school-year precision. The actual sitting date remains unverified."
     }
   ]
 }

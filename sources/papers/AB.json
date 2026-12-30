@@ -211,6 +211,1979 @@
           "note": "No official answer or marking criteria were found for the March 2025 grade 1 paper. The СБНУ PDF contains only the questions."
         }
       ]
+    },
+    {
+      "id": "AB-2022-MAIN-1",
+      "year": 2022,
+      "roundCode": "MAIN",
+      "collectionIds": [
+        1
+      ],
+      "period": {
+        "year": 2022,
+        "start": "2021-09-01",
+        "end": "2022-08-31"
+      },
+      "dateLabel": "2021/2022 учебна година",
+      "title": "Аз и буквите – 1. клас",
+      "credit": "Сдружение на българските начални учители",
+      "note": "The organizer’s grade link establishes the school year. The interval represents the campaign, with the ending year as the edition. The sitting date is unconfirmed. The СБНУ grade 1 paper for 2021/2022 contains no official answers or marking criteria. No separate key was found in the organizer’s archive.",
+      "documentIds": [
+        "62a0d33e88fc43ba9be30227670471175537f49e2fa128833bfb229ac481d92f"
+      ],
+      "urls": [
+        "https://www.sbnu.org/wp-content/uploads/2021/11/1.-klas-AB-2021.pdf"
+      ],
+      "positions": [
+        {
+          "position": "1",
+          "status": "published",
+          "problemId": "AB-2022-1-01",
+          "question": "Аз и буквите, 1. клас, №1, с. 1",
+          "note": "The СБНУ grade 1 paper for 2021/2022 contains no official answers or marking criteria. No separate key was found in the organizer’s archive."
+        },
+        {
+          "position": "2",
+          "status": "published",
+          "problemId": "AB-2022-1-02",
+          "question": "Аз и буквите, 1. клас, №2, с. 2",
+          "note": "The СБНУ grade 1 paper for 2021/2022 contains no official answers or marking criteria. No separate key was found in the organizer’s archive."
+        },
+        {
+          "position": "3",
+          "status": "published",
+          "problemId": "AB-2022-1-03",
+          "question": "Аз и буквите, 1. клас, №3, с. 2",
+          "note": "The СБНУ grade 1 paper for 2021/2022 contains no official answers or marking criteria. No separate key was found in the organizer’s archive."
+        },
+        {
+          "position": "4",
+          "status": "published",
+          "problemId": "AB-2022-1-04",
+          "question": "Аз и буквите, 1. клас, №4, с. 2",
+          "note": "The СБНУ grade 1 paper for 2021/2022 contains no official answers or marking criteria. No separate key was found in the organizer’s archive."
+        },
+        {
+          "position": "5",
+          "status": "published",
+          "problemId": "AB-2022-1-05",
+          "question": "Аз и буквите, 1. клас, №5, с. 2",
+          "note": "The СБНУ grade 1 paper for 2021/2022 contains no official answers or marking criteria. No separate key was found in the organizer’s archive."
+        },
+        {
+          "position": "6",
+          "status": "published",
+          "problemId": "AB-2022-1-06",
+          "question": "Аз и буквите, 1. клас, №6, с. 3",
+          "note": "The СБНУ grade 1 paper for 2021/2022 contains no official answers or marking criteria. No separate key was found in the organizer’s archive."
+        },
+        {
+          "position": "7",
+          "status": "published",
+          "problemId": "AB-2022-1-07",
+          "question": "Аз и буквите, 1. клас, №7, с. 3",
+          "note": "The СБНУ grade 1 paper for 2021/2022 contains no official answers or marking criteria. No separate key was found in the organizer’s archive."
+        },
+        {
+          "position": "8",
+          "status": "published",
+          "problemId": "AB-2022-1-08",
+          "question": "Аз и буквите, 1. клас, №8, с. 3",
+          "note": "The СБНУ grade 1 paper for 2021/2022 contains no official answers or marking criteria. No separate key was found in the organizer’s archive."
+        },
+        {
+          "position": "9",
+          "status": "published",
+          "problemId": "AB-2022-1-09",
+          "question": "Аз и буквите, 1. клас, №9, с. 4",
+          "note": "The СБНУ grade 1 paper for 2021/2022 contains no official answers or marking criteria. No separate key was found in the organizer’s archive."
+        },
+        {
+          "position": "10",
+          "status": "published",
+          "problemId": "AB-2022-1-10",
+          "question": "Аз и буквите, 1. клас, №10, с. 4",
+          "note": "The СБНУ grade 1 paper for 2021/2022 contains no official answers or marking criteria. No separate key was found in the organizer’s archive."
+        },
+        {
+          "position": "11",
+          "status": "published",
+          "problemId": "AB-2022-1-11",
+          "question": "Аз и буквите, 1. клас, №11, с. 4",
+          "note": "The СБНУ grade 1 paper for 2021/2022 contains no official answers or marking criteria. No separate key was found in the organizer’s archive."
+        },
+        {
+          "position": "12",
+          "status": "published",
+          "problemId": "AB-2022-1-12",
+          "question": "Аз и буквите, 1. клас, №12, с. 4",
+          "note": "The СБНУ grade 1 paper for 2021/2022 contains no official answers or marking criteria. No separate key was found in the organizer’s archive."
+        }
+      ]
+    },
+    {
+      "id": "AB-2022-MAIN-2",
+      "year": 2022,
+      "roundCode": "MAIN",
+      "collectionIds": [
+        2
+      ],
+      "period": {
+        "year": 2022,
+        "start": "2021-09-01",
+        "end": "2022-08-31"
+      },
+      "dateLabel": "2021/2022 учебна година",
+      "title": "Аз и буквите – 2. клас",
+      "credit": "Сдружение на българските начални учители",
+      "note": "The organizer’s grade link establishes the school year. The interval represents the campaign, with the ending year as the edition. The sitting date is unconfirmed. The СБНУ grade 2 paper for 2021/2022 contains no official answers or marking criteria. No separate key was found in the organizer’s archive.",
+      "documentIds": [
+        "4ad150551bc19a8e07f05175636833ba4d34e2d2927fa57ba4c117a6697504b5"
+      ],
+      "urls": [
+        "https://www.sbnu.org/wp-content/uploads/2021/11/2.-klas-AB-2021.pdf"
+      ],
+      "positions": [
+        {
+          "position": "1",
+          "status": "published",
+          "problemId": "AB-2022-2-01",
+          "question": "Аз и буквите, 2. клас, №1, с. 1",
+          "note": "The СБНУ grade 2 paper for 2021/2022 contains no official answers or marking criteria. No separate key was found in the organizer’s archive."
+        },
+        {
+          "position": "2",
+          "status": "published",
+          "problemId": "AB-2022-2-02",
+          "question": "Аз и буквите, 2. клас, №2, с. 2",
+          "note": "The СБНУ grade 2 paper for 2021/2022 contains no official answers or marking criteria. No separate key was found in the organizer’s archive."
+        },
+        {
+          "position": "3",
+          "status": "published",
+          "problemId": "AB-2022-2-03",
+          "question": "Аз и буквите, 2. клас, №3, с. 2",
+          "note": "The СБНУ grade 2 paper for 2021/2022 contains no official answers or marking criteria. No separate key was found in the organizer’s archive."
+        },
+        {
+          "position": "4",
+          "status": "published",
+          "problemId": "AB-2022-2-04",
+          "question": "Аз и буквите, 2. клас, №4, с. 2",
+          "note": "The СБНУ grade 2 paper for 2021/2022 contains no official answers or marking criteria. No separate key was found in the organizer’s archive."
+        },
+        {
+          "position": "5",
+          "status": "published",
+          "problemId": "AB-2022-2-05",
+          "question": "Аз и буквите, 2. клас, №5, с. 3",
+          "note": "The СБНУ grade 2 paper for 2021/2022 contains no official answers or marking criteria. No separate key was found in the organizer’s archive."
+        },
+        {
+          "position": "6",
+          "status": "published",
+          "problemId": "AB-2022-2-06",
+          "question": "Аз и буквите, 2. клас, №6, с. 3",
+          "note": "The СБНУ grade 2 paper for 2021/2022 contains no official answers or marking criteria. No separate key was found in the organizer’s archive."
+        },
+        {
+          "position": "7",
+          "status": "published",
+          "problemId": "AB-2022-2-07",
+          "question": "Аз и буквите, 2. клас, №7, с. 3",
+          "note": "The СБНУ grade 2 paper for 2021/2022 contains no official answers or marking criteria. No separate key was found in the organizer’s archive."
+        },
+        {
+          "position": "8",
+          "status": "published",
+          "problemId": "AB-2022-2-08",
+          "question": "Аз и буквите, 2. клас, №8, с. 4",
+          "note": "The СБНУ grade 2 paper for 2021/2022 contains no official answers or marking criteria. No separate key was found in the organizer’s archive."
+        },
+        {
+          "position": "9",
+          "status": "published",
+          "problemId": "AB-2022-2-09",
+          "question": "Аз и буквите, 2. клас, №9, с. 4",
+          "note": "The СБНУ grade 2 paper for 2021/2022 contains no official answers or marking criteria. No separate key was found in the organizer’s archive."
+        },
+        {
+          "position": "10",
+          "status": "published",
+          "problemId": "AB-2022-2-10",
+          "question": "Аз и буквите, 2. клас, №10, с. 4",
+          "note": "The СБНУ grade 2 paper for 2021/2022 contains no official answers or marking criteria. No separate key was found in the organizer’s archive."
+        },
+        {
+          "position": "11",
+          "status": "published",
+          "problemId": "AB-2022-2-11",
+          "question": "Аз и буквите, 2. клас, №11, с. 4",
+          "note": "The СБНУ grade 2 paper for 2021/2022 contains no official answers or marking criteria. No separate key was found in the organizer’s archive."
+        }
+      ]
+    },
+    {
+      "id": "AB-2022-MAIN-3",
+      "year": 2022,
+      "roundCode": "MAIN",
+      "collectionIds": [
+        3
+      ],
+      "period": {
+        "year": 2022,
+        "start": "2021-09-01",
+        "end": "2022-08-31"
+      },
+      "dateLabel": "2021/2022 учебна година",
+      "title": "Аз и буквите – 3. клас",
+      "credit": "Сдружение на българските начални учители",
+      "note": "The organizer’s grade link establishes the school year. The interval represents the campaign, with the ending year as the edition. The sitting date is unconfirmed. The СБНУ grade 3 paper for 2021/2022 contains no official answers or marking criteria. No separate key was found in the organizer’s archive.",
+      "documentIds": [
+        "4efcd1db3fb498068f877aec6a9d7cc23821873b2c1cd3eb1d81af55799e0899"
+      ],
+      "urls": [
+        "https://www.sbnu.org/wp-content/uploads/2021/11/3.-klas-AB-21-22.pdf"
+      ],
+      "positions": [
+        {
+          "position": "1",
+          "status": "published",
+          "problemId": "AB-2022-3-01",
+          "question": "Аз и буквите, 3. клас, №1, с. 1",
+          "note": "The СБНУ grade 3 paper for 2021/2022 contains no official answers or marking criteria. No separate key was found in the organizer’s archive."
+        },
+        {
+          "position": "2",
+          "status": "published",
+          "problemId": "AB-2022-3-02",
+          "question": "Аз и буквите, 3. клас, №2, с. 1",
+          "note": "The СБНУ grade 3 paper for 2021/2022 contains no official answers or marking criteria. No separate key was found in the organizer’s archive."
+        },
+        {
+          "position": "3",
+          "status": "published",
+          "problemId": "AB-2022-3-03",
+          "question": "Аз и буквите, 3. клас, №3, с. 1",
+          "note": "The СБНУ grade 3 paper for 2021/2022 contains no official answers or marking criteria. No separate key was found in the organizer’s archive."
+        },
+        {
+          "position": "4",
+          "status": "published",
+          "problemId": "AB-2022-3-04",
+          "question": "Аз и буквите, 3. клас, №4, с. 2",
+          "note": "The СБНУ grade 3 paper for 2021/2022 contains no official answers or marking criteria. No separate key was found in the organizer’s archive."
+        },
+        {
+          "position": "5",
+          "status": "published",
+          "problemId": "AB-2022-3-05",
+          "question": "Аз и буквите, 3. клас, №5, с. 2",
+          "note": "The СБНУ grade 3 paper for 2021/2022 contains no official answers or marking criteria. No separate key was found in the organizer’s archive."
+        },
+        {
+          "position": "6",
+          "status": "published",
+          "problemId": "AB-2022-3-06",
+          "question": "Аз и буквите, 3. клас, №6, с. 2",
+          "note": "The СБНУ grade 3 paper for 2021/2022 contains no official answers or marking criteria. No separate key was found in the organizer’s archive."
+        },
+        {
+          "position": "7",
+          "status": "published",
+          "problemId": "AB-2022-3-07",
+          "question": "Аз и буквите, 3. клас, №7, с. 2",
+          "note": "The СБНУ grade 3 paper for 2021/2022 contains no official answers or marking criteria. No separate key was found in the organizer’s archive."
+        },
+        {
+          "position": "8",
+          "status": "published",
+          "problemId": "AB-2022-3-08",
+          "question": "Аз и буквите, 3. клас, №8, с. 3",
+          "note": "The СБНУ grade 3 paper for 2021/2022 contains no official answers or marking criteria. No separate key was found in the organizer’s archive."
+        },
+        {
+          "position": "9",
+          "status": "published",
+          "problemId": "AB-2022-3-09",
+          "question": "Аз и буквите, 3. клас, №9, с. 3",
+          "note": "The СБНУ grade 3 paper for 2021/2022 contains no official answers or marking criteria. No separate key was found in the organizer’s archive."
+        },
+        {
+          "position": "10",
+          "status": "published",
+          "problemId": "AB-2022-3-10",
+          "question": "Аз и буквите, 3. клас, №10, с. 3",
+          "note": "The СБНУ grade 3 paper for 2021/2022 contains no official answers or marking criteria. No separate key was found in the organizer’s archive."
+        },
+        {
+          "position": "11",
+          "status": "published",
+          "problemId": "AB-2022-3-11",
+          "question": "Аз и буквите, 3. клас, №11, с. 3",
+          "note": "The СБНУ grade 3 paper for 2021/2022 contains no official answers or marking criteria. No separate key was found in the organizer’s archive."
+        },
+        {
+          "position": "12",
+          "status": "published",
+          "problemId": "AB-2022-3-12",
+          "question": "Аз и буквите, 3. клас, №12, с. 4",
+          "note": "The СБНУ grade 3 paper for 2021/2022 contains no official answers or marking criteria. No separate key was found in the organizer’s archive."
+        },
+        {
+          "position": "13",
+          "status": "published",
+          "problemId": "AB-2022-3-13",
+          "question": "Аз и буквите, 3. клас, №13, с. 4",
+          "note": "The СБНУ grade 3 paper for 2021/2022 contains no official answers or marking criteria. No separate key was found in the organizer’s archive."
+        },
+        {
+          "position": "14",
+          "status": "published",
+          "problemId": "AB-2022-3-14",
+          "question": "Аз и буквите, 3. клас, №14, с. 4",
+          "note": "The СБНУ grade 3 paper for 2021/2022 contains no official answers or marking criteria. No separate key was found in the organizer’s archive."
+        }
+      ]
+    },
+    {
+      "id": "AB-2022-MAIN-4",
+      "year": 2022,
+      "roundCode": "MAIN",
+      "collectionIds": [
+        4
+      ],
+      "period": {
+        "year": 2022,
+        "start": "2021-09-01",
+        "end": "2022-08-31"
+      },
+      "dateLabel": "2021/2022 учебна година",
+      "title": "Аз и буквите – 4. клас",
+      "credit": "Сдружение на българските начални учители",
+      "note": "The organizer’s grade link establishes the school year. The interval represents the campaign, with the ending year as the edition. The sitting date is unconfirmed. The СБНУ grade 4 paper for 2021/2022 contains no official answers or marking criteria. No separate key was found in the organizer’s archive.",
+      "documentIds": [
+        "9bf09e2fe1fd02564f63a49e14d751cfe6b22c82f4840c0dcfff7f6c8b17633f"
+      ],
+      "urls": [
+        "https://www.sbnu.org/wp-content/uploads/2021/11/4.-klas-AB-2021.pdf"
+      ],
+      "positions": [
+        {
+          "position": "1",
+          "status": "published",
+          "problemId": "AB-2022-4-01",
+          "question": "Аз и буквите, 4. клас, №1, с. 1",
+          "note": "The СБНУ grade 4 paper for 2021/2022 contains no official answers or marking criteria. No separate key was found in the organizer’s archive."
+        },
+        {
+          "position": "2",
+          "status": "published",
+          "problemId": "AB-2022-4-02",
+          "question": "Аз и буквите, 4. клас, №2, с. 1",
+          "note": "The СБНУ grade 4 paper for 2021/2022 contains no official answers or marking criteria. No separate key was found in the organizer’s archive."
+        },
+        {
+          "position": "3",
+          "status": "published",
+          "problemId": "AB-2022-4-03",
+          "question": "Аз и буквите, 4. клас, №3, с. 2",
+          "note": "The СБНУ grade 4 paper for 2021/2022 contains no official answers or marking criteria. No separate key was found in the organizer’s archive."
+        },
+        {
+          "position": "4",
+          "status": "published",
+          "problemId": "AB-2022-4-04",
+          "question": "Аз и буквите, 4. клас, №4, с. 2",
+          "note": "The СБНУ grade 4 paper for 2021/2022 contains no official answers or marking criteria. No separate key was found in the organizer’s archive."
+        },
+        {
+          "position": "5",
+          "status": "published",
+          "problemId": "AB-2022-4-05",
+          "question": "Аз и буквите, 4. клас, №5, с. 2",
+          "note": "The СБНУ grade 4 paper for 2021/2022 contains no official answers or marking criteria. No separate key was found in the organizer’s archive."
+        },
+        {
+          "position": "6",
+          "status": "published",
+          "problemId": "AB-2022-4-06",
+          "question": "Аз и буквите, 4. клас, №6, с. 2",
+          "note": "The СБНУ grade 4 paper for 2021/2022 contains no official answers or marking criteria. No separate key was found in the organizer’s archive."
+        },
+        {
+          "position": "7",
+          "status": "published",
+          "problemId": "AB-2022-4-07",
+          "question": "Аз и буквите, 4. клас, №7, с. 2",
+          "note": "The СБНУ grade 4 paper for 2021/2022 contains no official answers or marking criteria. No separate key was found in the organizer’s archive."
+        },
+        {
+          "position": "8",
+          "status": "published",
+          "problemId": "AB-2022-4-08",
+          "question": "Аз и буквите, 4. клас, №8, с. 3",
+          "note": "The СБНУ grade 4 paper for 2021/2022 contains no official answers or marking criteria. No separate key was found in the organizer’s archive."
+        },
+        {
+          "position": "9",
+          "status": "published",
+          "problemId": "AB-2022-4-09",
+          "question": "Аз и буквите, 4. клас, №9, с. 3",
+          "note": "The СБНУ grade 4 paper for 2021/2022 contains no official answers or marking criteria. No separate key was found in the organizer’s archive."
+        },
+        {
+          "position": "10",
+          "status": "published",
+          "problemId": "AB-2022-4-10",
+          "question": "Аз и буквите, 4. клас, №10, с. 3",
+          "note": "The СБНУ grade 4 paper for 2021/2022 contains no official answers or marking criteria. No separate key was found in the organizer’s archive."
+        },
+        {
+          "position": "11",
+          "status": "published",
+          "problemId": "AB-2022-4-11",
+          "question": "Аз и буквите, 4. клас, №11, с. 3",
+          "note": "The СБНУ grade 4 paper for 2021/2022 contains no official answers or marking criteria. No separate key was found in the organizer’s archive."
+        },
+        {
+          "position": "12",
+          "status": "published",
+          "problemId": "AB-2022-4-12",
+          "question": "Аз и буквите, 4. клас, №12, с. 4",
+          "note": "The СБНУ grade 4 paper for 2021/2022 contains no official answers or marking criteria. No separate key was found in the organizer’s archive."
+        },
+        {
+          "position": "13",
+          "status": "published",
+          "problemId": "AB-2022-4-13",
+          "question": "Аз и буквите, 4. клас, №13, с. 4",
+          "note": "The СБНУ grade 4 paper for 2021/2022 contains no official answers or marking criteria. No separate key was found in the organizer’s archive."
+        },
+        {
+          "position": "14",
+          "status": "published",
+          "problemId": "AB-2022-4-14",
+          "question": "Аз и буквите, 4. клас, №14, с. 4",
+          "note": "The СБНУ grade 4 paper for 2021/2022 contains no official answers or marking criteria. No separate key was found in the organizer’s archive."
+        }
+      ]
+    },
+    {
+      "id": "AB-2023-MAIN-1",
+      "year": 2023,
+      "roundCode": "MAIN",
+      "collectionIds": [
+        1
+      ],
+      "period": {
+        "year": 2023,
+        "start": "2022-09-01",
+        "end": "2023-08-31"
+      },
+      "dateLabel": "2022/2023 учебна година",
+      "title": "Аз и буквите – 1. клас",
+      "credit": "Сдружение на българските начални учители",
+      "note": "The organizer’s grade link establishes the school year. The interval represents the campaign, with the ending year as the edition. The sitting date is unconfirmed. The СБНУ grade 1 paper for 2022/2023 contains no official answers or marking criteria. No separate key was found in the organizer’s archive.",
+      "documentIds": [
+        "d5e6372873e1657567d6ef363ca85583954ff3f308be85a13e6a1cbe38ed66d4"
+      ],
+      "urls": [
+        "https://www.sbnu.org/wp-content/uploads/2021/11/1.-klas-AB-22-23.pdf"
+      ],
+      "positions": [
+        {
+          "position": "1",
+          "status": "published",
+          "problemId": "AB-2023-1-01",
+          "question": "Аз и буквите, 1. клас, №1, с. 1",
+          "note": "The СБНУ grade 1 paper for 2022/2023 contains no official answers or marking criteria. No separate key was found in the organizer’s archive."
+        },
+        {
+          "position": "2",
+          "status": "published",
+          "problemId": "AB-2023-1-02",
+          "question": "Аз и буквите, 1. клас, №2, с. 1",
+          "note": "The СБНУ grade 1 paper for 2022/2023 contains no official answers or marking criteria. No separate key was found in the organizer’s archive."
+        },
+        {
+          "position": "3",
+          "status": "published",
+          "problemId": "AB-2023-1-03",
+          "question": "Аз и буквите, 1. клас, №3, с. 2",
+          "note": "The СБНУ grade 1 paper for 2022/2023 contains no official answers or marking criteria. No separate key was found in the organizer’s archive."
+        },
+        {
+          "position": "4",
+          "status": "published",
+          "problemId": "AB-2023-1-04",
+          "question": "Аз и буквите, 1. клас, №4, с. 2",
+          "note": "The СБНУ grade 1 paper for 2022/2023 contains no official answers or marking criteria. No separate key was found in the organizer’s archive."
+        },
+        {
+          "position": "5",
+          "status": "published",
+          "problemId": "AB-2023-1-05",
+          "question": "Аз и буквите, 1. клас, №5, с. 2",
+          "note": "The СБНУ grade 1 paper for 2022/2023 contains no official answers or marking criteria. No separate key was found in the organizer’s archive."
+        },
+        {
+          "position": "6",
+          "status": "published",
+          "problemId": "AB-2023-1-06",
+          "question": "Аз и буквите, 1. клас, №6, с. 3",
+          "note": "The СБНУ grade 1 paper for 2022/2023 contains no official answers or marking criteria. No separate key was found in the organizer’s archive."
+        },
+        {
+          "position": "7",
+          "status": "published",
+          "problemId": "AB-2023-1-07",
+          "question": "Аз и буквите, 1. клас, №7, с. 3",
+          "note": "The СБНУ grade 1 paper for 2022/2023 contains no official answers or marking criteria. No separate key was found in the organizer’s archive."
+        },
+        {
+          "position": "8",
+          "status": "published",
+          "problemId": "AB-2023-1-08",
+          "question": "Аз и буквите, 1. клас, №8, с. 3",
+          "note": "The СБНУ grade 1 paper for 2022/2023 contains no official answers or marking criteria. No separate key was found in the organizer’s archive."
+        },
+        {
+          "position": "9",
+          "status": "published",
+          "problemId": "AB-2023-1-09",
+          "question": "Аз и буквите, 1. клас, №9, с. 4",
+          "note": "The СБНУ grade 1 paper for 2022/2023 contains no official answers or marking criteria. No separate key was found in the organizer’s archive."
+        },
+        {
+          "position": "10",
+          "status": "published",
+          "problemId": "AB-2023-1-10",
+          "question": "Аз и буквите, 1. клас, №10, с. 4",
+          "note": "The СБНУ grade 1 paper for 2022/2023 contains no official answers or marking criteria. No separate key was found in the organizer’s archive."
+        }
+      ]
+    },
+    {
+      "id": "AB-2023-MAIN-2",
+      "year": 2023,
+      "roundCode": "MAIN",
+      "collectionIds": [
+        2
+      ],
+      "period": {
+        "year": 2023,
+        "start": "2022-09-01",
+        "end": "2023-08-31"
+      },
+      "dateLabel": "2022/2023 учебна година",
+      "title": "Аз и буквите – 2. клас",
+      "credit": "Сдружение на българските начални учители",
+      "note": "The organizer’s grade link establishes the school year. The interval represents the campaign, with the ending year as the edition. The sitting date is unconfirmed. The СБНУ grade 2 paper for 2022/2023 contains no official answers or marking criteria. No separate key was found in the organizer’s archive.",
+      "documentIds": [
+        "92400a1acfb71f61b3b223d8f7e097d94e4f57e187e990d98bcaeae61dd35fe8"
+      ],
+      "urls": [
+        "https://www.sbnu.org/wp-content/uploads/2021/11/2.-klas-AB-22-23.pdf"
+      ],
+      "positions": [
+        {
+          "position": "1",
+          "status": "published",
+          "problemId": "AB-2023-2-01",
+          "question": "Аз и буквите, 2. клас, №1, с. 1",
+          "note": "The СБНУ grade 2 paper for 2022/2023 contains no official answers or marking criteria. No separate key was found in the organizer’s archive."
+        },
+        {
+          "position": "2",
+          "status": "published",
+          "problemId": "AB-2023-2-02",
+          "question": "Аз и буквите, 2. клас, №2, с. 1",
+          "note": "The СБНУ grade 2 paper for 2022/2023 contains no official answers or marking criteria. No separate key was found in the organizer’s archive."
+        },
+        {
+          "position": "3",
+          "status": "published",
+          "problemId": "AB-2023-2-03",
+          "question": "Аз и буквите, 2. клас, №3, с. 1",
+          "note": "The СБНУ grade 2 paper for 2022/2023 contains no official answers or marking criteria. No separate key was found in the organizer’s archive."
+        },
+        {
+          "position": "4",
+          "status": "published",
+          "problemId": "AB-2023-2-04",
+          "question": "Аз и буквите, 2. клас, №4, с. 2",
+          "note": "The СБНУ grade 2 paper for 2022/2023 contains no official answers or marking criteria. No separate key was found in the organizer’s archive."
+        },
+        {
+          "position": "5",
+          "status": "published",
+          "problemId": "AB-2023-2-05",
+          "question": "Аз и буквите, 2. клас, №5, с. 2",
+          "note": "The СБНУ grade 2 paper for 2022/2023 contains no official answers or marking criteria. No separate key was found in the organizer’s archive."
+        },
+        {
+          "position": "6",
+          "status": "published",
+          "problemId": "AB-2023-2-06",
+          "question": "Аз и буквите, 2. клас, №6, с. 2",
+          "note": "The СБНУ grade 2 paper for 2022/2023 contains no official answers or marking criteria. No separate key was found in the organizer’s archive."
+        },
+        {
+          "position": "7",
+          "status": "published",
+          "problemId": "AB-2023-2-07",
+          "question": "Аз и буквите, 2. клас, №7, с. 3",
+          "note": "The СБНУ grade 2 paper for 2022/2023 contains no official answers or marking criteria. No separate key was found in the organizer’s archive."
+        },
+        {
+          "position": "8",
+          "status": "published",
+          "problemId": "AB-2023-2-08",
+          "question": "Аз и буквите, 2. клас, №8, с. 3",
+          "note": "The СБНУ grade 2 paper for 2022/2023 contains no official answers or marking criteria. No separate key was found in the organizer’s archive."
+        },
+        {
+          "position": "9",
+          "status": "published",
+          "problemId": "AB-2023-2-09",
+          "question": "Аз и буквите, 2. клас, №9, с. 3",
+          "note": "The СБНУ grade 2 paper for 2022/2023 contains no official answers or marking criteria. No separate key was found in the organizer’s archive."
+        },
+        {
+          "position": "10",
+          "status": "published",
+          "problemId": "AB-2023-2-10",
+          "question": "Аз и буквите, 2. клас, №10, с. 4",
+          "note": "The СБНУ grade 2 paper for 2022/2023 contains no official answers or marking criteria. No separate key was found in the organizer’s archive."
+        },
+        {
+          "position": "11",
+          "status": "published",
+          "problemId": "AB-2023-2-11",
+          "question": "Аз и буквите, 2. клас, №11, с. 4",
+          "note": "The СБНУ grade 2 paper for 2022/2023 contains no official answers or marking criteria. No separate key was found in the organizer’s archive."
+        }
+      ]
+    },
+    {
+      "id": "AB-2023-MAIN-3",
+      "year": 2023,
+      "roundCode": "MAIN",
+      "collectionIds": [
+        3
+      ],
+      "period": {
+        "year": 2023,
+        "start": "2022-09-01",
+        "end": "2023-08-31"
+      },
+      "dateLabel": "2022/2023 учебна година",
+      "title": "Аз и буквите – 3. клас",
+      "credit": "Сдружение на българските начални учители",
+      "note": "The organizer’s grade link establishes the school year. The interval represents the campaign, with the ending year as the edition. The sitting date is unconfirmed. The СБНУ grade 3 paper for 2022/2023 contains no official answers or marking criteria. No separate key was found in the organizer’s archive.",
+      "documentIds": [
+        "7b80f0a1087fb008405ecd5764532332ec30edc2b9646d81a76fc5d84474ba3a"
+      ],
+      "urls": [
+        "https://www.sbnu.org/wp-content/uploads/2021/11/3.-klas-AB-22-23.pdf"
+      ],
+      "positions": [
+        {
+          "position": "1",
+          "status": "published",
+          "problemId": "AB-2023-3-01",
+          "question": "Аз и буквите, 3. клас, №1, с. 1",
+          "note": "The СБНУ grade 3 paper for 2022/2023 contains no official answers or marking criteria. No separate key was found in the organizer’s archive."
+        },
+        {
+          "position": "2",
+          "status": "published",
+          "problemId": "AB-2023-3-02",
+          "question": "Аз и буквите, 3. клас, №2, с. 1",
+          "note": "The СБНУ grade 3 paper for 2022/2023 contains no official answers or marking criteria. No separate key was found in the organizer’s archive."
+        },
+        {
+          "position": "3",
+          "status": "published",
+          "problemId": "AB-2023-3-03",
+          "question": "Аз и буквите, 3. клас, №3, с. 2",
+          "note": "The СБНУ grade 3 paper for 2022/2023 contains no official answers or marking criteria. No separate key was found in the organizer’s archive."
+        },
+        {
+          "position": "4",
+          "status": "published",
+          "problemId": "AB-2023-3-04",
+          "question": "Аз и буквите, 3. клас, №4, с. 2",
+          "note": "The СБНУ grade 3 paper for 2022/2023 contains no official answers or marking criteria. No separate key was found in the organizer’s archive."
+        },
+        {
+          "position": "5",
+          "status": "published",
+          "problemId": "AB-2023-3-05",
+          "question": "Аз и буквите, 3. клас, №5, с. 2",
+          "note": "The СБНУ grade 3 paper for 2022/2023 contains no official answers or marking criteria. No separate key was found in the organizer’s archive."
+        },
+        {
+          "position": "6",
+          "status": "published",
+          "problemId": "AB-2023-3-06",
+          "question": "Аз и буквите, 3. клас, №6, с. 3",
+          "note": "The СБНУ grade 3 paper for 2022/2023 contains no official answers or marking criteria. No separate key was found in the organizer’s archive."
+        },
+        {
+          "position": "7",
+          "status": "published",
+          "problemId": "AB-2023-3-07",
+          "question": "Аз и буквите, 3. клас, №7, с. 3",
+          "note": "The СБНУ grade 3 paper for 2022/2023 contains no official answers or marking criteria. No separate key was found in the organizer’s archive."
+        },
+        {
+          "position": "8",
+          "status": "published",
+          "problemId": "AB-2023-3-08",
+          "question": "Аз и буквите, 3. клас, №8, с. 3",
+          "note": "The СБНУ grade 3 paper for 2022/2023 contains no official answers or marking criteria. No separate key was found in the organizer’s archive."
+        },
+        {
+          "position": "9",
+          "status": "published",
+          "problemId": "AB-2023-3-09",
+          "question": "Аз и буквите, 3. клас, №9, с. 3",
+          "note": "The СБНУ grade 3 paper for 2022/2023 contains no official answers or marking criteria. No separate key was found in the organizer’s archive."
+        },
+        {
+          "position": "10",
+          "status": "published",
+          "problemId": "AB-2023-3-10",
+          "question": "Аз и буквите, 3. клас, №10, с. 4",
+          "note": "The СБНУ grade 3 paper for 2022/2023 contains no official answers or marking criteria. No separate key was found in the organizer’s archive."
+        },
+        {
+          "position": "11",
+          "status": "published",
+          "problemId": "AB-2023-3-11",
+          "question": "Аз и буквите, 3. клас, №11, с. 4",
+          "note": "The СБНУ grade 3 paper for 2022/2023 contains no official answers or marking criteria. No separate key was found in the organizer’s archive."
+        },
+        {
+          "position": "12",
+          "status": "published",
+          "problemId": "AB-2023-3-12",
+          "question": "Аз и буквите, 3. клас, №12, с. 4",
+          "note": "The СБНУ grade 3 paper for 2022/2023 contains no official answers or marking criteria. No separate key was found in the organizer’s archive."
+        }
+      ]
+    },
+    {
+      "id": "AB-2023-MAIN-4",
+      "year": 2023,
+      "roundCode": "MAIN",
+      "collectionIds": [
+        4
+      ],
+      "period": {
+        "year": 2023,
+        "start": "2022-09-01",
+        "end": "2023-08-31"
+      },
+      "dateLabel": "2022/2023 учебна година",
+      "title": "Аз и буквите – 4. клас",
+      "credit": "Сдружение на българските начални учители",
+      "note": "The organizer’s grade link establishes the school year. The interval represents the campaign, with the ending year as the edition. The sitting date is unconfirmed. The СБНУ grade 4 paper for 2022/2023 contains no official answers or marking criteria. No separate key was found in the organizer’s archive.",
+      "documentIds": [
+        "2b631ed150743040e59279882f80129273d030789c440da7f66d037779babd7c"
+      ],
+      "urls": [
+        "https://www.sbnu.org/wp-content/uploads/2021/11/4.-klas-AB-22-23.pdf"
+      ],
+      "positions": [
+        {
+          "position": "1",
+          "status": "published",
+          "problemId": "AB-2023-4-01",
+          "question": "Аз и буквите, 4. клас, №1, с. 1",
+          "note": "The СБНУ grade 4 paper for 2022/2023 contains no official answers or marking criteria. No separate key was found in the organizer’s archive."
+        },
+        {
+          "position": "2",
+          "status": "published",
+          "problemId": "AB-2023-4-02",
+          "question": "Аз и буквите, 4. клас, №2, с. 2",
+          "note": "The СБНУ grade 4 paper for 2022/2023 contains no official answers or marking criteria. No separate key was found in the organizer’s archive."
+        },
+        {
+          "position": "3",
+          "status": "published",
+          "problemId": "AB-2023-4-03",
+          "question": "Аз и буквите, 4. клас, №3, с. 2",
+          "note": "The СБНУ grade 4 paper for 2022/2023 contains no official answers or marking criteria. No separate key was found in the organizer’s archive."
+        },
+        {
+          "position": "4",
+          "status": "published",
+          "problemId": "AB-2023-4-04",
+          "question": "Аз и буквите, 4. клас, №4, с. 2",
+          "note": "The СБНУ grade 4 paper for 2022/2023 contains no official answers or marking criteria. No separate key was found in the organizer’s archive."
+        },
+        {
+          "position": "5",
+          "status": "published",
+          "problemId": "AB-2023-4-05",
+          "question": "Аз и буквите, 4. клас, №5, с. 2",
+          "note": "The СБНУ grade 4 paper for 2022/2023 contains no official answers or marking criteria. No separate key was found in the organizer’s archive."
+        },
+        {
+          "position": "6",
+          "status": "published",
+          "problemId": "AB-2023-4-06",
+          "question": "Аз и буквите, 4. клас, №6, с. 3",
+          "note": "The СБНУ grade 4 paper for 2022/2023 contains no official answers or marking criteria. No separate key was found in the organizer’s archive."
+        },
+        {
+          "position": "7",
+          "status": "published",
+          "problemId": "AB-2023-4-07",
+          "question": "Аз и буквите, 4. клас, №7, с. 3",
+          "note": "The СБНУ grade 4 paper for 2022/2023 contains no official answers or marking criteria. No separate key was found in the organizer’s archive."
+        },
+        {
+          "position": "8",
+          "status": "published",
+          "problemId": "AB-2023-4-08",
+          "question": "Аз и буквите, 4. клас, №8, с. 3",
+          "note": "The СБНУ grade 4 paper for 2022/2023 contains no official answers or marking criteria. No separate key was found in the organizer’s archive."
+        },
+        {
+          "position": "9",
+          "status": "published",
+          "problemId": "AB-2023-4-09",
+          "question": "Аз и буквите, 4. клас, №9, с. 3",
+          "note": "The СБНУ grade 4 paper for 2022/2023 contains no official answers or marking criteria. No separate key was found in the organizer’s archive."
+        },
+        {
+          "position": "10",
+          "status": "published",
+          "problemId": "AB-2023-4-10",
+          "question": "Аз и буквите, 4. клас, №10, с. 4",
+          "note": "The СБНУ grade 4 paper for 2022/2023 contains no official answers or marking criteria. No separate key was found in the organizer’s archive."
+        },
+        {
+          "position": "11",
+          "status": "published",
+          "problemId": "AB-2023-4-11",
+          "question": "Аз и буквите, 4. клас, №11, с. 4",
+          "note": "The СБНУ grade 4 paper for 2022/2023 contains no official answers or marking criteria. No separate key was found in the organizer’s archive."
+        },
+        {
+          "position": "12",
+          "status": "published",
+          "problemId": "AB-2023-4-12",
+          "question": "Аз и буквите, 4. клас, №12, с. 4",
+          "note": "The СБНУ grade 4 paper for 2022/2023 contains no official answers or marking criteria. No separate key was found in the organizer’s archive."
+        },
+        {
+          "position": "13",
+          "status": "published",
+          "problemId": "AB-2023-4-13",
+          "question": "Аз и буквите, 4. клас, №13, с. 4",
+          "note": "The СБНУ grade 4 paper for 2022/2023 contains no official answers or marking criteria. No separate key was found in the organizer’s archive."
+        }
+      ]
+    },
+    {
+      "id": "AB-2024-MAIN-1",
+      "year": 2024,
+      "roundCode": "MAIN",
+      "collectionIds": [
+        1
+      ],
+      "period": {
+        "year": 2024,
+        "month": 3
+      },
+      "dateLabel": "03/2024 г.",
+      "title": "Аз и буквите – 1. клас",
+      "credit": "Сдружение на българските начални учители",
+      "note": "The paper prints only the month and year. The СБНУ grade 1 paper for 2023/2024 contains no official answers or marking criteria. No separate key was found in the organizer’s archive.",
+      "documentIds": [
+        "49cd440225d928c538d062682653563cda68a4be22c6fe4a031ad6bc1d65c8c0"
+      ],
+      "urls": [
+        "https://www.sbnu.org/wp-content/uploads/2021/11/1.-AB-23-24.pdf"
+      ],
+      "positions": [
+        {
+          "position": "1",
+          "status": "published",
+          "problemId": "AB-2024-1-01",
+          "question": "Аз и буквите, 1. клас, №1, с. 1",
+          "note": "The СБНУ grade 1 paper for 2023/2024 contains no official answers or marking criteria. No separate key was found in the organizer’s archive."
+        },
+        {
+          "position": "2",
+          "status": "published",
+          "problemId": "AB-2024-1-02",
+          "question": "Аз и буквите, 1. клас, №2, с. 1",
+          "note": "The СБНУ grade 1 paper for 2023/2024 contains no official answers or marking criteria. No separate key was found in the organizer’s archive."
+        },
+        {
+          "position": "3",
+          "status": "published",
+          "problemId": "AB-2024-1-03",
+          "question": "Аз и буквите, 1. клас, №3, с. 2",
+          "note": "The СБНУ grade 1 paper for 2023/2024 contains no official answers or marking criteria. No separate key was found in the organizer’s archive."
+        },
+        {
+          "position": "4",
+          "status": "published",
+          "problemId": "AB-2024-1-04",
+          "question": "Аз и буквите, 1. клас, №4, с. 2",
+          "note": "The СБНУ grade 1 paper for 2023/2024 contains no official answers or marking criteria. No separate key was found in the organizer’s archive."
+        },
+        {
+          "position": "5",
+          "status": "published",
+          "problemId": "AB-2024-1-05",
+          "question": "Аз и буквите, 1. клас, №5, с. 3",
+          "note": "The СБНУ grade 1 paper for 2023/2024 contains no official answers or marking criteria. No separate key was found in the organizer’s archive."
+        },
+        {
+          "position": "6",
+          "status": "published",
+          "problemId": "AB-2024-1-06",
+          "question": "Аз и буквите, 1. клас, №6, с. 3",
+          "note": "The СБНУ grade 1 paper for 2023/2024 contains no official answers or marking criteria. No separate key was found in the organizer’s archive."
+        },
+        {
+          "position": "7",
+          "status": "published",
+          "problemId": "AB-2024-1-07",
+          "question": "Аз и буквите, 1. клас, №7, с. 3",
+          "note": "The СБНУ grade 1 paper for 2023/2024 contains no official answers or marking criteria. No separate key was found in the organizer’s archive."
+        },
+        {
+          "position": "8",
+          "status": "published",
+          "problemId": "AB-2024-1-08",
+          "question": "Аз и буквите, 1. клас, №8, с. 4",
+          "note": "The СБНУ grade 1 paper for 2023/2024 contains no official answers or marking criteria. No separate key was found in the organizer’s archive."
+        },
+        {
+          "position": "9",
+          "status": "published",
+          "problemId": "AB-2024-1-09",
+          "question": "Аз и буквите, 1. клас, №9, с. 4",
+          "note": "The СБНУ grade 1 paper for 2023/2024 contains no official answers or marking criteria. No separate key was found in the organizer’s archive."
+        },
+        {
+          "position": "10",
+          "status": "published",
+          "problemId": "AB-2024-1-10",
+          "question": "Аз и буквите, 1. клас, №10, с. 4",
+          "note": "The СБНУ grade 1 paper for 2023/2024 contains no official answers or marking criteria. No separate key was found in the organizer’s archive."
+        }
+      ]
+    },
+    {
+      "id": "AB-2024-MAIN-2",
+      "year": 2024,
+      "roundCode": "MAIN",
+      "collectionIds": [
+        2
+      ],
+      "period": {
+        "year": 2024,
+        "month": 3
+      },
+      "dateLabel": "03/2024 г.",
+      "title": "Аз и буквите – 2. клас",
+      "credit": "Сдружение на българските начални учители",
+      "note": "The paper prints only the month and year. The СБНУ grade 2 paper for 2023/2024 contains no official answers or marking criteria. No separate key was found in the organizer’s archive.",
+      "documentIds": [
+        "a20fa00a2034f3d54556080a181c0bf253b002bf4e7c8bfbc4bc94d7fedf72bf"
+      ],
+      "urls": [
+        "https://www.sbnu.org/wp-content/uploads/2021/11/2.-AB-23-24.pdf"
+      ],
+      "positions": [
+        {
+          "position": "1",
+          "status": "published",
+          "problemId": "AB-2024-2-01",
+          "question": "Аз и буквите, 2. клас, №1, с. 1",
+          "note": "The СБНУ grade 2 paper for 2023/2024 contains no official answers or marking criteria. No separate key was found in the organizer’s archive."
+        },
+        {
+          "position": "2",
+          "status": "published",
+          "problemId": "AB-2024-2-02",
+          "question": "Аз и буквите, 2. клас, №2, с. 2",
+          "note": "The СБНУ grade 2 paper for 2023/2024 contains no official answers or marking criteria. No separate key was found in the organizer’s archive."
+        },
+        {
+          "position": "3",
+          "status": "published",
+          "problemId": "AB-2024-2-03",
+          "question": "Аз и буквите, 2. клас, №3, с. 2",
+          "note": "The СБНУ grade 2 paper for 2023/2024 contains no official answers or marking criteria. No separate key was found in the organizer’s archive."
+        },
+        {
+          "position": "4",
+          "status": "published",
+          "problemId": "AB-2024-2-04",
+          "question": "Аз и буквите, 2. клас, №4, с. 2",
+          "note": "The СБНУ grade 2 paper for 2023/2024 contains no official answers or marking criteria. No separate key was found in the organizer’s archive."
+        },
+        {
+          "position": "5",
+          "status": "published",
+          "problemId": "AB-2024-2-05",
+          "question": "Аз и буквите, 2. клас, №5, с. 2",
+          "note": "The СБНУ grade 2 paper for 2023/2024 contains no official answers or marking criteria. No separate key was found in the organizer’s archive."
+        },
+        {
+          "position": "6",
+          "status": "published",
+          "problemId": "AB-2024-2-06",
+          "question": "Аз и буквите, 2. клас, №6, с. 3",
+          "note": "The СБНУ grade 2 paper for 2023/2024 contains no official answers or marking criteria. No separate key was found in the organizer’s archive."
+        },
+        {
+          "position": "7",
+          "status": "published",
+          "problemId": "AB-2024-2-07",
+          "question": "Аз и буквите, 2. клас, №7, с. 3",
+          "note": "The СБНУ grade 2 paper for 2023/2024 contains no official answers or marking criteria. No separate key was found in the organizer’s archive."
+        },
+        {
+          "position": "8",
+          "status": "published",
+          "problemId": "AB-2024-2-08",
+          "question": "Аз и буквите, 2. клас, №8, с. 3",
+          "note": "The СБНУ grade 2 paper for 2023/2024 contains no official answers or marking criteria. No separate key was found in the organizer’s archive."
+        },
+        {
+          "position": "9",
+          "status": "published",
+          "problemId": "AB-2024-2-09",
+          "question": "Аз и буквите, 2. клас, №9, с. 4",
+          "note": "The СБНУ grade 2 paper for 2023/2024 contains no official answers or marking criteria. No separate key was found in the organizer’s archive."
+        },
+        {
+          "position": "10",
+          "status": "published",
+          "problemId": "AB-2024-2-10",
+          "question": "Аз и буквите, 2. клас, №10, с. 4",
+          "note": "The СБНУ grade 2 paper for 2023/2024 contains no official answers or marking criteria. No separate key was found in the organizer’s archive."
+        },
+        {
+          "position": "11",
+          "status": "published",
+          "problemId": "AB-2024-2-11",
+          "question": "Аз и буквите, 2. клас, №11, с. 4",
+          "note": "The СБНУ grade 2 paper for 2023/2024 contains no official answers or marking criteria. No separate key was found in the organizer’s archive."
+        }
+      ]
+    },
+    {
+      "id": "AB-2024-MAIN-4",
+      "year": 2024,
+      "roundCode": "MAIN",
+      "collectionIds": [
+        4
+      ],
+      "period": {
+        "year": 2024,
+        "month": 3
+      },
+      "dateLabel": "03/2024 г.",
+      "title": "Аз и буквите – 4. клас",
+      "credit": "Сдружение на българските начални учители",
+      "note": "The paper prints only the month and year. The СБНУ grade 4 paper for 2023/2024 contains no official answers or marking criteria. No separate key was found in the organizer’s archive.",
+      "documentIds": [
+        "bfddcf532a86dd7be8090febce9f9b3de50b670313600414446d30a6ac583ed6"
+      ],
+      "urls": [
+        "https://www.sbnu.org/wp-content/uploads/2021/11/4.-AB-23-24.pdf"
+      ],
+      "positions": [
+        {
+          "position": "1",
+          "status": "published",
+          "problemId": "AB-2024-4-01",
+          "question": "Аз и буквите, 4. клас, №1, с. 1",
+          "note": "The СБНУ grade 4 paper for 2023/2024 contains no official answers or marking criteria. No separate key was found in the organizer’s archive."
+        },
+        {
+          "position": "2",
+          "status": "published",
+          "problemId": "AB-2024-4-02",
+          "question": "Аз и буквите, 4. клас, №2, с. 2",
+          "note": "The СБНУ grade 4 paper for 2023/2024 contains no official answers or marking criteria. No separate key was found in the organizer’s archive."
+        },
+        {
+          "position": "3",
+          "status": "published",
+          "problemId": "AB-2024-4-03",
+          "question": "Аз и буквите, 4. клас, №3, с. 2",
+          "note": "The СБНУ grade 4 paper for 2023/2024 contains no official answers or marking criteria. No separate key was found in the organizer’s archive."
+        },
+        {
+          "position": "4",
+          "status": "published",
+          "problemId": "AB-2024-4-04",
+          "question": "Аз и буквите, 4. клас, №4, с. 2",
+          "note": "The СБНУ grade 4 paper for 2023/2024 contains no official answers or marking criteria. No separate key was found in the organizer’s archive."
+        },
+        {
+          "position": "5",
+          "status": "published",
+          "problemId": "AB-2024-4-05",
+          "question": "Аз и буквите, 4. клас, №5, с. 3",
+          "note": "The СБНУ grade 4 paper for 2023/2024 contains no official answers or marking criteria. No separate key was found in the organizer’s archive."
+        },
+        {
+          "position": "6",
+          "status": "published",
+          "problemId": "AB-2024-4-06",
+          "question": "Аз и буквите, 4. клас, №6, с. 3",
+          "note": "The СБНУ grade 4 paper for 2023/2024 contains no official answers or marking criteria. No separate key was found in the organizer’s archive."
+        },
+        {
+          "position": "7",
+          "status": "published",
+          "problemId": "AB-2024-4-07",
+          "question": "Аз и буквите, 4. клас, №7, с. 3",
+          "note": "The СБНУ grade 4 paper for 2023/2024 contains no official answers or marking criteria. No separate key was found in the organizer’s archive."
+        },
+        {
+          "position": "8",
+          "status": "published",
+          "problemId": "AB-2024-4-08",
+          "question": "Аз и буквите, 4. клас, №8, с. 4",
+          "note": "The СБНУ grade 4 paper for 2023/2024 contains no official answers or marking criteria. No separate key was found in the organizer’s archive."
+        },
+        {
+          "position": "9",
+          "status": "published",
+          "problemId": "AB-2024-4-09",
+          "question": "Аз и буквите, 4. клас, №9, с. 4",
+          "note": "The СБНУ grade 4 paper for 2023/2024 contains no official answers or marking criteria. No separate key was found in the organizer’s archive."
+        },
+        {
+          "position": "10",
+          "status": "published",
+          "problemId": "AB-2024-4-10",
+          "question": "Аз и буквите, 4. клас, №10, с. 4",
+          "note": "The СБНУ grade 4 paper for 2023/2024 contains no official answers or marking criteria. No separate key was found in the organizer’s archive."
+        },
+        {
+          "position": "11",
+          "status": "published",
+          "problemId": "AB-2024-4-11",
+          "question": "Аз и буквите, 4. клас, №11, с. 4",
+          "note": "The СБНУ grade 4 paper for 2023/2024 contains no official answers or marking criteria. No separate key was found in the organizer’s archive."
+        },
+        {
+          "position": "12",
+          "status": "published",
+          "problemId": "AB-2024-4-12",
+          "question": "Аз и буквите, 4. клас, №12, с. 4",
+          "note": "The СБНУ grade 4 paper for 2023/2024 contains no official answers or marking criteria. No separate key was found in the organizer’s archive."
+        }
+      ]
+    },
+    {
+      "id": "AB-2025-MAIN-2",
+      "year": 2025,
+      "roundCode": "MAIN",
+      "collectionIds": [
+        2
+      ],
+      "period": {
+        "year": 2025,
+        "month": 3
+      },
+      "dateLabel": "03/2025 г.",
+      "title": "Аз и буквите – 2. клас",
+      "credit": "Сдружение на българските начални учители",
+      "note": "The paper prints only the month and year. The СБНУ grade 2 paper for 2024/2025 contains no official answers or marking criteria. No separate key was found in the organizer’s archive.",
+      "documentIds": [
+        "a54306710258d32296e56c5549b20b9294c00aa75d1f5c07122dda17c547b983"
+      ],
+      "urls": [
+        "https://www.sbnu.org/wp-content/uploads/2025/06/2.-Az-i-bukvite-24-2025.pdf"
+      ],
+      "positions": [
+        {
+          "position": "1",
+          "status": "published",
+          "problemId": "AB-2025-2-01",
+          "question": "Аз и буквите, 2. клас, №1, с. 1",
+          "note": "The СБНУ grade 2 paper for 2024/2025 contains no official answers or marking criteria. No separate key was found in the organizer’s archive."
+        },
+        {
+          "position": "2",
+          "status": "published",
+          "problemId": "AB-2025-2-02",
+          "question": "Аз и буквите, 2. клас, №2, с. 1",
+          "note": "The СБНУ grade 2 paper for 2024/2025 contains no official answers or marking criteria. No separate key was found in the organizer’s archive."
+        },
+        {
+          "position": "3",
+          "status": "published",
+          "problemId": "AB-2025-2-03",
+          "question": "Аз и буквите, 2. клас, №3, с. 2",
+          "note": "The СБНУ grade 2 paper for 2024/2025 contains no official answers or marking criteria. No separate key was found in the organizer’s archive."
+        },
+        {
+          "position": "4",
+          "status": "published",
+          "problemId": "AB-2025-2-04",
+          "question": "Аз и буквите, 2. клас, №4, с. 2",
+          "note": "The СБНУ grade 2 paper for 2024/2025 contains no official answers or marking criteria. No separate key was found in the organizer’s archive."
+        },
+        {
+          "position": "5",
+          "status": "published",
+          "problemId": "AB-2025-2-05",
+          "question": "Аз и буквите, 2. клас, №5, с. 2",
+          "note": "The СБНУ grade 2 paper for 2024/2025 contains no official answers or marking criteria. No separate key was found in the organizer’s archive."
+        },
+        {
+          "position": "6",
+          "status": "published",
+          "problemId": "AB-2025-2-06",
+          "question": "Аз и буквите, 2. клас, №6, с. 2",
+          "note": "The СБНУ grade 2 paper for 2024/2025 contains no official answers or marking criteria. No separate key was found in the organizer’s archive."
+        },
+        {
+          "position": "7",
+          "status": "published",
+          "problemId": "AB-2025-2-07",
+          "question": "Аз и буквите, 2. клас, №7, с. 3",
+          "note": "The СБНУ grade 2 paper for 2024/2025 contains no official answers or marking criteria. No separate key was found in the organizer’s archive."
+        },
+        {
+          "position": "8",
+          "status": "published",
+          "problemId": "AB-2025-2-08",
+          "question": "Аз и буквите, 2. клас, №8, с. 3",
+          "note": "The СБНУ grade 2 paper for 2024/2025 contains no official answers or marking criteria. No separate key was found in the organizer’s archive."
+        },
+        {
+          "position": "9",
+          "status": "published",
+          "problemId": "AB-2025-2-09",
+          "question": "Аз и буквите, 2. клас, №9, с. 3",
+          "note": "The СБНУ grade 2 paper for 2024/2025 contains no official answers or marking criteria. No separate key was found in the organizer’s archive."
+        },
+        {
+          "position": "10",
+          "status": "published",
+          "problemId": "AB-2025-2-10",
+          "question": "Аз и буквите, 2. клас, №10, с. 4",
+          "note": "The СБНУ grade 2 paper for 2024/2025 contains no official answers or marking criteria. No separate key was found in the organizer’s archive."
+        },
+        {
+          "position": "11",
+          "status": "published",
+          "problemId": "AB-2025-2-11",
+          "question": "Аз и буквите, 2. клас, №11, с. 4",
+          "note": "The СБНУ grade 2 paper for 2024/2025 contains no official answers or marking criteria. No separate key was found in the organizer’s archive."
+        },
+        {
+          "position": "12",
+          "status": "published",
+          "problemId": "AB-2025-2-12",
+          "question": "Аз и буквите, 2. клас, №12, с. 4",
+          "note": "The СБНУ grade 2 paper for 2024/2025 contains no official answers or marking criteria. No separate key was found in the organizer’s archive."
+        }
+      ]
+    },
+    {
+      "id": "AB-2025-MAIN-3",
+      "year": 2025,
+      "roundCode": "MAIN",
+      "collectionIds": [
+        3
+      ],
+      "period": {
+        "year": 2025,
+        "month": 3
+      },
+      "dateLabel": "03/2025 г.",
+      "title": "Аз и буквите – 3. клас",
+      "credit": "Сдружение на българските начални учители",
+      "note": "The paper prints only the month and year. The СБНУ grade 3 paper for 2024/2025 contains no official answers or marking criteria. No separate key was found in the organizer’s archive.",
+      "documentIds": [
+        "18a9662f3a55e314b01da2399e5c71177a42e0feafb9d34b63dc2f6a137ff139"
+      ],
+      "urls": [
+        "https://www.sbnu.org/wp-content/uploads/2025/06/3.-Az-i-bukvite-24-2025.pdf"
+      ],
+      "positions": [
+        {
+          "position": "1",
+          "status": "published",
+          "problemId": "AB-2025-3-01",
+          "question": "Аз и буквите, 3. клас, №1, с. 1",
+          "note": "The СБНУ grade 3 paper for 2024/2025 contains no official answers or marking criteria. No separate key was found in the organizer’s archive."
+        },
+        {
+          "position": "2",
+          "status": "published",
+          "problemId": "AB-2025-3-02",
+          "question": "Аз и буквите, 3. клас, №2, с. 1",
+          "note": "The СБНУ grade 3 paper for 2024/2025 contains no official answers or marking criteria. No separate key was found in the organizer’s archive."
+        },
+        {
+          "position": "3",
+          "status": "published",
+          "problemId": "AB-2025-3-03",
+          "question": "Аз и буквите, 3. клас, №3, с. 1",
+          "note": "The СБНУ grade 3 paper for 2024/2025 contains no official answers or marking criteria. No separate key was found in the organizer’s archive."
+        },
+        {
+          "position": "4",
+          "status": "published",
+          "problemId": "AB-2025-3-04",
+          "question": "Аз и буквите, 3. клас, №4, с. 2",
+          "note": "The СБНУ grade 3 paper for 2024/2025 contains no official answers or marking criteria. No separate key was found in the organizer’s archive."
+        },
+        {
+          "position": "5",
+          "status": "published",
+          "problemId": "AB-2025-3-05",
+          "question": "Аз и буквите, 3. клас, №5, с. 2",
+          "note": "The СБНУ grade 3 paper for 2024/2025 contains no official answers or marking criteria. No separate key was found in the organizer’s archive."
+        },
+        {
+          "position": "6",
+          "status": "published",
+          "problemId": "AB-2025-3-06",
+          "question": "Аз и буквите, 3. клас, №6, с. 2",
+          "note": "The СБНУ grade 3 paper for 2024/2025 contains no official answers or marking criteria. No separate key was found in the organizer’s archive."
+        },
+        {
+          "position": "7",
+          "status": "published",
+          "problemId": "AB-2025-3-07",
+          "question": "Аз и буквите, 3. клас, №7, с. 3",
+          "note": "The СБНУ grade 3 paper for 2024/2025 contains no official answers or marking criteria. No separate key was found in the organizer’s archive."
+        },
+        {
+          "position": "8",
+          "status": "published",
+          "problemId": "AB-2025-3-08",
+          "question": "Аз и буквите, 3. клас, №8, с. 3",
+          "note": "The СБНУ grade 3 paper for 2024/2025 contains no official answers or marking criteria. No separate key was found in the organizer’s archive."
+        },
+        {
+          "position": "9",
+          "status": "published",
+          "problemId": "AB-2025-3-09",
+          "question": "Аз и буквите, 3. клас, №9, с. 3",
+          "note": "The СБНУ grade 3 paper for 2024/2025 contains no official answers or marking criteria. No separate key was found in the organizer’s archive."
+        },
+        {
+          "position": "10",
+          "status": "published",
+          "problemId": "AB-2025-3-10",
+          "question": "Аз и буквите, 3. клас, №10, с. 3",
+          "note": "The СБНУ grade 3 paper for 2024/2025 contains no official answers or marking criteria. No separate key was found in the organizer’s archive."
+        },
+        {
+          "position": "11",
+          "status": "published",
+          "problemId": "AB-2025-3-11",
+          "question": "Аз и буквите, 3. клас, №11, с. 4",
+          "note": "The СБНУ grade 3 paper for 2024/2025 contains no official answers or marking criteria. No separate key was found in the organizer’s archive."
+        },
+        {
+          "position": "12",
+          "status": "published",
+          "problemId": "AB-2025-3-12",
+          "question": "Аз и буквите, 3. клас, №12, с. 4",
+          "note": "The СБНУ grade 3 paper for 2024/2025 contains no official answers or marking criteria. No separate key was found in the organizer’s archive."
+        },
+        {
+          "position": "13",
+          "status": "published",
+          "problemId": "AB-2025-3-13",
+          "question": "Аз и буквите, 3. клас, №13, с. 4",
+          "note": "The СБНУ grade 3 paper for 2024/2025 contains no official answers or marking criteria. No separate key was found in the organizer’s archive."
+        }
+      ]
+    },
+    {
+      "id": "AB-2025-MAIN-4",
+      "year": 2025,
+      "roundCode": "MAIN",
+      "collectionIds": [
+        4
+      ],
+      "period": {
+        "year": 2025,
+        "month": 3
+      },
+      "dateLabel": "03/2025 г.",
+      "title": "Аз и буквите – 4. клас",
+      "credit": "Сдружение на българските начални учители",
+      "note": "The paper prints only the month and year. The СБНУ grade 4 paper for 2024/2025 contains no official answers or marking criteria. No separate key was found in the organizer’s archive.",
+      "documentIds": [
+        "4158c2344096a44488482aea81c969ffbfa87ea1efa420e60675aefd46a46a33"
+      ],
+      "urls": [
+        "https://www.sbnu.org/wp-content/uploads/2025/06/4.-Az-i-bukvite-24-2025.pdf"
+      ],
+      "positions": [
+        {
+          "position": "1",
+          "status": "published",
+          "problemId": "AB-2025-4-01",
+          "question": "Аз и буквите, 4. клас, №1, с. 1",
+          "note": "The СБНУ grade 4 paper for 2024/2025 contains no official answers or marking criteria. No separate key was found in the organizer’s archive."
+        },
+        {
+          "position": "2",
+          "status": "published",
+          "problemId": "AB-2025-4-02",
+          "question": "Аз и буквите, 4. клас, №2, с. 2",
+          "note": "The СБНУ grade 4 paper for 2024/2025 contains no official answers or marking criteria. No separate key was found in the organizer’s archive."
+        },
+        {
+          "position": "3",
+          "status": "published",
+          "problemId": "AB-2025-4-03",
+          "question": "Аз и буквите, 4. клас, №3, с. 2",
+          "note": "The СБНУ grade 4 paper for 2024/2025 contains no official answers or marking criteria. No separate key was found in the organizer’s archive."
+        },
+        {
+          "position": "4",
+          "status": "published",
+          "problemId": "AB-2025-4-04",
+          "question": "Аз и буквите, 4. клас, №4, с. 2",
+          "note": "The СБНУ grade 4 paper for 2024/2025 contains no official answers or marking criteria. No separate key was found in the organizer’s archive."
+        },
+        {
+          "position": "5",
+          "status": "published",
+          "problemId": "AB-2025-4-05",
+          "question": "Аз и буквите, 4. клас, №5, с. 2",
+          "note": "The СБНУ grade 4 paper for 2024/2025 contains no official answers or marking criteria. No separate key was found in the organizer’s archive."
+        },
+        {
+          "position": "6",
+          "status": "published",
+          "problemId": "AB-2025-4-06",
+          "question": "Аз и буквите, 4. клас, №6, с. 2",
+          "note": "The СБНУ grade 4 paper for 2024/2025 contains no official answers or marking criteria. No separate key was found in the organizer’s archive."
+        },
+        {
+          "position": "7",
+          "status": "published",
+          "problemId": "AB-2025-4-07",
+          "question": "Аз и буквите, 4. клас, №7, с. 3",
+          "note": "The СБНУ grade 4 paper for 2024/2025 contains no official answers or marking criteria. No separate key was found in the organizer’s archive."
+        },
+        {
+          "position": "8",
+          "status": "published",
+          "problemId": "AB-2025-4-08",
+          "question": "Аз и буквите, 4. клас, №8, с. 3",
+          "note": "The СБНУ grade 4 paper for 2024/2025 contains no official answers or marking criteria. No separate key was found in the organizer’s archive."
+        },
+        {
+          "position": "9",
+          "status": "published",
+          "problemId": "AB-2025-4-09",
+          "question": "Аз и буквите, 4. клас, №9, с. 3",
+          "note": "The СБНУ grade 4 paper for 2024/2025 contains no official answers or marking criteria. No separate key was found in the organizer’s archive."
+        },
+        {
+          "position": "10",
+          "status": "published",
+          "problemId": "AB-2025-4-10",
+          "question": "Аз и буквите, 4. клас, №10, с. 4",
+          "note": "The СБНУ grade 4 paper for 2024/2025 contains no official answers or marking criteria. No separate key was found in the organizer’s archive."
+        },
+        {
+          "position": "11",
+          "status": "published",
+          "problemId": "AB-2025-4-11",
+          "question": "Аз и буквите, 4. клас, №11, с. 4",
+          "note": "The СБНУ grade 4 paper for 2024/2025 contains no official answers or marking criteria. No separate key was found in the organizer’s archive."
+        },
+        {
+          "position": "12",
+          "status": "published",
+          "problemId": "AB-2025-4-12",
+          "question": "Аз и буквите, 4. клас, №12, с. 4",
+          "note": "The СБНУ grade 4 paper for 2024/2025 contains no official answers or marking criteria. No separate key was found in the organizer’s archive."
+        },
+        {
+          "position": "13",
+          "status": "published",
+          "problemId": "AB-2025-4-13",
+          "question": "Аз и буквите, 4. клас, №13, с. 4",
+          "note": "The СБНУ grade 4 paper for 2024/2025 contains no official answers or marking criteria. No separate key was found in the organizer’s archive."
+        }
+      ]
+    },
+    {
+      "id": "AB-2026-MAIN-1",
+      "year": 2026,
+      "roundCode": "MAIN",
+      "collectionIds": [
+        1
+      ],
+      "period": {
+        "year": 2026,
+        "month": 3
+      },
+      "dateLabel": "03/2026 г.",
+      "title": "Аз и буквите – 1. клас",
+      "credit": "Сдружение на българските начални учители",
+      "note": "The paper prints only the month and year. The СБНУ grade 1 paper for 2025/2026 contains no official answers or marking criteria. No separate key was found in the organizer’s archive.",
+      "documentIds": [
+        "20cf2658e4b64652696cf248eca0891201781e194ad6938c79865af6b4405136"
+      ],
+      "urls": [
+        "https://www.sbnu.org/wp-content/uploads/2026/06/1.-Az-i-bukvite-2026-copy.pdf"
+      ],
+      "positions": [
+        {
+          "position": "1",
+          "status": "published",
+          "problemId": "AB-2026-1-01",
+          "question": "Аз и буквите, 1. клас, №1, с. 1",
+          "note": "The СБНУ grade 1 paper for 2025/2026 contains no official answers or marking criteria. No separate key was found in the organizer’s archive."
+        },
+        {
+          "position": "2",
+          "status": "published",
+          "problemId": "AB-2026-1-02",
+          "question": "Аз и буквите, 1. клас, №2, с. 1",
+          "note": "The СБНУ grade 1 paper for 2025/2026 contains no official answers or marking criteria. No separate key was found in the organizer’s archive."
+        },
+        {
+          "position": "3",
+          "status": "published",
+          "problemId": "AB-2026-1-03",
+          "question": "Аз и буквите, 1. клас, №3, с. 2",
+          "note": "The СБНУ grade 1 paper for 2025/2026 contains no official answers or marking criteria. No separate key was found in the organizer’s archive."
+        },
+        {
+          "position": "4",
+          "status": "published",
+          "problemId": "AB-2026-1-04",
+          "question": "Аз и буквите, 1. клас, №4, с. 2",
+          "note": "The СБНУ grade 1 paper for 2025/2026 contains no official answers or marking criteria. No separate key was found in the organizer’s archive."
+        },
+        {
+          "position": "5",
+          "status": "published",
+          "problemId": "AB-2026-1-05",
+          "question": "Аз и буквите, 1. клас, №5, с. 2",
+          "note": "The СБНУ grade 1 paper for 2025/2026 contains no official answers or marking criteria. No separate key was found in the organizer’s archive."
+        },
+        {
+          "position": "6",
+          "status": "published",
+          "problemId": "AB-2026-1-06",
+          "question": "Аз и буквите, 1. клас, №6, с. 3",
+          "note": "The СБНУ grade 1 paper for 2025/2026 contains no official answers or marking criteria. No separate key was found in the organizer’s archive."
+        },
+        {
+          "position": "7",
+          "status": "published",
+          "problemId": "AB-2026-1-07",
+          "question": "Аз и буквите, 1. клас, №7, с. 3",
+          "note": "The СБНУ grade 1 paper for 2025/2026 contains no official answers or marking criteria. No separate key was found in the organizer’s archive."
+        },
+        {
+          "position": "8",
+          "status": "published",
+          "problemId": "AB-2026-1-08",
+          "question": "Аз и буквите, 1. клас, №8, с. 3",
+          "note": "The СБНУ grade 1 paper for 2025/2026 contains no official answers or marking criteria. No separate key was found in the organizer’s archive."
+        },
+        {
+          "position": "9",
+          "status": "published",
+          "problemId": "AB-2026-1-09",
+          "question": "Аз и буквите, 1. клас, №9, с. 4",
+          "note": "The СБНУ grade 1 paper for 2025/2026 contains no official answers or marking criteria. No separate key was found in the organizer’s archive."
+        },
+        {
+          "position": "10",
+          "status": "published",
+          "problemId": "AB-2026-1-10",
+          "question": "Аз и буквите, 1. клас, №10, с. 4",
+          "note": "The СБНУ grade 1 paper for 2025/2026 contains no official answers or marking criteria. No separate key was found in the organizer’s archive."
+        },
+        {
+          "position": "11",
+          "status": "published",
+          "problemId": "AB-2026-1-11",
+          "question": "Аз и буквите, 1. клас, №11, с. 4",
+          "note": "The СБНУ grade 1 paper for 2025/2026 contains no official answers or marking criteria. No separate key was found in the organizer’s archive."
+        },
+        {
+          "position": "12",
+          "status": "published",
+          "problemId": "AB-2026-1-12",
+          "question": "Аз и буквите, 1. клас, №12, с. 4",
+          "note": "The СБНУ grade 1 paper for 2025/2026 contains no official answers or marking criteria. No separate key was found in the organizer’s archive."
+        }
+      ]
+    },
+    {
+      "id": "AB-2026-MAIN-2",
+      "year": 2026,
+      "roundCode": "MAIN",
+      "collectionIds": [
+        2
+      ],
+      "period": {
+        "year": 2026,
+        "month": 3
+      },
+      "dateLabel": "03/2026 г.",
+      "title": "Аз и буквите – 2. клас",
+      "credit": "Сдружение на българските начални учители",
+      "note": "The paper prints only the month and year. The СБНУ grade 2 paper for 2025/2026 contains no official answers or marking criteria. No separate key was found in the organizer’s archive.",
+      "documentIds": [
+        "55af7b68188f71b1f55a9268e3716ce6429f034af8fa38a9632e2d4b8a437b6e"
+      ],
+      "urls": [
+        "https://www.sbnu.org/wp-content/uploads/2026/06/2.-Az-i-bukvite-2026-copy.pdf"
+      ],
+      "positions": [
+        {
+          "position": "1",
+          "status": "published",
+          "problemId": "AB-2026-2-01",
+          "question": "Аз и буквите, 2. клас, №1, с. 1",
+          "note": "The СБНУ grade 2 paper for 2025/2026 contains no official answers or marking criteria. No separate key was found in the organizer’s archive."
+        },
+        {
+          "position": "2",
+          "status": "published",
+          "problemId": "AB-2026-2-02",
+          "question": "Аз и буквите, 2. клас, №2, с. 1",
+          "note": "The СБНУ grade 2 paper for 2025/2026 contains no official answers or marking criteria. No separate key was found in the organizer’s archive."
+        },
+        {
+          "position": "3",
+          "status": "published",
+          "problemId": "AB-2026-2-03",
+          "question": "Аз и буквите, 2. клас, №3, с. 2",
+          "note": "The СБНУ grade 2 paper for 2025/2026 contains no official answers or marking criteria. No separate key was found in the organizer’s archive."
+        },
+        {
+          "position": "4",
+          "status": "published",
+          "problemId": "AB-2026-2-04",
+          "question": "Аз и буквите, 2. клас, №4, с. 2",
+          "note": "The СБНУ grade 2 paper for 2025/2026 contains no official answers or marking criteria. No separate key was found in the organizer’s archive."
+        },
+        {
+          "position": "5",
+          "status": "published",
+          "problemId": "AB-2026-2-05",
+          "question": "Аз и буквите, 2. клас, №5, с. 2",
+          "note": "The СБНУ grade 2 paper for 2025/2026 contains no official answers or marking criteria. No separate key was found in the organizer’s archive."
+        },
+        {
+          "position": "6",
+          "status": "published",
+          "problemId": "AB-2026-2-06",
+          "question": "Аз и буквите, 2. клас, №6, с. 3",
+          "note": "The СБНУ grade 2 paper for 2025/2026 contains no official answers or marking criteria. No separate key was found in the organizer’s archive."
+        },
+        {
+          "position": "7",
+          "status": "published",
+          "problemId": "AB-2026-2-07",
+          "question": "Аз и буквите, 2. клас, №7, с. 3",
+          "note": "The СБНУ grade 2 paper for 2025/2026 contains no official answers or marking criteria. No separate key was found in the organizer’s archive."
+        },
+        {
+          "position": "8",
+          "status": "published",
+          "problemId": "AB-2026-2-08",
+          "question": "Аз и буквите, 2. клас, №8, с. 3",
+          "note": "The СБНУ grade 2 paper for 2025/2026 contains no official answers or marking criteria. No separate key was found in the organizer’s archive."
+        },
+        {
+          "position": "9",
+          "status": "published",
+          "problemId": "AB-2026-2-09",
+          "question": "Аз и буквите, 2. клас, №9, с. 3",
+          "note": "The СБНУ grade 2 paper for 2025/2026 contains no official answers or marking criteria. No separate key was found in the organizer’s archive."
+        },
+        {
+          "position": "10",
+          "status": "published",
+          "problemId": "AB-2026-2-10",
+          "question": "Аз и буквите, 2. клас, №10, с. 4",
+          "note": "The СБНУ grade 2 paper for 2025/2026 contains no official answers or marking criteria. No separate key was found in the organizer’s archive."
+        },
+        {
+          "position": "11",
+          "status": "published",
+          "problemId": "AB-2026-2-11",
+          "question": "Аз и буквите, 2. клас, №11, с. 4",
+          "note": "The СБНУ grade 2 paper for 2025/2026 contains no official answers or marking criteria. No separate key was found in the organizer’s archive."
+        },
+        {
+          "position": "12",
+          "status": "published",
+          "problemId": "AB-2026-2-12",
+          "question": "Аз и буквите, 2. клас, №12, с. 4",
+          "note": "The СБНУ grade 2 paper for 2025/2026 contains no official answers or marking criteria. No separate key was found in the organizer’s archive."
+        },
+        {
+          "position": "13",
+          "status": "published",
+          "problemId": "AB-2026-2-13",
+          "question": "Аз и буквите, 2. клас, №13, с. 4",
+          "note": "The СБНУ grade 2 paper for 2025/2026 contains no official answers or marking criteria. No separate key was found in the organizer’s archive."
+        }
+      ]
+    },
+    {
+      "id": "AB-2026-MAIN-3",
+      "year": 2026,
+      "roundCode": "MAIN",
+      "collectionIds": [
+        3
+      ],
+      "period": {
+        "year": 2026,
+        "month": 3
+      },
+      "dateLabel": "03/2026 г.",
+      "title": "Аз и буквите – 3. клас",
+      "credit": "Сдружение на българските начални учители",
+      "note": "The paper prints only the month and year. The СБНУ grade 3 paper for 2025/2026 contains no official answers or marking criteria. No separate key was found in the organizer’s archive.",
+      "documentIds": [
+        "fa47c5cbc163e0fd2855ba73f103f1ea3751ae5086c9e044e9a97484c61950da"
+      ],
+      "urls": [
+        "https://www.sbnu.org/wp-content/uploads/2026/06/3.-Az-i-bukvite-2026-copy.pdf"
+      ],
+      "positions": [
+        {
+          "position": "1",
+          "status": "published",
+          "problemId": "AB-2026-3-01",
+          "question": "Аз и буквите, 3. клас, №1, с. 1",
+          "note": "The СБНУ grade 3 paper for 2025/2026 contains no official answers or marking criteria. No separate key was found in the organizer’s archive."
+        },
+        {
+          "position": "2",
+          "status": "published",
+          "problemId": "AB-2026-3-02",
+          "question": "Аз и буквите, 3. клас, №2, с. 1",
+          "note": "The СБНУ grade 3 paper for 2025/2026 contains no official answers or marking criteria. No separate key was found in the organizer’s archive."
+        },
+        {
+          "position": "3",
+          "status": "published",
+          "problemId": "AB-2026-3-03",
+          "question": "Аз и буквите, 3. клас, №3, с. 1",
+          "note": "The СБНУ grade 3 paper for 2025/2026 contains no official answers or marking criteria. No separate key was found in the organizer’s archive."
+        },
+        {
+          "position": "4",
+          "status": "published",
+          "problemId": "AB-2026-3-04",
+          "question": "Аз и буквите, 3. клас, №4, с. 2",
+          "note": "The СБНУ grade 3 paper for 2025/2026 contains no official answers or marking criteria. No separate key was found in the organizer’s archive."
+        },
+        {
+          "position": "5",
+          "status": "published",
+          "problemId": "AB-2026-3-05",
+          "question": "Аз и буквите, 3. клас, №5, с. 2",
+          "note": "The СБНУ grade 3 paper for 2025/2026 contains no official answers or marking criteria. No separate key was found in the organizer’s archive."
+        },
+        {
+          "position": "6",
+          "status": "published",
+          "problemId": "AB-2026-3-06",
+          "question": "Аз и буквите, 3. клас, №6, с. 2",
+          "note": "The СБНУ grade 3 paper for 2025/2026 contains no official answers or marking criteria. No separate key was found in the organizer’s archive."
+        },
+        {
+          "position": "7",
+          "status": "published",
+          "problemId": "AB-2026-3-07",
+          "question": "Аз и буквите, 3. клас, №7, с. 2",
+          "note": "The СБНУ grade 3 paper for 2025/2026 contains no official answers or marking criteria. No separate key was found in the organizer’s archive."
+        },
+        {
+          "position": "8",
+          "status": "published",
+          "problemId": "AB-2026-3-08",
+          "question": "Аз и буквите, 3. клас, №8, с. 3",
+          "note": "The СБНУ grade 3 paper for 2025/2026 contains no official answers or marking criteria. No separate key was found in the organizer’s archive."
+        },
+        {
+          "position": "9",
+          "status": "published",
+          "problemId": "AB-2026-3-09",
+          "question": "Аз и буквите, 3. клас, №9, с. 3",
+          "note": "The СБНУ grade 3 paper for 2025/2026 contains no official answers or marking criteria. No separate key was found in the organizer’s archive."
+        },
+        {
+          "position": "10",
+          "status": "published",
+          "problemId": "AB-2026-3-10",
+          "question": "Аз и буквите, 3. клас, №10, с. 3",
+          "note": "The СБНУ grade 3 paper for 2025/2026 contains no official answers or marking criteria. No separate key was found in the organizer’s archive."
+        },
+        {
+          "position": "11",
+          "status": "published",
+          "problemId": "AB-2026-3-11",
+          "question": "Аз и буквите, 3. клас, №11, с. 4",
+          "note": "The СБНУ grade 3 paper for 2025/2026 contains no official answers or marking criteria. No separate key was found in the organizer’s archive."
+        },
+        {
+          "position": "12",
+          "status": "published",
+          "problemId": "AB-2026-3-12",
+          "question": "Аз и буквите, 3. клас, №12, с. 4",
+          "note": "The СБНУ grade 3 paper for 2025/2026 contains no official answers or marking criteria. No separate key was found in the organizer’s archive."
+        },
+        {
+          "position": "13",
+          "status": "published",
+          "problemId": "AB-2026-3-13",
+          "question": "Аз и буквите, 3. клас, №13, с. 4",
+          "note": "The СБНУ grade 3 paper for 2025/2026 contains no official answers or marking criteria. No separate key was found in the organizer’s archive."
+        }
+      ]
+    },
+    {
+      "id": "AB-2026-MAIN-4",
+      "year": 2026,
+      "roundCode": "MAIN",
+      "collectionIds": [
+        4
+      ],
+      "period": {
+        "year": 2026,
+        "month": 3
+      },
+      "dateLabel": "03/2026 г.",
+      "title": "Аз и буквите – 4. клас",
+      "credit": "Сдружение на българските начални учители",
+      "note": "The paper prints only the month and year. The СБНУ grade 4 paper for 2025/2026 contains no official answers or marking criteria. No separate key was found in the organizer’s archive.",
+      "documentIds": [
+        "ed83a859adcb76c162396afc308c84f5a758208593dd76ac9edbe25755b92d3e"
+      ],
+      "urls": [
+        "https://www.sbnu.org/wp-content/uploads/2026/06/4.-Az-i-bukvite-2026-copy.pdf"
+      ],
+      "positions": [
+        {
+          "position": "1",
+          "status": "published",
+          "problemId": "AB-2026-4-01",
+          "question": "Аз и буквите, 4. клас, №1, с. 1",
+          "note": "The СБНУ grade 4 paper for 2025/2026 contains no official answers or marking criteria. No separate key was found in the organizer’s archive."
+        },
+        {
+          "position": "2",
+          "status": "published",
+          "problemId": "AB-2026-4-02",
+          "question": "Аз и буквите, 4. клас, №2, с. 1",
+          "note": "The СБНУ grade 4 paper for 2025/2026 contains no official answers or marking criteria. No separate key was found in the organizer’s archive."
+        },
+        {
+          "position": "3",
+          "status": "published",
+          "problemId": "AB-2026-4-03",
+          "question": "Аз и буквите, 4. клас, №3, с. 1",
+          "note": "The СБНУ grade 4 paper for 2025/2026 contains no official answers or marking criteria. No separate key was found in the organizer’s archive."
+        },
+        {
+          "position": "4",
+          "status": "published",
+          "problemId": "AB-2026-4-04",
+          "question": "Аз и буквите, 4. клас, №4, с. 2",
+          "note": "The СБНУ grade 4 paper for 2025/2026 contains no official answers or marking criteria. No separate key was found in the organizer’s archive."
+        },
+        {
+          "position": "5",
+          "status": "published",
+          "problemId": "AB-2026-4-05",
+          "question": "Аз и буквите, 4. клас, №5, с. 2",
+          "note": "The СБНУ grade 4 paper for 2025/2026 contains no official answers or marking criteria. No separate key was found in the organizer’s archive."
+        },
+        {
+          "position": "6",
+          "status": "published",
+          "problemId": "AB-2026-4-06",
+          "question": "Аз и буквите, 4. клас, №6, с. 2",
+          "note": "The СБНУ grade 4 paper for 2025/2026 contains no official answers or marking criteria. No separate key was found in the organizer’s archive."
+        },
+        {
+          "position": "7",
+          "status": "published",
+          "problemId": "AB-2026-4-07",
+          "question": "Аз и буквите, 4. клас, №7, с. 3",
+          "note": "The СБНУ grade 4 paper for 2025/2026 contains no official answers or marking criteria. No separate key was found in the organizer’s archive."
+        },
+        {
+          "position": "8",
+          "status": "published",
+          "problemId": "AB-2026-4-08",
+          "question": "Аз и буквите, 4. клас, №8, с. 3",
+          "note": "The СБНУ grade 4 paper for 2025/2026 contains no official answers or marking criteria. No separate key was found in the organizer’s archive."
+        },
+        {
+          "position": "9",
+          "status": "published",
+          "problemId": "AB-2026-4-09",
+          "question": "Аз и буквите, 4. клас, №9, с. 4",
+          "note": "The СБНУ grade 4 paper for 2025/2026 contains no official answers or marking criteria. No separate key was found in the organizer’s archive."
+        },
+        {
+          "position": "10",
+          "status": "published",
+          "problemId": "AB-2026-4-10",
+          "question": "Аз и буквите, 4. клас, №10, с. 4",
+          "note": "The СБНУ grade 4 paper for 2025/2026 contains no official answers or marking criteria. No separate key was found in the organizer’s archive."
+        },
+        {
+          "position": "11",
+          "status": "published",
+          "problemId": "AB-2026-4-11",
+          "question": "Аз и буквите, 4. клас, №11, с. 4",
+          "note": "The СБНУ grade 4 paper for 2025/2026 contains no official answers or marking criteria. No separate key was found in the organizer’s archive."
+        },
+        {
+          "position": "12",
+          "status": "published",
+          "problemId": "AB-2026-4-12",
+          "question": "Аз и буквите, 4. клас, №12, с. 4",
+          "note": "The СБНУ grade 4 paper for 2025/2026 contains no official answers or marking criteria. No separate key was found in the organizer’s archive."
+        },
+        {
+          "position": "13",
+          "status": "duplicate",
+          "problemId": "AB-2023-4-11",
+          "question": "Аз и буквите, 4. клас, №13, с. 4",
+          "note": "The СБНУ grade 4 paper for 2025/2026 contains no official answers or marking criteria. No separate key was found in the organizer’s archive."
+        }
+      ]
     }
   ]
 }

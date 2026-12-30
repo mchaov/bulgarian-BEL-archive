@@ -4,16 +4,113 @@
 
 Generated from the Bulgarian language and literature catalogs and research records. Run npm run report after review.
 
-The [paper registers](../sources/papers/) identify 0 unpublished positions and 1 paper without confirmed numbering. Closed investigations remain documented.
+The [paper registers](../sources/papers/) identify 4 unpublished positions and 0 papers without confirmed numbering. Closed investigations remain documented.
 
-The [review queue](tracking.json) contains 1 paper and 0 known positions. The registers also list 0 of these positions. See [gaps by status](COVERAGE.md#register-and-queue-gaps) and [active totals](LEDGER.md#where-you-can-help).
+The [review queue](tracking.json) contains 4 papers and 4 known positions. The registers also list 4 of these positions. See [gaps by status](COVERAGE.md#register-and-queue-gaps) and [active totals](LEDGER.md#where-you-can-help).
 
 ## Published questions needing review
 
-Please check **476 published positions** for a correction or official grading evidence. These positions are separate from unpublished gaps. Select the paper ID to inspect its edition.
+Please check **1,156 published positions** for a correction or official grading evidence. These positions are separate from unpublished gaps. Select the paper ID to inspect its edition.
 
 | Paper | Position | Evidence needed |
 | --- | --- | --- |
+| [AB-2022-MAIN-1](../compiled/AB/2022.json) | 1 | Unavailable — The СБНУ grade 1 paper for 2021/2022 contains no official answers or marking criteria. No separate key was found in the organizer’s archive. |
+| [AB-2022-MAIN-1](../compiled/AB/2022.json) | 2 | Unavailable — The СБНУ grade 1 paper for 2021/2022 contains no official answers or marking criteria. No separate key was found in the organizer’s archive. |
+| [AB-2022-MAIN-1](../compiled/AB/2022.json) | 3 | Unavailable — The СБНУ grade 1 paper for 2021/2022 contains no official answers or marking criteria. No separate key was found in the organizer’s archive. |
+| [AB-2022-MAIN-1](../compiled/AB/2022.json) | 4 | Unavailable — The СБНУ grade 1 paper for 2021/2022 contains no official answers or marking criteria. No separate key was found in the organizer’s archive. |
+| [AB-2022-MAIN-1](../compiled/AB/2022.json) | 5 | Unavailable — The СБНУ grade 1 paper for 2021/2022 contains no official answers or marking criteria. No separate key was found in the organizer’s archive. |
+| [AB-2022-MAIN-1](../compiled/AB/2022.json) | 6 | Unavailable — The СБНУ grade 1 paper for 2021/2022 contains no official answers or marking criteria. No separate key was found in the organizer’s archive. |
+| [AB-2022-MAIN-1](../compiled/AB/2022.json) | 7 | Unavailable — The СБНУ grade 1 paper for 2021/2022 contains no official answers or marking criteria. No separate key was found in the organizer’s archive. |
+| [AB-2022-MAIN-1](../compiled/AB/2022.json) | 8 | Unavailable — The СБНУ grade 1 paper for 2021/2022 contains no official answers or marking criteria. No separate key was found in the organizer’s archive. |
+| [AB-2022-MAIN-1](../compiled/AB/2022.json) | 9 | Unavailable — The СБНУ grade 1 paper for 2021/2022 contains no official answers or marking criteria. No separate key was found in the organizer’s archive. |
+| [AB-2022-MAIN-1](../compiled/AB/2022.json) | 10 | Unavailable — The СБНУ grade 1 paper for 2021/2022 contains no official answers or marking criteria. No separate key was found in the organizer’s archive. |
+| [AB-2022-MAIN-1](../compiled/AB/2022.json) | 11 | Unavailable — The СБНУ grade 1 paper for 2021/2022 contains no official answers or marking criteria. No separate key was found in the organizer’s archive. |
+| [AB-2022-MAIN-1](../compiled/AB/2022.json) | 12 | Unavailable — The СБНУ grade 1 paper for 2021/2022 contains no official answers or marking criteria. No separate key was found in the organizer’s archive. |
+| [AB-2022-MAIN-2](../compiled/AB/2022.json) | 1 | Unavailable — The СБНУ grade 2 paper for 2021/2022 contains no official answers or marking criteria. No separate key was found in the organizer’s archive. |
+| [AB-2022-MAIN-2](../compiled/AB/2022.json) | 2 | Unavailable — The СБНУ grade 2 paper for 2021/2022 contains no official answers or marking criteria. No separate key was found in the organizer’s archive. |
+| [AB-2022-MAIN-2](../compiled/AB/2022.json) | 3 | Unavailable — The СБНУ grade 2 paper for 2021/2022 contains no official answers or marking criteria. No separate key was found in the organizer’s archive. |
+| [AB-2022-MAIN-2](../compiled/AB/2022.json) | 4 | Unavailable — The СБНУ grade 2 paper for 2021/2022 contains no official answers or marking criteria. No separate key was found in the organizer’s archive. |
+| [AB-2022-MAIN-2](../compiled/AB/2022.json) | 5 | Unavailable — The СБНУ grade 2 paper for 2021/2022 contains no official answers or marking criteria. No separate key was found in the organizer’s archive. |
+| [AB-2022-MAIN-2](../compiled/AB/2022.json) | 6 | Unavailable — The СБНУ grade 2 paper for 2021/2022 contains no official answers or marking criteria. No separate key was found in the organizer’s archive. |
+| [AB-2022-MAIN-2](../compiled/AB/2022.json) | 7 | Unavailable — The СБНУ grade 2 paper for 2021/2022 contains no official answers or marking criteria. No separate key was found in the organizer’s archive. |
+| [AB-2022-MAIN-2](../compiled/AB/2022.json) | 8 | Unavailable — The СБНУ grade 2 paper for 2021/2022 contains no official answers or marking criteria. No separate key was found in the organizer’s archive. |
+| [AB-2022-MAIN-2](../compiled/AB/2022.json) | 9 | Unavailable — The СБНУ grade 2 paper for 2021/2022 contains no official answers or marking criteria. No separate key was found in the organizer’s archive. |
+| [AB-2022-MAIN-2](../compiled/AB/2022.json) | 10 | Unavailable — The СБНУ grade 2 paper for 2021/2022 contains no official answers or marking criteria. No separate key was found in the organizer’s archive. |
+| [AB-2022-MAIN-2](../compiled/AB/2022.json) | 11 | Unavailable — The СБНУ grade 2 paper for 2021/2022 contains no official answers or marking criteria. No separate key was found in the organizer’s archive. |
+| [AB-2022-MAIN-3](../compiled/AB/2022.json) | 1 | Unavailable — The СБНУ grade 3 paper for 2021/2022 contains no official answers or marking criteria. No separate key was found in the organizer’s archive. |
+| [AB-2022-MAIN-3](../compiled/AB/2022.json) | 2 | Unavailable — The СБНУ grade 3 paper for 2021/2022 contains no official answers or marking criteria. No separate key was found in the organizer’s archive. |
+| [AB-2022-MAIN-3](../compiled/AB/2022.json) | 3 | Unavailable — The СБНУ grade 3 paper for 2021/2022 contains no official answers or marking criteria. No separate key was found in the organizer’s archive. |
+| [AB-2022-MAIN-3](../compiled/AB/2022.json) | 4 | Unavailable — The СБНУ grade 3 paper for 2021/2022 contains no official answers or marking criteria. No separate key was found in the organizer’s archive. |
+| [AB-2022-MAIN-3](../compiled/AB/2022.json) | 5 | Unavailable — The СБНУ grade 3 paper for 2021/2022 contains no official answers or marking criteria. No separate key was found in the organizer’s archive. |
+| [AB-2022-MAIN-3](../compiled/AB/2022.json) | 6 | Unavailable — The СБНУ grade 3 paper for 2021/2022 contains no official answers or marking criteria. No separate key was found in the organizer’s archive. |
+| [AB-2022-MAIN-3](../compiled/AB/2022.json) | 7 | Unavailable — The СБНУ grade 3 paper for 2021/2022 contains no official answers or marking criteria. No separate key was found in the organizer’s archive. |
+| [AB-2022-MAIN-3](../compiled/AB/2022.json) | 8 | Unavailable — The СБНУ grade 3 paper for 2021/2022 contains no official answers or marking criteria. No separate key was found in the organizer’s archive. |
+| [AB-2022-MAIN-3](../compiled/AB/2022.json) | 9 | Unavailable — The СБНУ grade 3 paper for 2021/2022 contains no official answers or marking criteria. No separate key was found in the organizer’s archive. |
+| [AB-2022-MAIN-3](../compiled/AB/2022.json) | 10 | Unavailable — The СБНУ grade 3 paper for 2021/2022 contains no official answers or marking criteria. No separate key was found in the organizer’s archive. |
+| [AB-2022-MAIN-3](../compiled/AB/2022.json) | 11 | Unavailable — The СБНУ grade 3 paper for 2021/2022 contains no official answers or marking criteria. No separate key was found in the organizer’s archive. |
+| [AB-2022-MAIN-3](../compiled/AB/2022.json) | 12 | Unavailable — The СБНУ grade 3 paper for 2021/2022 contains no official answers or marking criteria. No separate key was found in the organizer’s archive. |
+| [AB-2022-MAIN-3](../compiled/AB/2022.json) | 13 | Unavailable — The СБНУ grade 3 paper for 2021/2022 contains no official answers or marking criteria. No separate key was found in the organizer’s archive. |
+| [AB-2022-MAIN-3](../compiled/AB/2022.json) | 14 | Unavailable — The СБНУ grade 3 paper for 2021/2022 contains no official answers or marking criteria. No separate key was found in the organizer’s archive. |
+| [AB-2022-MAIN-4](../compiled/AB/2022.json) | 1 | Unavailable — The СБНУ grade 4 paper for 2021/2022 contains no official answers or marking criteria. No separate key was found in the organizer’s archive. |
+| [AB-2022-MAIN-4](../compiled/AB/2022.json) | 2 | Unavailable — The СБНУ grade 4 paper for 2021/2022 contains no official answers or marking criteria. No separate key was found in the organizer’s archive. |
+| [AB-2022-MAIN-4](../compiled/AB/2022.json) | 3 | Unavailable — The СБНУ grade 4 paper for 2021/2022 contains no official answers or marking criteria. No separate key was found in the organizer’s archive. |
+| [AB-2022-MAIN-4](../compiled/AB/2022.json) | 4 | Unavailable — The СБНУ grade 4 paper for 2021/2022 contains no official answers or marking criteria. No separate key was found in the organizer’s archive. |
+| [AB-2022-MAIN-4](../compiled/AB/2022.json) | 5 | Unavailable — The СБНУ grade 4 paper for 2021/2022 contains no official answers or marking criteria. No separate key was found in the organizer’s archive. |
+| [AB-2022-MAIN-4](../compiled/AB/2022.json) | 6 | Unavailable — The СБНУ grade 4 paper for 2021/2022 contains no official answers or marking criteria. No separate key was found in the organizer’s archive. |
+| [AB-2022-MAIN-4](../compiled/AB/2022.json) | 7 | Unavailable — The СБНУ grade 4 paper for 2021/2022 contains no official answers or marking criteria. No separate key was found in the organizer’s archive. |
+| [AB-2022-MAIN-4](../compiled/AB/2022.json) | 8 | Unavailable — The СБНУ grade 4 paper for 2021/2022 contains no official answers or marking criteria. No separate key was found in the organizer’s archive. |
+| [AB-2022-MAIN-4](../compiled/AB/2022.json) | 9 | Unavailable — The СБНУ grade 4 paper for 2021/2022 contains no official answers or marking criteria. No separate key was found in the organizer’s archive. |
+| [AB-2022-MAIN-4](../compiled/AB/2022.json) | 10 | Unavailable — The СБНУ grade 4 paper for 2021/2022 contains no official answers or marking criteria. No separate key was found in the organizer’s archive. |
+| [AB-2022-MAIN-4](../compiled/AB/2022.json) | 11 | Unavailable — The СБНУ grade 4 paper for 2021/2022 contains no official answers or marking criteria. No separate key was found in the organizer’s archive. |
+| [AB-2022-MAIN-4](../compiled/AB/2022.json) | 12 | Unavailable — The СБНУ grade 4 paper for 2021/2022 contains no official answers or marking criteria. No separate key was found in the organizer’s archive. |
+| [AB-2022-MAIN-4](../compiled/AB/2022.json) | 13 | Unavailable — The СБНУ grade 4 paper for 2021/2022 contains no official answers or marking criteria. No separate key was found in the organizer’s archive. |
+| [AB-2022-MAIN-4](../compiled/AB/2022.json) | 14 | Unavailable — The СБНУ grade 4 paper for 2021/2022 contains no official answers or marking criteria. No separate key was found in the organizer’s archive. |
+| [AB-2023-MAIN-1](../compiled/AB/2023.json) | 1 | Unavailable — The СБНУ grade 1 paper for 2022/2023 contains no official answers or marking criteria. No separate key was found in the organizer’s archive. |
+| [AB-2023-MAIN-1](../compiled/AB/2023.json) | 2 | Unavailable — The СБНУ grade 1 paper for 2022/2023 contains no official answers or marking criteria. No separate key was found in the organizer’s archive. |
+| [AB-2023-MAIN-1](../compiled/AB/2023.json) | 3 | Unavailable — The СБНУ grade 1 paper for 2022/2023 contains no official answers or marking criteria. No separate key was found in the organizer’s archive. |
+| [AB-2023-MAIN-1](../compiled/AB/2023.json) | 4 | Unavailable — The СБНУ grade 1 paper for 2022/2023 contains no official answers or marking criteria. No separate key was found in the organizer’s archive. |
+| [AB-2023-MAIN-1](../compiled/AB/2023.json) | 5 | Unavailable — The СБНУ grade 1 paper for 2022/2023 contains no official answers or marking criteria. No separate key was found in the organizer’s archive. |
+| [AB-2023-MAIN-1](../compiled/AB/2023.json) | 6 | Unavailable — The СБНУ grade 1 paper for 2022/2023 contains no official answers or marking criteria. No separate key was found in the organizer’s archive. |
+| [AB-2023-MAIN-1](../compiled/AB/2023.json) | 7 | Unavailable — The СБНУ grade 1 paper for 2022/2023 contains no official answers or marking criteria. No separate key was found in the organizer’s archive. |
+| [AB-2023-MAIN-1](../compiled/AB/2023.json) | 8 | Unavailable — The СБНУ grade 1 paper for 2022/2023 contains no official answers or marking criteria. No separate key was found in the organizer’s archive. |
+| [AB-2023-MAIN-1](../compiled/AB/2023.json) | 9 | Unavailable — The СБНУ grade 1 paper for 2022/2023 contains no official answers or marking criteria. No separate key was found in the organizer’s archive. |
+| [AB-2023-MAIN-1](../compiled/AB/2023.json) | 10 | Unavailable — The СБНУ grade 1 paper for 2022/2023 contains no official answers or marking criteria. No separate key was found in the organizer’s archive. |
+| [AB-2023-MAIN-2](../compiled/AB/2023.json) | 1 | Unavailable — The СБНУ grade 2 paper for 2022/2023 contains no official answers or marking criteria. No separate key was found in the organizer’s archive. |
+| [AB-2023-MAIN-2](../compiled/AB/2023.json) | 2 | Unavailable — The СБНУ grade 2 paper for 2022/2023 contains no official answers or marking criteria. No separate key was found in the organizer’s archive. |
+| [AB-2023-MAIN-2](../compiled/AB/2023.json) | 3 | Unavailable — The СБНУ grade 2 paper for 2022/2023 contains no official answers or marking criteria. No separate key was found in the organizer’s archive. |
+| [AB-2023-MAIN-2](../compiled/AB/2023.json) | 4 | Unavailable — The СБНУ grade 2 paper for 2022/2023 contains no official answers or marking criteria. No separate key was found in the organizer’s archive. |
+| [AB-2023-MAIN-2](../compiled/AB/2023.json) | 5 | Unavailable — The СБНУ grade 2 paper for 2022/2023 contains no official answers or marking criteria. No separate key was found in the organizer’s archive. |
+| [AB-2023-MAIN-2](../compiled/AB/2023.json) | 6 | Unavailable — The СБНУ grade 2 paper for 2022/2023 contains no official answers or marking criteria. No separate key was found in the organizer’s archive. |
+| [AB-2023-MAIN-2](../compiled/AB/2023.json) | 7 | Unavailable — The СБНУ grade 2 paper for 2022/2023 contains no official answers or marking criteria. No separate key was found in the organizer’s archive. |
+| [AB-2023-MAIN-2](../compiled/AB/2023.json) | 8 | Unavailable — The СБНУ grade 2 paper for 2022/2023 contains no official answers or marking criteria. No separate key was found in the organizer’s archive. |
+| [AB-2023-MAIN-2](../compiled/AB/2023.json) | 9 | Unavailable — The СБНУ grade 2 paper for 2022/2023 contains no official answers or marking criteria. No separate key was found in the organizer’s archive. |
+| [AB-2023-MAIN-2](../compiled/AB/2023.json) | 10 | Unavailable — The СБНУ grade 2 paper for 2022/2023 contains no official answers or marking criteria. No separate key was found in the organizer’s archive. |
+| [AB-2023-MAIN-2](../compiled/AB/2023.json) | 11 | Unavailable — The СБНУ grade 2 paper for 2022/2023 contains no official answers or marking criteria. No separate key was found in the organizer’s archive. |
+| [AB-2023-MAIN-3](../compiled/AB/2023.json) | 1 | Unavailable — The СБНУ grade 3 paper for 2022/2023 contains no official answers or marking criteria. No separate key was found in the organizer’s archive. |
+| [AB-2023-MAIN-3](../compiled/AB/2023.json) | 2 | Unavailable — The СБНУ grade 3 paper for 2022/2023 contains no official answers or marking criteria. No separate key was found in the organizer’s archive. |
+| [AB-2023-MAIN-3](../compiled/AB/2023.json) | 3 | Unavailable — The СБНУ grade 3 paper for 2022/2023 contains no official answers or marking criteria. No separate key was found in the organizer’s archive. |
+| [AB-2023-MAIN-3](../compiled/AB/2023.json) | 4 | Unavailable — The СБНУ grade 3 paper for 2022/2023 contains no official answers or marking criteria. No separate key was found in the organizer’s archive. |
+| [AB-2023-MAIN-3](../compiled/AB/2023.json) | 5 | Unavailable — The СБНУ grade 3 paper for 2022/2023 contains no official answers or marking criteria. No separate key was found in the organizer’s archive. |
+| [AB-2023-MAIN-3](../compiled/AB/2023.json) | 6 | Unavailable — The СБНУ grade 3 paper for 2022/2023 contains no official answers or marking criteria. No separate key was found in the organizer’s archive. |
+| [AB-2023-MAIN-3](../compiled/AB/2023.json) | 7 | Unavailable — The СБНУ grade 3 paper for 2022/2023 contains no official answers or marking criteria. No separate key was found in the organizer’s archive. |
+| [AB-2023-MAIN-3](../compiled/AB/2023.json) | 8 | Unavailable — The СБНУ grade 3 paper for 2022/2023 contains no official answers or marking criteria. No separate key was found in the organizer’s archive. |
+| [AB-2023-MAIN-3](../compiled/AB/2023.json) | 9 | Unavailable — The СБНУ grade 3 paper for 2022/2023 contains no official answers or marking criteria. No separate key was found in the organizer’s archive. |
+| [AB-2023-MAIN-3](../compiled/AB/2023.json) | 10 | Unavailable — The СБНУ grade 3 paper for 2022/2023 contains no official answers or marking criteria. No separate key was found in the organizer’s archive. |
+| [AB-2023-MAIN-3](../compiled/AB/2023.json) | 11 | Unavailable — The СБНУ grade 3 paper for 2022/2023 contains no official answers or marking criteria. No separate key was found in the organizer’s archive. |
+| [AB-2023-MAIN-3](../compiled/AB/2023.json) | 12 | Unavailable — The СБНУ grade 3 paper for 2022/2023 contains no official answers or marking criteria. No separate key was found in the organizer’s archive. |
+| [AB-2023-MAIN-4](../compiled/AB/2023.json) | 1 | Unavailable — The СБНУ grade 4 paper for 2022/2023 contains no official answers or marking criteria. No separate key was found in the organizer’s archive. |
+| [AB-2023-MAIN-4](../compiled/AB/2023.json) | 2 | Unavailable — The СБНУ grade 4 paper for 2022/2023 contains no official answers or marking criteria. No separate key was found in the organizer’s archive. |
+| [AB-2023-MAIN-4](../compiled/AB/2023.json) | 3 | Unavailable — The СБНУ grade 4 paper for 2022/2023 contains no official answers or marking criteria. No separate key was found in the organizer’s archive. |
+| [AB-2023-MAIN-4](../compiled/AB/2023.json) | 4 | Unavailable — The СБНУ grade 4 paper for 2022/2023 contains no official answers or marking criteria. No separate key was found in the organizer’s archive. |
+| [AB-2023-MAIN-4](../compiled/AB/2023.json) | 5 | Unavailable — The СБНУ grade 4 paper for 2022/2023 contains no official answers or marking criteria. No separate key was found in the organizer’s archive. |
+| [AB-2023-MAIN-4](../compiled/AB/2023.json) | 6 | Unavailable — The СБНУ grade 4 paper for 2022/2023 contains no official answers or marking criteria. No separate key was found in the organizer’s archive. |
+| [AB-2023-MAIN-4](../compiled/AB/2023.json) | 7 | Unavailable — The СБНУ grade 4 paper for 2022/2023 contains no official answers or marking criteria. No separate key was found in the organizer’s archive. |
+| [AB-2023-MAIN-4](../compiled/AB/2023.json) | 8 | Unavailable — The СБНУ grade 4 paper for 2022/2023 contains no official answers or marking criteria. No separate key was found in the organizer’s archive. |
+| [AB-2023-MAIN-4](../compiled/AB/2023.json) | 9 | Unavailable — The СБНУ grade 4 paper for 2022/2023 contains no official answers or marking criteria. No separate key was found in the organizer’s archive. |
+| [AB-2023-MAIN-4](../compiled/AB/2023.json) | 10 | Unavailable — The СБНУ grade 4 paper for 2022/2023 contains no official answers or marking criteria. No separate key was found in the organizer’s archive. |
+| [AB-2023-MAIN-4](../compiled/AB/2023.json) | 11 | Unavailable — The СБНУ grade 4 paper for 2022/2023 contains no official answers or marking criteria. No separate key was found in the organizer’s archive. |
+| [AB-2023-MAIN-4](../compiled/AB/2023.json) | 12 | Unavailable — The СБНУ grade 4 paper for 2022/2023 contains no official answers or marking criteria. No separate key was found in the organizer’s archive. |
+| [AB-2023-MAIN-4](../compiled/AB/2023.json) | 13 | Unavailable — The СБНУ grade 4 paper for 2022/2023 contains no official answers or marking criteria. No separate key was found in the organizer’s archive. |
 | [AB-2024-MAIN-3](../compiled/AB/2024.json) | 1 | Unavailable — No official answer or marking criteria were found for the March 2024 grade 3 paper. The СБНУ PDF contains only the questions. |
 | [AB-2024-MAIN-3](../compiled/AB/2024.json) | 2 | Unavailable — No official answer or marking criteria were found for the March 2024 grade 3 paper. The СБНУ PDF contains only the questions. |
 | [AB-2024-MAIN-3](../compiled/AB/2024.json) | 3 | Unavailable — No official answer or marking criteria were found for the March 2024 grade 3 paper. The СБНУ PDF contains only the questions. |
@@ -26,6 +123,39 @@ Please check **476 published positions** for a correction or official grading ev
 | [AB-2024-MAIN-3](../compiled/AB/2024.json) | 10 | Unavailable — No official answer or marking criteria were found for the March 2024 grade 3 paper. The СБНУ PDF contains only the questions. |
 | [AB-2024-MAIN-3](../compiled/AB/2024.json) | 11 | Unavailable — No official answer or marking criteria were found for the March 2024 grade 3 paper. The СБНУ PDF contains only the questions. |
 | [AB-2024-MAIN-3](../compiled/AB/2024.json) | 12 | Unavailable — No official answer or marking criteria were found for the March 2024 grade 3 paper. The СБНУ PDF contains only the questions. |
+| [AB-2024-MAIN-1](../compiled/AB/2024.json) | 1 | Unavailable — The СБНУ grade 1 paper for 2023/2024 contains no official answers or marking criteria. No separate key was found in the organizer’s archive. |
+| [AB-2024-MAIN-1](../compiled/AB/2024.json) | 2 | Unavailable — The СБНУ grade 1 paper for 2023/2024 contains no official answers or marking criteria. No separate key was found in the organizer’s archive. |
+| [AB-2024-MAIN-1](../compiled/AB/2024.json) | 3 | Unavailable — The СБНУ grade 1 paper for 2023/2024 contains no official answers or marking criteria. No separate key was found in the organizer’s archive. |
+| [AB-2024-MAIN-1](../compiled/AB/2024.json) | 4 | Unavailable — The СБНУ grade 1 paper for 2023/2024 contains no official answers or marking criteria. No separate key was found in the organizer’s archive. |
+| [AB-2024-MAIN-1](../compiled/AB/2024.json) | 5 | Unavailable — The СБНУ grade 1 paper for 2023/2024 contains no official answers or marking criteria. No separate key was found in the organizer’s archive. |
+| [AB-2024-MAIN-1](../compiled/AB/2024.json) | 6 | Unavailable — The СБНУ grade 1 paper for 2023/2024 contains no official answers or marking criteria. No separate key was found in the organizer’s archive. |
+| [AB-2024-MAIN-1](../compiled/AB/2024.json) | 7 | Unavailable — The СБНУ grade 1 paper for 2023/2024 contains no official answers or marking criteria. No separate key was found in the organizer’s archive. |
+| [AB-2024-MAIN-1](../compiled/AB/2024.json) | 8 | Unavailable — The СБНУ grade 1 paper for 2023/2024 contains no official answers or marking criteria. No separate key was found in the organizer’s archive. |
+| [AB-2024-MAIN-1](../compiled/AB/2024.json) | 9 | Unavailable — The СБНУ grade 1 paper for 2023/2024 contains no official answers or marking criteria. No separate key was found in the organizer’s archive. |
+| [AB-2024-MAIN-1](../compiled/AB/2024.json) | 10 | Unavailable — The СБНУ grade 1 paper for 2023/2024 contains no official answers or marking criteria. No separate key was found in the organizer’s archive. |
+| [AB-2024-MAIN-2](../compiled/AB/2024.json) | 1 | Unavailable — The СБНУ grade 2 paper for 2023/2024 contains no official answers or marking criteria. No separate key was found in the organizer’s archive. |
+| [AB-2024-MAIN-2](../compiled/AB/2024.json) | 2 | Unavailable — The СБНУ grade 2 paper for 2023/2024 contains no official answers or marking criteria. No separate key was found in the organizer’s archive. |
+| [AB-2024-MAIN-2](../compiled/AB/2024.json) | 3 | Unavailable — The СБНУ grade 2 paper for 2023/2024 contains no official answers or marking criteria. No separate key was found in the organizer’s archive. |
+| [AB-2024-MAIN-2](../compiled/AB/2024.json) | 4 | Unavailable — The СБНУ grade 2 paper for 2023/2024 contains no official answers or marking criteria. No separate key was found in the organizer’s archive. |
+| [AB-2024-MAIN-2](../compiled/AB/2024.json) | 5 | Unavailable — The СБНУ grade 2 paper for 2023/2024 contains no official answers or marking criteria. No separate key was found in the organizer’s archive. |
+| [AB-2024-MAIN-2](../compiled/AB/2024.json) | 6 | Unavailable — The СБНУ grade 2 paper for 2023/2024 contains no official answers or marking criteria. No separate key was found in the organizer’s archive. |
+| [AB-2024-MAIN-2](../compiled/AB/2024.json) | 7 | Unavailable — The СБНУ grade 2 paper for 2023/2024 contains no official answers or marking criteria. No separate key was found in the organizer’s archive. |
+| [AB-2024-MAIN-2](../compiled/AB/2024.json) | 8 | Unavailable — The СБНУ grade 2 paper for 2023/2024 contains no official answers or marking criteria. No separate key was found in the organizer’s archive. |
+| [AB-2024-MAIN-2](../compiled/AB/2024.json) | 9 | Unavailable — The СБНУ grade 2 paper for 2023/2024 contains no official answers or marking criteria. No separate key was found in the organizer’s archive. |
+| [AB-2024-MAIN-2](../compiled/AB/2024.json) | 10 | Unavailable — The СБНУ grade 2 paper for 2023/2024 contains no official answers or marking criteria. No separate key was found in the organizer’s archive. |
+| [AB-2024-MAIN-2](../compiled/AB/2024.json) | 11 | Unavailable — The СБНУ grade 2 paper for 2023/2024 contains no official answers or marking criteria. No separate key was found in the organizer’s archive. |
+| [AB-2024-MAIN-4](../compiled/AB/2024.json) | 1 | Unavailable — The СБНУ grade 4 paper for 2023/2024 contains no official answers or marking criteria. No separate key was found in the organizer’s archive. |
+| [AB-2024-MAIN-4](../compiled/AB/2024.json) | 2 | Unavailable — The СБНУ grade 4 paper for 2023/2024 contains no official answers or marking criteria. No separate key was found in the organizer’s archive. |
+| [AB-2024-MAIN-4](../compiled/AB/2024.json) | 3 | Unavailable — The СБНУ grade 4 paper for 2023/2024 contains no official answers or marking criteria. No separate key was found in the organizer’s archive. |
+| [AB-2024-MAIN-4](../compiled/AB/2024.json) | 4 | Unavailable — The СБНУ grade 4 paper for 2023/2024 contains no official answers or marking criteria. No separate key was found in the organizer’s archive. |
+| [AB-2024-MAIN-4](../compiled/AB/2024.json) | 5 | Unavailable — The СБНУ grade 4 paper for 2023/2024 contains no official answers or marking criteria. No separate key was found in the organizer’s archive. |
+| [AB-2024-MAIN-4](../compiled/AB/2024.json) | 6 | Unavailable — The СБНУ grade 4 paper for 2023/2024 contains no official answers or marking criteria. No separate key was found in the organizer’s archive. |
+| [AB-2024-MAIN-4](../compiled/AB/2024.json) | 7 | Unavailable — The СБНУ grade 4 paper for 2023/2024 contains no official answers or marking criteria. No separate key was found in the organizer’s archive. |
+| [AB-2024-MAIN-4](../compiled/AB/2024.json) | 8 | Unavailable — The СБНУ grade 4 paper for 2023/2024 contains no official answers or marking criteria. No separate key was found in the organizer’s archive. |
+| [AB-2024-MAIN-4](../compiled/AB/2024.json) | 9 | Unavailable — The СБНУ grade 4 paper for 2023/2024 contains no official answers or marking criteria. No separate key was found in the organizer’s archive. |
+| [AB-2024-MAIN-4](../compiled/AB/2024.json) | 10 | Unavailable — The СБНУ grade 4 paper for 2023/2024 contains no official answers or marking criteria. No separate key was found in the organizer’s archive. |
+| [AB-2024-MAIN-4](../compiled/AB/2024.json) | 11 | Unavailable — The СБНУ grade 4 paper for 2023/2024 contains no official answers or marking criteria. No separate key was found in the organizer’s archive. |
+| [AB-2024-MAIN-4](../compiled/AB/2024.json) | 12 | Unavailable — The СБНУ grade 4 paper for 2023/2024 contains no official answers or marking criteria. No separate key was found in the organizer’s archive. |
 | [AB-2025-MAIN-1](../compiled/AB/2025.json) | 1 | Unavailable — No official answer or marking criteria were found for the March 2025 grade 1 paper. The СБНУ PDF contains only the questions. |
 | [AB-2025-MAIN-1](../compiled/AB/2025.json) | 2 | Unavailable — No official answer or marking criteria were found for the March 2025 grade 1 paper. The СБНУ PDF contains only the questions. |
 | [AB-2025-MAIN-1](../compiled/AB/2025.json) | 3 | Unavailable — No official answer or marking criteria were found for the March 2025 grade 1 paper. The СБНУ PDF contains only the questions. |
@@ -37,6 +167,95 @@ Please check **476 published positions** for a correction or official grading ev
 | [AB-2025-MAIN-1](../compiled/AB/2025.json) | 9 | Unavailable — No official answer or marking criteria were found for the March 2025 grade 1 paper. The СБНУ PDF contains only the questions. |
 | [AB-2025-MAIN-1](../compiled/AB/2025.json) | 10 | Unavailable — No official answer or marking criteria were found for the March 2025 grade 1 paper. The СБНУ PDF contains only the questions. |
 | [AB-2025-MAIN-1](../compiled/AB/2025.json) | 11 | Unavailable — No official answer or marking criteria were found for the March 2025 grade 1 paper. The СБНУ PDF contains only the questions. |
+| [AB-2025-MAIN-2](../compiled/AB/2025.json) | 1 | Unavailable — The СБНУ grade 2 paper for 2024/2025 contains no official answers or marking criteria. No separate key was found in the organizer’s archive. |
+| [AB-2025-MAIN-2](../compiled/AB/2025.json) | 2 | Unavailable — The СБНУ grade 2 paper for 2024/2025 contains no official answers or marking criteria. No separate key was found in the organizer’s archive. |
+| [AB-2025-MAIN-2](../compiled/AB/2025.json) | 3 | Unavailable — The СБНУ grade 2 paper for 2024/2025 contains no official answers or marking criteria. No separate key was found in the organizer’s archive. |
+| [AB-2025-MAIN-2](../compiled/AB/2025.json) | 4 | Unavailable — The СБНУ grade 2 paper for 2024/2025 contains no official answers or marking criteria. No separate key was found in the organizer’s archive. |
+| [AB-2025-MAIN-2](../compiled/AB/2025.json) | 5 | Unavailable — The СБНУ grade 2 paper for 2024/2025 contains no official answers or marking criteria. No separate key was found in the organizer’s archive. |
+| [AB-2025-MAIN-2](../compiled/AB/2025.json) | 6 | Unavailable — The СБНУ grade 2 paper for 2024/2025 contains no official answers or marking criteria. No separate key was found in the organizer’s archive. |
+| [AB-2025-MAIN-2](../compiled/AB/2025.json) | 7 | Unavailable — The СБНУ grade 2 paper for 2024/2025 contains no official answers or marking criteria. No separate key was found in the organizer’s archive. |
+| [AB-2025-MAIN-2](../compiled/AB/2025.json) | 8 | Unavailable — The СБНУ grade 2 paper for 2024/2025 contains no official answers or marking criteria. No separate key was found in the organizer’s archive. |
+| [AB-2025-MAIN-2](../compiled/AB/2025.json) | 9 | Unavailable — The СБНУ grade 2 paper for 2024/2025 contains no official answers or marking criteria. No separate key was found in the organizer’s archive. |
+| [AB-2025-MAIN-2](../compiled/AB/2025.json) | 10 | Unavailable — The СБНУ grade 2 paper for 2024/2025 contains no official answers or marking criteria. No separate key was found in the organizer’s archive. |
+| [AB-2025-MAIN-2](../compiled/AB/2025.json) | 11 | Unavailable — The СБНУ grade 2 paper for 2024/2025 contains no official answers or marking criteria. No separate key was found in the organizer’s archive. |
+| [AB-2025-MAIN-2](../compiled/AB/2025.json) | 12 | Unavailable — The СБНУ grade 2 paper for 2024/2025 contains no official answers or marking criteria. No separate key was found in the organizer’s archive. |
+| [AB-2025-MAIN-3](../compiled/AB/2025.json) | 1 | Unavailable — The СБНУ grade 3 paper for 2024/2025 contains no official answers or marking criteria. No separate key was found in the organizer’s archive. |
+| [AB-2025-MAIN-3](../compiled/AB/2025.json) | 2 | Unavailable — The СБНУ grade 3 paper for 2024/2025 contains no official answers or marking criteria. No separate key was found in the organizer’s archive. |
+| [AB-2025-MAIN-3](../compiled/AB/2025.json) | 3 | Unavailable — The СБНУ grade 3 paper for 2024/2025 contains no official answers or marking criteria. No separate key was found in the organizer’s archive. |
+| [AB-2025-MAIN-3](../compiled/AB/2025.json) | 4 | Unavailable — The СБНУ grade 3 paper for 2024/2025 contains no official answers or marking criteria. No separate key was found in the organizer’s archive. |
+| [AB-2025-MAIN-3](../compiled/AB/2025.json) | 5 | Unavailable — The СБНУ grade 3 paper for 2024/2025 contains no official answers or marking criteria. No separate key was found in the organizer’s archive. |
+| [AB-2025-MAIN-3](../compiled/AB/2025.json) | 6 | Unavailable — The СБНУ grade 3 paper for 2024/2025 contains no official answers or marking criteria. No separate key was found in the organizer’s archive. |
+| [AB-2025-MAIN-3](../compiled/AB/2025.json) | 7 | Unavailable — The СБНУ grade 3 paper for 2024/2025 contains no official answers or marking criteria. No separate key was found in the organizer’s archive. |
+| [AB-2025-MAIN-3](../compiled/AB/2025.json) | 8 | Unavailable — The СБНУ grade 3 paper for 2024/2025 contains no official answers or marking criteria. No separate key was found in the organizer’s archive. |
+| [AB-2025-MAIN-3](../compiled/AB/2025.json) | 9 | Unavailable — The СБНУ grade 3 paper for 2024/2025 contains no official answers or marking criteria. No separate key was found in the organizer’s archive. |
+| [AB-2025-MAIN-3](../compiled/AB/2025.json) | 10 | Unavailable — The СБНУ grade 3 paper for 2024/2025 contains no official answers or marking criteria. No separate key was found in the organizer’s archive. |
+| [AB-2025-MAIN-3](../compiled/AB/2025.json) | 11 | Unavailable — The СБНУ grade 3 paper for 2024/2025 contains no official answers or marking criteria. No separate key was found in the organizer’s archive. |
+| [AB-2025-MAIN-3](../compiled/AB/2025.json) | 12 | Unavailable — The СБНУ grade 3 paper for 2024/2025 contains no official answers or marking criteria. No separate key was found in the organizer’s archive. |
+| [AB-2025-MAIN-3](../compiled/AB/2025.json) | 13 | Unavailable — The СБНУ grade 3 paper for 2024/2025 contains no official answers or marking criteria. No separate key was found in the organizer’s archive. |
+| [AB-2025-MAIN-4](../compiled/AB/2025.json) | 1 | Unavailable — The СБНУ grade 4 paper for 2024/2025 contains no official answers or marking criteria. No separate key was found in the organizer’s archive. |
+| [AB-2025-MAIN-4](../compiled/AB/2025.json) | 2 | Unavailable — The СБНУ grade 4 paper for 2024/2025 contains no official answers or marking criteria. No separate key was found in the organizer’s archive. |
+| [AB-2025-MAIN-4](../compiled/AB/2025.json) | 3 | Unavailable — The СБНУ grade 4 paper for 2024/2025 contains no official answers or marking criteria. No separate key was found in the organizer’s archive. |
+| [AB-2025-MAIN-4](../compiled/AB/2025.json) | 4 | Unavailable — The СБНУ grade 4 paper for 2024/2025 contains no official answers or marking criteria. No separate key was found in the organizer’s archive. |
+| [AB-2025-MAIN-4](../compiled/AB/2025.json) | 5 | Unavailable — The СБНУ grade 4 paper for 2024/2025 contains no official answers or marking criteria. No separate key was found in the organizer’s archive. |
+| [AB-2025-MAIN-4](../compiled/AB/2025.json) | 6 | Unavailable — The СБНУ grade 4 paper for 2024/2025 contains no official answers or marking criteria. No separate key was found in the organizer’s archive. |
+| [AB-2025-MAIN-4](../compiled/AB/2025.json) | 7 | Unavailable — The СБНУ grade 4 paper for 2024/2025 contains no official answers or marking criteria. No separate key was found in the organizer’s archive. |
+| [AB-2025-MAIN-4](../compiled/AB/2025.json) | 8 | Unavailable — The СБНУ grade 4 paper for 2024/2025 contains no official answers or marking criteria. No separate key was found in the organizer’s archive. |
+| [AB-2025-MAIN-4](../compiled/AB/2025.json) | 9 | Unavailable — The СБНУ grade 4 paper for 2024/2025 contains no official answers or marking criteria. No separate key was found in the organizer’s archive. |
+| [AB-2025-MAIN-4](../compiled/AB/2025.json) | 10 | Unavailable — The СБНУ grade 4 paper for 2024/2025 contains no official answers or marking criteria. No separate key was found in the organizer’s archive. |
+| [AB-2025-MAIN-4](../compiled/AB/2025.json) | 11 | Unavailable — The СБНУ grade 4 paper for 2024/2025 contains no official answers or marking criteria. No separate key was found in the organizer’s archive. |
+| [AB-2025-MAIN-4](../compiled/AB/2025.json) | 12 | Unavailable — The СБНУ grade 4 paper for 2024/2025 contains no official answers or marking criteria. No separate key was found in the organizer’s archive. |
+| [AB-2025-MAIN-4](../compiled/AB/2025.json) | 13 | Unavailable — The СБНУ grade 4 paper for 2024/2025 contains no official answers or marking criteria. No separate key was found in the organizer’s archive. |
+| [AB-2026-MAIN-1](../compiled/AB/2026.json) | 1 | Unavailable — The СБНУ grade 1 paper for 2025/2026 contains no official answers or marking criteria. No separate key was found in the organizer’s archive. |
+| [AB-2026-MAIN-1](../compiled/AB/2026.json) | 2 | Unavailable — The СБНУ grade 1 paper for 2025/2026 contains no official answers or marking criteria. No separate key was found in the organizer’s archive. |
+| [AB-2026-MAIN-1](../compiled/AB/2026.json) | 3 | Unavailable — The СБНУ grade 1 paper for 2025/2026 contains no official answers or marking criteria. No separate key was found in the organizer’s archive. |
+| [AB-2026-MAIN-1](../compiled/AB/2026.json) | 4 | Unavailable — The СБНУ grade 1 paper for 2025/2026 contains no official answers or marking criteria. No separate key was found in the organizer’s archive. |
+| [AB-2026-MAIN-1](../compiled/AB/2026.json) | 5 | Unavailable — The СБНУ grade 1 paper for 2025/2026 contains no official answers or marking criteria. No separate key was found in the organizer’s archive. |
+| [AB-2026-MAIN-1](../compiled/AB/2026.json) | 6 | Unavailable — The СБНУ grade 1 paper for 2025/2026 contains no official answers or marking criteria. No separate key was found in the organizer’s archive. |
+| [AB-2026-MAIN-1](../compiled/AB/2026.json) | 7 | Unavailable — The СБНУ grade 1 paper for 2025/2026 contains no official answers or marking criteria. No separate key was found in the organizer’s archive. |
+| [AB-2026-MAIN-1](../compiled/AB/2026.json) | 8 | Unavailable — The СБНУ grade 1 paper for 2025/2026 contains no official answers or marking criteria. No separate key was found in the organizer’s archive. |
+| [AB-2026-MAIN-1](../compiled/AB/2026.json) | 9 | Unavailable — The СБНУ grade 1 paper for 2025/2026 contains no official answers or marking criteria. No separate key was found in the organizer’s archive. |
+| [AB-2026-MAIN-1](../compiled/AB/2026.json) | 10 | Unavailable — The СБНУ grade 1 paper for 2025/2026 contains no official answers or marking criteria. No separate key was found in the organizer’s archive. |
+| [AB-2026-MAIN-1](../compiled/AB/2026.json) | 11 | Unavailable — The СБНУ grade 1 paper for 2025/2026 contains no official answers or marking criteria. No separate key was found in the organizer’s archive. |
+| [AB-2026-MAIN-1](../compiled/AB/2026.json) | 12 | Unavailable — The СБНУ grade 1 paper for 2025/2026 contains no official answers or marking criteria. No separate key was found in the organizer’s archive. |
+| [AB-2026-MAIN-2](../compiled/AB/2026.json) | 1 | Unavailable — The СБНУ grade 2 paper for 2025/2026 contains no official answers or marking criteria. No separate key was found in the organizer’s archive. |
+| [AB-2026-MAIN-2](../compiled/AB/2026.json) | 2 | Unavailable — The СБНУ grade 2 paper for 2025/2026 contains no official answers or marking criteria. No separate key was found in the organizer’s archive. |
+| [AB-2026-MAIN-2](../compiled/AB/2026.json) | 3 | Unavailable — The СБНУ grade 2 paper for 2025/2026 contains no official answers or marking criteria. No separate key was found in the organizer’s archive. |
+| [AB-2026-MAIN-2](../compiled/AB/2026.json) | 4 | Unavailable — The СБНУ grade 2 paper for 2025/2026 contains no official answers or marking criteria. No separate key was found in the organizer’s archive. |
+| [AB-2026-MAIN-2](../compiled/AB/2026.json) | 5 | Unavailable — The СБНУ grade 2 paper for 2025/2026 contains no official answers or marking criteria. No separate key was found in the organizer’s archive. |
+| [AB-2026-MAIN-2](../compiled/AB/2026.json) | 6 | Unavailable — The СБНУ grade 2 paper for 2025/2026 contains no official answers or marking criteria. No separate key was found in the organizer’s archive. |
+| [AB-2026-MAIN-2](../compiled/AB/2026.json) | 7 | Unavailable — The СБНУ grade 2 paper for 2025/2026 contains no official answers or marking criteria. No separate key was found in the organizer’s archive. |
+| [AB-2026-MAIN-2](../compiled/AB/2026.json) | 8 | Unavailable — The СБНУ grade 2 paper for 2025/2026 contains no official answers or marking criteria. No separate key was found in the organizer’s archive. |
+| [AB-2026-MAIN-2](../compiled/AB/2026.json) | 9 | Unavailable — The СБНУ grade 2 paper for 2025/2026 contains no official answers or marking criteria. No separate key was found in the organizer’s archive. |
+| [AB-2026-MAIN-2](../compiled/AB/2026.json) | 10 | Unavailable — The СБНУ grade 2 paper for 2025/2026 contains no official answers or marking criteria. No separate key was found in the organizer’s archive. |
+| [AB-2026-MAIN-2](../compiled/AB/2026.json) | 11 | Unavailable — The СБНУ grade 2 paper for 2025/2026 contains no official answers or marking criteria. No separate key was found in the organizer’s archive. |
+| [AB-2026-MAIN-2](../compiled/AB/2026.json) | 12 | Unavailable — The СБНУ grade 2 paper for 2025/2026 contains no official answers or marking criteria. No separate key was found in the organizer’s archive. |
+| [AB-2026-MAIN-2](../compiled/AB/2026.json) | 13 | Unavailable — The СБНУ grade 2 paper for 2025/2026 contains no official answers or marking criteria. No separate key was found in the organizer’s archive. |
+| [AB-2026-MAIN-3](../compiled/AB/2026.json) | 1 | Unavailable — The СБНУ grade 3 paper for 2025/2026 contains no official answers or marking criteria. No separate key was found in the organizer’s archive. |
+| [AB-2026-MAIN-3](../compiled/AB/2026.json) | 2 | Unavailable — The СБНУ grade 3 paper for 2025/2026 contains no official answers or marking criteria. No separate key was found in the organizer’s archive. |
+| [AB-2026-MAIN-3](../compiled/AB/2026.json) | 3 | Unavailable — The СБНУ grade 3 paper for 2025/2026 contains no official answers or marking criteria. No separate key was found in the organizer’s archive. |
+| [AB-2026-MAIN-3](../compiled/AB/2026.json) | 4 | Unavailable — The СБНУ grade 3 paper for 2025/2026 contains no official answers or marking criteria. No separate key was found in the organizer’s archive. |
+| [AB-2026-MAIN-3](../compiled/AB/2026.json) | 5 | Unavailable — The СБНУ grade 3 paper for 2025/2026 contains no official answers or marking criteria. No separate key was found in the organizer’s archive. |
+| [AB-2026-MAIN-3](../compiled/AB/2026.json) | 6 | Unavailable — The СБНУ grade 3 paper for 2025/2026 contains no official answers or marking criteria. No separate key was found in the organizer’s archive. |
+| [AB-2026-MAIN-3](../compiled/AB/2026.json) | 7 | Unavailable — The СБНУ grade 3 paper for 2025/2026 contains no official answers or marking criteria. No separate key was found in the organizer’s archive. |
+| [AB-2026-MAIN-3](../compiled/AB/2026.json) | 8 | Unavailable — The СБНУ grade 3 paper for 2025/2026 contains no official answers or marking criteria. No separate key was found in the organizer’s archive. |
+| [AB-2026-MAIN-3](../compiled/AB/2026.json) | 9 | Unavailable — The СБНУ grade 3 paper for 2025/2026 contains no official answers or marking criteria. No separate key was found in the organizer’s archive. |
+| [AB-2026-MAIN-3](../compiled/AB/2026.json) | 10 | Unavailable — The СБНУ grade 3 paper for 2025/2026 contains no official answers or marking criteria. No separate key was found in the organizer’s archive. |
+| [AB-2026-MAIN-3](../compiled/AB/2026.json) | 11 | Unavailable — The СБНУ grade 3 paper for 2025/2026 contains no official answers or marking criteria. No separate key was found in the organizer’s archive. |
+| [AB-2026-MAIN-3](../compiled/AB/2026.json) | 12 | Unavailable — The СБНУ grade 3 paper for 2025/2026 contains no official answers or marking criteria. No separate key was found in the organizer’s archive. |
+| [AB-2026-MAIN-3](../compiled/AB/2026.json) | 13 | Unavailable — The СБНУ grade 3 paper for 2025/2026 contains no official answers or marking criteria. No separate key was found in the organizer’s archive. |
+| [AB-2026-MAIN-4](../compiled/AB/2026.json) | 1 | Unavailable — The СБНУ grade 4 paper for 2025/2026 contains no official answers or marking criteria. No separate key was found in the organizer’s archive. |
+| [AB-2026-MAIN-4](../compiled/AB/2026.json) | 2 | Unavailable — The СБНУ grade 4 paper for 2025/2026 contains no official answers or marking criteria. No separate key was found in the organizer’s archive. |
+| [AB-2026-MAIN-4](../compiled/AB/2026.json) | 3 | Unavailable — The СБНУ grade 4 paper for 2025/2026 contains no official answers or marking criteria. No separate key was found in the organizer’s archive. |
+| [AB-2026-MAIN-4](../compiled/AB/2026.json) | 4 | Unavailable — The СБНУ grade 4 paper for 2025/2026 contains no official answers or marking criteria. No separate key was found in the organizer’s archive. |
+| [AB-2026-MAIN-4](../compiled/AB/2026.json) | 5 | Unavailable — The СБНУ grade 4 paper for 2025/2026 contains no official answers or marking criteria. No separate key was found in the organizer’s archive. |
+| [AB-2026-MAIN-4](../compiled/AB/2026.json) | 6 | Unavailable — The СБНУ grade 4 paper for 2025/2026 contains no official answers or marking criteria. No separate key was found in the organizer’s archive. |
+| [AB-2026-MAIN-4](../compiled/AB/2026.json) | 7 | Unavailable — The СБНУ grade 4 paper for 2025/2026 contains no official answers or marking criteria. No separate key was found in the organizer’s archive. |
+| [AB-2026-MAIN-4](../compiled/AB/2026.json) | 8 | Unavailable — The СБНУ grade 4 paper for 2025/2026 contains no official answers or marking criteria. No separate key was found in the organizer’s archive. |
+| [AB-2026-MAIN-4](../compiled/AB/2026.json) | 9 | Unavailable — The СБНУ grade 4 paper for 2025/2026 contains no official answers or marking criteria. No separate key was found in the organizer’s archive. |
+| [AB-2026-MAIN-4](../compiled/AB/2026.json) | 10 | Unavailable — The СБНУ grade 4 paper for 2025/2026 contains no official answers or marking criteria. No separate key was found in the organizer’s archive. |
+| [AB-2026-MAIN-4](../compiled/AB/2026.json) | 11 | Unavailable — The СБНУ grade 4 paper for 2025/2026 contains no official answers or marking criteria. No separate key was found in the organizer’s archive. |
+| [AB-2026-MAIN-4](../compiled/AB/2026.json) | 12 | Unavailable — The СБНУ grade 4 paper for 2025/2026 contains no official answers or marking criteria. No separate key was found in the organizer’s archive. |
+| [AB-2026-MAIN-4](../compiled/AB/2026.json) | 13 | Unavailable — The СБНУ grade 4 paper for 2025/2026 contains no official answers or marking criteria. No separate key was found in the organizer’s archive. |
 | [ASB-2023-MAIN-3](../compiled/ASB/2023.json) | 6 | Conflict — The key prints 5 twice. The second row lists three comparisons and awards one point for each. This uniquely matches the comparison task printed as 6, between the epithets in 5 and the spelling choices in 7. |
 | [ASB-2023-MAIN-3](../compiled/ASB/2023.json) | 20 | Conflict — The prompt asks for the corrected words. The eighth entry of the key ends at „о-твор“ for „утворената“, omitting the end of the word. Verify the intended answer with the organizer. |
 | [ASB-2023-MAIN-3](../compiled/ASB/2023.json) | 22 | Conflict — The instruction asks pupils to rearrange words. The key uses forms of „консумирам“ twice, omits „конструирам“ and changes verb endings. A simple rearrangement cannot yield the four keyed sentences. |
@@ -383,6 +602,203 @@ Please check **476 published positions** for a correction or official grading ev
 | [LYUB-2026-MAIN-12](../compiled/LYUB/2026.json) | 11 | Conflict — The instruction refers to underlined phrases. The paper prints superscript 3 after „мазилката“ without an underline to show its scope. The key lists four answers. Check the original when assessing item 3. |
 | [LYUB-2026-MAIN-12](../compiled/LYUB/2026.json) | 15 | Conflict — The prompt asks for the correct spelling of a word. The key gives only the letter А identifying „нарко-трафикант“ and supplies no corrected form. |
 | [LYUB-2026-MAIN-12](../compiled/LYUB/2026.json) | 21 | Unavailable — The official key only says „Задача за създаване на текст“. It supplies no answer, example or scoring criteria. |
+| [NTBEL-2010-MUN-7-BURGAS](../compiled/NTBEL/2010.json) | 1 | Unavailable — The Burgas municipal test gives general scoring instructions on page 1. The supplied PDF ends with question 60 and has no answer key. |
+| [NTBEL-2010-MUN-7-BURGAS](../compiled/NTBEL/2010.json) | 2 | Unavailable — The Burgas municipal test gives general scoring instructions on page 1. The supplied PDF ends with question 60 and has no answer key. |
+| [NTBEL-2010-MUN-7-BURGAS](../compiled/NTBEL/2010.json) | 3 | Unavailable — The Burgas municipal test gives general scoring instructions on page 1. The supplied PDF ends with question 60 and has no answer key. |
+| [NTBEL-2010-MUN-7-BURGAS](../compiled/NTBEL/2010.json) | 4 | Unavailable — The Burgas municipal test gives general scoring instructions on page 1. The supplied PDF ends with question 60 and has no answer key. |
+| [NTBEL-2010-MUN-7-BURGAS](../compiled/NTBEL/2010.json) | 5 | Unavailable — The Burgas municipal test gives general scoring instructions on page 1. The supplied PDF ends with question 60 and has no answer key. |
+| [NTBEL-2010-MUN-7-BURGAS](../compiled/NTBEL/2010.json) | 6 | Unavailable — The Burgas municipal test gives general scoring instructions on page 1. The supplied PDF ends with question 60 and has no answer key. |
+| [NTBEL-2010-MUN-7-BURGAS](../compiled/NTBEL/2010.json) | 7 | Unavailable — The Burgas municipal test gives general scoring instructions on page 1. The supplied PDF ends with question 60 and has no answer key. |
+| [NTBEL-2010-MUN-7-BURGAS](../compiled/NTBEL/2010.json) | 8 | Unavailable — The Burgas municipal test gives general scoring instructions on page 1. The supplied PDF ends with question 60 and has no answer key. |
+| [NTBEL-2010-MUN-7-BURGAS](../compiled/NTBEL/2010.json) | 9 | Unavailable — The Burgas municipal test gives general scoring instructions on page 1. The supplied PDF ends with question 60 and has no answer key. |
+| [NTBEL-2010-MUN-7-BURGAS](../compiled/NTBEL/2010.json) | 10 | Unavailable — The Burgas municipal test gives general scoring instructions on page 1. The supplied PDF ends with question 60 and has no answer key. |
+| [NTBEL-2010-MUN-7-BURGAS](../compiled/NTBEL/2010.json) | 11 | Unavailable — The Burgas municipal test gives general scoring instructions on page 1. The supplied PDF ends with question 60 and has no answer key. |
+| [NTBEL-2010-MUN-7-BURGAS](../compiled/NTBEL/2010.json) | 12 | Unavailable — The Burgas municipal test gives general scoring instructions on page 1. The supplied PDF ends with question 60 and has no answer key. |
+| [NTBEL-2010-MUN-7-BURGAS](../compiled/NTBEL/2010.json) | 13 | Unavailable — The Burgas municipal test gives general scoring instructions on page 1. The supplied PDF ends with question 60 and has no answer key. All four words have letter labels, but only the last is underlined. |
+| [NTBEL-2010-MUN-7-BURGAS](../compiled/NTBEL/2010.json) | 14 | Unavailable — The Burgas municipal test gives general scoring instructions on page 1. The supplied PDF ends with question 60 and has no answer key. |
+| [NTBEL-2010-MUN-7-BURGAS](../compiled/NTBEL/2010.json) | 15 | Unavailable — The Burgas municipal test gives general scoring instructions on page 1. The supplied PDF ends with question 60 and has no answer key. |
+| [NTBEL-2010-MUN-7-BURGAS](../compiled/NTBEL/2010.json) | 16 | Unavailable — The Burgas municipal test gives general scoring instructions on page 1. The supplied PDF ends with question 60 and has no answer key. |
+| [NTBEL-2010-MUN-7-BURGAS](../compiled/NTBEL/2010.json) | 17 | Unavailable — The Burgas municipal test gives general scoring instructions on page 1. The supplied PDF ends with question 60 and has no answer key. |
+| [NTBEL-2010-MUN-7-BURGAS](../compiled/NTBEL/2010.json) | 18 | Unavailable — The Burgas municipal test gives general scoring instructions on page 1. The supplied PDF ends with question 60 and has no answer key. |
+| [NTBEL-2010-MUN-7-BURGAS](../compiled/NTBEL/2010.json) | 19 | Unavailable — The Burgas municipal test gives general scoring instructions on page 1. The supplied PDF ends with question 60 and has no answer key. |
+| [NTBEL-2010-MUN-7-BURGAS](../compiled/NTBEL/2010.json) | 20 | Unavailable — The Burgas municipal test gives general scoring instructions on page 1. The supplied PDF ends with question 60 and has no answer key. |
+| [NTBEL-2010-MUN-7-BURGAS](../compiled/NTBEL/2010.json) | 21 | Unavailable — The Burgas municipal test gives general scoring instructions on page 1. The supplied PDF ends with question 60 and has no answer key. |
+| [NTBEL-2010-MUN-7-BURGAS](../compiled/NTBEL/2010.json) | 22 | Unavailable — The Burgas municipal test gives general scoring instructions on page 1. The supplied PDF ends with question 60 and has no answer key. |
+| [NTBEL-2010-MUN-7-BURGAS](../compiled/NTBEL/2010.json) | 23 | Unavailable — The Burgas municipal test gives general scoring instructions on page 1. The supplied PDF ends with question 60 and has no answer key. |
+| [NTBEL-2010-MUN-7-BURGAS](../compiled/NTBEL/2010.json) | 24 | Unavailable — The Burgas municipal test gives general scoring instructions on page 1. The supplied PDF ends with question 60 and has no answer key. |
+| [NTBEL-2010-MUN-7-BURGAS](../compiled/NTBEL/2010.json) | 25 | Unavailable — The Burgas municipal test gives general scoring instructions on page 1. The supplied PDF ends with question 60 and has no answer key. |
+| [NTBEL-2010-MUN-7-BURGAS](../compiled/NTBEL/2010.json) | 26 | Unavailable — The Burgas municipal test gives general scoring instructions on page 1. The supplied PDF ends with question 60 and has no answer key. |
+| [NTBEL-2010-MUN-7-BURGAS](../compiled/NTBEL/2010.json) | 27 | Unavailable — The Burgas municipal test gives general scoring instructions on page 1. The supplied PDF ends with question 60 and has no answer key. |
+| [NTBEL-2010-MUN-7-BURGAS](../compiled/NTBEL/2010.json) | 28 | Unavailable — The Burgas municipal test gives general scoring instructions on page 1. The supplied PDF ends with question 60 and has no answer key. |
+| [NTBEL-2010-MUN-7-BURGAS](../compiled/NTBEL/2010.json) | 29 | Unavailable — The Burgas municipal test gives general scoring instructions on page 1. The supplied PDF ends with question 60 and has no answer key. |
+| [NTBEL-2010-MUN-7-BURGAS](../compiled/NTBEL/2010.json) | 30 | Unavailable — The Burgas municipal test gives general scoring instructions on page 1. The supplied PDF ends with question 60 and has no answer key. |
+| [NTBEL-2010-MUN-7-BURGAS](../compiled/NTBEL/2010.json) | 31 | Unavailable — The Burgas municipal test gives general scoring instructions on page 1. The supplied PDF ends with question 60 and has no answer key. |
+| [NTBEL-2010-MUN-7-BURGAS](../compiled/NTBEL/2010.json) | 32 | Unavailable — The Burgas municipal test gives general scoring instructions on page 1. The supplied PDF ends with question 60 and has no answer key. |
+| [NTBEL-2010-MUN-7-BURGAS](../compiled/NTBEL/2010.json) | 33 | Unavailable — The Burgas municipal test gives general scoring instructions on page 1. The supplied PDF ends with question 60 and has no answer key. |
+| [NTBEL-2010-MUN-7-BURGAS](../compiled/NTBEL/2010.json) | 34 | Unavailable — The Burgas municipal test gives general scoring instructions on page 1. The supplied PDF ends with question 60 and has no answer key. |
+| [NTBEL-2010-MUN-7-BURGAS](../compiled/NTBEL/2010.json) | 35 | Unavailable — The Burgas municipal test gives general scoring instructions on page 1. The supplied PDF ends with question 60 and has no answer key. |
+| [NTBEL-2010-MUN-7-BURGAS](../compiled/NTBEL/2010.json) | 36 | Unavailable — The Burgas municipal test gives general scoring instructions on page 1. The supplied PDF ends with question 60 and has no answer key. |
+| [NTBEL-2010-MUN-7-BURGAS](../compiled/NTBEL/2010.json) | 37 | Unavailable — The Burgas municipal test gives general scoring instructions on page 1. The supplied PDF ends with question 60 and has no answer key. |
+| [NTBEL-2010-MUN-7-BURGAS](../compiled/NTBEL/2010.json) | 38 | Unavailable — The Burgas municipal test gives general scoring instructions on page 1. The supplied PDF ends with question 60 and has no answer key. |
+| [NTBEL-2010-MUN-7-BURGAS](../compiled/NTBEL/2010.json) | 39 | Unavailable — The Burgas municipal test gives general scoring instructions on page 1. The supplied PDF ends with question 60 and has no answer key. |
+| [NTBEL-2010-MUN-7-BURGAS](../compiled/NTBEL/2010.json) | 40 | Unavailable — The Burgas municipal test gives general scoring instructions on page 1. The supplied PDF ends with question 60 and has no answer key. |
+| [NTBEL-2010-MUN-7-BURGAS](../compiled/NTBEL/2010.json) | 41 | Unavailable — The Burgas municipal test gives general scoring instructions on page 1. The supplied PDF ends with question 60 and has no answer key. |
+| [NTBEL-2010-MUN-7-BURGAS](../compiled/NTBEL/2010.json) | 42 | Unavailable — The Burgas municipal test gives general scoring instructions on page 1. The supplied PDF ends with question 60 and has no answer key. |
+| [NTBEL-2010-MUN-7-BURGAS](../compiled/NTBEL/2010.json) | 43 | Unavailable — The Burgas municipal test gives general scoring instructions on page 1. The supplied PDF ends with question 60 and has no answer key. |
+| [NTBEL-2010-MUN-7-BURGAS](../compiled/NTBEL/2010.json) | 44 | Unavailable — The Burgas municipal test gives general scoring instructions on page 1. The supplied PDF ends with question 60 and has no answer key. |
+| [NTBEL-2010-MUN-7-BURGAS](../compiled/NTBEL/2010.json) | 45 | Unavailable — The Burgas municipal test gives general scoring instructions on page 1. The supplied PDF ends with question 60 and has no answer key. |
+| [NTBEL-2010-MUN-7-BURGAS](../compiled/NTBEL/2010.json) | 46 | Unavailable — The Burgas municipal test gives general scoring instructions on page 1. The supplied PDF ends with question 60 and has no answer key. |
+| [NTBEL-2010-MUN-7-BURGAS](../compiled/NTBEL/2010.json) | 47 | Unavailable — The Burgas municipal test gives general scoring instructions on page 1. The supplied PDF ends with question 60 and has no answer key. |
+| [NTBEL-2010-MUN-7-BURGAS](../compiled/NTBEL/2010.json) | 48 | Unavailable — The Burgas municipal test gives general scoring instructions on page 1. The supplied PDF ends with question 60 and has no answer key. |
+| [NTBEL-2010-MUN-7-BURGAS](../compiled/NTBEL/2010.json) | 49 | Unavailable — The Burgas municipal test gives general scoring instructions on page 1. The supplied PDF ends with question 60 and has no answer key. |
+| [NTBEL-2010-MUN-7-BURGAS](../compiled/NTBEL/2010.json) | 50 | Unavailable — The Burgas municipal test gives general scoring instructions on page 1. The supplied PDF ends with question 60 and has no answer key. |
+| [NTBEL-2010-MUN-7-BURGAS](../compiled/NTBEL/2010.json) | 51 | Unavailable — The Burgas municipal test gives general scoring instructions on page 1. The supplied PDF ends with question 60 and has no answer key. |
+| [NTBEL-2010-MUN-7-BURGAS](../compiled/NTBEL/2010.json) | 52 | Unavailable — The Burgas municipal test gives general scoring instructions on page 1. The supplied PDF ends with question 60 and has no answer key. |
+| [NTBEL-2010-MUN-7-BURGAS](../compiled/NTBEL/2010.json) | 53 | Unavailable — The Burgas municipal test gives general scoring instructions on page 1. The supplied PDF ends with question 60 and has no answer key. |
+| [NTBEL-2010-MUN-7-BURGAS](../compiled/NTBEL/2010.json) | 54 | Unavailable — The Burgas municipal test gives general scoring instructions on page 1. The supplied PDF ends with question 60 and has no answer key. |
+| [NTBEL-2010-MUN-7-BURGAS](../compiled/NTBEL/2010.json) | 55 | Unavailable — The Burgas municipal test gives general scoring instructions on page 1. The supplied PDF ends with question 60 and has no answer key. |
+| [NTBEL-2010-MUN-7-BURGAS](../compiled/NTBEL/2010.json) | 56 | Unavailable — The Burgas municipal test gives general scoring instructions on page 1. The supplied PDF ends with question 60 and has no answer key. |
+| [NTBEL-2010-MUN-7-BURGAS](../compiled/NTBEL/2010.json) | 57 | Unavailable — The Burgas municipal test gives general scoring instructions on page 1. The supplied PDF ends with question 60 and has no answer key. |
+| [NTBEL-2010-MUN-7-BURGAS](../compiled/NTBEL/2010.json) | 58 | Unavailable — The Burgas municipal test gives general scoring instructions on page 1. The supplied PDF ends with question 60 and has no answer key. |
+| [NTBEL-2010-MUN-7-BURGAS](../compiled/NTBEL/2010.json) | 59 | Unavailable — The Burgas municipal test gives general scoring instructions on page 1. The supplied PDF ends with question 60 and has no answer key. |
+| [NTBEL-2010-MUN-7-BURGAS](../compiled/NTBEL/2010.json) | 60 | Unavailable — The Burgas municipal test gives general scoring instructions on page 1. The supplied PDF ends with question 60 and has no answer key. |
+| [NTBEL-2010-MUN-7-PLOVDIV](../compiled/NTBEL/2010.json) | 1 | Unavailable — The Plovdiv municipal test gives general scoring instructions on page 1. The supplied PDF ends with question 60 and has no answer key. |
+| [NTBEL-2010-MUN-7-PLOVDIV](../compiled/NTBEL/2010.json) | 2 | Unavailable — The Plovdiv municipal test gives general scoring instructions on page 1. The supplied PDF ends with question 60 and has no answer key. |
+| [NTBEL-2010-MUN-7-PLOVDIV](../compiled/NTBEL/2010.json) | 3 | Unavailable — The Plovdiv municipal test gives general scoring instructions on page 1. The supplied PDF ends with question 60 and has no answer key. |
+| [NTBEL-2010-MUN-7-PLOVDIV](../compiled/NTBEL/2010.json) | 4 | Unavailable — The Plovdiv municipal test gives general scoring instructions on page 1. The supplied PDF ends with question 60 and has no answer key. |
+| [NTBEL-2010-MUN-7-PLOVDIV](../compiled/NTBEL/2010.json) | 5 | Unavailable — The Plovdiv municipal test gives general scoring instructions on page 1. The supplied PDF ends with question 60 and has no answer key. |
+| [NTBEL-2010-MUN-7-PLOVDIV](../compiled/NTBEL/2010.json) | 6 | Unavailable — The Plovdiv municipal test gives general scoring instructions on page 1. The supplied PDF ends with question 60 and has no answer key. |
+| [NTBEL-2010-MUN-7-PLOVDIV](../compiled/NTBEL/2010.json) | 7 | Unavailable — The Plovdiv municipal test gives general scoring instructions on page 1. The supplied PDF ends with question 60 and has no answer key. |
+| [NTBEL-2010-MUN-7-PLOVDIV](../compiled/NTBEL/2010.json) | 8 | Unavailable — The Plovdiv municipal test gives general scoring instructions on page 1. The supplied PDF ends with question 60 and has no answer key. |
+| [NTBEL-2010-MUN-7-PLOVDIV](../compiled/NTBEL/2010.json) | 9 | Unavailable — The Plovdiv municipal test gives general scoring instructions on page 1. The supplied PDF ends with question 60 and has no answer key. |
+| [NTBEL-2010-MUN-7-PLOVDIV](../compiled/NTBEL/2010.json) | 10 | Unavailable — The Plovdiv municipal test gives general scoring instructions on page 1. The supplied PDF ends with question 60 and has no answer key. |
+| [NTBEL-2010-MUN-7-PLOVDIV](../compiled/NTBEL/2010.json) | 11 | Unavailable — The Plovdiv municipal test gives general scoring instructions on page 1. The supplied PDF ends with question 60 and has no answer key. |
+| [NTBEL-2010-MUN-7-PLOVDIV](../compiled/NTBEL/2010.json) | 12 | Unavailable — The Plovdiv municipal test gives general scoring instructions on page 1. The supplied PDF ends with question 60 and has no answer key. |
+| [NTBEL-2010-MUN-7-PLOVDIV](../compiled/NTBEL/2010.json) | 13 | Unavailable — The Plovdiv municipal test gives general scoring instructions on page 1. The supplied PDF ends with question 60 and has no answer key. |
+| [NTBEL-2010-MUN-7-PLOVDIV](../compiled/NTBEL/2010.json) | 14 | Unavailable — The Plovdiv municipal test gives general scoring instructions on page 1. The supplied PDF ends with question 60 and has no answer key. |
+| [NTBEL-2010-MUN-7-PLOVDIV](../compiled/NTBEL/2010.json) | 15 | Unavailable — The Plovdiv municipal test gives general scoring instructions on page 1. The supplied PDF ends with question 60 and has no answer key. |
+| [NTBEL-2010-MUN-7-PLOVDIV](../compiled/NTBEL/2010.json) | 16 | Unavailable — The Plovdiv municipal test gives general scoring instructions on page 1. The supplied PDF ends with question 60 and has no answer key. |
+| [NTBEL-2010-MUN-7-PLOVDIV](../compiled/NTBEL/2010.json) | 17 | Unavailable — The Plovdiv municipal test gives general scoring instructions on page 1. The supplied PDF ends with question 60 and has no answer key. |
+| [NTBEL-2010-MUN-7-PLOVDIV](../compiled/NTBEL/2010.json) | 18 | Unavailable — The Plovdiv municipal test gives general scoring instructions on page 1. The supplied PDF ends with question 60 and has no answer key. |
+| [NTBEL-2010-MUN-7-PLOVDIV](../compiled/NTBEL/2010.json) | 19 | Unavailable — The Plovdiv municipal test gives general scoring instructions on page 1. The supplied PDF ends with question 60 and has no answer key. |
+| [NTBEL-2010-MUN-7-PLOVDIV](../compiled/NTBEL/2010.json) | 20 | Unavailable — The Plovdiv municipal test gives general scoring instructions on page 1. The supplied PDF ends with question 60 and has no answer key. |
+| [NTBEL-2010-MUN-7-PLOVDIV](../compiled/NTBEL/2010.json) | 21 | Unavailable — The Plovdiv municipal test gives general scoring instructions on page 1. The supplied PDF ends with question 60 and has no answer key. |
+| [NTBEL-2010-MUN-7-PLOVDIV](../compiled/NTBEL/2010.json) | 22 | Unavailable — The Plovdiv municipal test gives general scoring instructions on page 1. The supplied PDF ends with question 60 and has no answer key. |
+| [NTBEL-2010-MUN-7-PLOVDIV](../compiled/NTBEL/2010.json) | 23 | Unavailable — The Plovdiv municipal test gives general scoring instructions on page 1. The supplied PDF ends with question 60 and has no answer key. |
+| [NTBEL-2010-MUN-7-PLOVDIV](../compiled/NTBEL/2010.json) | 24 | Unavailable — The Plovdiv municipal test gives general scoring instructions on page 1. The supplied PDF ends with question 60 and has no answer key. |
+| [NTBEL-2010-MUN-7-PLOVDIV](../compiled/NTBEL/2010.json) | 25 | Unavailable — The Plovdiv municipal test gives general scoring instructions on page 1. The supplied PDF ends with question 60 and has no answer key. |
+| [NTBEL-2010-MUN-7-PLOVDIV](../compiled/NTBEL/2010.json) | 26 | Unavailable — The Plovdiv municipal test gives general scoring instructions on page 1. The supplied PDF ends with question 60 and has no answer key. |
+| [NTBEL-2010-MUN-7-PLOVDIV](../compiled/NTBEL/2010.json) | 27 | Unavailable — The Plovdiv municipal test gives general scoring instructions on page 1. The supplied PDF ends with question 60 and has no answer key. |
+| [NTBEL-2010-MUN-7-PLOVDIV](../compiled/NTBEL/2010.json) | 28 | Unavailable — The Plovdiv municipal test gives general scoring instructions on page 1. The supplied PDF ends with question 60 and has no answer key. |
+| [NTBEL-2010-MUN-7-PLOVDIV](../compiled/NTBEL/2010.json) | 29 | Unavailable — The Plovdiv municipal test gives general scoring instructions on page 1. The supplied PDF ends with question 60 and has no answer key. |
+| [NTBEL-2010-MUN-7-PLOVDIV](../compiled/NTBEL/2010.json) | 30 | Unavailable — The Plovdiv municipal test gives general scoring instructions on page 1. The supplied PDF ends with question 60 and has no answer key. |
+| [NTBEL-2010-MUN-7-PLOVDIV](../compiled/NTBEL/2010.json) | 31 | Unavailable — The Plovdiv municipal test gives general scoring instructions on page 1. The supplied PDF ends with question 60 and has no answer key. |
+| [NTBEL-2010-MUN-7-PLOVDIV](../compiled/NTBEL/2010.json) | 32 | Unavailable — The Plovdiv municipal test gives general scoring instructions on page 1. The supplied PDF ends with question 60 and has no answer key. |
+| [NTBEL-2010-MUN-7-PLOVDIV](../compiled/NTBEL/2010.json) | 33 | Unavailable — The Plovdiv municipal test gives general scoring instructions on page 1. The supplied PDF ends with question 60 and has no answer key. |
+| [NTBEL-2010-MUN-7-PLOVDIV](../compiled/NTBEL/2010.json) | 34 | Unavailable — The Plovdiv municipal test gives general scoring instructions on page 1. The supplied PDF ends with question 60 and has no answer key. |
+| [NTBEL-2010-MUN-7-PLOVDIV](../compiled/NTBEL/2010.json) | 35 | Unavailable — The Plovdiv municipal test gives general scoring instructions on page 1. The supplied PDF ends with question 60 and has no answer key. |
+| [NTBEL-2010-MUN-7-PLOVDIV](../compiled/NTBEL/2010.json) | 36 | Unavailable — The Plovdiv municipal test gives general scoring instructions on page 1. The supplied PDF ends with question 60 and has no answer key. |
+| [NTBEL-2010-MUN-7-PLOVDIV](../compiled/NTBEL/2010.json) | 37 | Unavailable — The Plovdiv municipal test gives general scoring instructions on page 1. The supplied PDF ends with question 60 and has no answer key. |
+| [NTBEL-2010-MUN-7-PLOVDIV](../compiled/NTBEL/2010.json) | 38 | Unavailable — The Plovdiv municipal test gives general scoring instructions on page 1. The supplied PDF ends with question 60 and has no answer key. |
+| [NTBEL-2010-MUN-7-PLOVDIV](../compiled/NTBEL/2010.json) | 39 | Unavailable — The Plovdiv municipal test gives general scoring instructions on page 1. The supplied PDF ends with question 60 and has no answer key. |
+| [NTBEL-2010-MUN-7-PLOVDIV](../compiled/NTBEL/2010.json) | 40 | Unavailable — The Plovdiv municipal test gives general scoring instructions on page 1. The supplied PDF ends with question 60 and has no answer key. |
+| [NTBEL-2010-MUN-7-PLOVDIV](../compiled/NTBEL/2010.json) | 41 | Unavailable — The Plovdiv municipal test gives general scoring instructions on page 1. The supplied PDF ends with question 60 and has no answer key. |
+| [NTBEL-2010-MUN-7-PLOVDIV](../compiled/NTBEL/2010.json) | 42 | Unavailable — The Plovdiv municipal test gives general scoring instructions on page 1. The supplied PDF ends with question 60 and has no answer key. |
+| [NTBEL-2010-MUN-7-PLOVDIV](../compiled/NTBEL/2010.json) | 43 | Unavailable — The Plovdiv municipal test gives general scoring instructions on page 1. The supplied PDF ends with question 60 and has no answer key. |
+| [NTBEL-2010-MUN-7-PLOVDIV](../compiled/NTBEL/2010.json) | 44 | Unavailable — The Plovdiv municipal test gives general scoring instructions on page 1. The supplied PDF ends with question 60 and has no answer key. |
+| [NTBEL-2010-MUN-7-PLOVDIV](../compiled/NTBEL/2010.json) | 45 | Unavailable — The Plovdiv municipal test gives general scoring instructions on page 1. The supplied PDF ends with question 60 and has no answer key. |
+| [NTBEL-2010-MUN-7-PLOVDIV](../compiled/NTBEL/2010.json) | 46 | Unavailable — The Plovdiv municipal test gives general scoring instructions on page 1. The supplied PDF ends with question 60 and has no answer key. |
+| [NTBEL-2010-MUN-7-PLOVDIV](../compiled/NTBEL/2010.json) | 47 | Unavailable — The Plovdiv municipal test gives general scoring instructions on page 1. The supplied PDF ends with question 60 and has no answer key. |
+| [NTBEL-2010-MUN-7-PLOVDIV](../compiled/NTBEL/2010.json) | 48 | Unavailable — The Plovdiv municipal test gives general scoring instructions on page 1. The supplied PDF ends with question 60 and has no answer key. |
+| [NTBEL-2010-MUN-7-PLOVDIV](../compiled/NTBEL/2010.json) | 49 | Unavailable — The Plovdiv municipal test gives general scoring instructions on page 1. The supplied PDF ends with question 60 and has no answer key. |
+| [NTBEL-2010-MUN-7-PLOVDIV](../compiled/NTBEL/2010.json) | 50 | Unavailable — The Plovdiv municipal test gives general scoring instructions on page 1. The supplied PDF ends with question 60 and has no answer key. |
+| [NTBEL-2010-MUN-7-PLOVDIV](../compiled/NTBEL/2010.json) | 51 | Unavailable — The Plovdiv municipal test gives general scoring instructions on page 1. The supplied PDF ends with question 60 and has no answer key. |
+| [NTBEL-2010-MUN-7-PLOVDIV](../compiled/NTBEL/2010.json) | 52 | Unavailable — The Plovdiv municipal test gives general scoring instructions on page 1. The supplied PDF ends with question 60 and has no answer key. |
+| [NTBEL-2010-MUN-7-PLOVDIV](../compiled/NTBEL/2010.json) | 53 | Unavailable — The Plovdiv municipal test gives general scoring instructions on page 1. The supplied PDF ends with question 60 and has no answer key. |
+| [NTBEL-2010-MUN-7-PLOVDIV](../compiled/NTBEL/2010.json) | 54 | Unavailable — The Plovdiv municipal test gives general scoring instructions on page 1. The supplied PDF ends with question 60 and has no answer key. |
+| [NTBEL-2010-MUN-7-PLOVDIV](../compiled/NTBEL/2010.json) | 55 | Unavailable — The Plovdiv municipal test gives general scoring instructions on page 1. The supplied PDF ends with question 60 and has no answer key. |
+| [NTBEL-2010-MUN-7-PLOVDIV](../compiled/NTBEL/2010.json) | 56 | Unavailable — The Plovdiv municipal test gives general scoring instructions on page 1. The supplied PDF ends with question 60 and has no answer key. |
+| [NTBEL-2010-MUN-7-PLOVDIV](../compiled/NTBEL/2010.json) | 57 | Unavailable — The Plovdiv municipal test gives general scoring instructions on page 1. The supplied PDF ends with question 60 and has no answer key. |
+| [NTBEL-2010-MUN-7-PLOVDIV](../compiled/NTBEL/2010.json) | 58 | Unavailable — The Plovdiv municipal test gives general scoring instructions on page 1. The supplied PDF ends with question 60 and has no answer key. |
+| [NTBEL-2010-MUN-7-PLOVDIV](../compiled/NTBEL/2010.json) | 59 | Unavailable — The Plovdiv municipal test gives general scoring instructions on page 1. The supplied PDF ends with question 60 and has no answer key. |
+| [NTBEL-2010-MUN-7-PLOVDIV](../compiled/NTBEL/2010.json) | 60 | Unavailable — The Plovdiv municipal test gives general scoring instructions on page 1. The supplied PDF ends with question 60 and has no answer key. |
+| [OBEL-2010-REG-5](../compiled/OBEL/2010.json) | retelling | Unavailable — No official example, key or scoring criteria for this retelling accompany the supplied text. |
+| [OBEL-2010-REG-6](../compiled/OBEL/2010.json) | retelling | Unavailable — No official example, key or scoring criteria for this retelling accompany the supplied text. |
+| [OBEL-2010-REG-7](../compiled/OBEL/2010.json) | composition | Unavailable — The topic sheet supplies no model response or scoring criteria for this writing task. |
+| [OBEL-2010-REG-8](../compiled/OBEL/2010.json) | interpretation | Unavailable — The topic sheet supplies no model response or scoring criteria for this writing task. |
+| [OBEL-2010-REG-8](../compiled/OBEL/2010.json) | essay | Unavailable — The topic sheet supplies no model response or scoring criteria for this writing task. |
+| [OBEL-2010-REG-9](../compiled/OBEL/2010.json) | composition | Unavailable — The topic sheet supplies no model response or scoring criteria for this writing task. |
+| [OBEL-2010-REG-10](../compiled/OBEL/2010.json) | composition | Unavailable — The topic sheet supplies no model response or scoring criteria for this writing task. |
+| [OBEL-2010-REG-11](../compiled/OBEL/2010.json) | interpretation | Unavailable — The topic sheet supplies no model response or scoring criteria for this writing task. |
+| [OBEL-2010-REG-11](../compiled/OBEL/2010.json) | essay | Unavailable — The topic sheet supplies no model response or scoring criteria for this writing task. |
+| [OBEL-2010-REG-12](../compiled/OBEL/2010.json) | interpretation | Unavailable — The topic sheet supplies no model response or scoring criteria for this writing task. |
+| [OBEL-2010-REG-12](../compiled/OBEL/2010.json) | essay | Unavailable — The topic sheet supplies no model response or scoring criteria for this writing task. |
+| [OBEL-2011-REG-5](../compiled/OBEL/2011.json) | retelling | Unavailable — No official example, key or scoring criteria for this retelling accompany the supplied text. |
+| [OBEL-2011-REG-6](../compiled/OBEL/2011.json) | retelling | Unavailable — No official example, key or scoring criteria for this retelling accompany the supplied text. |
+| [OBEL-2011-REG-7](../compiled/OBEL/2011.json) | composition | Unavailable — The topic sheet supplies no model response or scoring criteria for this writing task. |
+| [OBEL-2011-REG-8](../compiled/OBEL/2011.json) | interpretation | Unavailable — The topic sheet supplies no model response or scoring criteria for this writing task. |
+| [OBEL-2011-REG-8](../compiled/OBEL/2011.json) | essay | Unavailable — The topic sheet supplies no model response or scoring criteria for this writing task. |
+| [OBEL-2011-REG-9](../compiled/OBEL/2011.json) | interpretation | Unavailable — The topic sheet supplies no model response or scoring criteria for this writing task. |
+| [OBEL-2011-REG-9](../compiled/OBEL/2011.json) | essay | Unavailable — The topic sheet supplies no model response or scoring criteria for this writing task. |
+| [OBEL-2011-REG-10](../compiled/OBEL/2011.json) | interpretation | Unavailable — The topic sheet supplies no model response or scoring criteria for this writing task. |
+| [OBEL-2011-REG-10](../compiled/OBEL/2011.json) | essay | Unavailable — The topic sheet supplies no model response or scoring criteria for this writing task. |
+| [OBEL-2011-REG-11](../compiled/OBEL/2011.json) | interpretation | Unavailable — The topic sheet supplies no model response or scoring criteria for this writing task. |
+| [OBEL-2011-REG-11](../compiled/OBEL/2011.json) | essay | Unavailable — The topic sheet supplies no model response or scoring criteria for this writing task. |
+| [OBEL-2011-REG-12](../compiled/OBEL/2011.json) | interpretation | Unavailable — The topic sheet supplies no model response or scoring criteria for this writing task. |
+| [OBEL-2011-REG-12](../compiled/OBEL/2011.json) | essay | Unavailable — The topic sheet supplies no model response or scoring criteria for this writing task. |
+| [OBEL-2012-REG-5](../compiled/OBEL/2012.json) | retelling | Unavailable — No official example, key or scoring criteria for this retelling accompany the supplied text. |
+| [OBEL-2012-REG-7](../compiled/OBEL/2012.json) | literary | Unavailable — The numbered key ends at 30 and gives no assessment for the separate literary response. |
+| [OBEL-2012-REG-8](../compiled/OBEL/2012.json) | composition | Unavailable — The topic sheet supplies no model response or scoring criteria for this writing task. |
+| [OBEL-2012-REG-9](../compiled/OBEL/2012.json) | composition | Unavailable — The topic sheet supplies no model response or scoring criteria for this writing task. |
+| [OBEL-2012-REG-10](../compiled/OBEL/2012.json) | composition | Unavailable — The topic sheet supplies no model response or scoring criteria for this writing task. |
+| [OBEL-2012-REG-11](../compiled/OBEL/2012.json) | composition | Unavailable — The topic sheet supplies no model response or scoring criteria for this writing task. |
+| [OBEL-2012-REG-12](../compiled/OBEL/2012.json) | composition | Unavailable — The topic sheet supplies no model response or scoring criteria for this writing task. |
+| [OBEL-2013-REG-5](../compiled/OBEL/2013.json) | retelling | Unavailable — No official example, key or scoring criteria for this retelling accompany the supplied text. |
+| [OBEL-2013-REG-7](../compiled/OBEL/2013.json) | literary | Unavailable — The numbered key ends at 30 and gives no assessment for the separate literary response. |
+| [OBEL-2013-REG-8](../compiled/OBEL/2013.json) | composition | Unavailable — The topic sheet supplies no model response or scoring criteria for this writing task. |
+| [OBEL-2013-REG-9](../compiled/OBEL/2013.json) | interpretation | Unavailable — The topic sheet supplies no model response or scoring criteria for this writing task. |
+| [OBEL-2013-REG-9](../compiled/OBEL/2013.json) | essay | Unavailable — The topic sheet supplies no model response or scoring criteria for this writing task. |
+| [OBEL-2013-REG-10](../compiled/OBEL/2013.json) | interpretation | Unavailable — The topic sheet supplies no model response or scoring criteria for this writing task. |
+| [OBEL-2013-REG-10](../compiled/OBEL/2013.json) | essay | Unavailable — The topic sheet supplies no model response or scoring criteria for this writing task. |
+| [OBEL-2013-REG-11](../compiled/OBEL/2013.json) | composition | Unavailable — The topic sheet supplies no model response or scoring criteria for this writing task. |
+| [OBEL-2013-REG-12](../compiled/OBEL/2013.json) | composition | Unavailable — The topic sheet supplies no model response or scoring criteria for this writing task. |
+| [OBEL-2014-REG-5](../compiled/OBEL/2014.json) | retelling | Unavailable — No official example, key or scoring criteria for this retelling accompany the supplied text. |
+| [OBEL-2014-REG-7](../compiled/OBEL/2014.json) | 1 | Unavailable — No official key, example or scoring criteria for this question are present in the supplied grade 7 test or topic sheet. |
+| [OBEL-2014-REG-7](../compiled/OBEL/2014.json) | 2 | Unavailable — No official key, example or scoring criteria for this question are present in the supplied grade 7 test or topic sheet. |
+| [OBEL-2014-REG-7](../compiled/OBEL/2014.json) | 3 | Unavailable — No official key, example or scoring criteria for this question are present in the supplied grade 7 test or topic sheet. |
+| [OBEL-2014-REG-7](../compiled/OBEL/2014.json) | 4 | Unavailable — No official key, example or scoring criteria for this question are present in the supplied grade 7 test or topic sheet. |
+| [OBEL-2014-REG-7](../compiled/OBEL/2014.json) | 5 | Unavailable — No official key, example or scoring criteria for this question are present in the supplied grade 7 test or topic sheet. |
+| [OBEL-2014-REG-7](../compiled/OBEL/2014.json) | 6 | Unavailable — No official key, example or scoring criteria for this question are present in the supplied grade 7 test or topic sheet. |
+| [OBEL-2014-REG-7](../compiled/OBEL/2014.json) | 7 | Unavailable — No official key, example or scoring criteria for this question are present in the supplied grade 7 test or topic sheet. |
+| [OBEL-2014-REG-7](../compiled/OBEL/2014.json) | 8 | Unavailable — No official key, example or scoring criteria for this question are present in the supplied grade 7 test or topic sheet. |
+| [OBEL-2014-REG-7](../compiled/OBEL/2014.json) | 9 | Unavailable — No official key, example or scoring criteria for this question are present in the supplied grade 7 test or topic sheet. |
+| [OBEL-2014-REG-7](../compiled/OBEL/2014.json) | 10 | Unavailable — No official key, example or scoring criteria for this question are present in the supplied grade 7 test or topic sheet. |
+| [OBEL-2014-REG-7](../compiled/OBEL/2014.json) | 11 | Unavailable — No official key, example or scoring criteria for this question are present in the supplied grade 7 test or topic sheet. |
+| [OBEL-2014-REG-7](../compiled/OBEL/2014.json) | 12 | Unavailable — No official key, example or scoring criteria for this question are present in the supplied grade 7 test or topic sheet. |
+| [OBEL-2014-REG-7](../compiled/OBEL/2014.json) | 13 | Unavailable — No official key, example or scoring criteria for this question are present in the supplied grade 7 test or topic sheet. |
+| [OBEL-2014-REG-7](../compiled/OBEL/2014.json) | 14 | Unavailable — No official key, example or scoring criteria for this question are present in the supplied grade 7 test or topic sheet. |
+| [OBEL-2014-REG-7](../compiled/OBEL/2014.json) | 15 | Unavailable — No official key, example or scoring criteria for this question are present in the supplied grade 7 test or topic sheet. |
+| [OBEL-2014-REG-7](../compiled/OBEL/2014.json) | 16 | Unavailable — No official key, example or scoring criteria for this question are present in the supplied grade 7 test or topic sheet. |
+| [OBEL-2014-REG-7](../compiled/OBEL/2014.json) | 17 | Unavailable — No official key, example or scoring criteria for this question are present in the supplied grade 7 test or topic sheet. |
+| [OBEL-2014-REG-7](../compiled/OBEL/2014.json) | 18 | Unavailable — No official key, example or scoring criteria for this question are present in the supplied grade 7 test or topic sheet. |
+| [OBEL-2014-REG-7](../compiled/OBEL/2014.json) | 19 | Unavailable — No official key, example or scoring criteria for this question are present in the supplied grade 7 test or topic sheet. |
+| [OBEL-2014-REG-7](../compiled/OBEL/2014.json) | 20 | Unavailable — No official key, example or scoring criteria for this question are present in the supplied grade 7 test or topic sheet. |
+| [OBEL-2014-REG-7](../compiled/OBEL/2014.json) | 21 | Unavailable — No official key, example or scoring criteria for this question are present in the supplied grade 7 test or topic sheet. |
+| [OBEL-2014-REG-7](../compiled/OBEL/2014.json) | 22 | Unavailable — No official key, example or scoring criteria for this question are present in the supplied grade 7 test or topic sheet. |
+| [OBEL-2014-REG-7](../compiled/OBEL/2014.json) | 23 | Unavailable — No official key, example or scoring criteria for this question are present in the supplied grade 7 test or topic sheet. |
+| [OBEL-2014-REG-7](../compiled/OBEL/2014.json) | 24 | Unavailable — No official key, example or scoring criteria for this question are present in the supplied grade 7 test or topic sheet. |
+| [OBEL-2014-REG-7](../compiled/OBEL/2014.json) | 25 | Unavailable — No official key, example or scoring criteria for this question are present in the supplied grade 7 test or topic sheet. |
+| [OBEL-2014-REG-7](../compiled/OBEL/2014.json) | 26 | Unavailable — No official key, example or scoring criteria for this question are present in the supplied grade 7 test or topic sheet. |
+| [OBEL-2014-REG-7](../compiled/OBEL/2014.json) | 27 | Unavailable — No official key, example or scoring criteria for this question are present in the supplied grade 7 test or topic sheet. |
+| [OBEL-2014-REG-7](../compiled/OBEL/2014.json) | 28 | Unavailable — No official key, example or scoring criteria for this question are present in the supplied grade 7 test or topic sheet. |
+| [OBEL-2014-REG-7](../compiled/OBEL/2014.json) | 29 | Unavailable — No official key, example or scoring criteria for this question are present in the supplied grade 7 test or topic sheet. |
+| [OBEL-2014-REG-7](../compiled/OBEL/2014.json) | 30 | Unavailable — No official key, example or scoring criteria for this question are present in the supplied grade 7 test or topic sheet. |
+| [OBEL-2014-REG-7](../compiled/OBEL/2014.json) | literary | Unavailable — The ministry test and topic sheet supply no grading guidance for the separate literary response. |
+| [OBEL-2014-REG-8](../compiled/OBEL/2014.json) | composition | Unavailable — The topic sheet supplies no model response or scoring criteria for this writing task. |
+| [OBEL-2014-REG-9](../compiled/OBEL/2014.json) | composition | Unavailable — The topic sheet supplies no model response or scoring criteria for this writing task. |
+| [OBEL-2014-REG-10](../compiled/OBEL/2014.json) | composition | Unavailable — The topic sheet supplies no model response or scoring criteria for this writing task. |
+| [OBEL-2014-REG-11](../compiled/OBEL/2014.json) | composition | Unavailable — The topic sheet supplies no model response or scoring criteria for this writing task. |
+| [OBEL-2014-REG-12](../compiled/OBEL/2014.json) | composition | Unavailable — The topic sheet supplies no model response or scoring criteria for this writing task. |
 | [OBR-2019-MAIN-3](../compiled/OBR/2019.json) | 21 | Conflict — The rubric mentions a foreign language in its preamble. Its specific heading names „Малкият магьосник“, the exact topic printed on this Bulgarian paper. |
 | [OBR-2019-MAIN-5](../compiled/OBR/2019.json) | retelling | Unavailable — The grade key covers tasks 1–25 only. No official rubric is supplied for the unnumbered retelling. |
 | [OBR-2019-MAIN-1](../compiled/OBR/2019.json) | 8 | Conflict — The paper jumps from 6 to 8. Key row 7 contains eight йо or ьо words and row 8 contains three sentences. · Unavailable — The test and key numbering cannot be matched reliably. Seek a corrected school key. |
@@ -395,6 +811,197 @@ Please check **476 published positions** for a correction or official grading ev
 | [OBR-2019-MAIN-7](../compiled/OBR/2019.json) | 2 | Conflict — Captions 2 and 3 appear reversed relative to the illustrations. The original order is preserved. |
 | [OBR-2019-MAIN-7](../compiled/OBR/2019.json) | 3 | Conflict — Captions 2 and 3 appear reversed relative to the illustrations. The original order is preserved. |
 | [OBR-2019-MAIN-7](../compiled/OBR/2019.json) | retelling | Unavailable — The grade key covers tasks 1–25 only. No official rubric is supplied for the unnumbered retelling. |
+| [SN-2019-FIRST-5](../compiled/SN/2019.json) | 1 | Unavailable — The 2019/20 grade 5 first-round file contains no answer key or marking guidance. No matching official grading material was verified. |
+| [SN-2019-FIRST-5](../compiled/SN/2019.json) | 2 | Unavailable — The 2019/20 grade 5 first-round file contains no answer key or marking guidance. No matching official grading material was verified. |
+| [SN-2019-FIRST-5](../compiled/SN/2019.json) | 3 | Unavailable — The 2019/20 grade 5 first-round file contains no answer key or marking guidance. No matching official grading material was verified. |
+| [SN-2019-FIRST-5](../compiled/SN/2019.json) | 4 | Unavailable — The 2019/20 grade 5 first-round file contains no answer key or marking guidance. No matching official grading material was verified. |
+| [SN-2019-FIRST-5](../compiled/SN/2019.json) | 5 | Unavailable — The 2019/20 grade 5 first-round file contains no answer key or marking guidance. No matching official grading material was verified. |
+| [SN-2019-FIRST-5](../compiled/SN/2019.json) | 6 | Unavailable — The 2019/20 grade 5 first-round file contains no answer key or marking guidance. No matching official grading material was verified. |
+| [SN-2019-FIRST-5](../compiled/SN/2019.json) | 7 | Unavailable — The 2019/20 grade 5 first-round file contains no answer key or marking guidance. No matching official grading material was verified. |
+| [SN-2019-FIRST-5](../compiled/SN/2019.json) | 8 | Unavailable — The 2019/20 grade 5 first-round file contains no answer key or marking guidance. No matching official grading material was verified. |
+| [SN-2019-FIRST-5](../compiled/SN/2019.json) | 9 | Unavailable — The 2019/20 grade 5 first-round file contains no answer key or marking guidance. No matching official grading material was verified. |
+| [SN-2019-FIRST-5](../compiled/SN/2019.json) | 10 | Unavailable — The 2019/20 grade 5 first-round file contains no answer key or marking guidance. No matching official grading material was verified. |
+| [SN-2019-FIRST-5](../compiled/SN/2019.json) | 11 | Unavailable — The 2019/20 grade 5 first-round file contains no answer key or marking guidance. No matching official grading material was verified. |
+| [SN-2019-FIRST-5](../compiled/SN/2019.json) | 12 | Unavailable — The 2019/20 grade 5 first-round file contains no answer key or marking guidance. No matching official grading material was verified. |
+| [SN-2019-FIRST-5](../compiled/SN/2019.json) | 13 | Unavailable — The 2019/20 grade 5 first-round file contains no answer key or marking guidance. No matching official grading material was verified. |
+| [SN-2019-FIRST-5](../compiled/SN/2019.json) | 14 | Unavailable — The 2019/20 grade 5 first-round file contains no answer key or marking guidance. No matching official grading material was verified. |
+| [SN-2019-FIRST-5](../compiled/SN/2019.json) | 15 | Unavailable — The 2019/20 grade 5 first-round file contains no answer key or marking guidance. No matching official grading material was verified. |
+| [SN-2019-FIRST-5](../compiled/SN/2019.json) | 16 | Unavailable — The 2019/20 grade 5 first-round file contains no answer key or marking guidance. No matching official grading material was verified. |
+| [SN-2019-FIRST-5](../compiled/SN/2019.json) | 17 | Unavailable — The 2019/20 grade 5 first-round file contains no answer key or marking guidance. No matching official grading material was verified. |
+| [SN-2019-FIRST-5](../compiled/SN/2019.json) | 18 | Unavailable — The 2019/20 grade 5 first-round file contains no answer key or marking guidance. No matching official grading material was verified. |
+| [SN-2019-FIRST-5](../compiled/SN/2019.json) | 19 | Unavailable — The 2019/20 grade 5 first-round file contains no answer key or marking guidance. No matching official grading material was verified. |
+| [SN-2019-FIRST-5](../compiled/SN/2019.json) | 20 | Unavailable — The 2019/20 grade 5 first-round file contains no answer key or marking guidance. No matching official grading material was verified. |
+| [SN-2019-FIRST-6](../compiled/SN/2019.json) | 1 | Unavailable — The 2019/20 grade 6 first-round file contains no answer key or marking guidance. No matching official grading material was verified. |
+| [SN-2019-FIRST-6](../compiled/SN/2019.json) | 2 | Unavailable — The 2019/20 grade 6 first-round file contains no answer key or marking guidance. No matching official grading material was verified. |
+| [SN-2019-FIRST-6](../compiled/SN/2019.json) | 3 | Unavailable — The 2019/20 grade 6 first-round file contains no answer key or marking guidance. No matching official grading material was verified. |
+| [SN-2019-FIRST-6](../compiled/SN/2019.json) | 4 | Unavailable — The 2019/20 grade 6 first-round file contains no answer key or marking guidance. No matching official grading material was verified. |
+| [SN-2019-FIRST-6](../compiled/SN/2019.json) | 5 | Unavailable — The 2019/20 grade 6 first-round file contains no answer key or marking guidance. No matching official grading material was verified. |
+| [SN-2019-FIRST-6](../compiled/SN/2019.json) | 6 | Unavailable — The 2019/20 grade 6 first-round file contains no answer key or marking guidance. No matching official grading material was verified. |
+| [SN-2019-FIRST-6](../compiled/SN/2019.json) | 7 | Unavailable — The 2019/20 grade 6 first-round file contains no answer key or marking guidance. No matching official grading material was verified. |
+| [SN-2019-FIRST-6](../compiled/SN/2019.json) | 8 | Unavailable — The 2019/20 grade 6 first-round file contains no answer key or marking guidance. No matching official grading material was verified. |
+| [SN-2019-FIRST-6](../compiled/SN/2019.json) | 9 | Unavailable — The 2019/20 grade 6 first-round file contains no answer key or marking guidance. No matching official grading material was verified. |
+| [SN-2019-FIRST-6](../compiled/SN/2019.json) | 10 | Unavailable — The 2019/20 grade 6 first-round file contains no answer key or marking guidance. No matching official grading material was verified. |
+| [SN-2019-FIRST-6](../compiled/SN/2019.json) | 11 | Unavailable — The 2019/20 grade 6 first-round file contains no answer key or marking guidance. No matching official grading material was verified. |
+| [SN-2019-FIRST-6](../compiled/SN/2019.json) | 12 | Unavailable — The 2019/20 grade 6 first-round file contains no answer key or marking guidance. No matching official grading material was verified. |
+| [SN-2019-FIRST-6](../compiled/SN/2019.json) | 13 | Unavailable — The 2019/20 grade 6 first-round file contains no answer key or marking guidance. No matching official grading material was verified. |
+| [SN-2019-FIRST-6](../compiled/SN/2019.json) | 14 | Unavailable — The 2019/20 grade 6 first-round file contains no answer key or marking guidance. No matching official grading material was verified. |
+| [SN-2019-FIRST-6](../compiled/SN/2019.json) | 15 | Unavailable — The 2019/20 grade 6 first-round file contains no answer key or marking guidance. No matching official grading material was verified. |
+| [SN-2019-FIRST-6](../compiled/SN/2019.json) | 16 | Unavailable — The 2019/20 grade 6 first-round file contains no answer key or marking guidance. No matching official grading material was verified. |
+| [SN-2019-FIRST-6](../compiled/SN/2019.json) | 17 | Unavailable — The 2019/20 grade 6 first-round file contains no answer key or marking guidance. No matching official grading material was verified. |
+| [SN-2019-FIRST-6](../compiled/SN/2019.json) | 18 | Unavailable — The 2019/20 grade 6 first-round file contains no answer key or marking guidance. No matching official grading material was verified. |
+| [SN-2019-FIRST-6](../compiled/SN/2019.json) | 19 | Unavailable — The 2019/20 grade 6 first-round file contains no answer key or marking guidance. No matching official grading material was verified. |
+| [SN-2019-FIRST-6](../compiled/SN/2019.json) | 20 | Unavailable — The 2019/20 grade 6 first-round file contains no answer key or marking guidance. No matching official grading material was verified. |
+| [SN-2019-FIRST-7](../compiled/SN/2019.json) | 1 | Unavailable — The 2019/20 grade 7 first-round file contains no answer key or marking guidance. No matching official grading material was verified. |
+| [SN-2019-FIRST-7](../compiled/SN/2019.json) | 2 | Unavailable — The 2019/20 grade 7 first-round file contains no answer key or marking guidance. No matching official grading material was verified. |
+| [SN-2019-FIRST-7](../compiled/SN/2019.json) | 3 | Unavailable — The 2019/20 grade 7 first-round file contains no answer key or marking guidance. No matching official grading material was verified. |
+| [SN-2019-FIRST-7](../compiled/SN/2019.json) | 4 | Unavailable — The 2019/20 grade 7 first-round file contains no answer key or marking guidance. No matching official grading material was verified. |
+| [SN-2019-FIRST-7](../compiled/SN/2019.json) | 5 | Unavailable — The 2019/20 grade 7 first-round file contains no answer key or marking guidance. No matching official grading material was verified. |
+| [SN-2019-FIRST-7](../compiled/SN/2019.json) | 6 | Unavailable — The 2019/20 grade 7 first-round file contains no answer key or marking guidance. No matching official grading material was verified. |
+| [SN-2019-FIRST-7](../compiled/SN/2019.json) | 7 | Unavailable — The 2019/20 grade 7 first-round file contains no answer key or marking guidance. No matching official grading material was verified. |
+| [SN-2019-FIRST-7](../compiled/SN/2019.json) | 8 | Unavailable — The 2019/20 grade 7 first-round file contains no answer key or marking guidance. No matching official grading material was verified. |
+| [SN-2019-FIRST-7](../compiled/SN/2019.json) | 9 | Unavailable — The 2019/20 grade 7 first-round file contains no answer key or marking guidance. No matching official grading material was verified. |
+| [SN-2019-FIRST-7](../compiled/SN/2019.json) | 10 | Unavailable — The 2019/20 grade 7 first-round file contains no answer key or marking guidance. No matching official grading material was verified. |
+| [SN-2019-FIRST-7](../compiled/SN/2019.json) | 11 | Unavailable — The 2019/20 grade 7 first-round file contains no answer key or marking guidance. No matching official grading material was verified. |
+| [SN-2019-FIRST-7](../compiled/SN/2019.json) | 12 | Unavailable — The 2019/20 grade 7 first-round file contains no answer key or marking guidance. No matching official grading material was verified. |
+| [SN-2019-FIRST-7](../compiled/SN/2019.json) | 13 | Unavailable — The 2019/20 grade 7 first-round file contains no answer key or marking guidance. No matching official grading material was verified. |
+| [SN-2019-FIRST-7](../compiled/SN/2019.json) | 14 | Unavailable — The 2019/20 grade 7 first-round file contains no answer key or marking guidance. No matching official grading material was verified. |
+| [SN-2019-FIRST-7](../compiled/SN/2019.json) | 15 | Unavailable — The 2019/20 grade 7 first-round file contains no answer key or marking guidance. No matching official grading material was verified. |
+| [SN-2019-FIRST-7](../compiled/SN/2019.json) | 16 | Unavailable — The 2019/20 grade 7 first-round file contains no answer key or marking guidance. No matching official grading material was verified. |
+| [SN-2019-FIRST-7](../compiled/SN/2019.json) | 17 | Unavailable — The 2019/20 grade 7 first-round file contains no answer key or marking guidance. No matching official grading material was verified. |
+| [SN-2019-FIRST-7](../compiled/SN/2019.json) | 18 | Unavailable — The 2019/20 grade 7 first-round file contains no answer key or marking guidance. No matching official grading material was verified. |
+| [SN-2019-FIRST-7](../compiled/SN/2019.json) | 19 | Unavailable — The 2019/20 grade 7 first-round file contains no answer key or marking guidance. No matching official grading material was verified. |
+| [SN-2019-FIRST-7](../compiled/SN/2019.json) | 20 | Unavailable — The 2019/20 grade 7 first-round file contains no answer key or marking guidance. No matching official grading material was verified. |
+| [SN-2019-FIRST-8](../compiled/SN/2019.json) | 1 | Unavailable — The 2019/20 grade 8 first-round file contains no answer key or marking guidance. No matching official grading material was verified. |
+| [SN-2019-FIRST-8](../compiled/SN/2019.json) | 2 | Unavailable — The 2019/20 grade 8 first-round file contains no answer key or marking guidance. No matching official grading material was verified. |
+| [SN-2019-FIRST-8](../compiled/SN/2019.json) | 3 | Unavailable — The 2019/20 grade 8 first-round file contains no answer key or marking guidance. No matching official grading material was verified. |
+| [SN-2019-FIRST-8](../compiled/SN/2019.json) | 4 | Unavailable — The 2019/20 grade 8 first-round file contains no answer key or marking guidance. No matching official grading material was verified. |
+| [SN-2019-FIRST-8](../compiled/SN/2019.json) | 5 | Unavailable — The 2019/20 grade 8 first-round file contains no answer key or marking guidance. No matching official grading material was verified. |
+| [SN-2019-FIRST-8](../compiled/SN/2019.json) | 6 | Unavailable — The 2019/20 grade 8 first-round file contains no answer key or marking guidance. No matching official grading material was verified. |
+| [SN-2019-FIRST-8](../compiled/SN/2019.json) | 7 | Unavailable — The 2019/20 grade 8 first-round file contains no answer key or marking guidance. No matching official grading material was verified. |
+| [SN-2019-FIRST-8](../compiled/SN/2019.json) | 8 | Unavailable — The 2019/20 grade 8 first-round file contains no answer key or marking guidance. No matching official grading material was verified. |
+| [SN-2019-FIRST-8](../compiled/SN/2019.json) | 9 | Unavailable — The 2019/20 grade 8 first-round file contains no answer key or marking guidance. No matching official grading material was verified. |
+| [SN-2019-FIRST-8](../compiled/SN/2019.json) | 10 | Unavailable — The 2019/20 grade 8 first-round file contains no answer key or marking guidance. No matching official grading material was verified. |
+| [SN-2019-FIRST-8](../compiled/SN/2019.json) | 11 | Unavailable — The 2019/20 grade 8 first-round file contains no answer key or marking guidance. No matching official grading material was verified. |
+| [SN-2019-FIRST-8](../compiled/SN/2019.json) | 12 | Unavailable — The 2019/20 grade 8 first-round file contains no answer key or marking guidance. No matching official grading material was verified. |
+| [SN-2019-FIRST-8](../compiled/SN/2019.json) | 13 | Unavailable — The 2019/20 grade 8 first-round file contains no answer key or marking guidance. No matching official grading material was verified. |
+| [SN-2019-FIRST-8](../compiled/SN/2019.json) | 14 | Unavailable — The 2019/20 grade 8 first-round file contains no answer key or marking guidance. No matching official grading material was verified. |
+| [SN-2019-FIRST-8](../compiled/SN/2019.json) | 15 | Unavailable — The 2019/20 grade 8 first-round file contains no answer key or marking guidance. No matching official grading material was verified. |
+| [SN-2019-FIRST-8](../compiled/SN/2019.json) | 16 | Unavailable — The 2019/20 grade 8 first-round file contains no answer key or marking guidance. No matching official grading material was verified. |
+| [SN-2019-FIRST-8](../compiled/SN/2019.json) | 17 | Unavailable — The 2019/20 grade 8 first-round file contains no answer key or marking guidance. No matching official grading material was verified. |
+| [SN-2019-FIRST-8](../compiled/SN/2019.json) | 18 | Unavailable — The 2019/20 grade 8 first-round file contains no answer key or marking guidance. No matching official grading material was verified. |
+| [SN-2019-FIRST-8](../compiled/SN/2019.json) | 19 | Unavailable — The 2019/20 grade 8 first-round file contains no answer key or marking guidance. No matching official grading material was verified. |
+| [SN-2019-FIRST-8](../compiled/SN/2019.json) | 20 | Unavailable — The 2019/20 grade 8 first-round file contains no answer key or marking guidance. No matching official grading material was verified. |
+| [SN-2019-FIRST-8](../compiled/SN/2019.json) | 21 | Unavailable — The 2019/20 grade 8 first-round file contains no answer key or marking guidance. No matching official grading material was verified. |
+| [SN-2019-FIRST-8](../compiled/SN/2019.json) | 22 | Unavailable — The 2019/20 grade 8 first-round file contains no answer key or marking guidance. No matching official grading material was verified. |
+| [SN-2019-FIRST-8](../compiled/SN/2019.json) | 23 | Unavailable — The 2019/20 grade 8 first-round file contains no answer key or marking guidance. No matching official grading material was verified. |
+| [SN-2019-FIRST-8](../compiled/SN/2019.json) | 24 | Unavailable — The 2019/20 grade 8 first-round file contains no answer key or marking guidance. No matching official grading material was verified. |
+| [SN-2019-FIRST-8](../compiled/SN/2019.json) | 25 | Unavailable — The 2019/20 grade 8 first-round file contains no answer key or marking guidance. No matching official grading material was verified. |
+| [SN-2019-FIRST-9](../compiled/SN/2019.json) | 1 | Unavailable — The 2019/20 grade 9 first-round file contains no answer key or marking guidance. No matching official grading material was verified. |
+| [SN-2019-FIRST-9](../compiled/SN/2019.json) | 2 | Unavailable — The 2019/20 grade 9 first-round file contains no answer key or marking guidance. No matching official grading material was verified. |
+| [SN-2019-FIRST-9](../compiled/SN/2019.json) | 3 | Unavailable — The 2019/20 grade 9 first-round file contains no answer key or marking guidance. No matching official grading material was verified. |
+| [SN-2019-FIRST-9](../compiled/SN/2019.json) | 4 | Unavailable — The 2019/20 grade 9 first-round file contains no answer key or marking guidance. No matching official grading material was verified. |
+| [SN-2019-FIRST-9](../compiled/SN/2019.json) | 5 | Unavailable — The 2019/20 grade 9 first-round file contains no answer key or marking guidance. No matching official grading material was verified. |
+| [SN-2019-FIRST-9](../compiled/SN/2019.json) | 6 | Unavailable — The 2019/20 grade 9 first-round file contains no answer key or marking guidance. No matching official grading material was verified. |
+| [SN-2019-FIRST-9](../compiled/SN/2019.json) | 7 | Unavailable — The 2019/20 grade 9 first-round file contains no answer key or marking guidance. No matching official grading material was verified. |
+| [SN-2019-FIRST-9](../compiled/SN/2019.json) | 8 | Unavailable — The 2019/20 grade 9 first-round file contains no answer key or marking guidance. No matching official grading material was verified. |
+| [SN-2019-FIRST-9](../compiled/SN/2019.json) | 9 | Unavailable — The 2019/20 grade 9 first-round file contains no answer key or marking guidance. No matching official grading material was verified. |
+| [SN-2019-FIRST-9](../compiled/SN/2019.json) | 10 | Unavailable — The 2019/20 grade 9 first-round file contains no answer key or marking guidance. No matching official grading material was verified. |
+| [SN-2019-FIRST-9](../compiled/SN/2019.json) | 11 | Unavailable — The 2019/20 grade 9 first-round file contains no answer key or marking guidance. No matching official grading material was verified. |
+| [SN-2019-FIRST-9](../compiled/SN/2019.json) | 12 | Unavailable — The 2019/20 grade 9 first-round file contains no answer key or marking guidance. No matching official grading material was verified. |
+| [SN-2019-FIRST-9](../compiled/SN/2019.json) | 13 | Unavailable — The 2019/20 grade 9 first-round file contains no answer key or marking guidance. No matching official grading material was verified. |
+| [SN-2019-FIRST-9](../compiled/SN/2019.json) | 14 | Unavailable — The 2019/20 grade 9 first-round file contains no answer key or marking guidance. No matching official grading material was verified. |
+| [SN-2019-FIRST-9](../compiled/SN/2019.json) | 15 | Unavailable — The 2019/20 grade 9 first-round file contains no answer key or marking guidance. No matching official grading material was verified. |
+| [SN-2019-FIRST-9](../compiled/SN/2019.json) | 16 | Unavailable — The 2019/20 grade 9 first-round file contains no answer key or marking guidance. No matching official grading material was verified. |
+| [SN-2019-FIRST-9](../compiled/SN/2019.json) | 17 | Unavailable — The 2019/20 grade 9 first-round file contains no answer key or marking guidance. No matching official grading material was verified. |
+| [SN-2019-FIRST-9](../compiled/SN/2019.json) | 18 | Unavailable — The 2019/20 grade 9 first-round file contains no answer key or marking guidance. No matching official grading material was verified. |
+| [SN-2019-FIRST-9](../compiled/SN/2019.json) | 19 | Unavailable — The 2019/20 grade 9 first-round file contains no answer key or marking guidance. No matching official grading material was verified. |
+| [SN-2019-FIRST-9](../compiled/SN/2019.json) | 20 | Unavailable — The 2019/20 grade 9 first-round file contains no answer key or marking guidance. No matching official grading material was verified. |
+| [SN-2019-FIRST-9](../compiled/SN/2019.json) | 21 | Unavailable — The 2019/20 grade 9 first-round file contains no answer key or marking guidance. No matching official grading material was verified. |
+| [SN-2019-FIRST-9](../compiled/SN/2019.json) | 22 | Unavailable — The 2019/20 grade 9 first-round file contains no answer key or marking guidance. No matching official grading material was verified. |
+| [SN-2019-FIRST-9](../compiled/SN/2019.json) | 23 | Unavailable — The 2019/20 grade 9 first-round file contains no answer key or marking guidance. No matching official grading material was verified. |
+| [SN-2019-FIRST-9](../compiled/SN/2019.json) | 24 | Unavailable — The 2019/20 grade 9 first-round file contains no answer key or marking guidance. No matching official grading material was verified. |
+| [SN-2019-FIRST-9](../compiled/SN/2019.json) | 25 | Unavailable — The 2019/20 grade 9 first-round file contains no answer key or marking guidance. No matching official grading material was verified. |
+| [SN-2019-FIRST-10](../compiled/SN/2019.json) | 1 | Unavailable — The 2019/20 grade 10 first-round file contains no answer key or marking guidance. No matching official grading material was verified. |
+| [SN-2019-FIRST-10](../compiled/SN/2019.json) | 2 | Unavailable — The 2019/20 grade 10 first-round file contains no answer key or marking guidance. No matching official grading material was verified. |
+| [SN-2019-FIRST-10](../compiled/SN/2019.json) | 3 | Unavailable — The 2019/20 grade 10 first-round file contains no answer key or marking guidance. No matching official grading material was verified. |
+| [SN-2019-FIRST-10](../compiled/SN/2019.json) | 4 | Unavailable — The 2019/20 grade 10 first-round file contains no answer key or marking guidance. No matching official grading material was verified. |
+| [SN-2019-FIRST-10](../compiled/SN/2019.json) | 5 | Unavailable — The 2019/20 grade 10 first-round file contains no answer key or marking guidance. No matching official grading material was verified. |
+| [SN-2019-FIRST-10](../compiled/SN/2019.json) | 6 | Unavailable — The 2019/20 grade 10 first-round file contains no answer key or marking guidance. No matching official grading material was verified. |
+| [SN-2019-FIRST-10](../compiled/SN/2019.json) | 7 | Unavailable — The 2019/20 grade 10 first-round file contains no answer key or marking guidance. No matching official grading material was verified. |
+| [SN-2019-FIRST-10](../compiled/SN/2019.json) | 8 | Unavailable — The 2019/20 grade 10 first-round file contains no answer key or marking guidance. No matching official grading material was verified. |
+| [SN-2019-FIRST-10](../compiled/SN/2019.json) | 9 | Unavailable — The 2019/20 grade 10 first-round file contains no answer key or marking guidance. No matching official grading material was verified. |
+| [SN-2019-FIRST-10](../compiled/SN/2019.json) | 10 | Unavailable — The 2019/20 grade 10 first-round file contains no answer key or marking guidance. No matching official grading material was verified. |
+| [SN-2019-FIRST-10](../compiled/SN/2019.json) | 11 | Unavailable — The 2019/20 grade 10 first-round file contains no answer key or marking guidance. No matching official grading material was verified. |
+| [SN-2019-FIRST-10](../compiled/SN/2019.json) | 12 | Unavailable — The 2019/20 grade 10 first-round file contains no answer key or marking guidance. No matching official grading material was verified. |
+| [SN-2019-FIRST-10](../compiled/SN/2019.json) | 13 | Unavailable — The 2019/20 grade 10 first-round file contains no answer key or marking guidance. No matching official grading material was verified. |
+| [SN-2019-FIRST-10](../compiled/SN/2019.json) | 14 | Unavailable — The 2019/20 grade 10 first-round file contains no answer key or marking guidance. No matching official grading material was verified. |
+| [SN-2019-FIRST-10](../compiled/SN/2019.json) | 15 | Unavailable — The 2019/20 grade 10 first-round file contains no answer key or marking guidance. No matching official grading material was verified. |
+| [SN-2019-FIRST-10](../compiled/SN/2019.json) | 16 | Unavailable — The 2019/20 grade 10 first-round file contains no answer key or marking guidance. No matching official grading material was verified. |
+| [SN-2019-FIRST-10](../compiled/SN/2019.json) | 17 | Unavailable — The 2019/20 grade 10 first-round file contains no answer key or marking guidance. No matching official grading material was verified. |
+| [SN-2019-FIRST-10](../compiled/SN/2019.json) | 18 | Unavailable — The 2019/20 grade 10 first-round file contains no answer key or marking guidance. No matching official grading material was verified. |
+| [SN-2019-FIRST-10](../compiled/SN/2019.json) | 19 | Unavailable — The 2019/20 grade 10 first-round file contains no answer key or marking guidance. No matching official grading material was verified. |
+| [SN-2019-FIRST-10](../compiled/SN/2019.json) | 20 | Unavailable — The 2019/20 grade 10 first-round file contains no answer key or marking guidance. No matching official grading material was verified. |
+| [SN-2019-FIRST-10](../compiled/SN/2019.json) | 21 | Unavailable — The 2019/20 grade 10 first-round file contains no answer key or marking guidance. No matching official grading material was verified. |
+| [SN-2019-FIRST-10](../compiled/SN/2019.json) | 22 | Unavailable — The 2019/20 grade 10 first-round file contains no answer key or marking guidance. No matching official grading material was verified. |
+| [SN-2019-FIRST-10](../compiled/SN/2019.json) | 23 | Unavailable — The 2019/20 grade 10 first-round file contains no answer key or marking guidance. No matching official grading material was verified. |
+| [SN-2019-FIRST-10](../compiled/SN/2019.json) | 24 | Unavailable — The 2019/20 grade 10 first-round file contains no answer key or marking guidance. No matching official grading material was verified. |
+| [SN-2019-FIRST-10](../compiled/SN/2019.json) | 25 | Unavailable — The 2019/20 grade 10 first-round file contains no answer key or marking guidance. No matching official grading material was verified. |
+| [SN-2019-FIRST-11](../compiled/SN/2019.json) | 1 | Unavailable — The 2019/20 grade 11 first-round file contains no answer key or marking guidance. No matching official grading material was verified. |
+| [SN-2019-FIRST-11](../compiled/SN/2019.json) | 2 | Unavailable — The 2019/20 grade 11 first-round file contains no answer key or marking guidance. No matching official grading material was verified. |
+| [SN-2019-FIRST-11](../compiled/SN/2019.json) | 3 | Unavailable — The 2019/20 grade 11 first-round file contains no answer key or marking guidance. No matching official grading material was verified. |
+| [SN-2019-FIRST-11](../compiled/SN/2019.json) | 4 | Unavailable — The 2019/20 grade 11 first-round file contains no answer key or marking guidance. No matching official grading material was verified. |
+| [SN-2019-FIRST-11](../compiled/SN/2019.json) | 5 | Unavailable — The 2019/20 grade 11 first-round file contains no answer key or marking guidance. No matching official grading material was verified. |
+| [SN-2019-FIRST-11](../compiled/SN/2019.json) | 6 | Unavailable — The 2019/20 grade 11 first-round file contains no answer key or marking guidance. No matching official grading material was verified. |
+| [SN-2019-FIRST-11](../compiled/SN/2019.json) | 7 | Unavailable — The 2019/20 grade 11 first-round file contains no answer key or marking guidance. No matching official grading material was verified. |
+| [SN-2019-FIRST-11](../compiled/SN/2019.json) | 8 | Unavailable — The 2019/20 grade 11 first-round file contains no answer key or marking guidance. No matching official grading material was verified. |
+| [SN-2019-FIRST-11](../compiled/SN/2019.json) | 9 | Unavailable — The 2019/20 grade 11 first-round file contains no answer key or marking guidance. No matching official grading material was verified. |
+| [SN-2019-FIRST-11](../compiled/SN/2019.json) | 10 | Unavailable — The 2019/20 grade 11 first-round file contains no answer key or marking guidance. No matching official grading material was verified. |
+| [SN-2019-FIRST-11](../compiled/SN/2019.json) | 11 | Unavailable — The 2019/20 grade 11 first-round file contains no answer key or marking guidance. No matching official grading material was verified. |
+| [SN-2019-FIRST-11](../compiled/SN/2019.json) | 12 | Unavailable — The 2019/20 grade 11 first-round file contains no answer key or marking guidance. No matching official grading material was verified. |
+| [SN-2019-FIRST-11](../compiled/SN/2019.json) | 13 | Unavailable — The 2019/20 grade 11 first-round file contains no answer key or marking guidance. No matching official grading material was verified. |
+| [SN-2019-FIRST-11](../compiled/SN/2019.json) | 14 | Unavailable — The 2019/20 grade 11 first-round file contains no answer key or marking guidance. No matching official grading material was verified. |
+| [SN-2019-FIRST-11](../compiled/SN/2019.json) | 15 | Unavailable — The 2019/20 grade 11 first-round file contains no answer key or marking guidance. No matching official grading material was verified. |
+| [SN-2019-FIRST-11](../compiled/SN/2019.json) | 16 | Unavailable — The 2019/20 grade 11 first-round file contains no answer key or marking guidance. No matching official grading material was verified. |
+| [SN-2019-FIRST-11](../compiled/SN/2019.json) | 17 | Unavailable — The 2019/20 grade 11 first-round file contains no answer key or marking guidance. No matching official grading material was verified. |
+| [SN-2019-FIRST-11](../compiled/SN/2019.json) | 18 | Unavailable — The 2019/20 grade 11 first-round file contains no answer key or marking guidance. No matching official grading material was verified. |
+| [SN-2019-FIRST-11](../compiled/SN/2019.json) | 19 | Unavailable — The 2019/20 grade 11 first-round file contains no answer key or marking guidance. No matching official grading material was verified. |
+| [SN-2019-FIRST-11](../compiled/SN/2019.json) | 20 | Unavailable — The 2019/20 grade 11 first-round file contains no answer key or marking guidance. No matching official grading material was verified. |
+| [SN-2019-FIRST-11](../compiled/SN/2019.json) | 21 | Unavailable — The 2019/20 grade 11 first-round file contains no answer key or marking guidance. No matching official grading material was verified. |
+| [SN-2019-FIRST-11](../compiled/SN/2019.json) | 22 | Unavailable — The 2019/20 grade 11 first-round file contains no answer key or marking guidance. No matching official grading material was verified. |
+| [SN-2019-FIRST-11](../compiled/SN/2019.json) | 23 | Unavailable — The 2019/20 grade 11 first-round file contains no answer key or marking guidance. No matching official grading material was verified. |
+| [SN-2019-FIRST-11](../compiled/SN/2019.json) | 24 | Unavailable — The 2019/20 grade 11 first-round file contains no answer key or marking guidance. No matching official grading material was verified. |
+| [SN-2019-FIRST-11](../compiled/SN/2019.json) | 25 | Unavailable — The 2019/20 grade 11 first-round file contains no answer key or marking guidance. No matching official grading material was verified. |
+| [SN-2019-FIRST-12](../compiled/SN/2019.json) | 1 | Unavailable — The 2019/20 grade 12 first-round file contains no answer key or marking guidance. No matching official grading material was verified. |
+| [SN-2019-FIRST-12](../compiled/SN/2019.json) | 2 | Unavailable — The 2019/20 grade 12 first-round file contains no answer key or marking guidance. No matching official grading material was verified. |
+| [SN-2019-FIRST-12](../compiled/SN/2019.json) | 3 | Unavailable — The 2019/20 grade 12 first-round file contains no answer key or marking guidance. No matching official grading material was verified. |
+| [SN-2019-FIRST-12](../compiled/SN/2019.json) | 4 | Unavailable — The 2019/20 grade 12 first-round file contains no answer key or marking guidance. No matching official grading material was verified. |
+| [SN-2019-FIRST-12](../compiled/SN/2019.json) | 5 | Unavailable — The 2019/20 grade 12 first-round file contains no answer key or marking guidance. No matching official grading material was verified. |
+| [SN-2019-FIRST-12](../compiled/SN/2019.json) | 6 | Unavailable — The 2019/20 grade 12 first-round file contains no answer key or marking guidance. No matching official grading material was verified. |
+| [SN-2019-FIRST-12](../compiled/SN/2019.json) | 7 | Unavailable — The 2019/20 grade 12 first-round file contains no answer key or marking guidance. No matching official grading material was verified. |
+| [SN-2019-FIRST-12](../compiled/SN/2019.json) | 8 | Unavailable — The 2019/20 grade 12 first-round file contains no answer key or marking guidance. No matching official grading material was verified. |
+| [SN-2019-FIRST-12](../compiled/SN/2019.json) | 9 | Unavailable — The 2019/20 grade 12 first-round file contains no answer key or marking guidance. No matching official grading material was verified. |
+| [SN-2019-FIRST-12](../compiled/SN/2019.json) | 10 | Unavailable — The 2019/20 grade 12 first-round file contains no answer key or marking guidance. No matching official grading material was verified. |
+| [SN-2019-FIRST-12](../compiled/SN/2019.json) | 11 | Unavailable — The 2019/20 grade 12 first-round file contains no answer key or marking guidance. No matching official grading material was verified. |
+| [SN-2019-FIRST-12](../compiled/SN/2019.json) | 12 | Unavailable — The 2019/20 grade 12 first-round file contains no answer key or marking guidance. No matching official grading material was verified. |
+| [SN-2019-FIRST-12](../compiled/SN/2019.json) | 13 | Unavailable — The 2019/20 grade 12 first-round file contains no answer key or marking guidance. No matching official grading material was verified. |
+| [SN-2019-FIRST-12](../compiled/SN/2019.json) | 14 | Unavailable — The 2019/20 grade 12 first-round file contains no answer key or marking guidance. No matching official grading material was verified. |
+| [SN-2019-FIRST-12](../compiled/SN/2019.json) | 15 | Unavailable — The 2019/20 grade 12 first-round file contains no answer key or marking guidance. No matching official grading material was verified. |
+| [SN-2019-FIRST-12](../compiled/SN/2019.json) | 16 | Unavailable — The 2019/20 grade 12 first-round file contains no answer key or marking guidance. No matching official grading material was verified. |
+| [SN-2019-FIRST-12](../compiled/SN/2019.json) | 17 | Unavailable — The 2019/20 grade 12 first-round file contains no answer key or marking guidance. No matching official grading material was verified. |
+| [SN-2019-FIRST-12](../compiled/SN/2019.json) | 18 | Unavailable — The 2019/20 grade 12 first-round file contains no answer key or marking guidance. No matching official grading material was verified. |
+| [SN-2019-FIRST-12](../compiled/SN/2019.json) | 19 | Unavailable — The 2019/20 grade 12 first-round file contains no answer key or marking guidance. No matching official grading material was verified. |
+| [SN-2019-FIRST-12](../compiled/SN/2019.json) | 20 | Unavailable — The 2019/20 grade 12 first-round file contains no answer key or marking guidance. No matching official grading material was verified. |
+| [SN-2019-FIRST-12](../compiled/SN/2019.json) | 21 | Unavailable — The 2019/20 grade 12 first-round file contains no answer key or marking guidance. No matching official grading material was verified. |
+| [SN-2019-FIRST-12](../compiled/SN/2019.json) | 22 | Unavailable — The 2019/20 grade 12 first-round file contains no answer key or marking guidance. No matching official grading material was verified. |
+| [SN-2019-FIRST-12](../compiled/SN/2019.json) | 23 | Unavailable — The 2019/20 grade 12 first-round file contains no answer key or marking guidance. No matching official grading material was verified. |
+| [SN-2019-FIRST-12](../compiled/SN/2019.json) | 24 | Unavailable — The 2019/20 grade 12 first-round file contains no answer key or marking guidance. No matching official grading material was verified. |
+| [SN-2019-FIRST-12](../compiled/SN/2019.json) | 25 | Unavailable — The 2019/20 grade 12 first-round file contains no answer key or marking guidance. No matching official grading material was verified. |
+| [SN-2020-SECOND-6](../compiled/SN/2020.json) | composition | Unavailable — The 2019/20 grade 6 second-round file contains no writing criteria. No matching official grading material was verified. |
+| [SN-2020-SECOND-8](../compiled/SN/2020.json) | composition | Unavailable — The 2019/20 grade 8 second-round file contains no writing criteria. No matching official grading material was verified. |
+| [SN-2020-SECOND-9](../compiled/SN/2020.json) | composition | Unavailable — The 2019/20 grade 9 second-round file contains no writing criteria. No matching official grading material was verified. |
+| [SN-2020-SECOND-10](../compiled/SN/2020.json) | composition | Unavailable — The 2019/20 grade 10 second-round file contains no writing criteria. No matching official grading material was verified. |
+| [SN-2020-SECOND-11](../compiled/SN/2020.json) | composition | Unavailable — The 2019/20 grade 11 second-round file contains no writing criteria. No matching official grading material was verified. |
+| [SN-2020-SECOND-12](../compiled/SN/2020.json) | composition | Unavailable — The 2019/20 grade 12 second-round file contains no writing criteria. No matching official grading material was verified. |
 | [SN-2025-FIRST-5](../compiled/SN/2025.json) | 1 | Unavailable — The first-round grade 5 paper contains no grading evidence. A matching organizer key has not been verified. |
 | [SN-2025-FIRST-5](../compiled/SN/2025.json) | 2 | Unavailable — The first-round grade 5 paper contains no grading evidence. A matching organizer key has not been verified. |
 | [SN-2025-FIRST-5](../compiled/SN/2025.json) | 3 | Unavailable — The first-round grade 5 paper contains no grading evidence. A matching organizer key has not been verified. |
@@ -415,6 +1022,71 @@ Please check **476 published positions** for a correction or official grading ev
 | [SN-2025-FIRST-5](../compiled/SN/2025.json) | 18 | Unavailable — The first-round grade 5 paper contains no grading evidence. A matching organizer key has not been verified. |
 | [SN-2025-FIRST-5](../compiled/SN/2025.json) | 19 | Unavailable — The first-round grade 5 paper contains no grading evidence. A matching organizer key has not been verified. |
 | [SN-2025-FIRST-5](../compiled/SN/2025.json) | 20 | Unavailable — The first-round grade 5 paper contains no grading evidence. A matching organizer key has not been verified. |
+| [SN-2025-FINAL-5](../compiled/SN/2025.json) | 1 | Unavailable — The 2025 grade 5 final-round file contains no answer key or marking guidance. No matching official grading material was verified. |
+| [SN-2025-FINAL-5](../compiled/SN/2025.json) | 2 | Unavailable — The 2025 grade 5 final-round file contains no answer key or marking guidance. No matching official grading material was verified. |
+| [SN-2025-FINAL-5](../compiled/SN/2025.json) | 3 | Unavailable — The 2025 grade 5 final-round file contains no answer key or marking guidance. No matching official grading material was verified. |
+| [SN-2025-FINAL-5](../compiled/SN/2025.json) | 4 | Unavailable — The 2025 grade 5 final-round file contains no answer key or marking guidance. No matching official grading material was verified. |
+| [SN-2025-FINAL-5](../compiled/SN/2025.json) | 5 | Unavailable — The 2025 grade 5 final-round file contains no answer key or marking guidance. No matching official grading material was verified. |
+| [SN-2025-FINAL-5](../compiled/SN/2025.json) | 6 | Unavailable — The 2025 grade 5 final-round file contains no answer key or marking guidance. No matching official grading material was verified. |
+| [SN-2025-FINAL-5](../compiled/SN/2025.json) | 7 | Unavailable — The 2025 grade 5 final-round file contains no answer key or marking guidance. No matching official grading material was verified. |
+| [SN-2025-FINAL-5](../compiled/SN/2025.json) | 8 | Unavailable — The 2025 grade 5 final-round file contains no answer key or marking guidance. No matching official grading material was verified. |
+| [SN-2025-FINAL-5](../compiled/SN/2025.json) | 9 | Unavailable — The 2025 grade 5 final-round file contains no answer key or marking guidance. No matching official grading material was verified. |
+| [SN-2025-FINAL-5](../compiled/SN/2025.json) | 10 | Unavailable — The 2025 grade 5 final-round file contains no answer key or marking guidance. No matching official grading material was verified. |
+| [SN-2025-FINAL-5](../compiled/SN/2025.json) | 11 | Unavailable — The 2025 grade 5 final-round file contains no answer key or marking guidance. No matching official grading material was verified. |
+| [SN-2025-FINAL-5](../compiled/SN/2025.json) | 12 | Unavailable — The 2025 grade 5 final-round file contains no answer key or marking guidance. No matching official grading material was verified. |
+| [SN-2025-FINAL-5](../compiled/SN/2025.json) | 13 | Unavailable — The 2025 grade 5 final-round file contains no answer key or marking guidance. No matching official grading material was verified. |
+| [SN-2025-FINAL-5](../compiled/SN/2025.json) | 14 | Unavailable — The 2025 grade 5 final-round file contains no answer key or marking guidance. No matching official grading material was verified. |
+| [SN-2025-FINAL-5](../compiled/SN/2025.json) | 15 | Unavailable — The 2025 grade 5 final-round file contains no answer key or marking guidance. No matching official grading material was verified. |
+| [SN-2025-FINAL-5](../compiled/SN/2025.json) | 16 | Unavailable — The 2025 grade 5 final-round file contains no answer key or marking guidance. No matching official grading material was verified. |
+| [SN-2025-FINAL-5](../compiled/SN/2025.json) | 17 | Unavailable — The 2025 grade 5 final-round file contains no answer key or marking guidance. No matching official grading material was verified. |
+| [SN-2025-FINAL-5](../compiled/SN/2025.json) | 18 | Unavailable — The 2025 grade 5 final-round file contains no answer key or marking guidance. No matching official grading material was verified. |
+| [SN-2025-FINAL-5](../compiled/SN/2025.json) | 19 | Unavailable — The 2025 grade 5 final-round file contains no answer key or marking guidance. No matching official grading material was verified. |
+| [SN-2025-FINAL-5](../compiled/SN/2025.json) | 20 | Unavailable — The 2025 grade 5 final-round file contains no answer key or marking guidance. No matching official grading material was verified. |
+| [SN-2025-FINAL-6](../compiled/SN/2025.json) | 1 | Unavailable — The 2025 grade 6 final-round file contains no answer key or marking guidance. No matching official grading material was verified. |
+| [SN-2025-FINAL-6](../compiled/SN/2025.json) | 2 | Unavailable — The 2025 grade 6 final-round file contains no answer key or marking guidance. No matching official grading material was verified. |
+| [SN-2025-FINAL-6](../compiled/SN/2025.json) | 3 | Unavailable — The 2025 grade 6 final-round file contains no answer key or marking guidance. No matching official grading material was verified. |
+| [SN-2025-FINAL-6](../compiled/SN/2025.json) | 4 | Unavailable — The 2025 grade 6 final-round file contains no answer key or marking guidance. No matching official grading material was verified. |
+| [SN-2025-FINAL-6](../compiled/SN/2025.json) | 5 | Unavailable — The 2025 grade 6 final-round file contains no answer key or marking guidance. No matching official grading material was verified. |
+| [SN-2025-FINAL-6](../compiled/SN/2025.json) | 6 | Unavailable — The 2025 grade 6 final-round file contains no answer key or marking guidance. No matching official grading material was verified. |
+| [SN-2025-FINAL-6](../compiled/SN/2025.json) | 7 | Unavailable — The 2025 grade 6 final-round file contains no answer key or marking guidance. No matching official grading material was verified. |
+| [SN-2025-FINAL-6](../compiled/SN/2025.json) | 8 | Unavailable — The 2025 grade 6 final-round file contains no answer key or marking guidance. No matching official grading material was verified. |
+| [SN-2025-FINAL-6](../compiled/SN/2025.json) | 9 | Unavailable — The 2025 grade 6 final-round file contains no answer key or marking guidance. No matching official grading material was verified. |
+| [SN-2025-FINAL-6](../compiled/SN/2025.json) | 10 | Unavailable — The 2025 grade 6 final-round file contains no answer key or marking guidance. No matching official grading material was verified. |
+| [SN-2025-FINAL-6](../compiled/SN/2025.json) | 11 | Unavailable — The 2025 grade 6 final-round file contains no answer key or marking guidance. No matching official grading material was verified. |
+| [SN-2025-FINAL-6](../compiled/SN/2025.json) | 12 | Unavailable — The 2025 grade 6 final-round file contains no answer key or marking guidance. No matching official grading material was verified. |
+| [SN-2025-FINAL-6](../compiled/SN/2025.json) | 13 | Unavailable — The 2025 grade 6 final-round file contains no answer key or marking guidance. No matching official grading material was verified. |
+| [SN-2025-FINAL-6](../compiled/SN/2025.json) | 14 | Unavailable — The 2025 grade 6 final-round file contains no answer key or marking guidance. No matching official grading material was verified. |
+| [SN-2025-FINAL-6](../compiled/SN/2025.json) | 15 | Unavailable — The 2025 grade 6 final-round file contains no answer key or marking guidance. No matching official grading material was verified. |
+| [SN-2025-FINAL-6](../compiled/SN/2025.json) | 16 | Unavailable — The 2025 grade 6 final-round file contains no answer key or marking guidance. No matching official grading material was verified. |
+| [SN-2025-FINAL-6](../compiled/SN/2025.json) | 17 | Unavailable — The 2025 grade 6 final-round file contains no answer key or marking guidance. No matching official grading material was verified. |
+| [SN-2025-FINAL-6](../compiled/SN/2025.json) | 18 | Unavailable — The 2025 grade 6 final-round file contains no answer key or marking guidance. No matching official grading material was verified. |
+| [SN-2025-FINAL-6](../compiled/SN/2025.json) | 19 | Unavailable — The 2025 grade 6 final-round file contains no answer key or marking guidance. No matching official grading material was verified. |
+| [SN-2025-FINAL-6](../compiled/SN/2025.json) | 20 | Unavailable — The 2025 grade 6 final-round file contains no answer key or marking guidance. No matching official grading material was verified. |
+| [SN-2025-FINAL-7](../compiled/SN/2025.json) | 1 | Unavailable — The 2025 grade 7 final-round file contains no answer key or marking guidance. No matching official grading material was verified. |
+| [SN-2025-FINAL-7](../compiled/SN/2025.json) | 2 | Unavailable — The 2025 grade 7 final-round file contains no answer key or marking guidance. No matching official grading material was verified. |
+| [SN-2025-FINAL-7](../compiled/SN/2025.json) | 3 | Unavailable — The 2025 grade 7 final-round file contains no answer key or marking guidance. No matching official grading material was verified. |
+| [SN-2025-FINAL-7](../compiled/SN/2025.json) | 4 | Unavailable — The 2025 grade 7 final-round file contains no answer key or marking guidance. No matching official grading material was verified. |
+| [SN-2025-FINAL-7](../compiled/SN/2025.json) | 5 | Unavailable — The 2025 grade 7 final-round file contains no answer key or marking guidance. No matching official grading material was verified. |
+| [SN-2025-FINAL-7](../compiled/SN/2025.json) | 6 | Unavailable — The 2025 grade 7 final-round file contains no answer key or marking guidance. No matching official grading material was verified. |
+| [SN-2025-FINAL-7](../compiled/SN/2025.json) | 7 | Unavailable — The 2025 grade 7 final-round file contains no answer key or marking guidance. No matching official grading material was verified. |
+| [SN-2025-FINAL-7](../compiled/SN/2025.json) | 8 | Unavailable — The 2025 grade 7 final-round file contains no answer key or marking guidance. No matching official grading material was verified. |
+| [SN-2025-FINAL-7](../compiled/SN/2025.json) | 9 | Unavailable — The 2025 grade 7 final-round file contains no answer key or marking guidance. No matching official grading material was verified. |
+| [SN-2025-FINAL-7](../compiled/SN/2025.json) | 10 | Unavailable — The 2025 grade 7 final-round file contains no answer key or marking guidance. No matching official grading material was verified. |
+| [SN-2025-FINAL-7](../compiled/SN/2025.json) | 11 | Unavailable — The 2025 grade 7 final-round file contains no answer key or marking guidance. No matching official grading material was verified. |
+| [SN-2025-FINAL-7](../compiled/SN/2025.json) | 12 | Unavailable — The 2025 grade 7 final-round file contains no answer key or marking guidance. No matching official grading material was verified. |
+| [SN-2025-FINAL-7](../compiled/SN/2025.json) | 13 | Unavailable — The 2025 grade 7 final-round file contains no answer key or marking guidance. No matching official grading material was verified. |
+| [SN-2025-FINAL-7](../compiled/SN/2025.json) | 14 | Unavailable — The 2025 grade 7 final-round file contains no answer key or marking guidance. No matching official grading material was verified. |
+| [SN-2025-FINAL-7](../compiled/SN/2025.json) | 15 | Unavailable — The 2025 grade 7 final-round file contains no answer key or marking guidance. No matching official grading material was verified. |
+| [SN-2025-FINAL-7](../compiled/SN/2025.json) | 16 | Unavailable — The 2025 grade 7 final-round file contains no answer key or marking guidance. No matching official grading material was verified. |
+| [SN-2025-FINAL-7](../compiled/SN/2025.json) | 17 | Unavailable — The 2025 grade 7 final-round file contains no answer key or marking guidance. No matching official grading material was verified. |
+| [SN-2025-FINAL-7](../compiled/SN/2025.json) | 18 | Unavailable — The 2025 grade 7 final-round file contains no answer key or marking guidance. No matching official grading material was verified. |
+| [SN-2025-FINAL-7](../compiled/SN/2025.json) | 19 | Unavailable — The 2025 grade 7 final-round file contains no answer key or marking guidance. No matching official grading material was verified. |
+| [SN-2025-FINAL-7](../compiled/SN/2025.json) | 20 | Unavailable — The 2025 grade 7 final-round file contains no answer key or marking guidance. No matching official grading material was verified. |
+| [SN-2025-FINAL-7](../compiled/SN/2025.json) | 21 | Unavailable — The 2025 grade 7 final-round file contains no answer key or marking guidance. No matching official grading material was verified. |
+| [SN-2025-FINAL-7](../compiled/SN/2025.json) | 22 | Unavailable — The 2025 grade 7 final-round file contains no answer key or marking guidance. No matching official grading material was verified. |
+| [SN-2025-FINAL-7](../compiled/SN/2025.json) | 23 | Unavailable — The 2025 grade 7 final-round file contains no answer key or marking guidance. No matching official grading material was verified. |
+| [SN-2025-FINAL-7](../compiled/SN/2025.json) | 24 | Unavailable — The 2025 grade 7 final-round file contains no answer key or marking guidance. No matching official grading material was verified. |
+| [SN-2025-FINAL-7](../compiled/SN/2025.json) | 25 | Unavailable — The 2025 grade 7 final-round file contains no answer key or marking guidance. No matching official grading material was verified. |
 | [SN-2026-FINAL-7](../compiled/SN/2026.json) | 1 | Unavailable — The 2026 grade 7 final has no embedded key. No separate official answer or marking criteria were verified. |
 | [SN-2026-FINAL-7](../compiled/SN/2026.json) | 2 | Unavailable — The 2026 grade 7 final has no embedded key. No separate official answer or marking criteria were verified. |
 | [SN-2026-FINAL-7](../compiled/SN/2026.json) | 3 | Unavailable — The 2026 grade 7 final has no embedded key. No separate official answer or marking criteria were verified. |
@@ -490,10 +1162,18 @@ Please check **476 published positions** for a correction or official grading ev
 | [SN-2026-FINAL-11](../compiled/SN/2026.json) | 23 | Unavailable — The 2026 grade 11 final has no embedded key. No separate official answer or marking criteria were verified. |
 | [SN-2026-FINAL-11](../compiled/SN/2026.json) | 24 | Unavailable — The 2026 grade 11 final has no embedded key. No separate official answer or marking criteria were verified. |
 | [SN-2026-FINAL-11](../compiled/SN/2026.json) | 25 | Unavailable — The 2026 grade 11 final has no embedded key. No separate official answer or marking criteria were verified. |
+| [SN-2026-SECOND-5](../compiled/SN/2026.json) | composition | Unavailable — The 2025/26 grade 5 second-round file contains no writing criteria. No matching official grading material was verified. |
+| [SN-2026-SECOND-6](../compiled/SN/2026.json) | composition | Unavailable — The 2025/26 grade 6 second-round file contains no writing criteria. No matching official grading material was verified. |
+| [SN-2026-SECOND-7](../compiled/SN/2026.json) | retelling | Unavailable — The 2025/26 grade 7 second-round file contains no writing criteria. No matching official grading material was verified. |
+| [SN-2026-SECOND-8](../compiled/SN/2026.json) | composition | Unavailable — The 2025/26 grade 8 second-round file contains no writing criteria. No matching official grading material was verified. |
+| [SN-2026-SECOND-9](../compiled/SN/2026.json) | composition | Unavailable — The 2025/26 grade 9 second-round file contains no writing criteria. No matching official grading material was verified. |
+| [SN-2026-SECOND-10](../compiled/SN/2026.json) | composition | Unavailable — The 2025/26 grade 10 second-round file contains no writing criteria. No matching official grading material was verified. |
+| [SN-2026-SECOND-11](../compiled/SN/2026.json) | composition | Unavailable — The 2025/26 grade 11 second-round file contains no writing criteria. No matching official grading material was verified. |
+| [SN-2026-SECOND-12](../compiled/SN/2026.json) | composition | Unavailable — The 2025/26 grade 12 second-round file contains no writing criteria. No matching official grading material was verified. |
 
 ## Sources to inspect
 
-1 checks need a retry or manual review. 2 monitored pages await their first check. See the [event calendar](events.json) for 6 expected events.
+1 checks need a retry or manual review. 2 monitored pages await their first check. See the [event calendar](events.json) for 14 expected events.
 
 - OBEL · failed · <https://www.mon.bg/dyasno-menyu/olimpiadi-i-sastezaniya/izpitni-materiali-i-resheniya/arhiv-izpitni-materiali-i-resheniya-po-predmeti-za-olimpiadi-i-natsionalni-sastezaniya/balgarski-ezik-i-literatura/>
 - OBEL · initial check · <https://ruo.mon.bg/montana/ucheniczi/olimpiadi-i-sastezaniya/>
@@ -501,56 +1181,6 @@ Please check **476 published positions** for a correction or official grading ev
 
 ## Queued documents
 
-- OBEL · 2010 · REG · <https://www.mon.bg/nfs/2018/01/bel_2010o.pdf>
-- OBEL · 2012 · REG · <https://www.mon.bg/nfs/2018/01/2012bel_oblasten.pdf>
-- OBEL · 2013 · REG · <https://www.mon.bg/nfs/2018/01/2013_bel_test_7kl_otgovori_1.pdf>
-- SN · 2026 · SECOND · <https://www.edu.10knigi.org/testove-i-temi-BEL-2025-2026/2-krag/BEL-Temi-2-krag.docx>
-- SN · 2025 · FINAL · <https://www.edu.10knigi.org/testove-i-temi-2024-2025/final/5%20klas%2024-25_F.pdf>
-- SN · 2025 · FINAL · <https://www.edu.10knigi.org/testove-i-temi-2024-2025/final/6%20klas%2024-25_F.pdf>
-- SN · 2025 · FINAL · <https://www.edu.10knigi.org/testove-i-temi-2024-2025/final/7%20klas%2024-25_F.pdf>
-- AB · 2022 · MAIN · <https://www.sbnu.org/wp-content/uploads/2021/11/1.-klas-AB-2021.pdf>
-- AB · 2022 · MAIN · <https://www.sbnu.org/wp-content/uploads/2021/11/2.-klas-AB-2021.pdf>
-- AB · 2022 · MAIN · <https://www.sbnu.org/wp-content/uploads/2021/11/3.-klas-AB-21-22.pdf>
-- AB · 2022 · MAIN · <https://www.sbnu.org/wp-content/uploads/2021/11/4.-klas-AB-2021.pdf>
-- AB · 2023 · MAIN · <https://www.sbnu.org/wp-content/uploads/2021/11/1.-klas-AB-22-23.pdf>
-- AB · 2023 · MAIN · <https://www.sbnu.org/wp-content/uploads/2021/11/2.-klas-AB-22-23.pdf>
-- AB · 2023 · MAIN · <https://www.sbnu.org/wp-content/uploads/2021/11/3.-klas-AB-22-23.pdf>
-- AB · 2023 · MAIN · <https://www.sbnu.org/wp-content/uploads/2021/11/4.-klas-AB-22-23.pdf>
-- AB · 2024 · MAIN · <https://www.sbnu.org/wp-content/uploads/2021/11/1.-AB-23-24.pdf>
-- AB · 2024 · MAIN · <https://www.sbnu.org/wp-content/uploads/2021/11/2.-AB-23-24.pdf>
-- AB · 2024 · MAIN · <https://www.sbnu.org/wp-content/uploads/2021/11/4.-AB-23-24.pdf>
-- AB · 2025 · MAIN · <https://www.sbnu.org/wp-content/uploads/2025/06/2.-Az-i-bukvite-24-2025.pdf>
-- AB · 2025 · MAIN · <https://www.sbnu.org/wp-content/uploads/2025/06/3.-Az-i-bukvite-24-2025.pdf>
-- AB · 2025 · MAIN · <https://www.sbnu.org/wp-content/uploads/2025/06/4.-Az-i-bukvite-24-2025.pdf>
-- AB · 2026 · MAIN · <https://www.sbnu.org/wp-content/uploads/2026/06/1.-Az-i-bukvite-2026-copy.pdf>
-- AB · 2026 · MAIN · <https://www.sbnu.org/wp-content/uploads/2026/06/2.-Az-i-bukvite-2026-copy.pdf>
-- AB · 2026 · MAIN · <https://www.sbnu.org/wp-content/uploads/2026/06/3.-Az-i-bukvite-2026-copy.pdf>
-- AB · 2026 · MAIN · <https://www.sbnu.org/wp-content/uploads/2026/06/4.-Az-i-bukvite-2026-copy.pdf>
-- SN · 2019 · FIRST · <https://www.edu.10knigi.org/testove-i-temi-2019-2010/5%20%D0%BA%D0%BB%D0%B0%D1%81.docx>
-- SN · 2019 · FIRST · <https://www.edu.10knigi.org/testove-i-temi-2019-2010/6%20%D0%BA%D0%BB%D0%B0%D1%81.docx>
-- SN · 2019 · FIRST · <https://www.edu.10knigi.org/testove-i-temi-2019-2010/7%20%D0%BA%D0%BB%D0%B0%D1%81.docx>
-- SN · 2019 · FIRST · <https://www.edu.10knigi.org/testove-i-temi-2019-2010/8%20%D0%BA%D0%BB%D0%B0%D1%81.docx>
-- SN · 2019 · FIRST · <https://www.edu.10knigi.org/testove-i-temi-2019-2010/9%20%D0%BA%D0%BB%D0%B0%D1%81.docx>
-- SN · 2019 · FIRST · <https://www.edu.10knigi.org/testove-i-temi-2019-2010/10%20%D0%BA%D0%BB%D0%B0%D1%81.docx>
-- SN · 2019 · FIRST · <https://www.edu.10knigi.org/testove-i-temi-2019-2010/11%20%D0%BA%D0%BB%D0%B0%D1%81.docx>
-- SN · 2019 · FIRST · <https://www.edu.10knigi.org/testove-i-temi-2019-2010/12%20%D0%BA%D0%BB%D0%B0%D1%81.docx>
-- SN · 2020 · SECOND · <https://www.edu.10knigi.org/testove-i-temi-2019-2010/%D0%A2%D0%B5%D0%BC%D0%B0%206%20%D0%BA%D0%BB%D0%B0%D1%81.docx>
-- SN · 2020 · SECOND · <https://www.edu.10knigi.org/testove-i-temi-2019-2010/%D0%A2%D0%B5%D0%BC%D0%B0%207%20%D0%BA%D0%BB%D0%B0%D1%81.docx>
-- SN · 2020 · SECOND · <https://www.edu.10knigi.org/testove-i-temi-2019-2010/%D0%A2%D0%B5%D0%BC%D0%B0%208%20%D0%BA%D0%BB%D0%B0%D1%81.docx>
-- SN · 2020 · SECOND · <https://www.edu.10knigi.org/testove-i-temi-2019-2010/%D0%A2%D0%B5%D0%BC%D0%B0%209%20%D0%BA%D0%BB%D0%B0%D1%81.docx>
-- SN · 2020 · SECOND · <https://www.edu.10knigi.org/testove-i-temi-2019-2010/%D0%A2%D0%B5%D0%BC%D0%B0%2010%20%D0%BA%D0%BB%D0%B0%D1%81.docx>
-- SN · 2020 · SECOND · <https://www.edu.10knigi.org/testove-i-temi-2019-2010/%D0%A2%D0%B5%D0%BC%D0%B0%2011%20%D0%BA%D0%BB%D0%B0%D1%81.docx>
-- SN · 2020 · SECOND · <https://www.edu.10knigi.org/testove-i-temi-2019-2010/%D0%A2%D0%B5%D0%BC%D0%B0%2012%20%D0%BA%D0%BB%D0%B0%D1%81.docx>
-- NTBEL · 2008 · MAIN · <https://www.mon.bg/nfs/2018/01/2008_test_nac_sastezanie_bel_7kl.pdf>
-- NTBEL · 2009 · FINAL · <https://www.mon.bg/nfs/2018/01/2009_test_nac_sastezanie_bel_7kl.pdf>
-- NTBEL · 2010 · FINAL · <https://www.mon.bg/nfs/2018/01/2010_bel_7kl_nac.pdf>
-- NTBEL · 2010 · REG · <https://www.mon.bg/nfs/2018/01/2010_bel_7kl_obl.pdf>
-- NTBEL · 2010 · MUN · <https://www.mon.bg/nfs/2018/01/2010_bel_7kl_rio_burgas.pdf>
-- NTBEL · 2010 · MUN · <https://www.mon.bg/nfs/2018/01/2010_bel_7kl_rio_kardzhali.pdf>
-- NTBEL · 2010 · MUN · <https://www.mon.bg/nfs/2018/01/2010_bel_7kl_rio_montana.pdf>
-- NTBEL · 2010 · MUN · <https://www.mon.bg/nfs/2018/01/2010_bel_7kl_rio_plovdiv.pdf>
-- NTBEL · 2010 · MUN · <https://www.mon.bg/nfs/2018/01/2010_bel_7kl_rio_ruse.pdf>
-- NTBEL · 2011 · FINAL · <https://www.mon.bg/nfs/2018/01/2011n_bel_test_7kl.pdf>
 
 ## Hosts awaiting approval
 
@@ -566,4 +1196,7 @@ Use each competition brief to find the source. The [queue](tracking.json) gives 
 
 | Paper | State | Pending numbers | Gaps | Next action |
 | --- | --- | --- | --- | --- |
-| [OBEL-2012-REG-7](competitions/OBEL.md) | inaccessible | Unconfirmed | Unconfirmed numbering | Obtain the ministry originals for grade 7 and check for a guide to the literary question on page 7 before assigning any further number. |
+| [OBEL-2012-REG-6](competitions/OBEL.md) | incomplete | retelling | missing-passage | Locate the ministry’s exact grade 6 extract and instructions for 9 April 2012. Verify its beginning, end and credit before transcribing the retelling. |
+| [OBEL-2013-REG-6](competitions/OBEL.md) | incomplete | retelling | missing-passage | Locate the official grade 6 reading text for 29 March 2013. Confirm its boundaries, translation credit and instructions before transcribing the retelling. |
+| [OBEL-2014-REG-6](competitions/OBEL.md) | incomplete | retelling | missing-passage | Obtain the ministry’s grade 6 excerpt for 4 February 2014. Confirm the full wording from „Момчето послушно и тихо затвори вратата.“ through „Нещо го задържаше, но не знаеше какво.“ and check the translation credit. |
+| [SN-2020-SECOND-7](competitions/SN.md) | incomplete | retelling | missing-passage | Find the exact organizer-supplied version of the passage and compare its boundaries with the grade 7 instructions. |

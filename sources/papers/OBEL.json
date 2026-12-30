@@ -7,17 +7,1788 @@
       "id": "OBEL-2012-REG-7",
       "year": 2012,
       "roundCode": "REG",
+      "round": "Областен кръг",
       "collectionIds": [
         7
       ],
       "date": "2012-04-09",
+      "dateLabel": "9 АПРИЛ 2012 ГОДИНА",
+      "title": "Олимпиада по български език и литература – областен кръг – 7. клас",
+      "credit": "Министерство на образованието, младежта и науката",
+      "documentIds": [
+        "b5214cfdf5fe69469b5d2f4894422b0e1d05b0c4412c9c9b356170d50d1438a4"
+      ],
       "urls": [
+        "https://www.mon.bg/nfs/2018/01/2012bel_oblasten.pdf",
         "https://www.mon.bg/dyasno-menyu/olimpiadi-i-sastezaniya/izpitni-materiali-i-resheniya/arhiv-izpitni-materiali-i-resheniya-po-predmeti-za-olimpiadi-i-natsionalni-sastezaniya/balgarski-ezik-i-literatura/",
         "https://www.regalia6.com/olimpiads/olimpiads_files/bel/2012/oblasten/test_7kl_2012bel_oblasten.pdf",
         "https://www.regalia6.com/olimpiads/olimpiads_files/bel/2012/oblasten/otg_7kl_2012bel_oblasten.pdf"
       ],
-      "note": "The ministry index surfaced in indexed results but returned HTTP 403 directly. The two mirror copies await host approval. The available key ends at 30. Obtain the ministry originals for grade 7 and check for a guide to the literary question on page 7 before assigning any further number.",
-      "positions": []
+      "positions": [
+        {
+          "position": "1",
+          "status": "published",
+          "problemId": "OBEL-2012-REG-7-01",
+          "question": "Олимпиада по БЕЛ, 2012 г., областен кръг, 7. клас, №1, 2012bel_oblasten.pdf, с. 4, 5",
+          "key": "Олимпиада по БЕЛ, 2012 г., областен кръг, 7. клас, ключ, №1, 2012bel_oblasten.pdf, с. 10"
+        },
+        {
+          "position": "2",
+          "status": "published",
+          "problemId": "OBEL-2012-REG-7-02",
+          "question": "Олимпиада по БЕЛ, 2012 г., областен кръг, 7. клас, №2, 2012bel_oblasten.pdf, с. 5",
+          "key": "Олимпиада по БЕЛ, 2012 г., областен кръг, 7. клас, ключ, №2, 2012bel_oblasten.pdf, с. 10"
+        },
+        {
+          "position": "3",
+          "status": "published",
+          "problemId": "OBEL-2012-REG-7-03",
+          "question": "Олимпиада по БЕЛ, 2012 г., областен кръг, 7. клас, №3, 2012bel_oblasten.pdf, с. 5",
+          "key": "Олимпиада по БЕЛ, 2012 г., областен кръг, 7. клас, ключ, №3, 2012bel_oblasten.pdf, с. 10"
+        },
+        {
+          "position": "4",
+          "status": "published",
+          "problemId": "OBEL-2012-REG-7-04",
+          "question": "Олимпиада по БЕЛ, 2012 г., областен кръг, 7. клас, №4, 2012bel_oblasten.pdf, с. 5",
+          "key": "Олимпиада по БЕЛ, 2012 г., областен кръг, 7. клас, ключ, №4, 2012bel_oblasten.pdf, с. 10"
+        },
+        {
+          "position": "5",
+          "status": "published",
+          "problemId": "OBEL-2012-REG-7-05",
+          "question": "Олимпиада по БЕЛ, 2012 г., областен кръг, 7. клас, №5, 2012bel_oblasten.pdf, с. 5",
+          "key": "Олимпиада по БЕЛ, 2012 г., областен кръг, 7. клас, ключ, №5, 2012bel_oblasten.pdf, с. 10"
+        },
+        {
+          "position": "6",
+          "status": "published",
+          "problemId": "OBEL-2012-REG-7-06",
+          "question": "Олимпиада по БЕЛ, 2012 г., областен кръг, 7. клас, №6, 2012bel_oblasten.pdf, с. 5",
+          "key": "Олимпиада по БЕЛ, 2012 г., областен кръг, 7. клас, ключ, №6, 2012bel_oblasten.pdf, с. 10"
+        },
+        {
+          "position": "7",
+          "status": "published",
+          "problemId": "OBEL-2012-REG-7-07",
+          "question": "Олимпиада по БЕЛ, 2012 г., областен кръг, 7. клас, №7, 2012bel_oblasten.pdf, с. 5",
+          "key": "Олимпиада по БЕЛ, 2012 г., областен кръг, 7. клас, ключ, №7, 2012bel_oblasten.pdf, с. 10"
+        },
+        {
+          "position": "8",
+          "status": "published",
+          "problemId": "OBEL-2012-REG-7-08",
+          "question": "Олимпиада по БЕЛ, 2012 г., областен кръг, 7. клас, №8, 2012bel_oblasten.pdf, с. 5",
+          "key": "Олимпиада по БЕЛ, 2012 г., областен кръг, 7. клас, ключ, №8, 2012bel_oblasten.pdf, с. 10"
+        },
+        {
+          "position": "9",
+          "status": "published",
+          "problemId": "OBEL-2012-REG-7-09",
+          "question": "Олимпиада по БЕЛ, 2012 г., областен кръг, 7. клас, №9, 2012bel_oblasten.pdf, с. 6",
+          "key": "Олимпиада по БЕЛ, 2012 г., областен кръг, 7. клас, ключ, №9, 2012bel_oblasten.pdf, с. 10"
+        },
+        {
+          "position": "10",
+          "status": "published",
+          "problemId": "OBEL-2012-REG-7-10",
+          "question": "Олимпиада по БЕЛ, 2012 г., областен кръг, 7. клас, №10, 2012bel_oblasten.pdf, с. 6",
+          "key": "Олимпиада по БЕЛ, 2012 г., областен кръг, 7. клас, ключ, №10, 2012bel_oblasten.pdf, с. 10"
+        },
+        {
+          "position": "11",
+          "status": "published",
+          "problemId": "OBEL-2012-REG-7-11",
+          "question": "Олимпиада по БЕЛ, 2012 г., областен кръг, 7. клас, №11, 2012bel_oblasten.pdf, с. 6",
+          "key": "Олимпиада по БЕЛ, 2012 г., областен кръг, 7. клас, ключ, №11, 2012bel_oblasten.pdf, с. 10"
+        },
+        {
+          "position": "12",
+          "status": "published",
+          "problemId": "OBEL-2012-REG-7-12",
+          "question": "Олимпиада по БЕЛ, 2012 г., областен кръг, 7. клас, №12, 2012bel_oblasten.pdf, с. 6",
+          "key": "Олимпиада по БЕЛ, 2012 г., областен кръг, 7. клас, ключ, №12, 2012bel_oblasten.pdf, с. 10"
+        },
+        {
+          "position": "13",
+          "status": "published",
+          "problemId": "OBEL-2012-REG-7-13",
+          "question": "Олимпиада по БЕЛ, 2012 г., областен кръг, 7. клас, №13, 2012bel_oblasten.pdf, с. 6",
+          "key": "Олимпиада по БЕЛ, 2012 г., областен кръг, 7. клас, ключ, №13, 2012bel_oblasten.pdf, с. 10"
+        },
+        {
+          "position": "14",
+          "status": "published",
+          "problemId": "OBEL-2012-REG-7-14",
+          "question": "Олимпиада по БЕЛ, 2012 г., областен кръг, 7. клас, №14, 2012bel_oblasten.pdf, с. 6",
+          "key": "Олимпиада по БЕЛ, 2012 г., областен кръг, 7. клас, ключ, №14, 2012bel_oblasten.pdf, с. 10"
+        },
+        {
+          "position": "15",
+          "status": "published",
+          "problemId": "OBEL-2012-REG-7-15",
+          "question": "Олимпиада по БЕЛ, 2012 г., областен кръг, 7. клас, №15, 2012bel_oblasten.pdf, с. 6",
+          "key": "Олимпиада по БЕЛ, 2012 г., областен кръг, 7. клас, ключ, №15, 2012bel_oblasten.pdf, с. 10"
+        },
+        {
+          "position": "16",
+          "status": "published",
+          "problemId": "OBEL-2012-REG-7-16",
+          "question": "Олимпиада по БЕЛ, 2012 г., областен кръг, 7. клас, №16, 2012bel_oblasten.pdf, с. 7",
+          "key": "Олимпиада по БЕЛ, 2012 г., областен кръг, 7. клас, ключ, №16, 2012bel_oblasten.pdf, с. 10"
+        },
+        {
+          "position": "17",
+          "status": "published",
+          "problemId": "OBEL-2012-REG-7-17",
+          "question": "Олимпиада по БЕЛ, 2012 г., областен кръг, 7. клас, №17, 2012bel_oblasten.pdf, с. 7",
+          "key": "Олимпиада по БЕЛ, 2012 г., областен кръг, 7. клас, ключ, №17, 2012bel_oblasten.pdf, с. 10"
+        },
+        {
+          "position": "18",
+          "status": "published",
+          "problemId": "OBEL-2012-REG-7-18",
+          "question": "Олимпиада по БЕЛ, 2012 г., областен кръг, 7. клас, №18, 2012bel_oblasten.pdf, с. 7",
+          "key": "Олимпиада по БЕЛ, 2012 г., областен кръг, 7. клас, ключ, №18, 2012bel_oblasten.pdf, с. 10"
+        },
+        {
+          "position": "19",
+          "status": "published",
+          "problemId": "OBEL-2012-REG-7-19",
+          "question": "Олимпиада по БЕЛ, 2012 г., областен кръг, 7. клас, №19, 2012bel_oblasten.pdf, с. 7",
+          "key": "Олимпиада по БЕЛ, 2012 г., областен кръг, 7. клас, ключ, №19, 2012bel_oblasten.pdf, с. 10"
+        },
+        {
+          "position": "20",
+          "status": "published",
+          "problemId": "OBEL-2012-REG-7-20",
+          "question": "Олимпиада по БЕЛ, 2012 г., областен кръг, 7. клас, №20, 2012bel_oblasten.pdf, с. 7",
+          "key": "Олимпиада по БЕЛ, 2012 г., областен кръг, 7. клас, ключ, №20, 2012bel_oblasten.pdf, с. 10"
+        },
+        {
+          "position": "21",
+          "status": "published",
+          "problemId": "OBEL-2012-REG-7-21",
+          "question": "Олимпиада по БЕЛ, 2012 г., областен кръг, 7. клас, №21, 2012bel_oblasten.pdf, с. 7",
+          "key": "Олимпиада по БЕЛ, 2012 г., областен кръг, 7. клас, ключ, №21, 2012bel_oblasten.pdf, с. 11"
+        },
+        {
+          "position": "22",
+          "status": "published",
+          "problemId": "OBEL-2012-REG-7-22",
+          "question": "Олимпиада по БЕЛ, 2012 г., областен кръг, 7. клас, №22, 2012bel_oblasten.pdf, с. 7, 8",
+          "key": "Олимпиада по БЕЛ, 2012 г., областен кръг, 7. клас, ключ, №22, 2012bel_oblasten.pdf, с. 11"
+        },
+        {
+          "position": "23",
+          "status": "published",
+          "problemId": "OBEL-2012-REG-7-23",
+          "question": "Олимпиада по БЕЛ, 2012 г., областен кръг, 7. клас, №23, 2012bel_oblasten.pdf, с. 8",
+          "key": "Олимпиада по БЕЛ, 2012 г., областен кръг, 7. клас, ключ, №23, 2012bel_oblasten.pdf, с. 11"
+        },
+        {
+          "position": "24",
+          "status": "published",
+          "problemId": "OBEL-2012-REG-7-24",
+          "question": "Олимпиада по БЕЛ, 2012 г., областен кръг, 7. клас, №24, 2012bel_oblasten.pdf, с. 8",
+          "key": "Олимпиада по БЕЛ, 2012 г., областен кръг, 7. клас, ключ, №24, 2012bel_oblasten.pdf, с. 11"
+        },
+        {
+          "position": "25",
+          "status": "published",
+          "problemId": "OBEL-2012-REG-7-25",
+          "question": "Олимпиада по БЕЛ, 2012 г., областен кръг, 7. клас, №25, 2012bel_oblasten.pdf, с. 8",
+          "key": "Олимпиада по БЕЛ, 2012 г., областен кръг, 7. клас, ключ, №25, 2012bel_oblasten.pdf, с. 11"
+        },
+        {
+          "position": "26",
+          "status": "published",
+          "problemId": "OBEL-2012-REG-7-26",
+          "question": "Олимпиада по БЕЛ, 2012 г., областен кръг, 7. клас, №26, 2012bel_oblasten.pdf, с. 9",
+          "key": "Олимпиада по БЕЛ, 2012 г., областен кръг, 7. клас, ключ, №26, 2012bel_oblasten.pdf, с. 11"
+        },
+        {
+          "position": "27",
+          "status": "published",
+          "problemId": "OBEL-2012-REG-7-27",
+          "question": "Олимпиада по БЕЛ, 2012 г., областен кръг, 7. клас, №27, 2012bel_oblasten.pdf, с. 9",
+          "key": "Олимпиада по БЕЛ, 2012 г., областен кръг, 7. клас, ключ, №27, 2012bel_oblasten.pdf, с. 11"
+        },
+        {
+          "position": "28",
+          "status": "published",
+          "problemId": "OBEL-2012-REG-7-28",
+          "question": "Олимпиада по БЕЛ, 2012 г., областен кръг, 7. клас, №28, 2012bel_oblasten.pdf, с. 9",
+          "key": "Олимпиада по БЕЛ, 2012 г., областен кръг, 7. клас, ключ, №28, 2012bel_oblasten.pdf, с. 11"
+        },
+        {
+          "position": "29",
+          "status": "published",
+          "problemId": "OBEL-2012-REG-7-29",
+          "question": "Олимпиада по БЕЛ, 2012 г., областен кръг, 7. клас, №29, 2012bel_oblasten.pdf, с. 9",
+          "key": "Олимпиада по БЕЛ, 2012 г., областен кръг, 7. клас, ключ, №29, 2012bel_oblasten.pdf, с. 11"
+        },
+        {
+          "position": "30",
+          "status": "published",
+          "problemId": "OBEL-2012-REG-7-30",
+          "question": "Олимпиада по БЕЛ, 2012 г., областен кръг, 7. клас, №30, 2012bel_oblasten.pdf, с. 9",
+          "key": "Олимпиада по БЕЛ, 2012 г., областен кръг, 7. клас, ключ, №30, 2012bel_oblasten.pdf, с. 11"
+        },
+        {
+          "position": "literary",
+          "status": "published",
+          "problemId": "OBEL-2012-REG-7-literary",
+          "question": "Олимпиада по БЕЛ, 2012 г., областен кръг, 7. клас, отговор на литературен въпрос без номер, 2012bel_oblasten.pdf, с. 9"
+        }
+      ],
+      "note": "The instructions distinguish 30 numbered test questions from the separate unnumbered literary response. The latter must be written on additional sheets and is limited to three pages. The printed 60-point total covers only the 30 numbered questions. The ministry bundle establishes the grade, date, complete test and key. Earlier mirror links are retained as source leads."
+    },
+    {
+      "id": "OBEL-2010-REG-5",
+      "year": 2010,
+      "roundCode": "REG",
+      "round": "Областен кръг",
+      "collectionIds": [
+        5
+      ],
+      "date": "2010-03-07",
+      "dateLabel": "7 март 2010 г.",
+      "title": "Олимпиада по български език и литература – областен кръг – 5. клас",
+      "credit": "Министерство на образованието, младежта и науката",
+      "documentIds": [
+        "7b67de4a1eaf91fc97644cf4c044b1872a5e91798dcfca7c33ad046d08006c93"
+      ],
+      "urls": [
+        "https://www.mon.bg/nfs/2018/01/bel_2010o.pdf"
+      ],
+      "positions": [
+        {
+          "position": "retelling",
+          "status": "published",
+          "problemId": "OBEL-2010-REG-5-retelling",
+          "question": "Олимпиада по БЕЛ, 2010 г., областен кръг, 5. клас, тема за преразказ без номер, bel_2010o.pdf, с. 1"
+        }
+      ],
+      "note": "The last page includes a four-item glossary. The first entry reads „дисонас“."
+    },
+    {
+      "id": "OBEL-2010-REG-6",
+      "year": 2010,
+      "roundCode": "REG",
+      "round": "Областен кръг",
+      "collectionIds": [
+        6
+      ],
+      "date": "2010-03-07",
+      "dateLabel": "7 март 2010 г.",
+      "title": "Олимпиада по български език и литература – областен кръг – 6. клас",
+      "credit": "Министерство на образованието, младежта и науката",
+      "documentIds": [
+        "7b67de4a1eaf91fc97644cf4c044b1872a5e91798dcfca7c33ad046d08006c93"
+      ],
+      "urls": [
+        "https://www.mon.bg/nfs/2018/01/bel_2010o.pdf"
+      ],
+      "positions": [
+        {
+          "position": "retelling",
+          "status": "published",
+          "problemId": "OBEL-2010-REG-6-retelling",
+          "question": "Олимпиада по БЕЛ, 2010 г., областен кръг, 6. клас, тема за преразказ без номер, bel_2010o.pdf, с. 1"
+        }
+      ],
+      "note": "The directions specify two consecutive readings and require the retelling from Mr Pavlov’s perspective."
+    },
+    {
+      "id": "OBEL-2010-REG-7",
+      "year": 2010,
+      "roundCode": "REG",
+      "round": "Областен кръг",
+      "collectionIds": [
+        7
+      ],
+      "date": "2010-03-07",
+      "dateLabel": "7 март 2010 г.",
+      "title": "Олимпиада по български език и литература – областен кръг – 7. клас",
+      "credit": "Министерство на образованието, младежта и науката",
+      "documentIds": [
+        "7b67de4a1eaf91fc97644cf4c044b1872a5e91798dcfca7c33ad046d08006c93"
+      ],
+      "urls": [
+        "https://www.mon.bg/nfs/2018/01/bel_2010o.pdf"
+      ],
+      "positions": [
+        {
+          "position": "composition",
+          "status": "published",
+          "problemId": "OBEL-2010-REG-7-composition",
+          "question": "Олимпиада по БЕЛ, 2010 г., областен кръг, 7. клас, тема за писмена работа без номер, bel_2010o.pdf, с. 1"
+        }
+      ]
+    },
+    {
+      "id": "OBEL-2010-REG-8",
+      "year": 2010,
+      "roundCode": "REG",
+      "round": "Областен кръг",
+      "collectionIds": [
+        8
+      ],
+      "date": "2010-03-07",
+      "dateLabel": "7 март 2010 г.",
+      "title": "Олимпиада по български език и литература – областен кръг – 8. клас",
+      "credit": "Министерство на образованието, младежта и науката",
+      "documentIds": [
+        "7b67de4a1eaf91fc97644cf4c044b1872a5e91798dcfca7c33ad046d08006c93"
+      ],
+      "urls": [
+        "https://www.mon.bg/nfs/2018/01/bel_2010o.pdf"
+      ],
+      "positions": [
+        {
+          "position": "interpretation",
+          "status": "published",
+          "problemId": "OBEL-2010-REG-8-interpretation",
+          "question": "Олимпиада по БЕЛ, 2010 г., областен кръг, 8. клас, интерпретативно съчинение без номер, bel_2010o.pdf, с. 1"
+        },
+        {
+          "position": "essay",
+          "status": "published",
+          "problemId": "OBEL-2010-REG-8-essay",
+          "question": "Олимпиада по БЕЛ, 2010 г., областен кръг, 8. клас, есе без номер, bel_2010o.pdf, с. 1"
+        }
+      ],
+      "note": "The grade entry contains two distinct unnumbered prompts, one for an interpretive composition and the other for an essay. Both retain their shared layout."
+    },
+    {
+      "id": "OBEL-2010-REG-9",
+      "year": 2010,
+      "roundCode": "REG",
+      "round": "Областен кръг",
+      "collectionIds": [
+        9
+      ],
+      "date": "2010-03-07",
+      "dateLabel": "7 март 2010 г.",
+      "title": "Олимпиада по български език и литература – областен кръг – 9. клас",
+      "credit": "Министерство на образованието, младежта и науката",
+      "documentIds": [
+        "7b67de4a1eaf91fc97644cf4c044b1872a5e91798dcfca7c33ad046d08006c93"
+      ],
+      "urls": [
+        "https://www.mon.bg/nfs/2018/01/bel_2010o.pdf"
+      ],
+      "positions": [
+        {
+          "position": "composition",
+          "status": "published",
+          "problemId": "OBEL-2010-REG-9-composition",
+          "question": "Олимпиада по БЕЛ, 2010 г., областен кръг, 9. клас, тема за писмена работа без номер, bel_2010o.pdf, с. 1"
+        }
+      ]
+    },
+    {
+      "id": "OBEL-2010-REG-10",
+      "year": 2010,
+      "roundCode": "REG",
+      "round": "Областен кръг",
+      "collectionIds": [
+        10
+      ],
+      "date": "2010-03-07",
+      "dateLabel": "7 март 2010 г.",
+      "title": "Олимпиада по български език и литература – областен кръг – 10. клас",
+      "credit": "Министерство на образованието, младежта и науката",
+      "documentIds": [
+        "7b67de4a1eaf91fc97644cf4c044b1872a5e91798dcfca7c33ad046d08006c93"
+      ],
+      "urls": [
+        "https://www.mon.bg/nfs/2018/01/bel_2010o.pdf"
+      ],
+      "positions": [
+        {
+          "position": "composition",
+          "status": "published",
+          "problemId": "OBEL-2010-REG-10-composition",
+          "question": "Олимпиада по БЕЛ, 2010 г., областен кръг, 10. клас, тема за писмена работа без номер, bel_2010o.pdf, с. 1"
+        }
+      ]
+    },
+    {
+      "id": "OBEL-2010-REG-11",
+      "year": 2010,
+      "roundCode": "REG",
+      "round": "Областен кръг",
+      "collectionIds": [
+        11
+      ],
+      "date": "2010-03-07",
+      "dateLabel": "7 март 2010 г.",
+      "title": "Олимпиада по български език и литература – областен кръг – 11. клас",
+      "credit": "Министерство на образованието, младежта и науката",
+      "documentIds": [
+        "7b67de4a1eaf91fc97644cf4c044b1872a5e91798dcfca7c33ad046d08006c93"
+      ],
+      "urls": [
+        "https://www.mon.bg/nfs/2018/01/bel_2010o.pdf"
+      ],
+      "positions": [
+        {
+          "position": "interpretation",
+          "status": "published",
+          "problemId": "OBEL-2010-REG-11-interpretation",
+          "question": "Олимпиада по БЕЛ, 2010 г., областен кръг, 11. клас, интерпретативно съчинение без номер, bel_2010o.pdf, с. 1"
+        },
+        {
+          "position": "essay",
+          "status": "published",
+          "problemId": "OBEL-2010-REG-11-essay",
+          "question": "Олимпиада по БЕЛ, 2010 г., областен кръг, 11. клас, есе без номер, bel_2010o.pdf, с. 1"
+        }
+      ],
+      "note": "The grade entry contains two distinct unnumbered prompts, one for an interpretive composition and the other for an essay. Both retain their shared layout."
+    },
+    {
+      "id": "OBEL-2010-REG-12",
+      "year": 2010,
+      "roundCode": "REG",
+      "round": "Областен кръг",
+      "collectionIds": [
+        12
+      ],
+      "date": "2010-03-07",
+      "dateLabel": "7 март 2010 г.",
+      "title": "Олимпиада по български език и литература – областен кръг – 12. клас",
+      "credit": "Министерство на образованието, младежта и науката",
+      "documentIds": [
+        "7b67de4a1eaf91fc97644cf4c044b1872a5e91798dcfca7c33ad046d08006c93"
+      ],
+      "urls": [
+        "https://www.mon.bg/nfs/2018/01/bel_2010o.pdf"
+      ],
+      "positions": [
+        {
+          "position": "interpretation",
+          "status": "published",
+          "problemId": "OBEL-2010-REG-12-interpretation",
+          "question": "Олимпиада по БЕЛ, 2010 г., областен кръг, 12. клас, интерпретативно съчинение без номер, bel_2010o.pdf, с. 1"
+        },
+        {
+          "position": "essay",
+          "status": "published",
+          "problemId": "OBEL-2010-REG-12-essay",
+          "question": "Олимпиада по БЕЛ, 2010 г., областен кръг, 12. клас, есе без номер, bel_2010o.pdf, с. 1"
+        }
+      ],
+      "note": "The grade entry contains two distinct unnumbered prompts, one for an interpretive composition and the other for an essay. Both retain their shared layout."
+    },
+    {
+      "id": "OBEL-2011-REG-5",
+      "year": 2011,
+      "roundCode": "REG",
+      "round": "Областен кръг",
+      "collectionIds": [
+        5
+      ],
+      "date": "2011-03-06",
+      "dateLabel": "6 март 2011 г.",
+      "title": "Олимпиада по български език и литература – областен кръг – 5. клас",
+      "credit": "Министерство на образованието, младежта и науката",
+      "documentIds": [
+        "f5f5ee2ccd1924ad204cfbc1bea868f2a56169f1c586d41ad53500375518653f",
+        "e797170dac6cbe5686afc40e208575909263e582c4d103ad5a1bffd2f333af59"
+      ],
+      "urls": [
+        "https://www.mon.bg/dyasno-menyu/olimpiadi-i-sastezaniya/izpitni-materiali-i-resheniya/arhiv-izpitni-materiali-i-resheniya-po-predmeti-za-olimpiadi-i-natsionalni-sastezaniya/balgarski-ezik-i-literatura/"
+      ],
+      "positions": [
+        {
+          "position": "retelling",
+          "status": "published",
+          "problemId": "OBEL-2011-REG-5-retelling",
+          "question": "Олимпиада по БЕЛ, 2011 г., областен кръг, 5. клас, тема за преразказ без номер, 2011o_bel.pdf, с. 1"
+        }
+      ],
+      "note": "The ministry subject archive dates this regional round to 6 March 2011. The accompanying PDFs do not print the date. The supplied extract does not name a translator."
+    },
+    {
+      "id": "OBEL-2011-REG-6",
+      "year": 2011,
+      "roundCode": "REG",
+      "round": "Областен кръг",
+      "collectionIds": [
+        6
+      ],
+      "date": "2011-03-06",
+      "dateLabel": "6 март 2011 г.",
+      "title": "Олимпиада по български език и литература – областен кръг – 6. клас",
+      "credit": "Министерство на образованието, младежта и науката",
+      "documentIds": [
+        "f5f5ee2ccd1924ad204cfbc1bea868f2a56169f1c586d41ad53500375518653f",
+        "4b7483495cd0bc89506ce6da7632493a8f9829247406881c7c9df996b9cc9da7"
+      ],
+      "urls": [
+        "https://www.mon.bg/dyasno-menyu/olimpiadi-i-sastezaniya/izpitni-materiali-i-resheniya/arhiv-izpitni-materiali-i-resheniya-po-predmeti-za-olimpiadi-i-natsionalni-sastezaniya/balgarski-ezik-i-literatura/"
+      ],
+      "positions": [
+        {
+          "position": "retelling",
+          "status": "published",
+          "problemId": "OBEL-2011-REG-6-retelling",
+          "question": "Олимпиада по БЕЛ, 2011 г., областен кръг, 6. клас, тема за преразказ без номер, 2011o_bel.pdf, с. 1"
+        }
+      ],
+      "note": "The ministry subject archive dates this regional round to 6 March 2011. The accompanying PDFs do not print the date. The supplied extract does not name a translator."
+    },
+    {
+      "id": "OBEL-2011-REG-7",
+      "year": 2011,
+      "roundCode": "REG",
+      "round": "Областен кръг",
+      "collectionIds": [
+        7
+      ],
+      "date": "2011-03-06",
+      "dateLabel": "6 март 2011 г.",
+      "title": "Олимпиада по български език и литература – областен кръг – 7. клас",
+      "credit": "Министерство на образованието, младежта и науката",
+      "documentIds": [
+        "f5f5ee2ccd1924ad204cfbc1bea868f2a56169f1c586d41ad53500375518653f"
+      ],
+      "urls": [
+        "https://www.mon.bg/dyasno-menyu/olimpiadi-i-sastezaniya/izpitni-materiali-i-resheniya/arhiv-izpitni-materiali-i-resheniya-po-predmeti-za-olimpiadi-i-natsionalni-sastezaniya/balgarski-ezik-i-literatura/"
+      ],
+      "positions": [
+        {
+          "position": "composition",
+          "status": "published",
+          "problemId": "OBEL-2011-REG-7-composition",
+          "question": "Олимпиада по БЕЛ, 2011 г., областен кръг, 7. клас, тема за писмена работа без номер, 2011o_bel.pdf, с. 1"
+        }
+      ],
+      "note": "The ministry subject archive dates this regional round to 6 March 2011. The accompanying PDFs do not print the date."
+    },
+    {
+      "id": "OBEL-2011-REG-8",
+      "year": 2011,
+      "roundCode": "REG",
+      "round": "Областен кръг",
+      "collectionIds": [
+        8
+      ],
+      "date": "2011-03-06",
+      "dateLabel": "6 март 2011 г.",
+      "title": "Олимпиада по български език и литература – областен кръг – 8. клас",
+      "credit": "Министерство на образованието, младежта и науката",
+      "documentIds": [
+        "f5f5ee2ccd1924ad204cfbc1bea868f2a56169f1c586d41ad53500375518653f"
+      ],
+      "urls": [
+        "https://www.mon.bg/dyasno-menyu/olimpiadi-i-sastezaniya/izpitni-materiali-i-resheniya/arhiv-izpitni-materiali-i-resheniya-po-predmeti-za-olimpiadi-i-natsionalni-sastezaniya/balgarski-ezik-i-literatura/"
+      ],
+      "positions": [
+        {
+          "position": "interpretation",
+          "status": "published",
+          "problemId": "OBEL-2011-REG-8-interpretation",
+          "question": "Олимпиада по БЕЛ, 2011 г., областен кръг, 8. клас, интерпретативно съчинение без номер, 2011o_bel.pdf, с. 1"
+        },
+        {
+          "position": "essay",
+          "status": "published",
+          "problemId": "OBEL-2011-REG-8-essay",
+          "question": "Олимпиада по БЕЛ, 2011 г., областен кръг, 8. клас, есе без номер, 2011o_bel.pdf, с. 1"
+        }
+      ],
+      "note": "The ministry subject archive dates this regional round to 6 March 2011. The accompanying PDFs do not print the date. The grade entry contains two distinct unnumbered prompts, one for an interpretive composition and the other for an essay. Both retain their shared layout."
+    },
+    {
+      "id": "OBEL-2011-REG-9",
+      "year": 2011,
+      "roundCode": "REG",
+      "round": "Областен кръг",
+      "collectionIds": [
+        9
+      ],
+      "date": "2011-03-06",
+      "dateLabel": "6 март 2011 г.",
+      "title": "Олимпиада по български език и литература – областен кръг – 9. клас",
+      "credit": "Министерство на образованието, младежта и науката",
+      "documentIds": [
+        "f5f5ee2ccd1924ad204cfbc1bea868f2a56169f1c586d41ad53500375518653f"
+      ],
+      "urls": [
+        "https://www.mon.bg/dyasno-menyu/olimpiadi-i-sastezaniya/izpitni-materiali-i-resheniya/arhiv-izpitni-materiali-i-resheniya-po-predmeti-za-olimpiadi-i-natsionalni-sastezaniya/balgarski-ezik-i-literatura/"
+      ],
+      "positions": [
+        {
+          "position": "interpretation",
+          "status": "published",
+          "problemId": "OBEL-2011-REG-9-interpretation",
+          "question": "Олимпиада по БЕЛ, 2011 г., областен кръг, 9. клас, интерпретативно съчинение без номер, 2011o_bel.pdf, с. 1"
+        },
+        {
+          "position": "essay",
+          "status": "published",
+          "problemId": "OBEL-2011-REG-9-essay",
+          "question": "Олимпиада по БЕЛ, 2011 г., областен кръг, 9. клас, есе без номер, 2011o_bel.pdf, с. 1"
+        }
+      ],
+      "note": "The ministry subject archive dates this regional round to 6 March 2011. The accompanying PDFs do not print the date. The grade entry contains two distinct unnumbered prompts, one for an interpretive composition and the other for an essay. Both retain their shared layout."
+    },
+    {
+      "id": "OBEL-2011-REG-10",
+      "year": 2011,
+      "roundCode": "REG",
+      "round": "Областен кръг",
+      "collectionIds": [
+        10
+      ],
+      "date": "2011-03-06",
+      "dateLabel": "6 март 2011 г.",
+      "title": "Олимпиада по български език и литература – областен кръг – 10. клас",
+      "credit": "Министерство на образованието, младежта и науката",
+      "documentIds": [
+        "f5f5ee2ccd1924ad204cfbc1bea868f2a56169f1c586d41ad53500375518653f"
+      ],
+      "urls": [
+        "https://www.mon.bg/dyasno-menyu/olimpiadi-i-sastezaniya/izpitni-materiali-i-resheniya/arhiv-izpitni-materiali-i-resheniya-po-predmeti-za-olimpiadi-i-natsionalni-sastezaniya/balgarski-ezik-i-literatura/"
+      ],
+      "positions": [
+        {
+          "position": "interpretation",
+          "status": "published",
+          "problemId": "OBEL-2011-REG-10-interpretation",
+          "question": "Олимпиада по БЕЛ, 2011 г., областен кръг, 10. клас, интерпретативно съчинение без номер, 2011o_bel.pdf, с. 1"
+        },
+        {
+          "position": "essay",
+          "status": "published",
+          "problemId": "OBEL-2011-REG-10-essay",
+          "question": "Олимпиада по БЕЛ, 2011 г., областен кръг, 10. клас, есе без номер, 2011o_bel.pdf, с. 1"
+        }
+      ],
+      "note": "The ministry subject archive dates this regional round to 6 March 2011. The accompanying PDFs do not print the date. The grade entry contains two distinct unnumbered prompts, one for an interpretive composition and the other for an essay. Both retain their shared layout."
+    },
+    {
+      "id": "OBEL-2011-REG-11",
+      "year": 2011,
+      "roundCode": "REG",
+      "round": "Областен кръг",
+      "collectionIds": [
+        11
+      ],
+      "date": "2011-03-06",
+      "dateLabel": "6 март 2011 г.",
+      "title": "Олимпиада по български език и литература – областен кръг – 11. клас",
+      "credit": "Министерство на образованието, младежта и науката",
+      "documentIds": [
+        "f5f5ee2ccd1924ad204cfbc1bea868f2a56169f1c586d41ad53500375518653f"
+      ],
+      "urls": [
+        "https://www.mon.bg/dyasno-menyu/olimpiadi-i-sastezaniya/izpitni-materiali-i-resheniya/arhiv-izpitni-materiali-i-resheniya-po-predmeti-za-olimpiadi-i-natsionalni-sastezaniya/balgarski-ezik-i-literatura/"
+      ],
+      "positions": [
+        {
+          "position": "interpretation",
+          "status": "published",
+          "problemId": "OBEL-2011-REG-11-interpretation",
+          "question": "Олимпиада по БЕЛ, 2011 г., областен кръг, 11. клас, интерпретативно съчинение без номер, 2011o_bel.pdf, с. 1"
+        },
+        {
+          "position": "essay",
+          "status": "published",
+          "problemId": "OBEL-2011-REG-11-essay",
+          "question": "Олимпиада по БЕЛ, 2011 г., областен кръг, 11. клас, есе без номер, 2011o_bel.pdf, с. 1"
+        }
+      ],
+      "note": "The ministry subject archive dates this regional round to 6 March 2011. The accompanying PDFs do not print the date. The grade entry contains two distinct unnumbered prompts, one for an interpretive composition and the other for an essay. Both retain their shared layout."
+    },
+    {
+      "id": "OBEL-2011-REG-12",
+      "year": 2011,
+      "roundCode": "REG",
+      "round": "Областен кръг",
+      "collectionIds": [
+        12
+      ],
+      "date": "2011-03-06",
+      "dateLabel": "6 март 2011 г.",
+      "title": "Олимпиада по български език и литература – областен кръг – 12. клас",
+      "credit": "Министерство на образованието, младежта и науката",
+      "documentIds": [
+        "f5f5ee2ccd1924ad204cfbc1bea868f2a56169f1c586d41ad53500375518653f"
+      ],
+      "urls": [
+        "https://www.mon.bg/dyasno-menyu/olimpiadi-i-sastezaniya/izpitni-materiali-i-resheniya/arhiv-izpitni-materiali-i-resheniya-po-predmeti-za-olimpiadi-i-natsionalni-sastezaniya/balgarski-ezik-i-literatura/"
+      ],
+      "positions": [
+        {
+          "position": "interpretation",
+          "status": "published",
+          "problemId": "OBEL-2011-REG-12-interpretation",
+          "question": "Олимпиада по БЕЛ, 2011 г., областен кръг, 12. клас, интерпретативно съчинение без номер, 2011o_bel.pdf, с. 1"
+        },
+        {
+          "position": "essay",
+          "status": "published",
+          "problemId": "OBEL-2011-REG-12-essay",
+          "question": "Олимпиада по БЕЛ, 2011 г., областен кръг, 12. клас, есе без номер, 2011o_bel.pdf, с. 1"
+        }
+      ],
+      "note": "The ministry subject archive dates this regional round to 6 March 2011. The accompanying PDFs do not print the date. The grade entry contains two distinct unnumbered prompts, one for an interpretive composition and the other for an essay. Both retain their shared layout."
+    },
+    {
+      "id": "OBEL-2012-REG-5",
+      "year": 2012,
+      "roundCode": "REG",
+      "round": "Областен кръг",
+      "collectionIds": [
+        5
+      ],
+      "date": "2012-04-09",
+      "dateLabel": "9 АПРИЛ 2012 ГОДИНА",
+      "title": "Олимпиада по български език и литература – областен кръг – 5. клас",
+      "credit": "Министерство на образованието, младежта и науката",
+      "documentIds": [
+        "b5214cfdf5fe69469b5d2f4894422b0e1d05b0c4412c9c9b356170d50d1438a4"
+      ],
+      "urls": [
+        "https://www.mon.bg/nfs/2018/01/2012bel_oblasten.pdf"
+      ],
+      "positions": [
+        {
+          "position": "retelling",
+          "status": "published",
+          "problemId": "OBEL-2012-REG-5-retelling",
+          "question": "Олимпиада по БЕЛ, 2012 г., областен кръг, 5. клас, тема за преразказ без номер, 2012bel_oblasten.pdf, с. 1"
+        }
+      ]
+    },
+    {
+      "id": "OBEL-2012-REG-6",
+      "year": 2012,
+      "roundCode": "REG",
+      "round": "Областен кръг",
+      "collectionIds": [
+        6
+      ],
+      "date": "2012-04-09",
+      "dateLabel": "9 АПРИЛ 2012 ГОДИНА",
+      "title": "Олимпиада по български език и литература – областен кръг – 6. клас",
+      "credit": "Министерство на образованието, младежта и науката",
+      "documentIds": [
+        "b5214cfdf5fe69469b5d2f4894422b0e1d05b0c4412c9c9b356170d50d1438a4"
+      ],
+      "urls": [
+        "https://www.mon.bg/nfs/2018/01/2012bel_oblasten.pdf"
+      ],
+      "positions": [
+        {
+          "position": "retelling",
+          "status": "missing-passage",
+          "question": "Олимпиада по БЕЛ, 2012 г., областен кръг, 6. клас, тема за сбит преразказ без номер, 2012bel_oblasten.pdf, с. 1",
+          "reason": "The grade 6 topic names „Том се среща с принца“ from chapter III of Mark Twain’s „Принцът и просякът“. Page 2 contains the grade 5 story instead. The grade 6 passage for the concise retelling is absent.",
+          "next": "Locate the ministry’s exact grade 6 extract and instructions for 9 April 2012. Verify its beginning, end and credit before transcribing the retelling.",
+          "checkedUrls": [
+            "https://www.mon.bg/nfs/2018/01/2012bel_oblasten.pdf"
+          ],
+          "note": "„Том се среща с принца“\n(Из III глава на „Принцът и просякът“ на Марк Твен)\n(Сбит преразказ)"
+        }
+      ],
+      "note": "The grade 6 topic is printed on the regional topic sheet. Its unnumbered retelling remains in research until the designated text is available."
+    },
+    {
+      "id": "OBEL-2012-REG-8",
+      "year": 2012,
+      "roundCode": "REG",
+      "round": "Областен кръг",
+      "collectionIds": [
+        8
+      ],
+      "date": "2012-04-09",
+      "dateLabel": "9 АПРИЛ 2012 ГОДИНА",
+      "title": "Олимпиада по български език и литература – областен кръг – 8. клас",
+      "credit": "Министерство на образованието, младежта и науката",
+      "documentIds": [
+        "b5214cfdf5fe69469b5d2f4894422b0e1d05b0c4412c9c9b356170d50d1438a4"
+      ],
+      "urls": [
+        "https://www.mon.bg/nfs/2018/01/2012bel_oblasten.pdf"
+      ],
+      "positions": [
+        {
+          "position": "composition",
+          "status": "published",
+          "problemId": "OBEL-2012-REG-8-composition",
+          "question": "Олимпиада по БЕЛ, 2012 г., областен кръг, 8. клас, тема за писмена работа без номер, 2012bel_oblasten.pdf, с. 1"
+        }
+      ]
+    },
+    {
+      "id": "OBEL-2012-REG-9",
+      "year": 2012,
+      "roundCode": "REG",
+      "round": "Областен кръг",
+      "collectionIds": [
+        9
+      ],
+      "date": "2012-04-09",
+      "dateLabel": "9 АПРИЛ 2012 ГОДИНА",
+      "title": "Олимпиада по български език и литература – областен кръг – 9. клас",
+      "credit": "Министерство на образованието, младежта и науката",
+      "documentIds": [
+        "b5214cfdf5fe69469b5d2f4894422b0e1d05b0c4412c9c9b356170d50d1438a4"
+      ],
+      "urls": [
+        "https://www.mon.bg/nfs/2018/01/2012bel_oblasten.pdf"
+      ],
+      "positions": [
+        {
+          "position": "composition",
+          "status": "published",
+          "problemId": "OBEL-2012-REG-9-composition",
+          "question": "Олимпиада по БЕЛ, 2012 г., областен кръг, 9. клас, тема за писмена работа без номер, 2012bel_oblasten.pdf, с. 1"
+        }
+      ]
+    },
+    {
+      "id": "OBEL-2012-REG-10",
+      "year": 2012,
+      "roundCode": "REG",
+      "round": "Областен кръг",
+      "collectionIds": [
+        10
+      ],
+      "date": "2012-04-09",
+      "dateLabel": "9 АПРИЛ 2012 ГОДИНА",
+      "title": "Олимпиада по български език и литература – областен кръг – 10. клас",
+      "credit": "Министерство на образованието, младежта и науката",
+      "documentIds": [
+        "b5214cfdf5fe69469b5d2f4894422b0e1d05b0c4412c9c9b356170d50d1438a4"
+      ],
+      "urls": [
+        "https://www.mon.bg/nfs/2018/01/2012bel_oblasten.pdf"
+      ],
+      "positions": [
+        {
+          "position": "composition",
+          "status": "published",
+          "problemId": "OBEL-2012-REG-10-composition",
+          "question": "Олимпиада по БЕЛ, 2012 г., областен кръг, 10. клас, тема за писмена работа без номер, 2012bel_oblasten.pdf, с. 1"
+        }
+      ]
+    },
+    {
+      "id": "OBEL-2012-REG-11",
+      "year": 2012,
+      "roundCode": "REG",
+      "round": "Областен кръг",
+      "collectionIds": [
+        11
+      ],
+      "date": "2012-04-09",
+      "dateLabel": "9 АПРИЛ 2012 ГОДИНА",
+      "title": "Олимпиада по български език и литература – областен кръг – 11. клас",
+      "credit": "Министерство на образованието, младежта и науката",
+      "documentIds": [
+        "b5214cfdf5fe69469b5d2f4894422b0e1d05b0c4412c9c9b356170d50d1438a4"
+      ],
+      "urls": [
+        "https://www.mon.bg/nfs/2018/01/2012bel_oblasten.pdf"
+      ],
+      "positions": [
+        {
+          "position": "composition",
+          "status": "published",
+          "problemId": "OBEL-2012-REG-11-composition",
+          "question": "Олимпиада по БЕЛ, 2012 г., областен кръг, 11. клас, тема за писмена работа без номер, 2012bel_oblasten.pdf, с. 1"
+        }
+      ]
+    },
+    {
+      "id": "OBEL-2012-REG-12",
+      "year": 2012,
+      "roundCode": "REG",
+      "round": "Областен кръг",
+      "collectionIds": [
+        12
+      ],
+      "date": "2012-04-09",
+      "dateLabel": "9 АПРИЛ 2012 ГОДИНА",
+      "title": "Олимпиада по български език и литература – областен кръг – 12. клас",
+      "credit": "Министерство на образованието, младежта и науката",
+      "documentIds": [
+        "b5214cfdf5fe69469b5d2f4894422b0e1d05b0c4412c9c9b356170d50d1438a4"
+      ],
+      "urls": [
+        "https://www.mon.bg/nfs/2018/01/2012bel_oblasten.pdf"
+      ],
+      "positions": [
+        {
+          "position": "composition",
+          "status": "published",
+          "problemId": "OBEL-2012-REG-12-composition",
+          "question": "Олимпиада по БЕЛ, 2012 г., областен кръг, 12. клас, тема за писмена работа без номер, 2012bel_oblasten.pdf, с. 1"
+        }
+      ]
+    },
+    {
+      "id": "OBEL-2013-REG-5",
+      "year": 2013,
+      "roundCode": "REG",
+      "round": "Областен кръг",
+      "collectionIds": [
+        5
+      ],
+      "date": "2013-03-29",
+      "dateLabel": "29 МАРТ 2013 ГОДИНА",
+      "title": "Олимпиада по български език и литература – областен кръг – 5. клас",
+      "credit": "Министерство на образованието, младежта и науката",
+      "documentIds": [
+        "b0ad506d7881f2b87976b2884accbd53f46525a5a2a85f1e09d916478086b9f8",
+        "2c8f63da65f3267dd4422e161b73084f0acc6436c70adfbc5d257cfcd640a263"
+      ],
+      "urls": [
+        "https://www.mon.bg/dyasno-menyu/olimpiadi-i-sastezaniya/izpitni-materiali-i-resheniya/arhiv-izpitni-materiali-i-resheniya-po-predmeti-za-olimpiadi-i-natsionalni-sastezaniya/balgarski-ezik-i-literatura/"
+      ],
+      "positions": [
+        {
+          "position": "retelling",
+          "status": "published",
+          "problemId": "OBEL-2013-REG-5-retelling",
+          "question": "Олимпиада по БЕЛ, 2013 г., областен кръг, 5. клас, тема за преразказ без номер, 2013_BEL-temi.pdf, с. 1"
+        }
+      ]
+    },
+    {
+      "id": "OBEL-2013-REG-6",
+      "year": 2013,
+      "roundCode": "REG",
+      "round": "Областен кръг",
+      "collectionIds": [
+        6
+      ],
+      "date": "2013-03-29",
+      "dateLabel": "29 МАРТ 2013 ГОДИНА",
+      "title": "Олимпиада по български език и литература – областен кръг – 6. клас",
+      "credit": "Министерство на образованието, младежта и науката",
+      "documentIds": [
+        "b0ad506d7881f2b87976b2884accbd53f46525a5a2a85f1e09d916478086b9f8"
+      ],
+      "urls": [
+        "https://www.mon.bg/dyasno-menyu/olimpiadi-i-sastezaniya/izpitni-materiali-i-resheniya/arhiv-izpitni-materiali-i-resheniya-po-predmeti-za-olimpiadi-i-natsionalni-sastezaniya/balgarski-ezik-i-literatura/"
+      ],
+      "positions": [
+        {
+          "position": "retelling",
+          "status": "missing-passage",
+          "question": "Олимпиада по БЕЛ, 2013 г., областен кръг, 6. клас, тема за сбит преразказ без номер, 2013_BEL-temi.pdf, с. 1",
+          "reason": "The topic sheet names Oscar Wilde’s „Щастливият принц“ and calls for a concise retelling. The supplied reading text is for grade 5. No matching grade 6 passage accompanies it.",
+          "next": "Locate the official grade 6 reading text for 29 March 2013. Confirm its boundaries, translation credit and instructions before transcribing the retelling.",
+          "checkedUrls": [
+            "https://www.mon.bg/dyasno-menyu/olimpiadi-i-sastezaniya/izpitni-materiali-i-resheniya/arhiv-izpitni-materiali-i-resheniya-po-predmeti-za-olimpiadi-i-natsionalni-sastezaniya/balgarski-ezik-i-literatura/"
+          ],
+          "note": "(„Щастливият принц”на Оскар Уайлд)\n(Сбит преразказ)"
+        }
+      ],
+      "note": "The grade 6 topic is printed on the regional topic sheet. Its unnumbered retelling remains in research until the designated text is available."
+    },
+    {
+      "id": "OBEL-2013-REG-7",
+      "year": 2013,
+      "roundCode": "REG",
+      "round": "Областен кръг",
+      "collectionIds": [
+        7
+      ],
+      "date": "2013-03-29",
+      "dateLabel": "29 МАРТ 2013 ГОДИНА",
+      "title": "Олимпиада по български език и литература – областен кръг – 7. клас",
+      "credit": "Министерство на образованието, младежта и науката",
+      "documentIds": [
+        "fd6c9e5d4e1b5b8a4258b9cd15679572c5f71d243a595060b3c1542c1212cc3f",
+        "b0ad506d7881f2b87976b2884accbd53f46525a5a2a85f1e09d916478086b9f8",
+        "e8fd81f11f2968d5d42713f59dc71972309724050287c50fb788735d7baccb2a"
+      ],
+      "urls": [
+        "https://www.mon.bg/dyasno-menyu/olimpiadi-i-sastezaniya/izpitni-materiali-i-resheniya/arhiv-izpitni-materiali-i-resheniya-po-predmeti-za-olimpiadi-i-natsionalni-sastezaniya/balgarski-ezik-i-literatura/",
+        "https://www.mon.bg/nfs/2018/01/2013_bel_test_7kl_otgovori_1.pdf"
+      ],
+      "positions": [
+        {
+          "position": "1",
+          "status": "published",
+          "problemId": "OBEL-2013-REG-7-01",
+          "question": "Олимпиада по БЕЛ, 2013 г., областен кръг, 7. клас, №1, 2013_BEL-tema-7kl.pdf, с. 2",
+          "key": "Олимпиада по БЕЛ, 2013 г., областен кръг, 7. клас, ключ, №1, 2013_bel_test_7kl_otgovori_1.pdf, с. 1"
+        },
+        {
+          "position": "2",
+          "status": "published",
+          "problemId": "OBEL-2013-REG-7-02",
+          "question": "Олимпиада по БЕЛ, 2013 г., областен кръг, 7. клас, №2, 2013_BEL-tema-7kl.pdf, с. 2",
+          "key": "Олимпиада по БЕЛ, 2013 г., областен кръг, 7. клас, ключ, №2, 2013_bel_test_7kl_otgovori_1.pdf, с. 1"
+        },
+        {
+          "position": "3",
+          "status": "published",
+          "problemId": "OBEL-2013-REG-7-03",
+          "question": "Олимпиада по БЕЛ, 2013 г., областен кръг, 7. клас, №3, 2013_BEL-tema-7kl.pdf, с. 2",
+          "key": "Олимпиада по БЕЛ, 2013 г., областен кръг, 7. клас, ключ, №3, 2013_bel_test_7kl_otgovori_1.pdf, с. 1"
+        },
+        {
+          "position": "4",
+          "status": "published",
+          "problemId": "OBEL-2013-REG-7-04",
+          "question": "Олимпиада по БЕЛ, 2013 г., областен кръг, 7. клас, №4, 2013_BEL-tema-7kl.pdf, с. 2",
+          "key": "Олимпиада по БЕЛ, 2013 г., областен кръг, 7. клас, ключ, №4, 2013_bel_test_7kl_otgovori_1.pdf, с. 1"
+        },
+        {
+          "position": "5",
+          "status": "published",
+          "problemId": "OBEL-2013-REG-7-05",
+          "question": "Олимпиада по БЕЛ, 2013 г., областен кръг, 7. клас, №5, 2013_BEL-tema-7kl.pdf, с. 2",
+          "key": "Олимпиада по БЕЛ, 2013 г., областен кръг, 7. клас, ключ, №5, 2013_bel_test_7kl_otgovori_1.pdf, с. 1"
+        },
+        {
+          "position": "6",
+          "status": "published",
+          "problemId": "OBEL-2013-REG-7-06",
+          "question": "Олимпиада по БЕЛ, 2013 г., областен кръг, 7. клас, №6, 2013_BEL-tema-7kl.pdf, с. 3",
+          "key": "Олимпиада по БЕЛ, 2013 г., областен кръг, 7. клас, ключ, №6, 2013_bel_test_7kl_otgovori_1.pdf, с. 1"
+        },
+        {
+          "position": "7",
+          "status": "published",
+          "problemId": "OBEL-2013-REG-7-07",
+          "question": "Олимпиада по БЕЛ, 2013 г., областен кръг, 7. клас, №7, 2013_BEL-tema-7kl.pdf, с. 3",
+          "key": "Олимпиада по БЕЛ, 2013 г., областен кръг, 7. клас, ключ, №7, 2013_bel_test_7kl_otgovori_1.pdf, с. 1"
+        },
+        {
+          "position": "8",
+          "status": "published",
+          "problemId": "OBEL-2013-REG-7-08",
+          "question": "Олимпиада по БЕЛ, 2013 г., областен кръг, 7. клас, №8, 2013_BEL-tema-7kl.pdf, с. 3",
+          "key": "Олимпиада по БЕЛ, 2013 г., областен кръг, 7. клас, ключ, №8, 2013_bel_test_7kl_otgovori_1.pdf, с. 1"
+        },
+        {
+          "position": "9",
+          "status": "published",
+          "problemId": "OBEL-2013-REG-7-09",
+          "question": "Олимпиада по БЕЛ, 2013 г., областен кръг, 7. клас, №9, 2013_BEL-tema-7kl.pdf, с. 3",
+          "key": "Олимпиада по БЕЛ, 2013 г., областен кръг, 7. клас, ключ, №9, 2013_bel_test_7kl_otgovori_1.pdf, с. 1"
+        },
+        {
+          "position": "10",
+          "status": "published",
+          "problemId": "OBEL-2013-REG-7-10",
+          "question": "Олимпиада по БЕЛ, 2013 г., областен кръг, 7. клас, №10, 2013_BEL-tema-7kl.pdf, с. 3",
+          "key": "Олимпиада по БЕЛ, 2013 г., областен кръг, 7. клас, ключ, №10, 2013_bel_test_7kl_otgovori_1.pdf, с. 1"
+        },
+        {
+          "position": "11",
+          "status": "published",
+          "problemId": "OBEL-2013-REG-7-11",
+          "question": "Олимпиада по БЕЛ, 2013 г., областен кръг, 7. клас, №11, 2013_BEL-tema-7kl.pdf, с. 4",
+          "key": "Олимпиада по БЕЛ, 2013 г., областен кръг, 7. клас, ключ, №11, 2013_bel_test_7kl_otgovori_1.pdf, с. 1"
+        },
+        {
+          "position": "12",
+          "status": "published",
+          "problemId": "OBEL-2013-REG-7-12",
+          "question": "Олимпиада по БЕЛ, 2013 г., областен кръг, 7. клас, №12, 2013_BEL-tema-7kl.pdf, с. 4",
+          "key": "Олимпиада по БЕЛ, 2013 г., областен кръг, 7. клас, ключ, №12, 2013_bel_test_7kl_otgovori_1.pdf, с. 1"
+        },
+        {
+          "position": "13",
+          "status": "published",
+          "problemId": "OBEL-2013-REG-7-13",
+          "question": "Олимпиада по БЕЛ, 2013 г., областен кръг, 7. клас, №13, 2013_BEL-tema-7kl.pdf, с. 5",
+          "key": "Олимпиада по БЕЛ, 2013 г., областен кръг, 7. клас, ключ, №13, 2013_bel_test_7kl_otgovori_1.pdf, с. 1"
+        },
+        {
+          "position": "14",
+          "status": "published",
+          "problemId": "OBEL-2013-REG-7-14",
+          "question": "Олимпиада по БЕЛ, 2013 г., областен кръг, 7. клас, №14, 2013_BEL-tema-7kl.pdf, с. 5",
+          "key": "Олимпиада по БЕЛ, 2013 г., областен кръг, 7. клас, ключ, №14, 2013_bel_test_7kl_otgovori_1.pdf, с. 1"
+        },
+        {
+          "position": "15",
+          "status": "published",
+          "problemId": "OBEL-2013-REG-7-15",
+          "question": "Олимпиада по БЕЛ, 2013 г., областен кръг, 7. клас, №15, 2013_BEL-tema-7kl.pdf, с. 5",
+          "key": "Олимпиада по БЕЛ, 2013 г., областен кръг, 7. клас, ключ, №15, 2013_bel_test_7kl_otgovori_1.pdf, с. 1"
+        },
+        {
+          "position": "16",
+          "status": "published",
+          "problemId": "OBEL-2013-REG-7-16",
+          "question": "Олимпиада по БЕЛ, 2013 г., областен кръг, 7. клас, №16, 2013_BEL-tema-7kl.pdf, с. 6",
+          "key": "Олимпиада по БЕЛ, 2013 г., областен кръг, 7. клас, ключ, №16, 2013_bel_test_7kl_otgovori_1.pdf, с. 1"
+        },
+        {
+          "position": "17",
+          "status": "published",
+          "problemId": "OBEL-2013-REG-7-17",
+          "question": "Олимпиада по БЕЛ, 2013 г., областен кръг, 7. клас, №17, 2013_BEL-tema-7kl.pdf, с. 6",
+          "key": "Олимпиада по БЕЛ, 2013 г., областен кръг, 7. клас, ключ, №17, 2013_bel_test_7kl_otgovori_1.pdf, с. 1"
+        },
+        {
+          "position": "18",
+          "status": "published",
+          "problemId": "OBEL-2013-REG-7-18",
+          "question": "Олимпиада по БЕЛ, 2013 г., областен кръг, 7. клас, №18, 2013_BEL-tema-7kl.pdf, с. 6",
+          "key": "Олимпиада по БЕЛ, 2013 г., областен кръг, 7. клас, ключ, №18, 2013_bel_test_7kl_otgovori_1.pdf, с. 1"
+        },
+        {
+          "position": "19",
+          "status": "published",
+          "problemId": "OBEL-2013-REG-7-19",
+          "question": "Олимпиада по БЕЛ, 2013 г., областен кръг, 7. клас, №19, 2013_BEL-tema-7kl.pdf, с. 6",
+          "key": "Олимпиада по БЕЛ, 2013 г., областен кръг, 7. клас, ключ, №19, 2013_bel_test_7kl_otgovori_1.pdf, с. 1"
+        },
+        {
+          "position": "20",
+          "status": "published",
+          "problemId": "OBEL-2013-REG-7-20",
+          "question": "Олимпиада по БЕЛ, 2013 г., областен кръг, 7. клас, №20, 2013_BEL-tema-7kl.pdf, с. 6",
+          "key": "Олимпиада по БЕЛ, 2013 г., областен кръг, 7. клас, ключ, №20, 2013_bel_test_7kl_otgovori_1.pdf, с. 1"
+        },
+        {
+          "position": "21",
+          "status": "published",
+          "problemId": "OBEL-2013-REG-7-21",
+          "question": "Олимпиада по БЕЛ, 2013 г., областен кръг, 7. клас, №21, 2013_BEL-tema-7kl.pdf, с. 6",
+          "key": "Олимпиада по БЕЛ, 2013 г., областен кръг, 7. клас, ключ, №21, 2013_bel_test_7kl_otgovori_1.pdf, с. 1"
+        },
+        {
+          "position": "22",
+          "status": "published",
+          "problemId": "OBEL-2013-REG-7-22",
+          "question": "Олимпиада по БЕЛ, 2013 г., областен кръг, 7. клас, №22, 2013_BEL-tema-7kl.pdf, с. 7",
+          "key": "Олимпиада по БЕЛ, 2013 г., областен кръг, 7. клас, ключ, №22, 2013_bel_test_7kl_otgovori_1.pdf, с. 1"
+        },
+        {
+          "position": "23",
+          "status": "published",
+          "problemId": "OBEL-2013-REG-7-23",
+          "question": "Олимпиада по БЕЛ, 2013 г., областен кръг, 7. клас, №23, 2013_BEL-tema-7kl.pdf, с. 7",
+          "key": "Олимпиада по БЕЛ, 2013 г., областен кръг, 7. клас, примерен отговор, №23, 2013_bel_test_7kl_otgovori_1.pdf, с. 1"
+        },
+        {
+          "position": "24",
+          "status": "published",
+          "problemId": "OBEL-2013-REG-7-24",
+          "question": "Олимпиада по БЕЛ, 2013 г., областен кръг, 7. клас, №24, 2013_BEL-tema-7kl.pdf, с. 7",
+          "key": "Олимпиада по БЕЛ, 2013 г., областен кръг, 7. клас, примерен отговор, №24, 2013_bel_test_7kl_otgovori_1.pdf, с. 1"
+        },
+        {
+          "position": "25",
+          "status": "published",
+          "problemId": "OBEL-2013-REG-7-25",
+          "question": "Олимпиада по БЕЛ, 2013 г., областен кръг, 7. клас, №25, 2013_BEL-tema-7kl.pdf, с. 7",
+          "key": "Олимпиада по БЕЛ, 2013 г., областен кръг, 7. клас, ключ, №25, 2013_bel_test_7kl_otgovori_1.pdf, с. 2"
+        },
+        {
+          "position": "26",
+          "status": "published",
+          "problemId": "OBEL-2013-REG-7-26",
+          "question": "Олимпиада по БЕЛ, 2013 г., областен кръг, 7. клас, №26, 2013_BEL-tema-7kl.pdf, с. 7, 8",
+          "key": "Олимпиада по БЕЛ, 2013 г., областен кръг, 7. клас, ключ, №26, 2013_bel_test_7kl_otgovori_1.pdf, с. 2"
+        },
+        {
+          "position": "27",
+          "status": "published",
+          "problemId": "OBEL-2013-REG-7-27",
+          "question": "Олимпиада по БЕЛ, 2013 г., областен кръг, 7. клас, №27, 2013_BEL-tema-7kl.pdf, с. 8",
+          "key": "Олимпиада по БЕЛ, 2013 г., областен кръг, 7. клас, ключ, №27, 2013_bel_test_7kl_otgovori_1.pdf, с. 2"
+        },
+        {
+          "position": "28",
+          "status": "published",
+          "problemId": "OBEL-2013-REG-7-28",
+          "question": "Олимпиада по БЕЛ, 2013 г., областен кръг, 7. клас, №28, 2013_BEL-tema-7kl.pdf, с. 8",
+          "key": "Олимпиада по БЕЛ, 2013 г., областен кръг, 7. клас, ключ, №28, 2013_bel_test_7kl_otgovori_1.pdf, с. 2"
+        },
+        {
+          "position": "29",
+          "status": "published",
+          "problemId": "OBEL-2013-REG-7-29",
+          "question": "Олимпиада по БЕЛ, 2013 г., областен кръг, 7. клас, №29, 2013_BEL-tema-7kl.pdf, с. 8",
+          "key": "Олимпиада по БЕЛ, 2013 г., областен кръг, 7. клас, ключ, №29, 2013_bel_test_7kl_otgovori_1.pdf, с. 2"
+        },
+        {
+          "position": "30",
+          "status": "published",
+          "problemId": "OBEL-2013-REG-7-30",
+          "question": "Олимпиада по БЕЛ, 2013 г., областен кръг, 7. клас, №30, 2013_BEL-tema-7kl.pdf, с. 8",
+          "key": "Олимпиада по БЕЛ, 2013 г., областен кръг, 7. клас, ключ, №30, 2013_bel_test_7kl_otgovori_1.pdf, с. 2"
+        },
+        {
+          "position": "literary",
+          "status": "published",
+          "problemId": "OBEL-2013-REG-7-literary",
+          "question": "Олимпиада по БЕЛ, 2013 г., областен кръг, 7. клас, отговор на литературен въпрос без номер, 2013_BEL-tema-7kl.pdf, с. 8"
+        }
+      ],
+      "note": "The instructions distinguish 30 numbered test questions from the separate unnumbered literary response. The latter must be written on additional sheets and is limited to three pages. The printed 60-point total covers only the 30 numbered questions. The separate key matches the numbering, the Dead Sea materials and the elephant passage. It does not reproduce the event heading."
+    },
+    {
+      "id": "OBEL-2013-REG-8",
+      "year": 2013,
+      "roundCode": "REG",
+      "round": "Областен кръг",
+      "collectionIds": [
+        8
+      ],
+      "date": "2013-03-29",
+      "dateLabel": "29 МАРТ 2013 ГОДИНА",
+      "title": "Олимпиада по български език и литература – областен кръг – 8. клас",
+      "credit": "Министерство на образованието, младежта и науката",
+      "documentIds": [
+        "b0ad506d7881f2b87976b2884accbd53f46525a5a2a85f1e09d916478086b9f8"
+      ],
+      "urls": [
+        "https://www.mon.bg/dyasno-menyu/olimpiadi-i-sastezaniya/izpitni-materiali-i-resheniya/arhiv-izpitni-materiali-i-resheniya-po-predmeti-za-olimpiadi-i-natsionalni-sastezaniya/balgarski-ezik-i-literatura/"
+      ],
+      "positions": [
+        {
+          "position": "composition",
+          "status": "published",
+          "problemId": "OBEL-2013-REG-8-composition",
+          "question": "Олимпиада по БЕЛ, 2013 г., областен кръг, 8. клас, тема за писмена работа без номер, 2013_BEL-temi.pdf, с. 1"
+        }
+      ]
+    },
+    {
+      "id": "OBEL-2013-REG-9",
+      "year": 2013,
+      "roundCode": "REG",
+      "round": "Областен кръг",
+      "collectionIds": [
+        9
+      ],
+      "date": "2013-03-29",
+      "dateLabel": "29 МАРТ 2013 ГОДИНА",
+      "title": "Олимпиада по български език и литература – областен кръг – 9. клас",
+      "credit": "Министерство на образованието, младежта и науката",
+      "documentIds": [
+        "b0ad506d7881f2b87976b2884accbd53f46525a5a2a85f1e09d916478086b9f8"
+      ],
+      "urls": [
+        "https://www.mon.bg/dyasno-menyu/olimpiadi-i-sastezaniya/izpitni-materiali-i-resheniya/arhiv-izpitni-materiali-i-resheniya-po-predmeti-za-olimpiadi-i-natsionalni-sastezaniya/balgarski-ezik-i-literatura/"
+      ],
+      "positions": [
+        {
+          "position": "interpretation",
+          "status": "published",
+          "problemId": "OBEL-2013-REG-9-interpretation",
+          "question": "Олимпиада по БЕЛ, 2013 г., областен кръг, 9. клас, интерпретативно съчинение без номер, 2013_BEL-temi.pdf, с. 1"
+        },
+        {
+          "position": "essay",
+          "status": "published",
+          "problemId": "OBEL-2013-REG-9-essay",
+          "question": "Олимпиада по БЕЛ, 2013 г., областен кръг, 9. клас, есе без номер, 2013_BEL-temi.pdf, с. 1"
+        }
+      ],
+      "note": "The grade entry contains two distinct unnumbered prompts, one for an interpretive composition and the other for an essay. Both retain their shared layout."
+    },
+    {
+      "id": "OBEL-2013-REG-10",
+      "year": 2013,
+      "roundCode": "REG",
+      "round": "Областен кръг",
+      "collectionIds": [
+        10
+      ],
+      "date": "2013-03-29",
+      "dateLabel": "29 МАРТ 2013 ГОДИНА",
+      "title": "Олимпиада по български език и литература – областен кръг – 10. клас",
+      "credit": "Министерство на образованието, младежта и науката",
+      "documentIds": [
+        "b0ad506d7881f2b87976b2884accbd53f46525a5a2a85f1e09d916478086b9f8"
+      ],
+      "urls": [
+        "https://www.mon.bg/dyasno-menyu/olimpiadi-i-sastezaniya/izpitni-materiali-i-resheniya/arhiv-izpitni-materiali-i-resheniya-po-predmeti-za-olimpiadi-i-natsionalni-sastezaniya/balgarski-ezik-i-literatura/"
+      ],
+      "positions": [
+        {
+          "position": "interpretation",
+          "status": "published",
+          "problemId": "OBEL-2013-REG-10-interpretation",
+          "question": "Олимпиада по БЕЛ, 2013 г., областен кръг, 10. клас, интерпретативно съчинение без номер, 2013_BEL-temi.pdf, с. 1"
+        },
+        {
+          "position": "essay",
+          "status": "published",
+          "problemId": "OBEL-2013-REG-10-essay",
+          "question": "Олимпиада по БЕЛ, 2013 г., областен кръг, 10. клас, есе без номер, 2013_BEL-temi.pdf, с. 1"
+        }
+      ],
+      "note": "The grade entry contains two distinct unnumbered prompts, one for an interpretive composition and the other for an essay. Both retain their shared layout."
+    },
+    {
+      "id": "OBEL-2013-REG-11",
+      "year": 2013,
+      "roundCode": "REG",
+      "round": "Областен кръг",
+      "collectionIds": [
+        11
+      ],
+      "date": "2013-03-29",
+      "dateLabel": "29 МАРТ 2013 ГОДИНА",
+      "title": "Олимпиада по български език и литература – областен кръг – 11. клас",
+      "credit": "Министерство на образованието, младежта и науката",
+      "documentIds": [
+        "b0ad506d7881f2b87976b2884accbd53f46525a5a2a85f1e09d916478086b9f8"
+      ],
+      "urls": [
+        "https://www.mon.bg/dyasno-menyu/olimpiadi-i-sastezaniya/izpitni-materiali-i-resheniya/arhiv-izpitni-materiali-i-resheniya-po-predmeti-za-olimpiadi-i-natsionalni-sastezaniya/balgarski-ezik-i-literatura/"
+      ],
+      "positions": [
+        {
+          "position": "composition",
+          "status": "published",
+          "problemId": "OBEL-2013-REG-11-composition",
+          "question": "Олимпиада по БЕЛ, 2013 г., областен кръг, 11. клас, тема за писмена работа без номер, 2013_BEL-temi.pdf, с. 1"
+        }
+      ]
+    },
+    {
+      "id": "OBEL-2013-REG-12",
+      "year": 2013,
+      "roundCode": "REG",
+      "round": "Областен кръг",
+      "collectionIds": [
+        12
+      ],
+      "date": "2013-03-29",
+      "dateLabel": "29 МАРТ 2013 ГОДИНА",
+      "title": "Олимпиада по български език и литература – областен кръг – 12. клас",
+      "credit": "Министерство на образованието, младежта и науката",
+      "documentIds": [
+        "b0ad506d7881f2b87976b2884accbd53f46525a5a2a85f1e09d916478086b9f8"
+      ],
+      "urls": [
+        "https://www.mon.bg/dyasno-menyu/olimpiadi-i-sastezaniya/izpitni-materiali-i-resheniya/arhiv-izpitni-materiali-i-resheniya-po-predmeti-za-olimpiadi-i-natsionalni-sastezaniya/balgarski-ezik-i-literatura/"
+      ],
+      "positions": [
+        {
+          "position": "composition",
+          "status": "published",
+          "problemId": "OBEL-2013-REG-12-composition",
+          "question": "Олимпиада по БЕЛ, 2013 г., областен кръг, 12. клас, тема за писмена работа без номер, 2013_BEL-temi.pdf, с. 1"
+        }
+      ]
+    },
+    {
+      "id": "OBEL-2014-REG-5",
+      "year": 2014,
+      "roundCode": "REG",
+      "round": "Областен кръг",
+      "collectionIds": [
+        5
+      ],
+      "date": "2014-02-04",
+      "dateLabel": "4 февруари 2014 година",
+      "title": "Олимпиада по български език и литература – областен кръг – 5. клас",
+      "credit": "Министерство на образованието и науката",
+      "documentIds": [
+        "f1c768889916107d8cd975a0c7af7870c59236e9ef5ee54b6c1351ef6f617804",
+        "b612dc44436ec0e1bdc8bcaec7f8f026036707b80f932e7a46638b9ac90d73d6"
+      ],
+      "urls": [
+        "https://www.mon.bg/dyasno-menyu/olimpiadi-i-sastezaniya/izpitni-materiali-i-resheniya/arhiv-izpitni-materiali-i-resheniya-po-predmeti-za-olimpiadi-i-natsionalni-sastezaniya/balgarski-ezik-i-literatura/"
+      ],
+      "positions": [
+        {
+          "position": "retelling",
+          "status": "published",
+          "problemId": "OBEL-2014-REG-5-retelling",
+          "question": "Олимпиада по БЕЛ, 2014 г., областен кръг, 5. клас, тема за преразказ без номер, 2013-14_bel_temi_5-12klas_obl.pdf, с. 1"
+        }
+      ]
+    },
+    {
+      "id": "OBEL-2014-REG-6",
+      "year": 2014,
+      "roundCode": "REG",
+      "round": "Областен кръг",
+      "collectionIds": [
+        6
+      ],
+      "date": "2014-02-04",
+      "dateLabel": "4 февруари 2014 година",
+      "title": "Олимпиада по български език и литература – областен кръг – 6. клас",
+      "credit": "Министерство на образованието и науката",
+      "documentIds": [
+        "f1c768889916107d8cd975a0c7af7870c59236e9ef5ee54b6c1351ef6f617804"
+      ],
+      "urls": [
+        "https://www.mon.bg/dyasno-menyu/olimpiadi-i-sastezaniya/izpitni-materiali-i-resheniya/arhiv-izpitni-materiali-i-resheniya-po-predmeti-za-olimpiadi-i-natsionalni-sastezaniya/balgarski-ezik-i-literatura/"
+      ],
+      "positions": [
+        {
+          "position": "retelling",
+          "status": "missing-passage",
+          "question": "Олимпиада по БЕЛ, 2014 г., областен кръг, 6. клас, тема за сбит преразказ без номер, 2013-14_bel_temi_5-12klas_obl.pdf, с. 1",
+          "reason": "The grade 6 topic gives the first and last sentences of an extract from Michael Ende’s „Приказка без край“. The intervening text needed for a concise retelling is missing.",
+          "next": "Obtain the ministry’s grade 6 excerpt for 4 February 2014. Confirm the full wording from „Момчето послушно и тихо затвори вратата.“ through „Нещо го задържаше, но не знаеше какво.“ and check the translation credit.",
+          "checkedUrls": [
+            "https://www.mon.bg/dyasno-menyu/olimpiadi-i-sastezaniya/izpitni-materiali-i-resheniya/arhiv-izpitni-materiali-i-resheniya-po-predmeti-za-olimpiadi-i-natsionalni-sastezaniya/balgarski-ezik-i-literatura/"
+          ],
+          "note": "Из „Приказка без край” на Михаил Енде\n(Откъсът от „Момчето послушно и тихо затвори вратата.“\nдо „Нещо го задържаше, но не знаеше какво.“ вкл.\n(Сбит преразказ)"
+        }
+      ],
+      "note": "The grade 6 topic is printed on the regional topic sheet. Its unnumbered retelling remains in research until the designated text is available."
+    },
+    {
+      "id": "OBEL-2014-REG-7",
+      "year": 2014,
+      "roundCode": "REG",
+      "round": "Областен кръг",
+      "collectionIds": [
+        7
+      ],
+      "date": "2014-02-04",
+      "dateLabel": "4 ФЕВРУАРИ 2014 ГОДИНА",
+      "title": "Олимпиада по български език и литература – областен кръг – 7. клас",
+      "credit": "Министерство на образованието и науката",
+      "documentIds": [
+        "2ac4997121bf2644e8a389ab7296d19e840d6e0dce2a49d410ba15fad3c605ed",
+        "f1c768889916107d8cd975a0c7af7870c59236e9ef5ee54b6c1351ef6f617804"
+      ],
+      "urls": [
+        "https://www.mon.bg/dyasno-menyu/olimpiadi-i-sastezaniya/izpitni-materiali-i-resheniya/arhiv-izpitni-materiali-i-resheniya-po-predmeti-za-olimpiadi-i-natsionalni-sastezaniya/balgarski-ezik-i-literatura/"
+      ],
+      "positions": [
+        {
+          "position": "1",
+          "status": "published",
+          "problemId": "OBEL-2014-REG-7-01",
+          "question": "Олимпиада по БЕЛ, 2014 г., областен кръг, 7. клас, №1, 2013-14_bel_test_7klas_obl.pdf, с. 2"
+        },
+        {
+          "position": "2",
+          "status": "published",
+          "problemId": "OBEL-2014-REG-7-02",
+          "question": "Олимпиада по БЕЛ, 2014 г., областен кръг, 7. клас, №2, 2013-14_bel_test_7klas_obl.pdf, с. 2"
+        },
+        {
+          "position": "3",
+          "status": "published",
+          "problemId": "OBEL-2014-REG-7-03",
+          "question": "Олимпиада по БЕЛ, 2014 г., областен кръг, 7. клас, №3, 2013-14_bel_test_7klas_obl.pdf, с. 2"
+        },
+        {
+          "position": "4",
+          "status": "published",
+          "problemId": "OBEL-2014-REG-7-04",
+          "question": "Олимпиада по БЕЛ, 2014 г., областен кръг, 7. клас, №4, 2013-14_bel_test_7klas_obl.pdf, с. 2"
+        },
+        {
+          "position": "5",
+          "status": "published",
+          "problemId": "OBEL-2014-REG-7-05",
+          "question": "Олимпиада по БЕЛ, 2014 г., областен кръг, 7. клас, №5, 2013-14_bel_test_7klas_obl.pdf, с. 2"
+        },
+        {
+          "position": "6",
+          "status": "published",
+          "problemId": "OBEL-2014-REG-7-06",
+          "question": "Олимпиада по БЕЛ, 2014 г., областен кръг, 7. клас, №6, 2013-14_bel_test_7klas_obl.pdf, с. 2"
+        },
+        {
+          "position": "7",
+          "status": "published",
+          "problemId": "OBEL-2014-REG-7-07",
+          "question": "Олимпиада по БЕЛ, 2014 г., областен кръг, 7. клас, №7, 2013-14_bel_test_7klas_obl.pdf, с. 3"
+        },
+        {
+          "position": "8",
+          "status": "published",
+          "problemId": "OBEL-2014-REG-7-08",
+          "question": "Олимпиада по БЕЛ, 2014 г., областен кръг, 7. клас, №8, 2013-14_bel_test_7klas_obl.pdf, с. 3"
+        },
+        {
+          "position": "9",
+          "status": "published",
+          "problemId": "OBEL-2014-REG-7-09",
+          "question": "Олимпиада по БЕЛ, 2014 г., областен кръг, 7. клас, №9, 2013-14_bel_test_7klas_obl.pdf, с. 3"
+        },
+        {
+          "position": "10",
+          "status": "published",
+          "problemId": "OBEL-2014-REG-7-10",
+          "question": "Олимпиада по БЕЛ, 2014 г., областен кръг, 7. клас, №10, 2013-14_bel_test_7klas_obl.pdf, с. 3"
+        },
+        {
+          "position": "11",
+          "status": "published",
+          "problemId": "OBEL-2014-REG-7-11",
+          "question": "Олимпиада по БЕЛ, 2014 г., областен кръг, 7. клас, №11, 2013-14_bel_test_7klas_obl.pdf, с. 3"
+        },
+        {
+          "position": "12",
+          "status": "published",
+          "problemId": "OBEL-2014-REG-7-12",
+          "question": "Олимпиада по БЕЛ, 2014 г., областен кръг, 7. клас, №12, 2013-14_bel_test_7klas_obl.pdf, с. 4"
+        },
+        {
+          "position": "13",
+          "status": "published",
+          "problemId": "OBEL-2014-REG-7-13",
+          "question": "Олимпиада по БЕЛ, 2014 г., областен кръг, 7. клас, №13, 2013-14_bel_test_7klas_obl.pdf, с. 4"
+        },
+        {
+          "position": "14",
+          "status": "published",
+          "problemId": "OBEL-2014-REG-7-14",
+          "question": "Олимпиада по БЕЛ, 2014 г., областен кръг, 7. клас, №14, 2013-14_bel_test_7klas_obl.pdf, с. 5"
+        },
+        {
+          "position": "15",
+          "status": "published",
+          "problemId": "OBEL-2014-REG-7-15",
+          "question": "Олимпиада по БЕЛ, 2014 г., областен кръг, 7. клас, №15, 2013-14_bel_test_7klas_obl.pdf, с. 5"
+        },
+        {
+          "position": "16",
+          "status": "published",
+          "problemId": "OBEL-2014-REG-7-16",
+          "question": "Олимпиада по БЕЛ, 2014 г., областен кръг, 7. клас, №16, 2013-14_bel_test_7klas_obl.pdf, с. 5"
+        },
+        {
+          "position": "17",
+          "status": "published",
+          "problemId": "OBEL-2014-REG-7-17",
+          "question": "Олимпиада по БЕЛ, 2014 г., областен кръг, 7. клас, №17, 2013-14_bel_test_7klas_obl.pdf, с. 5"
+        },
+        {
+          "position": "18",
+          "status": "published",
+          "problemId": "OBEL-2014-REG-7-18",
+          "question": "Олимпиада по БЕЛ, 2014 г., областен кръг, 7. клас, №18, 2013-14_bel_test_7klas_obl.pdf, с. 5"
+        },
+        {
+          "position": "19",
+          "status": "published",
+          "problemId": "OBEL-2014-REG-7-19",
+          "question": "Олимпиада по БЕЛ, 2014 г., областен кръг, 7. клас, №19, 2013-14_bel_test_7klas_obl.pdf, с. 5"
+        },
+        {
+          "position": "20",
+          "status": "published",
+          "problemId": "OBEL-2014-REG-7-20",
+          "question": "Олимпиада по БЕЛ, 2014 г., областен кръг, 7. клас, №20, 2013-14_bel_test_7klas_obl.pdf, с. 5"
+        },
+        {
+          "position": "21",
+          "status": "published",
+          "problemId": "OBEL-2014-REG-7-21",
+          "question": "Олимпиада по БЕЛ, 2014 г., областен кръг, 7. клас, №21, 2013-14_bel_test_7klas_obl.pdf, с. 6"
+        },
+        {
+          "position": "22",
+          "status": "published",
+          "problemId": "OBEL-2014-REG-7-22",
+          "question": "Олимпиада по БЕЛ, 2014 г., областен кръг, 7. клас, №22, 2013-14_bel_test_7klas_obl.pdf, с. 6"
+        },
+        {
+          "position": "23",
+          "status": "published",
+          "problemId": "OBEL-2014-REG-7-23",
+          "question": "Олимпиада по БЕЛ, 2014 г., областен кръг, 7. клас, №23, 2013-14_bel_test_7klas_obl.pdf, с. 6"
+        },
+        {
+          "position": "24",
+          "status": "published",
+          "problemId": "OBEL-2014-REG-7-24",
+          "question": "Олимпиада по БЕЛ, 2014 г., областен кръг, 7. клас, №24, 2013-14_bel_test_7klas_obl.pdf, с. 6"
+        },
+        {
+          "position": "25",
+          "status": "published",
+          "problemId": "OBEL-2014-REG-7-25",
+          "question": "Олимпиада по БЕЛ, 2014 г., областен кръг, 7. клас, №25, 2013-14_bel_test_7klas_obl.pdf, с. 6"
+        },
+        {
+          "position": "26",
+          "status": "published",
+          "problemId": "OBEL-2014-REG-7-26",
+          "question": "Олимпиада по БЕЛ, 2014 г., областен кръг, 7. клас, №26, 2013-14_bel_test_7klas_obl.pdf, с. 6"
+        },
+        {
+          "position": "27",
+          "status": "published",
+          "problemId": "OBEL-2014-REG-7-27",
+          "question": "Олимпиада по БЕЛ, 2014 г., областен кръг, 7. клас, №27, 2013-14_bel_test_7klas_obl.pdf, с. 7"
+        },
+        {
+          "position": "28",
+          "status": "published",
+          "problemId": "OBEL-2014-REG-7-28",
+          "question": "Олимпиада по БЕЛ, 2014 г., областен кръг, 7. клас, №28, 2013-14_bel_test_7klas_obl.pdf, с. 7"
+        },
+        {
+          "position": "29",
+          "status": "published",
+          "problemId": "OBEL-2014-REG-7-29",
+          "question": "Олимпиада по БЕЛ, 2014 г., областен кръг, 7. клас, №29, 2013-14_bel_test_7klas_obl.pdf, с. 7"
+        },
+        {
+          "position": "30",
+          "status": "published",
+          "problemId": "OBEL-2014-REG-7-30",
+          "question": "Олимпиада по БЕЛ, 2014 г., областен кръг, 7. клас, №30, 2013-14_bel_test_7klas_obl.pdf, с. 7"
+        },
+        {
+          "position": "literary",
+          "status": "published",
+          "problemId": "OBEL-2014-REG-7-literary",
+          "question": "Олимпиада по БЕЛ, 2014 г., областен кръг, 7. клас, отговор на литературен въпрос без номер, 2013-14_bel_test_7klas_obl.pdf, с. 8"
+        }
+      ],
+      "note": "The instructions distinguish 30 numbered test questions from the separate unnumbered literary response. The latter must be written on additional sheets and is limited to three pages. The supplied set has no matching answer key or scoring guidance for this sitting."
+    },
+    {
+      "id": "OBEL-2014-REG-8",
+      "year": 2014,
+      "roundCode": "REG",
+      "round": "Областен кръг",
+      "collectionIds": [
+        8
+      ],
+      "date": "2014-02-04",
+      "dateLabel": "4 февруари 2014 година",
+      "title": "Олимпиада по български език и литература – областен кръг – 8. клас",
+      "credit": "Министерство на образованието и науката",
+      "documentIds": [
+        "f1c768889916107d8cd975a0c7af7870c59236e9ef5ee54b6c1351ef6f617804"
+      ],
+      "urls": [
+        "https://www.mon.bg/dyasno-menyu/olimpiadi-i-sastezaniya/izpitni-materiali-i-resheniya/arhiv-izpitni-materiali-i-resheniya-po-predmeti-za-olimpiadi-i-natsionalni-sastezaniya/balgarski-ezik-i-literatura/"
+      ],
+      "positions": [
+        {
+          "position": "composition",
+          "status": "published",
+          "problemId": "OBEL-2014-REG-8-composition",
+          "question": "Олимпиада по БЕЛ, 2014 г., областен кръг, 8. клас, тема за писмена работа без номер, 2013-14_bel_temi_5-12klas_obl.pdf, с. 1"
+        }
+      ]
+    },
+    {
+      "id": "OBEL-2014-REG-9",
+      "year": 2014,
+      "roundCode": "REG",
+      "round": "Областен кръг",
+      "collectionIds": [
+        9
+      ],
+      "date": "2014-02-04",
+      "dateLabel": "4 февруари 2014 година",
+      "title": "Олимпиада по български език и литература – областен кръг – 9. клас",
+      "credit": "Министерство на образованието и науката",
+      "documentIds": [
+        "f1c768889916107d8cd975a0c7af7870c59236e9ef5ee54b6c1351ef6f617804"
+      ],
+      "urls": [
+        "https://www.mon.bg/dyasno-menyu/olimpiadi-i-sastezaniya/izpitni-materiali-i-resheniya/arhiv-izpitni-materiali-i-resheniya-po-predmeti-za-olimpiadi-i-natsionalni-sastezaniya/balgarski-ezik-i-literatura/"
+      ],
+      "positions": [
+        {
+          "position": "composition",
+          "status": "published",
+          "problemId": "OBEL-2014-REG-9-composition",
+          "question": "Олимпиада по БЕЛ, 2014 г., областен кръг, 9. клас, тема за писмена работа без номер, 2013-14_bel_temi_5-12klas_obl.pdf, с. 1"
+        }
+      ]
+    },
+    {
+      "id": "OBEL-2014-REG-10",
+      "year": 2014,
+      "roundCode": "REG",
+      "round": "Областен кръг",
+      "collectionIds": [
+        10
+      ],
+      "date": "2014-02-04",
+      "dateLabel": "4 февруари 2014 година",
+      "title": "Олимпиада по български език и литература – областен кръг – 10. клас",
+      "credit": "Министерство на образованието и науката",
+      "documentIds": [
+        "f1c768889916107d8cd975a0c7af7870c59236e9ef5ee54b6c1351ef6f617804"
+      ],
+      "urls": [
+        "https://www.mon.bg/dyasno-menyu/olimpiadi-i-sastezaniya/izpitni-materiali-i-resheniya/arhiv-izpitni-materiali-i-resheniya-po-predmeti-za-olimpiadi-i-natsionalni-sastezaniya/balgarski-ezik-i-literatura/"
+      ],
+      "positions": [
+        {
+          "position": "composition",
+          "status": "published",
+          "problemId": "OBEL-2014-REG-10-composition",
+          "question": "Олимпиада по БЕЛ, 2014 г., областен кръг, 10. клас, тема за писмена работа без номер, 2013-14_bel_temi_5-12klas_obl.pdf, с. 1"
+        }
+      ]
+    },
+    {
+      "id": "OBEL-2014-REG-11",
+      "year": 2014,
+      "roundCode": "REG",
+      "round": "Областен кръг",
+      "collectionIds": [
+        11
+      ],
+      "date": "2014-02-04",
+      "dateLabel": "4 февруари 2014 година",
+      "title": "Олимпиада по български език и литература – областен кръг – 11. клас",
+      "credit": "Министерство на образованието и науката",
+      "documentIds": [
+        "f1c768889916107d8cd975a0c7af7870c59236e9ef5ee54b6c1351ef6f617804"
+      ],
+      "urls": [
+        "https://www.mon.bg/dyasno-menyu/olimpiadi-i-sastezaniya/izpitni-materiali-i-resheniya/arhiv-izpitni-materiali-i-resheniya-po-predmeti-za-olimpiadi-i-natsionalni-sastezaniya/balgarski-ezik-i-literatura/"
+      ],
+      "positions": [
+        {
+          "position": "composition",
+          "status": "published",
+          "problemId": "OBEL-2014-REG-11-composition",
+          "question": "Олимпиада по БЕЛ, 2014 г., областен кръг, 11. клас, тема за писмена работа без номер, 2013-14_bel_temi_5-12klas_obl.pdf, с. 1"
+        }
+      ]
+    },
+    {
+      "id": "OBEL-2014-REG-12",
+      "year": 2014,
+      "roundCode": "REG",
+      "round": "Областен кръг",
+      "collectionIds": [
+        12
+      ],
+      "date": "2014-02-04",
+      "dateLabel": "4 февруари 2014 година",
+      "title": "Олимпиада по български език и литература – областен кръг – 12. клас",
+      "credit": "Министерство на образованието и науката",
+      "documentIds": [
+        "f1c768889916107d8cd975a0c7af7870c59236e9ef5ee54b6c1351ef6f617804"
+      ],
+      "urls": [
+        "https://www.mon.bg/dyasno-menyu/olimpiadi-i-sastezaniya/izpitni-materiali-i-resheniya/arhiv-izpitni-materiali-i-resheniya-po-predmeti-za-olimpiadi-i-natsionalni-sastezaniya/balgarski-ezik-i-literatura/"
+      ],
+      "positions": [
+        {
+          "position": "composition",
+          "status": "published",
+          "problemId": "OBEL-2014-REG-12-composition",
+          "question": "Олимпиада по БЕЛ, 2014 г., областен кръг, 12. клас, тема за писмена работа без номер, 2013-14_bel_temi_5-12klas_obl.pdf, с. 1"
+        }
+      ]
     }
   ]
 }

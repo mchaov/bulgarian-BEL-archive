@@ -1,0 +1,625 @@
+{
+  "$schema": "../../schemas/edition.schema.json",
+  "version": 1,
+  "language": "bg",
+  "competitionId": "OBEL",
+  "year": 2011,
+  "materials": [
+    {
+      "id": "OBEL-2011-REG-5-passage",
+      "documentId": "e797170dac6cbe5686afc40e208575909263e582c4d103ad5a1bffd2f333af59",
+      "pages": [
+        1
+      ],
+      "text": "ИЗ „РИБАРЯТ И НЕГОВАТА ДУША”\nОСКАР УАЙЛД\nВсяка вечер младият рибар навлизаше в морето, а една вечер мрежата му така натежа от улов, че едва успя да я придърпа към лодката. Той се замисли и си каза: „Сигурно съм уловил всичката риба на морето или някое приказно чудовище.” Но в нея нямаше риба или приказно чудовище, а една малка спяща русалка. Косата й беше като мокро златно руно, тялото като бяла слонова кост, опашката й от сребро и седеф, обвита в зелени морски водорасли, а устните й като корал.\nКогато младият рибар я видя, ахна от изненада, приведе се над борда и я прегърна. Русалката извика като уплашена чайка и се събуди. Опита да се отскубне, но той я държеше здраво.\n- Пусни ме, моля те! Аз съм единствената дъщеря на морския цар, а той е стар и самотен.\nМладият рибар отвърна:\n- Няма да те пусна, ако не обещаеш, че ще идваш да ми пееш, когато те повикам. Рибите обичат песните на морските хора и мрежите ми винаги ще бъдат пълни.\nТя му обеща и той отвори ръцете си.\nВсяка вечер младият рибар излизаше в морето и викаше русалката. И докато тя пееше, рибите сами влизаха в мрежата. Той забравяше и за рибата, и за лодката и слушаше унесен, а русалката му се усмихваше и се гмурваше в морето.\nЕдна вечер я извика и й каза:\n- Малка русалке, малка русалке, обичам те. Вземи ме за свой мъж.\nНо русалката поклати глава:\n- Ти имаш човешка душа. Само ако прогониш душата си, бих могла да те обикна.\nИ младият рибар си каза: „За какво ли ми е душа? Не мога да я видя, не мога да я пипна. Не я познавам. Ще я прогоня и ще бъда най-щастливият човек.”",
+      "images": [
+        "obel-2011-reg-5-passage-p1.png"
+      ],
+      "credit": "Оскар Уайлд, „Рибарят и неговата душа“"
+    },
+    {
+      "id": "OBEL-2011-REG-6-passage",
+      "documentId": "4b7483495cd0bc89506ce6da7632493a8f9829247406881c7c9df996b9cc9da7",
+      "pages": [
+        1
+      ],
+      "text": "„СНЕЖНАТА ТОПКА”\nИЗ РОМАНА „СЪРЦЕ”\nЕДМОНДО ДЕ АМИЧИС\nСнегът все вали, вали. Тая заран на излизане от училище се случи нещо много лошо. Ято деца, едва изскочили на булеварда, започнаха да се замерят с топки от оня мокър сняг, който ги прави твърди и тежки като камък.\nЕдин човек извика:\n- Престанете!\nИ тъкмо в тоя миг се чу остър вик от другата страна на улицата и видяхме възрастен човек, който се олюляваше, покрил лицето си с ръце. До него едно момче викаше:\n- Помощ! Помощ!\nВеднага се притекоха хора от всички страни. Старецът беше ударен с топка в окото. Всички деца се пръснаха като стрели.\nАз стоях пред книжарницата, дето беше влязъл баща ми, и видях как неколцина от моите другари дойдоха тичешком, размесиха се между хората около мене и си дадоха вид, че гледат във витрините.Между тях бяха Гароне, Корети, Зидарчето и Гарофи. През това време около пострадалия се събра цяла тълпа. Един стражар и неколцина граждани тичаха насам-натам, заплашваха и питаха:\n- Кой? Кой беше? Ти ли? Кажете кой беше?\nИ гледаха дали ръцете на децата са измокрени от сняг.\nГарофи беше до мене. Забелязах, че цял трепереше и лицето му беше бледо като на мъртвец. Хората продължаваха да викат.\nТогава Гароне каза тихо на Гарофи:\n- Хайде, иди да кажеш, че си ти. Ще бъде подло да оставиш да хванат някой друг.\n- Но аз не го направих нарочно! – отвърна Гарофи, треперещ като лист.\n- Няма значение, изпълни си дълга – настоя Гароне.\n- Но нямам кураж!\n- Дай си кураж, аз ще те придружа.\nПрез това време стражарят и гражданите викаха все по-високо:\n- Кой беше? Едно стъкло от очилата му влязло в окото. Ослепили човека! Разбойници!\nПомислих, че Гарофи ще падне на земята.\n- Ела – каза му решително Гароне, – аз ще те защитя. – И като го хвана за ръката, бутна го напред, подкрепяйки го като болник.\nХората разбраха и няколко души се завтекоха с вдигнати юмруци. Но Гароне застана по средата и извика:\n- Десет души се нахвърляте срещу едно дете?!\nТогава гражданите се спряха и един стражар, като си проправяше път през тълпата, отведе Гарофи в магазина, дето бяха подслонили ранения. Щом го видях, веднага познах чиновника, който живее с племенника си на четвъртия етаж в нашата къща.\n- Аз не го направих нарочно! – повтаряше Гарофи през сълзи, здравата изплашен. – Не го направих нарочно.\nДвама-трима души го тласнаха силно в дюкяна, като извикаха:\n- На колене! Искай прошка! – И го повалиха на пода.\nНо две силни ръце веднага го изправиха на крака и един решителен глас каза:\n- Не, господа! – Беше нашият директор, който бе видял всичко. – Понеже има смелостта да си признае, никой няма право да го унижава.\nВсички мълчаха.\n- Поискай прошка! – каза директорът на Гарофи.\nГарофи се разплака и прегърна колената на пострадалия човек, а той намери главата му с ръка и помилва косите му.\nТогава всички казаха:\n- Върви си, момче, върви си вкъщи!\n[…]",
+      "images": [
+        "obel-2011-reg-6-passage-p1.png"
+      ],
+      "credit": "Едмондо де Амичис, „Снежната топка“ из романа „Сърце“"
+    }
+  ],
+  "problems": [
+    {
+      "id": "OBEL-2011-REG-5-retelling",
+      "title": "Подробен преразказ на откъс от „Рибарят и неговата душа“",
+      "skills": [
+        "reading",
+        "literature",
+        "retelling",
+        "writing"
+      ],
+      "statement": "Из „Рибарят и неговата душа“ на Оскар Уайлд\n(Подробен преразказ)",
+      "responseType": "extended",
+      "images": [
+        "obel-2011-reg-5-topic-p1.png"
+      ],
+      "materialIds": [
+        "OBEL-2011-REG-5-passage"
+      ]
+    },
+    {
+      "id": "OBEL-2011-REG-6-retelling",
+      "title": "Преразказ на „Снежната топка“ от името на Гарофи",
+      "skills": [
+        "reading",
+        "literature",
+        "retelling",
+        "writing"
+      ],
+      "statement": "„Снежната топка“\n(Из романа „Сърце“ на Едмондо де Амичис)\n(Подробен преразказ от името на Гарофи)\n\nДидактическа задача: Напишете подробен преразказ от името на Гарофи.",
+      "responseType": "extended",
+      "images": [
+        "obel-2011-reg-6-topic-p1.png"
+      ],
+      "materialIds": [
+        "OBEL-2011-REG-6-passage"
+      ]
+    },
+    {
+      "id": "OBEL-2011-REG-7-composition",
+      "title": "Участта на хъшовете в „Немили-недраги“",
+      "skills": [
+        "literature",
+        "interpretation",
+        "writing"
+      ],
+      "statement": "„Бяха сред обществото, но бяха в пустиня.“\nУчастта на хъшовете според Вазовата повест „Немили-недраги“\n(Съчинение разсъждение)",
+      "responseType": "extended",
+      "images": [
+        "obel-2011-reg-7-topic-p1.png"
+      ]
+    },
+    {
+      "id": "OBEL-2011-REG-8-interpretation",
+      "title": "„Фамилна книга“ и лична история в „Потомка“",
+      "skills": [
+        "literature",
+        "interpretation",
+        "writing"
+      ],
+      "statement": "„Фамилна книга“ и лична история в стихотворението „Потомка“\nна Елисавета Багряна\n(Интерпретативно съчинение)",
+      "responseType": "extended",
+      "images": [
+        "obel-2011-reg-8-topic-p1.png"
+      ]
+    },
+    {
+      "id": "OBEL-2011-REG-8-essay",
+      "title": "Есе върху стихове от „Потомка“",
+      "skills": [
+        "literature",
+        "interpretation",
+        "writing"
+      ],
+      "statement": "„…аз съм само щерка твоя вярна,\nмоя кръвна майчице-земя.“\n(Есе върху стихотворението „Потомка“ на Елисавета Багряна)",
+      "responseType": "extended",
+      "images": [
+        "obel-2011-reg-8-topic-p1.png"
+      ]
+    },
+    {
+      "id": "OBEL-2011-REG-9-interpretation",
+      "title": "Конфликти и характери в трагедията „Електра“",
+      "skills": [
+        "literature",
+        "interpretation",
+        "writing"
+      ],
+      "statement": "Конфликти и характери в трагедията „Електра“ на Еврипид\n(Интерпретативно съчинение)",
+      "responseType": "extended",
+      "images": [
+        "obel-2011-reg-9-topic-p1.png"
+      ]
+    },
+    {
+      "id": "OBEL-2011-REG-9-essay",
+      "title": "Есе върху древногръцка трагедия на тема „Цената на истината“",
+      "skills": [
+        "literature",
+        "interpretation",
+        "writing"
+      ],
+      "statement": "Цената на истината\n(Есе върху древногръцка трагедия по избор)",
+      "responseType": "extended",
+      "images": [
+        "obel-2011-reg-9-topic-p1.png"
+      ]
+    },
+    {
+      "id": "OBEL-2011-REG-10-interpretation",
+      "title": "Мотивът за отмъщението в „Хамлет“",
+      "skills": [
+        "literature",
+        "interpretation",
+        "writing"
+      ],
+      "statement": "Мотивът за отмъщението в „Хамлет“ на Шекспир\n(Интерпретативно съчинение)",
+      "responseType": "extended",
+      "images": [
+        "obel-2011-reg-10-topic-p1.png"
+      ]
+    },
+    {
+      "id": "OBEL-2011-REG-10-essay",
+      "title": "Есе върху „Тартюф“",
+      "skills": [
+        "literature",
+        "interpretation",
+        "writing"
+      ],
+      "statement": "„…осъжда ни света за туй, що стане знайно,\nи ний не вършим грях, кога грешиме тайно.“\n(Есе върху „Тартюф“ на Молиер)",
+      "responseType": "extended",
+      "images": [
+        "obel-2011-reg-10-topic-p1.png"
+      ]
+    },
+    {
+      "id": "OBEL-2011-REG-11-interpretation",
+      "title": "Героите на „Под игото“ между трезвостта и пиянството на духа",
+      "skills": [
+        "literature",
+        "interpretation",
+        "writing"
+      ],
+      "statement": "Героите в романа „Под игото“ между трезвостта и пиянството на духа\n(Интерпретативно съчинение)",
+      "responseType": "extended",
+      "images": [
+        "obel-2011-reg-11-topic-p1.png"
+      ]
+    },
+    {
+      "id": "OBEL-2011-REG-11-essay",
+      "title": "Есе върху творчеството на Алеко Константинов",
+      "skills": [
+        "literature",
+        "interpretation",
+        "writing"
+      ],
+      "statement": "„Но въпросът е в какво ще се превърне человекът, личността…”\n(Есе върху творчеството на Алеко Константинов)",
+      "responseType": "extended",
+      "images": [
+        "obel-2011-reg-11-topic-p1.png"
+      ]
+    },
+    {
+      "id": "OBEL-2011-REG-12-interpretation",
+      "title": "Вяра и невяра в поемата „Септември“",
+      "skills": [
+        "literature",
+        "interpretation",
+        "writing"
+      ],
+      "statement": "„Но днес ний\nне вярваме вече в герои…“\nВяра и невяра в поемата „Септември“ на Гео Милев\n(Интерпретативно съчинение)",
+      "responseType": "extended",
+      "images": [
+        "obel-2011-reg-12-topic-p1.png"
+      ]
+    },
+    {
+      "id": "OBEL-2011-REG-12-essay",
+      "title": "„Дванайсетте кръга на моя ад“ в поезията на Атанас Далчев",
+      "skills": [
+        "literature",
+        "interpretation",
+        "writing"
+      ],
+      "statement": "„Дванайсетте кръга на моя ад“\n(Есе върху поезията на Атанас Далчев)",
+      "responseType": "extended",
+      "images": [
+        "obel-2011-reg-12-topic-p1.png"
+      ]
+    }
+  ],
+  "appearances": [
+    {
+      "paperId": "OBEL-2011-REG-5",
+      "problemId": "OBEL-2011-REG-5-retelling",
+      "position": "retelling",
+      "number": "без номер",
+      "primary": true,
+      "citations": [
+        {
+          "url": "https://www.mon.bg/dyasno-menyu/olimpiadi-i-sastezaniya/izpitni-materiali-i-resheniya/arhiv-izpitni-materiali-i-resheniya-po-predmeti-za-olimpiadi-i-natsionalni-sastezaniya/balgarski-ezik-i-literatura/",
+          "roles": [
+            "question"
+          ],
+          "label": "Олимпиада по БЕЛ, 2011 г., областен кръг, 5. клас, тема за преразказ без номер, 2011o_bel.pdf, с. 1",
+          "pages": [
+            1
+          ],
+          "documentId": "f5f5ee2ccd1924ad204cfbc1bea868f2a56169f1c586d41ad53500375518653f"
+        },
+        {
+          "url": "https://www.mon.bg/dyasno-menyu/olimpiadi-i-sastezaniya/izpitni-materiali-i-resheniya/arhiv-izpitni-materiali-i-resheniya-po-predmeti-za-olimpiadi-i-natsionalni-sastezaniya/balgarski-ezik-i-literatura/",
+          "roles": [
+            "question"
+          ],
+          "label": "Олимпиада по БЕЛ, 2011 г., областен кръг, 5. клас, текст за преразказ, 2011o_bel_5kl_text.pdf, с. 1",
+          "pages": [
+            1
+          ],
+          "documentId": "e797170dac6cbe5686afc40e208575909263e582c4d103ad5a1bffd2f333af59"
+        }
+      ],
+      "assessment": {
+        "basis": "unavailable",
+        "mode": "human-assessment",
+        "note": "No official example, key or scoring criteria for this retelling accompany the supplied text.",
+        "checkedUrls": [
+          "https://www.mon.bg/dyasno-menyu/olimpiadi-i-sastezaniya/izpitni-materiali-i-resheniya/arhiv-izpitni-materiali-i-resheniya-po-predmeti-za-olimpiadi-i-natsionalni-sastezaniya/balgarski-ezik-i-literatura/"
+        ]
+      },
+      "credit": "Оскар Уайлд, „Рибарят и неговата душа“"
+    },
+    {
+      "paperId": "OBEL-2011-REG-6",
+      "problemId": "OBEL-2011-REG-6-retelling",
+      "position": "retelling",
+      "number": "без номер",
+      "primary": true,
+      "citations": [
+        {
+          "url": "https://www.mon.bg/dyasno-menyu/olimpiadi-i-sastezaniya/izpitni-materiali-i-resheniya/arhiv-izpitni-materiali-i-resheniya-po-predmeti-za-olimpiadi-i-natsionalni-sastezaniya/balgarski-ezik-i-literatura/",
+          "roles": [
+            "question"
+          ],
+          "label": "Олимпиада по БЕЛ, 2011 г., областен кръг, 6. клас, тема за преразказ без номер, 2011o_bel.pdf, с. 1",
+          "pages": [
+            1
+          ],
+          "documentId": "f5f5ee2ccd1924ad204cfbc1bea868f2a56169f1c586d41ad53500375518653f"
+        },
+        {
+          "url": "https://www.mon.bg/dyasno-menyu/olimpiadi-i-sastezaniya/izpitni-materiali-i-resheniya/arhiv-izpitni-materiali-i-resheniya-po-predmeti-za-olimpiadi-i-natsionalni-sastezaniya/balgarski-ezik-i-literatura/",
+          "roles": [
+            "question"
+          ],
+          "label": "Олимпиада по БЕЛ, 2011 г., областен кръг, 6. клас, текст за преразказ, 2011o_bel_6kl_text.pdf, с. 1",
+          "pages": [
+            1
+          ],
+          "documentId": "4b7483495cd0bc89506ce6da7632493a8f9829247406881c7c9df996b9cc9da7"
+        }
+      ],
+      "assessment": {
+        "basis": "unavailable",
+        "mode": "human-assessment",
+        "note": "No official example, key or scoring criteria for this retelling accompany the supplied text.",
+        "checkedUrls": [
+          "https://www.mon.bg/dyasno-menyu/olimpiadi-i-sastezaniya/izpitni-materiali-i-resheniya/arhiv-izpitni-materiali-i-resheniya-po-predmeti-za-olimpiadi-i-natsionalni-sastezaniya/balgarski-ezik-i-literatura/"
+        ]
+      },
+      "credit": "Едмондо де Амичис, „Снежната топка“ из романа „Сърце“"
+    },
+    {
+      "paperId": "OBEL-2011-REG-7",
+      "problemId": "OBEL-2011-REG-7-composition",
+      "position": "composition",
+      "number": "без номер",
+      "primary": true,
+      "citations": [
+        {
+          "url": "https://www.mon.bg/dyasno-menyu/olimpiadi-i-sastezaniya/izpitni-materiali-i-resheniya/arhiv-izpitni-materiali-i-resheniya-po-predmeti-za-olimpiadi-i-natsionalni-sastezaniya/balgarski-ezik-i-literatura/",
+          "roles": [
+            "question"
+          ],
+          "label": "Олимпиада по БЕЛ, 2011 г., областен кръг, 7. клас, тема за писмена работа без номер, 2011o_bel.pdf, с. 1",
+          "pages": [
+            1
+          ],
+          "documentId": "f5f5ee2ccd1924ad204cfbc1bea868f2a56169f1c586d41ad53500375518653f"
+        }
+      ],
+      "assessment": {
+        "basis": "unavailable",
+        "mode": "human-assessment",
+        "note": "The topic sheet supplies no model response or scoring criteria for this writing task.",
+        "checkedUrls": [
+          "https://www.mon.bg/dyasno-menyu/olimpiadi-i-sastezaniya/izpitni-materiali-i-resheniya/arhiv-izpitni-materiali-i-resheniya-po-predmeti-za-olimpiadi-i-natsionalni-sastezaniya/balgarski-ezik-i-literatura/"
+        ]
+      },
+      "credit": "Вазов, „Немили-недраги“"
+    },
+    {
+      "paperId": "OBEL-2011-REG-8",
+      "problemId": "OBEL-2011-REG-8-interpretation",
+      "position": "interpretation",
+      "number": "без номер",
+      "primary": true,
+      "citations": [
+        {
+          "url": "https://www.mon.bg/dyasno-menyu/olimpiadi-i-sastezaniya/izpitni-materiali-i-resheniya/arhiv-izpitni-materiali-i-resheniya-po-predmeti-za-olimpiadi-i-natsionalni-sastezaniya/balgarski-ezik-i-literatura/",
+          "roles": [
+            "question"
+          ],
+          "label": "Олимпиада по БЕЛ, 2011 г., областен кръг, 8. клас, интерпретативно съчинение без номер, 2011o_bel.pdf, с. 1",
+          "pages": [
+            1
+          ],
+          "documentId": "f5f5ee2ccd1924ad204cfbc1bea868f2a56169f1c586d41ad53500375518653f"
+        }
+      ],
+      "assessment": {
+        "basis": "unavailable",
+        "mode": "human-assessment",
+        "note": "The topic sheet supplies no model response or scoring criteria for this writing task.",
+        "checkedUrls": [
+          "https://www.mon.bg/dyasno-menyu/olimpiadi-i-sastezaniya/izpitni-materiali-i-resheniya/arhiv-izpitni-materiali-i-resheniya-po-predmeti-za-olimpiadi-i-natsionalni-sastezaniya/balgarski-ezik-i-literatura/"
+        ]
+      },
+      "credit": "Елисавета Багряна, „Потомка“"
+    },
+    {
+      "paperId": "OBEL-2011-REG-8",
+      "problemId": "OBEL-2011-REG-8-essay",
+      "position": "essay",
+      "number": "без номер",
+      "primary": true,
+      "citations": [
+        {
+          "url": "https://www.mon.bg/dyasno-menyu/olimpiadi-i-sastezaniya/izpitni-materiali-i-resheniya/arhiv-izpitni-materiali-i-resheniya-po-predmeti-za-olimpiadi-i-natsionalni-sastezaniya/balgarski-ezik-i-literatura/",
+          "roles": [
+            "question"
+          ],
+          "label": "Олимпиада по БЕЛ, 2011 г., областен кръг, 8. клас, есе без номер, 2011o_bel.pdf, с. 1",
+          "pages": [
+            1
+          ],
+          "documentId": "f5f5ee2ccd1924ad204cfbc1bea868f2a56169f1c586d41ad53500375518653f"
+        }
+      ],
+      "assessment": {
+        "basis": "unavailable",
+        "mode": "human-assessment",
+        "note": "The topic sheet supplies no model response or scoring criteria for this writing task.",
+        "checkedUrls": [
+          "https://www.mon.bg/dyasno-menyu/olimpiadi-i-sastezaniya/izpitni-materiali-i-resheniya/arhiv-izpitni-materiali-i-resheniya-po-predmeti-za-olimpiadi-i-natsionalni-sastezaniya/balgarski-ezik-i-literatura/"
+        ]
+      },
+      "credit": "Елисавета Багряна, „Потомка“"
+    },
+    {
+      "paperId": "OBEL-2011-REG-9",
+      "problemId": "OBEL-2011-REG-9-interpretation",
+      "position": "interpretation",
+      "number": "без номер",
+      "primary": true,
+      "citations": [
+        {
+          "url": "https://www.mon.bg/dyasno-menyu/olimpiadi-i-sastezaniya/izpitni-materiali-i-resheniya/arhiv-izpitni-materiali-i-resheniya-po-predmeti-za-olimpiadi-i-natsionalni-sastezaniya/balgarski-ezik-i-literatura/",
+          "roles": [
+            "question"
+          ],
+          "label": "Олимпиада по БЕЛ, 2011 г., областен кръг, 9. клас, интерпретативно съчинение без номер, 2011o_bel.pdf, с. 1",
+          "pages": [
+            1
+          ],
+          "documentId": "f5f5ee2ccd1924ad204cfbc1bea868f2a56169f1c586d41ad53500375518653f"
+        }
+      ],
+      "assessment": {
+        "basis": "unavailable",
+        "mode": "human-assessment",
+        "note": "The topic sheet supplies no model response or scoring criteria for this writing task.",
+        "checkedUrls": [
+          "https://www.mon.bg/dyasno-menyu/olimpiadi-i-sastezaniya/izpitni-materiali-i-resheniya/arhiv-izpitni-materiali-i-resheniya-po-predmeti-za-olimpiadi-i-natsionalni-sastezaniya/balgarski-ezik-i-literatura/"
+        ]
+      },
+      "credit": "Еврипид, „Електра“"
+    },
+    {
+      "paperId": "OBEL-2011-REG-9",
+      "problemId": "OBEL-2011-REG-9-essay",
+      "position": "essay",
+      "number": "без номер",
+      "primary": true,
+      "citations": [
+        {
+          "url": "https://www.mon.bg/dyasno-menyu/olimpiadi-i-sastezaniya/izpitni-materiali-i-resheniya/arhiv-izpitni-materiali-i-resheniya-po-predmeti-za-olimpiadi-i-natsionalni-sastezaniya/balgarski-ezik-i-literatura/",
+          "roles": [
+            "question"
+          ],
+          "label": "Олимпиада по БЕЛ, 2011 г., областен кръг, 9. клас, есе без номер, 2011o_bel.pdf, с. 1",
+          "pages": [
+            1
+          ],
+          "documentId": "f5f5ee2ccd1924ad204cfbc1bea868f2a56169f1c586d41ad53500375518653f"
+        }
+      ],
+      "assessment": {
+        "basis": "unavailable",
+        "mode": "human-assessment",
+        "note": "The topic sheet supplies no model response or scoring criteria for this writing task.",
+        "checkedUrls": [
+          "https://www.mon.bg/dyasno-menyu/olimpiadi-i-sastezaniya/izpitni-materiali-i-resheniya/arhiv-izpitni-materiali-i-resheniya-po-predmeti-za-olimpiadi-i-natsionalni-sastezaniya/balgarski-ezik-i-literatura/"
+        ]
+      }
+    },
+    {
+      "paperId": "OBEL-2011-REG-10",
+      "problemId": "OBEL-2011-REG-10-interpretation",
+      "position": "interpretation",
+      "number": "без номер",
+      "primary": true,
+      "citations": [
+        {
+          "url": "https://www.mon.bg/dyasno-menyu/olimpiadi-i-sastezaniya/izpitni-materiali-i-resheniya/arhiv-izpitni-materiali-i-resheniya-po-predmeti-za-olimpiadi-i-natsionalni-sastezaniya/balgarski-ezik-i-literatura/",
+          "roles": [
+            "question"
+          ],
+          "label": "Олимпиада по БЕЛ, 2011 г., областен кръг, 10. клас, интерпретативно съчинение без номер, 2011o_bel.pdf, с. 1",
+          "pages": [
+            1
+          ],
+          "documentId": "f5f5ee2ccd1924ad204cfbc1bea868f2a56169f1c586d41ad53500375518653f"
+        }
+      ],
+      "assessment": {
+        "basis": "unavailable",
+        "mode": "human-assessment",
+        "note": "The topic sheet supplies no model response or scoring criteria for this writing task.",
+        "checkedUrls": [
+          "https://www.mon.bg/dyasno-menyu/olimpiadi-i-sastezaniya/izpitni-materiali-i-resheniya/arhiv-izpitni-materiali-i-resheniya-po-predmeti-za-olimpiadi-i-natsionalni-sastezaniya/balgarski-ezik-i-literatura/"
+        ]
+      },
+      "credit": "Шекспир, „Хамлет“"
+    },
+    {
+      "paperId": "OBEL-2011-REG-10",
+      "problemId": "OBEL-2011-REG-10-essay",
+      "position": "essay",
+      "number": "без номер",
+      "primary": true,
+      "citations": [
+        {
+          "url": "https://www.mon.bg/dyasno-menyu/olimpiadi-i-sastezaniya/izpitni-materiali-i-resheniya/arhiv-izpitni-materiali-i-resheniya-po-predmeti-za-olimpiadi-i-natsionalni-sastezaniya/balgarski-ezik-i-literatura/",
+          "roles": [
+            "question"
+          ],
+          "label": "Олимпиада по БЕЛ, 2011 г., областен кръг, 10. клас, есе без номер, 2011o_bel.pdf, с. 1",
+          "pages": [
+            1
+          ],
+          "documentId": "f5f5ee2ccd1924ad204cfbc1bea868f2a56169f1c586d41ad53500375518653f"
+        }
+      ],
+      "assessment": {
+        "basis": "unavailable",
+        "mode": "human-assessment",
+        "note": "The topic sheet supplies no model response or scoring criteria for this writing task.",
+        "checkedUrls": [
+          "https://www.mon.bg/dyasno-menyu/olimpiadi-i-sastezaniya/izpitni-materiali-i-resheniya/arhiv-izpitni-materiali-i-resheniya-po-predmeti-za-olimpiadi-i-natsionalni-sastezaniya/balgarski-ezik-i-literatura/"
+        ]
+      },
+      "credit": "Молиер, „Тартюф“"
+    },
+    {
+      "paperId": "OBEL-2011-REG-11",
+      "problemId": "OBEL-2011-REG-11-interpretation",
+      "position": "interpretation",
+      "number": "без номер",
+      "primary": true,
+      "citations": [
+        {
+          "url": "https://www.mon.bg/dyasno-menyu/olimpiadi-i-sastezaniya/izpitni-materiali-i-resheniya/arhiv-izpitni-materiali-i-resheniya-po-predmeti-za-olimpiadi-i-natsionalni-sastezaniya/balgarski-ezik-i-literatura/",
+          "roles": [
+            "question"
+          ],
+          "label": "Олимпиада по БЕЛ, 2011 г., областен кръг, 11. клас, интерпретативно съчинение без номер, 2011o_bel.pdf, с. 1",
+          "pages": [
+            1
+          ],
+          "documentId": "f5f5ee2ccd1924ad204cfbc1bea868f2a56169f1c586d41ad53500375518653f"
+        }
+      ],
+      "assessment": {
+        "basis": "unavailable",
+        "mode": "human-assessment",
+        "note": "The topic sheet supplies no model response or scoring criteria for this writing task.",
+        "checkedUrls": [
+          "https://www.mon.bg/dyasno-menyu/olimpiadi-i-sastezaniya/izpitni-materiali-i-resheniya/arhiv-izpitni-materiali-i-resheniya-po-predmeti-za-olimpiadi-i-natsionalni-sastezaniya/balgarski-ezik-i-literatura/"
+        ]
+      },
+      "credit": "„Под игото“"
+    },
+    {
+      "paperId": "OBEL-2011-REG-11",
+      "problemId": "OBEL-2011-REG-11-essay",
+      "position": "essay",
+      "number": "без номер",
+      "primary": true,
+      "citations": [
+        {
+          "url": "https://www.mon.bg/dyasno-menyu/olimpiadi-i-sastezaniya/izpitni-materiali-i-resheniya/arhiv-izpitni-materiali-i-resheniya-po-predmeti-za-olimpiadi-i-natsionalni-sastezaniya/balgarski-ezik-i-literatura/",
+          "roles": [
+            "question"
+          ],
+          "label": "Олимпиада по БЕЛ, 2011 г., областен кръг, 11. клас, есе без номер, 2011o_bel.pdf, с. 1",
+          "pages": [
+            1
+          ],
+          "documentId": "f5f5ee2ccd1924ad204cfbc1bea868f2a56169f1c586d41ad53500375518653f"
+        }
+      ],
+      "assessment": {
+        "basis": "unavailable",
+        "mode": "human-assessment",
+        "note": "The topic sheet supplies no model response or scoring criteria for this writing task.",
+        "checkedUrls": [
+          "https://www.mon.bg/dyasno-menyu/olimpiadi-i-sastezaniya/izpitni-materiali-i-resheniya/arhiv-izpitni-materiali-i-resheniya-po-predmeti-za-olimpiadi-i-natsionalni-sastezaniya/balgarski-ezik-i-literatura/"
+        ]
+      },
+      "credit": "Алеко Константинов"
+    },
+    {
+      "paperId": "OBEL-2011-REG-12",
+      "problemId": "OBEL-2011-REG-12-interpretation",
+      "position": "interpretation",
+      "number": "без номер",
+      "primary": true,
+      "citations": [
+        {
+          "url": "https://www.mon.bg/dyasno-menyu/olimpiadi-i-sastezaniya/izpitni-materiali-i-resheniya/arhiv-izpitni-materiali-i-resheniya-po-predmeti-za-olimpiadi-i-natsionalni-sastezaniya/balgarski-ezik-i-literatura/",
+          "roles": [
+            "question"
+          ],
+          "label": "Олимпиада по БЕЛ, 2011 г., областен кръг, 12. клас, интерпретативно съчинение без номер, 2011o_bel.pdf, с. 1",
+          "pages": [
+            1
+          ],
+          "documentId": "f5f5ee2ccd1924ad204cfbc1bea868f2a56169f1c586d41ad53500375518653f"
+        }
+      ],
+      "assessment": {
+        "basis": "unavailable",
+        "mode": "human-assessment",
+        "note": "The topic sheet supplies no model response or scoring criteria for this writing task.",
+        "checkedUrls": [
+          "https://www.mon.bg/dyasno-menyu/olimpiadi-i-sastezaniya/izpitni-materiali-i-resheniya/arhiv-izpitni-materiali-i-resheniya-po-predmeti-za-olimpiadi-i-natsionalni-sastezaniya/balgarski-ezik-i-literatura/"
+        ]
+      },
+      "credit": "Гео Милев, „Септември“"
+    },
+    {
+      "paperId": "OBEL-2011-REG-12",
+      "problemId": "OBEL-2011-REG-12-essay",
+      "position": "essay",
+      "number": "без номер",
+      "primary": true,
+      "citations": [
+        {
+          "url": "https://www.mon.bg/dyasno-menyu/olimpiadi-i-sastezaniya/izpitni-materiali-i-resheniya/arhiv-izpitni-materiali-i-resheniya-po-predmeti-za-olimpiadi-i-natsionalni-sastezaniya/balgarski-ezik-i-literatura/",
+          "roles": [
+            "question"
+          ],
+          "label": "Олимпиада по БЕЛ, 2011 г., областен кръг, 12. клас, есе без номер, 2011o_bel.pdf, с. 1",
+          "pages": [
+            1
+          ],
+          "documentId": "f5f5ee2ccd1924ad204cfbc1bea868f2a56169f1c586d41ad53500375518653f"
+        }
+      ],
+      "assessment": {
+        "basis": "unavailable",
+        "mode": "human-assessment",
+        "note": "The topic sheet supplies no model response or scoring criteria for this writing task.",
+        "checkedUrls": [
+          "https://www.mon.bg/dyasno-menyu/olimpiadi-i-sastezaniya/izpitni-materiali-i-resheniya/arhiv-izpitni-materiali-i-resheniya-po-predmeti-za-olimpiadi-i-natsionalni-sastezaniya/balgarski-ezik-i-literatura/"
+        ]
+      },
+      "credit": "Атанас Далчев"
+    }
+  ]
+}

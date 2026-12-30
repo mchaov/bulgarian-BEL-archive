@@ -25485,6 +25485,4976 @@
       "height": 1743,
       "alt": "Неномерирана дидактическа задача и изходен текст за преразказ.",
       "usage": "published"
+    },
+    {
+      "id": "ab-2022-g1-01.png",
+      "path": "assets/AB/2022/ab-2022-g1-01.png",
+      "sha256": "23bdb3e0f0de3fb2b028f2e1198d5d297620a60655da248464ca3931d7a21f8e",
+      "size": 70341,
+      "width": 878,
+      "height": 641,
+      "alt": "Задача 1 от „Аз и буквите“, 1. клас. Скиори на пистата.",
+      "usage": "published"
+    },
+    {
+      "id": "ab-2022-g1-02.png",
+      "path": "assets/AB/2022/ab-2022-g1-02.png",
+      "sha256": "e773d0bd6931f4bf2357fdf94b1f9982787a0ad7ab7109f6336e5072ff788c2b",
+      "size": 14372,
+      "width": 878,
+      "height": 344,
+      "alt": "Задача 2 от „Аз и буквите“, 1. клас. Думи в две посоки.",
+      "usage": "published"
+    },
+    {
+      "id": "ab-2022-g1-03.png",
+      "path": "assets/AB/2022/ab-2022-g1-03.png",
+      "sha256": "650c73db8f92df33f4a79ff31c9ae58ced36b83371e691ec6b14420528828611",
+      "size": 14440,
+      "width": 878,
+      "height": 247,
+      "alt": "Задача 3 от „Аз и буквите“, 1. клас. С или със.",
+      "usage": "published"
+    },
+    {
+      "id": "ab-2022-g1-04.png",
+      "path": "assets/AB/2022/ab-2022-g1-04.png",
+      "sha256": "bd5ea6efe742382eee1e09f09ccf0826d089d9f34b8c96731d9648a6ec96dd60",
+      "size": 35594,
+      "width": 878,
+      "height": 319,
+      "alt": "Задача 4 от „Аз и буквите“, 1. клас. Букви на съгласни.",
+      "usage": "published"
+    },
+    {
+      "id": "ab-2022-g1-05.png",
+      "path": "assets/AB/2022/ab-2022-g1-05.png",
+      "sha256": "3b9c9e9c6217f6cc20c4e6f96d45f13680b85829ec2611b14d3a4e2fcc2e0e89",
+      "size": 28670,
+      "width": 878,
+      "height": 311,
+      "alt": "Задача 5 от „Аз и буквите“, 1. клас. Плодове и зеленчуци.",
+      "usage": "published"
+    },
+    {
+      "id": "ab-2022-g1-06.png",
+      "path": "assets/AB/2022/ab-2022-g1-06.png",
+      "sha256": "ff1ca18b3673ae6f38a77fb61d0506e05ef0d9625bff1db5d191f2a346593619",
+      "size": 63848,
+      "width": 878,
+      "height": 553,
+      "alt": "Три къщи за едносрични, двусрични и трисрични думи. Стрелка показва пример с „домино“.",
+      "usage": "published"
+    },
+    {
+      "id": "ab-2022-g1-07.png",
+      "path": "assets/AB/2022/ab-2022-g1-07.png",
+      "sha256": "66ac04609cf93e3dfe3b1dc7e9470196cd5cc0f5775498d91caeea84deb0143d",
+      "size": 21897,
+      "width": 878,
+      "height": 426,
+      "alt": "Задача 7 от „Аз и буквите“, 1. клас. Допълване на изречения.",
+      "usage": "published"
+    },
+    {
+      "id": "ab-2022-g1-08.png",
+      "path": "assets/AB/2022/ab-2022-g1-08.png",
+      "sha256": "81a2d9ea84290c06b9876d36eea01f021ef914fd357b81ef649e9aaa7f5359e8",
+      "size": 13319,
+      "width": 878,
+      "height": 243,
+      "alt": "Задача 8 от „Аз и буквите“, 1. клас. Грешка в пролетно изречение.",
+      "usage": "published"
+    },
+    {
+      "id": "ab-2022-g1-09.png",
+      "path": "assets/AB/2022/ab-2022-g1-09.png",
+      "sha256": "bc7e555563dae0fa43b6f67d2f487de80881ee497c7706623a3f03167341407b",
+      "size": 26345,
+      "width": 878,
+      "height": 395,
+      "alt": "Стълбичка с примерни думи с М и празна стълбичка с начална буква Р.",
+      "usage": "published"
+    },
+    {
+      "id": "ab-2022-g1-10.png",
+      "path": "assets/AB/2022/ab-2022-g1-10.png",
+      "sha256": "6b88120caa0124e00dbfe55689633d8b18f2866708991bbf6d7453fc243a0960",
+      "size": 17068,
+      "width": 878,
+      "height": 223,
+      "alt": "Звуков модел с пет полета и две дъги, с два реда думи за избор.",
+      "usage": "published"
+    },
+    {
+      "id": "ab-2022-g1-11.png",
+      "path": "assets/AB/2022/ab-2022-g1-11.png",
+      "sha256": "135eb8d56349d36c5e3d72d15a23fd0d8edd5a541b4cd78e2f8570c96f689730",
+      "size": 12856,
+      "width": 878,
+      "height": 267,
+      "alt": "Задача 11 от „Аз и буквите“, 1. клас. Думи от срички.",
+      "usage": "published"
+    },
+    {
+      "id": "ab-2022-g1-12.png",
+      "path": "assets/AB/2022/ab-2022-g1-12.png",
+      "sha256": "4190b925a47f165a5986eb388f697e450e69661ed0b7478bcc9925dda7876f11",
+      "size": 11887,
+      "width": 878,
+      "height": 338,
+      "alt": "Задача 12 от „Аз и буквите“, 1. клас. Три скрити имена.",
+      "usage": "published"
+    },
+    {
+      "id": "ab-2022-g2-01.png",
+      "path": "assets/AB/2022/ab-2022-g2-01.png",
+      "sha256": "96ff1ef34f705a33537098acc6f9bac6020c1a2170ef91cc49526ae6171d12e3",
+      "size": 68105,
+      "width": 878,
+      "height": 679,
+      "alt": "Задача 1 от „Аз и буквите“, 2. клас. Собствени и нарицателни имена.",
+      "usage": "published"
+    },
+    {
+      "id": "ab-2022-g2-02.png",
+      "path": "assets/AB/2022/ab-2022-g2-02.png",
+      "sha256": "0e58c0a88e3fb7adbb757548845ab7ea3ff9f51f8d253842db788fc1ed01a830",
+      "size": 31349,
+      "width": 878,
+      "height": 293,
+      "alt": "Задача 2 от „Аз и буквите“, 2. клас. Ударени срички.",
+      "usage": "published"
+    },
+    {
+      "id": "ab-2022-g2-03.png",
+      "path": "assets/AB/2022/ab-2022-g2-03.png",
+      "sha256": "d3b2be06d463705306a56537581f3159fb59639375c902fa4edeb8214bb670d6",
+      "size": 29613,
+      "width": 878,
+      "height": 402,
+      "alt": "Задача 3 от „Аз и буквите“, 2. клас. Думи за действие.",
+      "usage": "published"
+    },
+    {
+      "id": "ab-2022-g2-04.png",
+      "path": "assets/AB/2022/ab-2022-g2-04.png",
+      "sha256": "e3b428697bb9b3837ed5b8f309e3f0967dd2acf486ae8029138714789c05922d",
+      "size": 82641,
+      "width": 878,
+      "height": 529,
+      "alt": "Задача 4 от „Аз и буквите“, 2. клас. Стихотворение и разказ.",
+      "usage": "published"
+    },
+    {
+      "id": "ab-2022-g2-05.png",
+      "path": "assets/AB/2022/ab-2022-g2-05.png",
+      "sha256": "10a858d7230bc1b8d3ec64c01723cc2c9a626d6f0d0618b793682c2702f104f9",
+      "size": 22683,
+      "width": 878,
+      "height": 344,
+      "alt": "Задача 5 от „Аз и буквите“, 2. клас. Поправка на две изречения.",
+      "usage": "published"
+    },
+    {
+      "id": "ab-2022-g2-06.png",
+      "path": "assets/AB/2022/ab-2022-g2-06.png",
+      "sha256": "68db25b2365bb0d6c0859e78e066597ecfe15874ba0b44d40b65c16146589231",
+      "size": 70905,
+      "width": 878,
+      "height": 443,
+      "alt": "Задача 6 от „Аз и буквите“, 2. клас. Йо или ьо.",
+      "usage": "published"
+    },
+    {
+      "id": "ab-2022-g2-07.png",
+      "path": "assets/AB/2022/ab-2022-g2-07.png",
+      "sha256": "e05350850c901ccf93e0d8db3afccbaaf3bd16a6c0775210784f7729a521b186",
+      "size": 27852,
+      "width": 878,
+      "height": 437,
+      "alt": "Задача 7 от „Аз и буквите“, 2. клас. Род на съществителни имена.",
+      "usage": "published"
+    },
+    {
+      "id": "ab-2022-g2-08.png",
+      "path": "assets/AB/2022/ab-2022-g2-08.png",
+      "sha256": "ca9eeba92af59f5b6b51472093e6afd9aa07331fe4a57495c707e34d86889384",
+      "size": 29130,
+      "width": 878,
+      "height": 251,
+      "alt": "Задача 8 от „Аз и буквите“, 2. клас. Избор на глаголна форма.",
+      "usage": "published"
+    },
+    {
+      "id": "ab-2022-g2-09.png",
+      "path": "assets/AB/2022/ab-2022-g2-09.png",
+      "sha256": "1a2418ff21ba9ba0d661dcef08ef729fcd40335f9ddc4e9f86b4256a2ef1d4bb",
+      "size": 36367,
+      "width": 878,
+      "height": 491,
+      "alt": "Задача 9 от „Аз и буквите“, 2. клас. Звучни и беззвучни съгласни в пословица.",
+      "usage": "published"
+    },
+    {
+      "id": "ab-2022-g2-10.png",
+      "path": "assets/AB/2022/ab-2022-g2-10.png",
+      "sha256": "f4812ab8d83f12b72ebef0aef1a6630cf8ef39eab066dcd8e2e6e1416211aaa8",
+      "size": 18149,
+      "width": 878,
+      "height": 289,
+      "alt": "Задача 10 от „Аз и буквите“, 2. клас. Буква и дума за проверка.",
+      "usage": "published"
+    },
+    {
+      "id": "ab-2022-g2-11.png",
+      "path": "assets/AB/2022/ab-2022-g2-11.png",
+      "sha256": "5591df3e57d9bf4ddc52866e32044aec26e14dac238ba30fc130c9e50df3582d",
+      "size": 16493,
+      "width": 878,
+      "height": 193,
+      "alt": "Задача 11 от „Аз и буквите“, 2. клас. Пренасяне на думи.",
+      "usage": "published"
+    },
+    {
+      "id": "ab-2022-g3-00.png",
+      "path": "assets/AB/2022/ab-2022-g3-00.png",
+      "sha256": "1de2ce62cbdb2d9e21c213074afc1d5b48010891732735a5051b6b052e4f83d0",
+      "size": 38007,
+      "width": 878,
+      "height": 261,
+      "alt": "Текстът пред първата задача за 3. клас от „Аз и буквите“.",
+      "usage": "published"
+    },
+    {
+      "id": "ab-2022-g3-01.png",
+      "path": "assets/AB/2022/ab-2022-g3-01.png",
+      "sha256": "1b563c863ddc6867d90b1d3ad9432dd77b10b3f87bf802087b06eb29d6965274",
+      "size": 26566,
+      "width": 878,
+      "height": 148,
+      "alt": "Задача 1 от „Аз и буквите“, 3. клас. Брой глаголи.",
+      "usage": "published"
+    },
+    {
+      "id": "ab-2022-g3-02.png",
+      "path": "assets/AB/2022/ab-2022-g3-02.png",
+      "sha256": "a0e5bf3ae50b5e318120cda7625bcf72242735ccc2816534e5574887ac12e1b4",
+      "size": 10075,
+      "width": 878,
+      "height": 148,
+      "alt": "Задача 2 от „Аз и буквите“, 3. клас. Глаголи с представки.",
+      "usage": "published"
+    },
+    {
+      "id": "ab-2022-g3-03.png",
+      "path": "assets/AB/2022/ab-2022-g3-03.png",
+      "sha256": "44ccd3d4e26748c2af800401a5699bccd7a99eb0ef6d9a170c32d73c002040c6",
+      "size": 7798,
+      "width": 878,
+      "height": 124,
+      "alt": "Задача 3 от „Аз и буквите“, 3. клас. Лице и число на глагол.",
+      "usage": "published"
+    },
+    {
+      "id": "ab-2022-g3-04.png",
+      "path": "assets/AB/2022/ab-2022-g3-04.png",
+      "sha256": "04ca3c852a7ebb4fe413c8cad12360c3948c4e1da9ddaae0a6de7b000f18f01f",
+      "size": 36681,
+      "width": 878,
+      "height": 234,
+      "alt": "Задача 4 от „Аз и буквите“, 3. клас. Сродни думи на вода.",
+      "usage": "published"
+    },
+    {
+      "id": "ab-2022-g3-05.png",
+      "path": "assets/AB/2022/ab-2022-g3-05.png",
+      "sha256": "919105431c8b84de670a016a989b6f9074ff153ce3635c070dde053a8368cf22",
+      "size": 22223,
+      "width": 878,
+      "height": 234,
+      "alt": "Задача 5 от „Аз и буквите“, 3. клас. Степенуване и тире.",
+      "usage": "published"
+    },
+    {
+      "id": "ab-2022-g3-06.png",
+      "path": "assets/AB/2022/ab-2022-g3-06.png",
+      "sha256": "70a88f01d5c322191eb5f5276480919d1e8a000c3d56f60b9dceffcb31809588",
+      "size": 16974,
+      "width": 878,
+      "height": 349,
+      "alt": "Задача 6 от „Аз и буквите“, 3. клас. Лични местоимения.",
+      "usage": "published"
+    },
+    {
+      "id": "ab-2022-g3-07.png",
+      "path": "assets/AB/2022/ab-2022-g3-07.png",
+      "sha256": "e4391e54f88a905cee1cf683004bf4f8e8de899692a1ccccc4332e6c482831bd",
+      "size": 26547,
+      "width": 878,
+      "height": 408,
+      "alt": "Задача 7 от „Аз и буквите“, 3. клас. Редактиране на текст за глога.",
+      "usage": "published"
+    },
+    {
+      "id": "ab-2022-g3-08.png",
+      "path": "assets/AB/2022/ab-2022-g3-08.png",
+      "sha256": "888a89f8acac89f806587633aaa7e0ba4e963ed5fb4ce902d169bf3126ce4037",
+      "size": 40118,
+      "width": 878,
+      "height": 427,
+      "alt": "На цветята са изписани гласни. В шестте думи отстрани усмихнати лица заместват букви.",
+      "usage": "published"
+    },
+    {
+      "id": "ab-2022-g3-09.png",
+      "path": "assets/AB/2022/ab-2022-g3-09.png",
+      "sha256": "f506b6436f1a9f9fe50347f374ec35eaf33622aab4ea8974e241b373b9c31684",
+      "size": 29525,
+      "width": 878,
+      "height": 289,
+      "alt": "Задача 9 от „Аз и буквите“, 3. клас. Правописни грешки.",
+      "usage": "published"
+    },
+    {
+      "id": "ab-2022-g3-10.png",
+      "path": "assets/AB/2022/ab-2022-g3-10.png",
+      "sha256": "d81bd75a5b0ca30cfe2500739d7df7d040c7ff2c5ba46fbeb730f7eceedcf4a2",
+      "size": 24903,
+      "width": 878,
+      "height": 287,
+      "alt": "Задача 10 от „Аз и буквите“, 3. клас. Двойно н.",
+      "usage": "published"
+    },
+    {
+      "id": "ab-2022-g3-11.png",
+      "path": "assets/AB/2022/ab-2022-g3-11.png",
+      "sha256": "3c596c313bf4ca1cb364cd61c41a4e10999eed995c1631ecacef95dc0de1695f",
+      "size": 20055,
+      "width": 878,
+      "height": 221,
+      "alt": "Задача 11 от „Аз и буквите“, 3. клас. Думи без представки.",
+      "usage": "published"
+    },
+    {
+      "id": "ab-2022-g3-12.png",
+      "path": "assets/AB/2022/ab-2022-g3-12.png",
+      "sha256": "a6adba78c09ab8bce58f3c07820777f233b6d24223a38ac6078a3ec4530e12f8",
+      "size": 31708,
+      "width": 878,
+      "height": 379,
+      "alt": "Пресичащи се редове с буквени квадратчета и полета за три думи.",
+      "usage": "published"
+    },
+    {
+      "id": "ab-2022-g3-13.png",
+      "path": "assets/AB/2022/ab-2022-g3-13.png",
+      "sha256": "540eb5f6a243d8ba9e10b2bc3ea7e892ba13a8592fed465a65ac23badb531c10",
+      "size": 60460,
+      "width": 878,
+      "height": 492,
+      "alt": "Задача 13 от „Аз и буквите“, 3. клас. Обръщение към директор.",
+      "usage": "published"
+    },
+    {
+      "id": "ab-2022-g3-14.png",
+      "path": "assets/AB/2022/ab-2022-g3-14.png",
+      "sha256": "56236dd9cbab26fcbdafce40b250f42d51619a2576f6f087da967be0bdb38180",
+      "size": 44487,
+      "width": 878,
+      "height": 351,
+      "alt": "Задача 14 от „Аз и буквите“, 3. клас. Произведение по цитати.",
+      "usage": "published"
+    },
+    {
+      "id": "ab-2022-g4-00.png",
+      "path": "assets/AB/2022/ab-2022-g4-00.png",
+      "sha256": "58252b7d4756f069c9250f733095df7d601e4f2d261123b26cc445439e1c6fa1",
+      "size": 56748,
+      "width": 878,
+      "height": 408,
+      "alt": "Текстът пред първата задача за 4. клас от „Аз и буквите“.",
+      "usage": "published"
+    },
+    {
+      "id": "ab-2022-g4-01.png",
+      "path": "assets/AB/2022/ab-2022-g4-01.png",
+      "sha256": "a8daed8689bac36e8579c838fb6cd5b81717c7334bbc37a6c4c522ac686a37ea",
+      "size": 28048,
+      "width": 878,
+      "height": 111,
+      "alt": "Задача 1 от „Аз и буквите“, 4. клас. Вид на текста.",
+      "usage": "published"
+    },
+    {
+      "id": "ab-2022-g4-02.png",
+      "path": "assets/AB/2022/ab-2022-g4-02.png",
+      "sha256": "651ea437bc71cfdbd2ac799cf42f99e20e66c4740f2c0f51f5d8a54dcb05a52f",
+      "size": 27800,
+      "width": 878,
+      "height": 186,
+      "alt": "Задача 2 от „Аз и буквите“, 4. клас. Тема на текста.",
+      "usage": "published"
+    },
+    {
+      "id": "ab-2022-g4-03.png",
+      "path": "assets/AB/2022/ab-2022-g4-03.png",
+      "sha256": "b04fbcab288341389cea12f09834206f1a3438e5a00948c5997791c856016686",
+      "size": 23242,
+      "width": 878,
+      "height": 236,
+      "alt": "Задача 3 от „Аз и буквите“, 4. клас. Характер на пъпките.",
+      "usage": "published"
+    },
+    {
+      "id": "ab-2022-g4-04.png",
+      "path": "assets/AB/2022/ab-2022-g4-04.png",
+      "sha256": "bee6fab95ac15717de2c270a76f5e7c969454fef429ad4dbb2ed2edf76be371b",
+      "size": 10683,
+      "width": 878,
+      "height": 217,
+      "alt": "Задача 4 от „Аз и буквите“, 4. клас. Причини да се изчака.",
+      "usage": "published"
+    },
+    {
+      "id": "ab-2022-g4-05.png",
+      "path": "assets/AB/2022/ab-2022-g4-05.png",
+      "sha256": "2f9d2807a26f708940ad7cb98c2180b5fd00e8782c723fb0e93db734946a4700",
+      "size": 10716,
+      "width": 878,
+      "height": 203,
+      "alt": "Задача 5 от „Аз и буквите“, 4. клас. Подбудително изречение и обръщение.",
+      "usage": "published"
+    },
+    {
+      "id": "ab-2022-g4-06.png",
+      "path": "assets/AB/2022/ab-2022-g4-06.png",
+      "sha256": "877f3903e04c3a31b5016cce5d9f59eee5f5768a44ece729a069e2b0ec88ce7b",
+      "size": 35536,
+      "width": 878,
+      "height": 329,
+      "alt": "Задача 6 от „Аз и буквите“, 4. клас. Сродни думи и синоними.",
+      "usage": "published"
+    },
+    {
+      "id": "ab-2022-g4-07.png",
+      "path": "assets/AB/2022/ab-2022-g4-07.png",
+      "sha256": "6f08a413b11ec8a0f31e21b551a99e43ddca01807b254d78ee27e6f06d06223d",
+      "size": 21573,
+      "width": 878,
+      "height": 239,
+      "alt": "Задача 7 от „Аз и буквите“, 4. клас. Определителен член.",
+      "usage": "published"
+    },
+    {
+      "id": "ab-2022-g4-08.png",
+      "path": "assets/AB/2022/ab-2022-g4-08.png",
+      "sha256": "4d7d599f233cf768853e7040393339fd2e7423c341e5268acd850723fd25f037",
+      "size": 21201,
+      "width": 878,
+      "height": 168,
+      "alt": "Задача 8 от „Аз и буквите“, 4. клас. Сложни думи.",
+      "usage": "published"
+    },
+    {
+      "id": "ab-2022-g4-09.png",
+      "path": "assets/AB/2022/ab-2022-g4-09.png",
+      "sha256": "4e16d59b96e61d98d8d5338968ab6d28e6f8292d588bbe1c08388fd2af991f03",
+      "size": 15232,
+      "width": 878,
+      "height": 199,
+      "alt": "Задача 9 от „Аз и буквите“, 4. клас. Главни части на изречението.",
+      "usage": "published"
+    },
+    {
+      "id": "ab-2022-g4-10.png",
+      "path": "assets/AB/2022/ab-2022-g4-10.png",
+      "sha256": "bbae7a7cbf8ea18d429ee48e6af0702504921a58e6540d3fd831130d51527f1c",
+      "size": 25214,
+      "width": 878,
+      "height": 412,
+      "alt": "Задача 10 от „Аз и буквите“, 4. клас. Глаголно време.",
+      "usage": "published"
+    },
+    {
+      "id": "ab-2022-g4-11.png",
+      "path": "assets/AB/2022/ab-2022-g4-11.png",
+      "sha256": "cae8093530f821f8e00aa8b7d7b2ff08cc87c442f8c9ba1c3493db5d13daf8cd",
+      "size": 36154,
+      "width": 878,
+      "height": 443,
+      "alt": "Задача 11 от „Аз и буквите“, 4. клас. Преобразуване на изречения.",
+      "usage": "published"
+    },
+    {
+      "id": "ab-2022-g4-12.png",
+      "path": "assets/AB/2022/ab-2022-g4-12.png",
+      "sha256": "285225117e0eeb2fe3208727aee5878c8ff0013371ba15448f198732026504d6",
+      "size": 65067,
+      "width": 878,
+      "height": 586,
+      "alt": "Задача 12 от „Аз и буквите“, 4. клас. Запетаи в „Законът на джунглата“.",
+      "usage": "published"
+    },
+    {
+      "id": "ab-2022-g4-13.png",
+      "path": "assets/AB/2022/ab-2022-g4-13.png",
+      "sha256": "3edddd6df2d2856dad8152c7247ecd4e996c967e842abf3335c89ffce237aa66",
+      "size": 19401,
+      "width": 379,
+      "height": 305,
+      "alt": "Задача 13 от „Аз и буквите“, 4. клас. Човешки качества.",
+      "usage": "published"
+    },
+    {
+      "id": "ab-2022-g4-14.png",
+      "path": "assets/AB/2022/ab-2022-g4-14.png",
+      "sha256": "53d12c25f467ff41bacf6ebf17e7dd663af48cff080a5c308c9282d041eb7131",
+      "size": 25605,
+      "width": 878,
+      "height": 331,
+      "alt": "Задача 14 от „Аз и буквите“, 4. клас. Изразно средство в откъс.",
+      "usage": "published"
+    },
+    {
+      "id": "ab-2023-g1-00.png",
+      "path": "assets/AB/2023/ab-2023-g1-00.png",
+      "sha256": "4fd15768ac157f2010136b6d8f519279d5673e5852eead06d9ff3b4a3687a329",
+      "size": 34772,
+      "width": 878,
+      "height": 223,
+      "alt": "Текстът пред първата задача за 1. клас от „Аз и буквите“.",
+      "usage": "published"
+    },
+    {
+      "id": "ab-2023-g1-01.png",
+      "path": "assets/AB/2023/ab-2023-g1-01.png",
+      "sha256": "e90a646ab008acf85480d43a67674eb5836299490125c3b3db935113e6b1fd89",
+      "size": 31947,
+      "width": 878,
+      "height": 208,
+      "alt": "Задача 1 от „Аз и буквите“, 1. клас. Действие на Радостина.",
+      "usage": "published"
+    },
+    {
+      "id": "ab-2023-g1-02.png",
+      "path": "assets/AB/2023/ab-2023-g1-02.png",
+      "sha256": "1e6a7c892386e14cfce1727214ac0e7ea345a29f9655cb873746630077e34bd0",
+      "size": 39796,
+      "width": 878,
+      "height": 219,
+      "alt": "Задача 2 от „Аз и буквите“, 1. клас. Играта на Иван.",
+      "usage": "published"
+    },
+    {
+      "id": "ab-2023-g1-03.png",
+      "path": "assets/AB/2023/ab-2023-g1-03.png",
+      "sha256": "f731d0ebfeaebb9a89640d3b3d103ee4dc18a08a0d1dec2ce558764a11b3dec6",
+      "size": 108568,
+      "width": 878,
+      "height": 480,
+      "alt": "Задача 3 от „Аз и буквите“, 1. клас. Разбъркани имена на плодове.",
+      "usage": "published"
+    },
+    {
+      "id": "ab-2023-g1-04.png",
+      "path": "assets/AB/2023/ab-2023-g1-04.png",
+      "sha256": "c23b54ee2199712150a379a04ae7da019e24d31e20f56b835beb007112ace348",
+      "size": 30471,
+      "width": 878,
+      "height": 440,
+      "alt": "Задача 4 от „Аз и буквите“, 1. клас. Животни и действия.",
+      "usage": "published"
+    },
+    {
+      "id": "ab-2023-g1-05.png",
+      "path": "assets/AB/2023/ab-2023-g1-05.png",
+      "sha256": "48e82ba2210fe9104988f8ae4e63be9e80d447508b3a1178ef7e736707b63610",
+      "size": 54935,
+      "width": 878,
+      "height": 300,
+      "alt": "Задача 5 от „Аз и буквите“, 1. клас. Разделяне на думи.",
+      "usage": "published"
+    },
+    {
+      "id": "ab-2023-g1-06.png",
+      "path": "assets/AB/2023/ab-2023-g1-06.png",
+      "sha256": "988d66f7d794f45af51ffcfc389ebc72749ee82335e12a9d5876f369cdd8d79c",
+      "size": 33097,
+      "width": 878,
+      "height": 390,
+      "alt": "Задача 6 от „Аз и буквите“, 1. клас. Нова дума от първи срички.",
+      "usage": "published"
+    },
+    {
+      "id": "ab-2023-g1-07.png",
+      "path": "assets/AB/2023/ab-2023-g1-07.png",
+      "sha256": "5cd03414035b41943fd8dd37ecd91df5979fab7e3590812e53cd5e1a53a6eb1d",
+      "size": 57177,
+      "width": 878,
+      "height": 512,
+      "alt": "Задача 7 от „Аз и буквите“, 1. клас. В или във.",
+      "usage": "published"
+    },
+    {
+      "id": "ab-2023-g1-08.png",
+      "path": "assets/AB/2023/ab-2023-g1-08.png",
+      "sha256": "4bed8be3c34c9367067edc636a8591f4f56af74c276d98381e0dd935ab3eeb13",
+      "size": 47498,
+      "width": 878,
+      "height": 320,
+      "alt": "Задача 8 от „Аз и буквите“, 1. клас. Брой изречения.",
+      "usage": "published"
+    },
+    {
+      "id": "ab-2023-g1-09.png",
+      "path": "assets/AB/2023/ab-2023-g1-09.png",
+      "sha256": "d9eefe0170d7fb998d83553fdcc7c47a0c710e386e24874d63858d367ef0278e",
+      "size": 87871,
+      "width": 878,
+      "height": 661,
+      "alt": "Задача 9 от „Аз и буквите“, 1. клас. Кръстословица.",
+      "usage": "published"
+    },
+    {
+      "id": "ab-2023-g1-10.png",
+      "path": "assets/AB/2023/ab-2023-g1-10.png",
+      "sha256": "2244a3ceb1eaee1c4a31266576bdd9de40df164b783b713a0a9e8641cace8ad6",
+      "size": 64070,
+      "width": 878,
+      "height": 560,
+      "alt": "Четири пеперуди с незавършени думи и четири цветя с букви.",
+      "usage": "published"
+    },
+    {
+      "id": "ab-2023-g2-00.png",
+      "path": "assets/AB/2023/ab-2023-g2-00.png",
+      "sha256": "e648306ba7eec9bcb0cfdb0dd55e47363323aa27d3587c8ba96365703895101f",
+      "size": 69909,
+      "width": 878,
+      "height": 375,
+      "alt": "Текстът пред първата задача за 2. клас от „Аз и буквите“.",
+      "usage": "published"
+    },
+    {
+      "id": "ab-2023-g2-01.png",
+      "path": "assets/AB/2023/ab-2023-g2-01.png",
+      "sha256": "70267640cf3db73e82a5917fdfc4aaf16b70e4088e0eef0ae8256018fe6a7777",
+      "size": 10882,
+      "width": 328,
+      "height": 186,
+      "alt": "Задача 1 от „Аз и буквите“, 2. клас. Кой е Албърт.",
+      "usage": "published"
+    },
+    {
+      "id": "ab-2023-g2-02.png",
+      "path": "assets/AB/2023/ab-2023-g2-02.png",
+      "sha256": "b18b918f3c4f169115fd13e9ea88dcd94e8f08847fbf31882795f274d0918dad",
+      "size": 25332,
+      "width": 551,
+      "height": 186,
+      "alt": "Задача 2 от „Аз и буквите“, 2. клас. Сънищата на гарвана.",
+      "usage": "published"
+    },
+    {
+      "id": "ab-2023-g2-03.png",
+      "path": "assets/AB/2023/ab-2023-g2-03.png",
+      "sha256": "5fff01f4092247359b6e6e996536f253fcd279ddba3ff32d44b0ff2d24208c53",
+      "size": 24386,
+      "width": 878,
+      "height": 142,
+      "alt": "Задача 3 от „Аз и буквите“, 2. клас. Вид на третото изречение.",
+      "usage": "published"
+    },
+    {
+      "id": "ab-2023-g2-04.png",
+      "path": "assets/AB/2023/ab-2023-g2-04.png",
+      "sha256": "768240282290c861ec79b4d38490ff6a4919abc88762159765428b79913d7907",
+      "size": 88821,
+      "width": 878,
+      "height": 472,
+      "alt": "Пет гъбки с глаголи и модел за свързване с кошницата на Червената шапчица.",
+      "usage": "published"
+    },
+    {
+      "id": "ab-2023-g2-05.png",
+      "path": "assets/AB/2023/ab-2023-g2-05.png",
+      "sha256": "ab9dee091b438087b8a5296a65d76fa834cf41ba1c97a24f7eb9308e746e2461",
+      "size": 61458,
+      "width": 878,
+      "height": 509,
+      "alt": "Задача 5 от „Аз и буквите“, 2. клас. Слепени думи за Мечо Пух.",
+      "usage": "published"
+    },
+    {
+      "id": "ab-2023-g2-06.png",
+      "path": "assets/AB/2023/ab-2023-g2-06.png",
+      "sha256": "b17e36d2c6ef24273bfa4dd17bde3640c2156f2d341443544e46b4e7dcd29e98",
+      "size": 28735,
+      "width": 878,
+      "height": 241,
+      "alt": "Задача 6 от „Аз и буквите“, 2. клас. Животни по азбучен ред.",
+      "usage": "published"
+    },
+    {
+      "id": "ab-2023-g2-07.png",
+      "path": "assets/AB/2023/ab-2023-g2-07.png",
+      "sha256": "15063047840357e9c5c0325c9ee85a44f2e5da2263fa3fbca0ccc5f4d83a6a3b",
+      "size": 39478,
+      "width": 878,
+      "height": 280,
+      "alt": "Задача 7 от „Аз и буквите“, 2. клас. Излишна дума.",
+      "usage": "published"
+    },
+    {
+      "id": "ab-2023-g2-08.png",
+      "path": "assets/AB/2023/ab-2023-g2-08.png",
+      "sha256": "cf9ff0ed952683d837fb9acd0cd60a934f5630f1307af68eb214bebcbe222148",
+      "size": 51318,
+      "width": 878,
+      "height": 412,
+      "alt": "Задача 8 от „Аз и буквите“, 2. клас. Животни по признаци.",
+      "usage": "published"
+    },
+    {
+      "id": "ab-2023-g2-09.png",
+      "path": "assets/AB/2023/ab-2023-g2-09.png",
+      "sha256": "9191f8d2ccb7d4a40b05b641611ed0c2ce498405e5f3af01268139ff7fa3d7b3",
+      "size": 52140,
+      "width": 878,
+      "height": 534,
+      "alt": "Задача 9 от „Аз и буквите“, 2. клас. Вълшебни думи.",
+      "usage": "published"
+    },
+    {
+      "id": "ab-2023-g2-10.png",
+      "path": "assets/AB/2023/ab-2023-g2-10.png",
+      "sha256": "fe8382c6c4699f09c55d97e5a91da44dd7263ae468b56a6f939e74adc3a8a7c8",
+      "size": 117666,
+      "width": 878,
+      "height": 645,
+      "alt": "Задача 10 от „Аз и буквите“, 2. клас. Грешни букви в „Три умни глави“.",
+      "usage": "published"
+    },
+    {
+      "id": "ab-2023-g2-11.png",
+      "path": "assets/AB/2023/ab-2023-g2-11.png",
+      "sha256": "1912d4673fc9afe3181fd49f3ef093f20ca98d4049221c5d5dcdc367b191b546",
+      "size": 44494,
+      "width": 878,
+      "height": 580,
+      "alt": "Задача 11 от „Аз и буквите“, 2. клас. Съществителни имена в стихове.",
+      "usage": "published"
+    },
+    {
+      "id": "ab-2023-g3-00.png",
+      "path": "assets/AB/2023/ab-2023-g3-00.png",
+      "sha256": "d246bdec3aa694abe47bf1dd1c936bf0b207c2319a80151ea71ffa63357a8815",
+      "size": 52432,
+      "width": 878,
+      "height": 273,
+      "alt": "Текстът пред първата задача за 3. клас от „Аз и буквите“.",
+      "usage": "published"
+    },
+    {
+      "id": "ab-2023-g3-01.png",
+      "path": "assets/AB/2023/ab-2023-g3-01.png",
+      "sha256": "b91cf7a86301ac5621a77fe4afc6136f2ec131fa5db0d05addd0669effe9cb85",
+      "size": 42236,
+      "width": 878,
+      "height": 220,
+      "alt": "Задача 1 от „Аз и буквите“, 3. клас. Грешка в първото изречение.",
+      "usage": "published"
+    },
+    {
+      "id": "ab-2023-g3-02.png",
+      "path": "assets/AB/2023/ab-2023-g3-02.png",
+      "sha256": "6b45f51110ffca7fd9d07483627ec286edaa864d28ae6f34cd1d10985649d42c",
+      "size": 35213,
+      "width": 878,
+      "height": 179,
+      "alt": "Задача 2 от „Аз и буквите“, 3. клас. Брой изречения в разказа.",
+      "usage": "published"
+    },
+    {
+      "id": "ab-2023-g3-03.png",
+      "path": "assets/AB/2023/ab-2023-g3-03.png",
+      "sha256": "4c049fe3c2fe288b8e9f4885d5fcb6a8cbb2195be25233ded0759eb86978d117",
+      "size": 49006,
+      "width": 878,
+      "height": 370,
+      "alt": "Задача 3 от „Аз и буквите“, 3. клас. Планина от ударени срички.",
+      "usage": "published"
+    },
+    {
+      "id": "ab-2023-g3-04.png",
+      "path": "assets/AB/2023/ab-2023-g3-04.png",
+      "sha256": "bc5d6fe71d53caaeadf48a8d4897c3fc125d241b22c4e087fbb399e4479d0005",
+      "size": 71654,
+      "width": 878,
+      "height": 374,
+      "alt": "Задача 4 от „Аз и буквите“, 3. клас. Брой степенувани прилагателни.",
+      "usage": "published"
+    },
+    {
+      "id": "ab-2023-g3-05.png",
+      "path": "assets/AB/2023/ab-2023-g3-05.png",
+      "sha256": "343ea8d324a5d82968551c59c742d8db31f94055b2a1b188b2972b8ede138e7a",
+      "size": 94981,
+      "width": 878,
+      "height": 476,
+      "alt": "Задача 5 от „Аз и буквите“, 3. клас. Липсващи представки.",
+      "usage": "published"
+    },
+    {
+      "id": "ab-2023-g3-06.png",
+      "path": "assets/AB/2023/ab-2023-g3-06.png",
+      "sha256": "041299d13e780492f2565a00564c4829a0fb802af5515d3ff70dd07239517646",
+      "size": 29126,
+      "width": 878,
+      "height": 212,
+      "alt": "Задача 6 от „Аз и буквите“, 3. клас. Място и роля на представката.",
+      "usage": "published"
+    },
+    {
+      "id": "ab-2023-g3-07.png",
+      "path": "assets/AB/2023/ab-2023-g3-07.png",
+      "sha256": "01bed15a355ff93c24eb6414fe2620b0505b8c531e155def35218a9041f9e3c8",
+      "size": 63459,
+      "width": 878,
+      "height": 386,
+      "alt": "Задача 7 от „Аз и буквите“, 3. клас. Части на речта в буквена редица.",
+      "usage": "published"
+    },
+    {
+      "id": "ab-2023-g3-08.png",
+      "path": "assets/AB/2023/ab-2023-g3-08.png",
+      "sha256": "44835641e3a3d418736c0e3cc9569033fc3ade55dbf28490fd37d564c92a5f12",
+      "size": 58498,
+      "width": 878,
+      "height": 403,
+      "alt": "Задача 8 от „Аз и буквите“, 3. клас. Професия по действия.",
+      "usage": "published"
+    },
+    {
+      "id": "ab-2023-g3-09.png",
+      "path": "assets/AB/2023/ab-2023-g3-09.png",
+      "sha256": "c25861bb89e640b25f7496f69573f2fa6376527987ce3d1558d944b26638c6ff",
+      "size": 27445,
+      "width": 878,
+      "height": 223,
+      "alt": "Задача 9 от „Аз и буквите“, 3. клас. Имена по азбучен ред.",
+      "usage": "published"
+    },
+    {
+      "id": "ab-2023-g3-10.png",
+      "path": "assets/AB/2023/ab-2023-g3-10.png",
+      "sha256": "d2863e18dc7976fc766a40910081869fdbbcd3eaeaf05d699b41bcbcb7cd8651",
+      "size": 40815,
+      "width": 878,
+      "height": 262,
+      "alt": "Задача 10 от „Аз и буквите“, 3. клас. Пропуснати местоимения.",
+      "usage": "published"
+    },
+    {
+      "id": "ab-2023-g3-11.png",
+      "path": "assets/AB/2023/ab-2023-g3-11.png",
+      "sha256": "d460a622e088a80ea7d86f0451cdad53b721d2c8b7e52ed0c9cc706f8e77d5a8",
+      "size": 54968,
+      "width": 878,
+      "height": 405,
+      "alt": "Задача 11 от „Аз и буквите“, 3. клас. Правопис в есенен текст.",
+      "usage": "published"
+    },
+    {
+      "id": "ab-2023-g3-12.png",
+      "path": "assets/AB/2023/ab-2023-g3-12.png",
+      "sha256": "743ec56cc41539ddc07bc1f7860a7e98ef2020fbc50767693119c0d4835fb6ab",
+      "size": 84592,
+      "width": 878,
+      "height": 556,
+      "alt": "Задача 12 от „Аз и буквите“, 3. клас. Заглавия на детски произведения.",
+      "usage": "published"
+    },
+    {
+      "id": "ab-2023-g4-00.png",
+      "path": "assets/AB/2023/ab-2023-g4-00.png",
+      "sha256": "748fa99a33bb7e32c4ccb54458b5522e9faab94c0ec01fd5df3b6b849472af6e",
+      "size": 92130,
+      "width": 878,
+      "height": 460,
+      "alt": "Текстът пред първата задача за 4. клас от „Аз и буквите“.",
+      "usage": "published"
+    },
+    {
+      "id": "ab-2023-g4-01.png",
+      "path": "assets/AB/2023/ab-2023-g4-01.png",
+      "sha256": "3a6b498542c11f786427d035e83dfd881b307361e331fc68b5b4a173743a7fcd",
+      "size": 32764,
+      "width": 878,
+      "height": 212,
+      "alt": "Задача 1 от „Аз и буквите“, 4. клас. Значение на ръкостискането.",
+      "usage": "published"
+    },
+    {
+      "id": "ab-2023-g4-02.png",
+      "path": "assets/AB/2023/ab-2023-g4-02.png",
+      "sha256": "93321d5a375876cd888b722294db4c39b753f462f7ea6a12408370ff7193775a",
+      "size": 21559,
+      "width": 447,
+      "height": 287,
+      "alt": "Задача 2 от „Аз и буквите“, 4. клас. Поклон при среща.",
+      "usage": "published"
+    },
+    {
+      "id": "ab-2023-g4-03.png",
+      "path": "assets/AB/2023/ab-2023-g4-03.png",
+      "sha256": "290dbe3640d9bc50313f8488e1dc8d078df8b3086912ad3db3537ca63a9d95a6",
+      "size": 20947,
+      "width": 432,
+      "height": 287,
+      "alt": "Задача 3 от „Аз и буквите“, 4. клас. Пожелание при среща.",
+      "usage": "published"
+    },
+    {
+      "id": "ab-2023-g4-04.png",
+      "path": "assets/AB/2023/ab-2023-g4-04.png",
+      "sha256": "b348d6cd57cb19f43474a223b1753ab73560d72db922b035789d8ea61201bf93",
+      "size": 40240,
+      "width": 878,
+      "height": 357,
+      "alt": "Задача 4 от „Аз и буквите“, 4. клас. Антоним и гатанка.",
+      "usage": "published"
+    },
+    {
+      "id": "ab-2023-g4-05.png",
+      "path": "assets/AB/2023/ab-2023-g4-05.png",
+      "sha256": "c5624cb8880b407374017ba28effb1ed1438c3179115987b99db12c16f6a6eaa",
+      "size": 92258,
+      "width": 878,
+      "height": 578,
+      "alt": "Задача 5 от „Аз и буквите“, 4. клас. Свързващи думи.",
+      "usage": "published"
+    },
+    {
+      "id": "ab-2023-g4-06.png",
+      "path": "assets/AB/2023/ab-2023-g4-06.png",
+      "sha256": "be4dda8e05c296b5915feff8f610c767b8ae695b09165bfc0bd461074cfb866d",
+      "size": 21921,
+      "width": 878,
+      "height": 214,
+      "alt": "Задача 6 от „Аз и буквите“, 4. клас. Членуване.",
+      "usage": "published"
+    },
+    {
+      "id": "ab-2023-g4-07.png",
+      "path": "assets/AB/2023/ab-2023-g4-07.png",
+      "sha256": "0847fc1f690f2bcc2678b4dbdc7ad6301a82271ca527a96ad38cc304cd45f9f4",
+      "size": 76203,
+      "width": 878,
+      "height": 380,
+      "alt": "Задача 7 от „Аз и буквите“, 4. клас. Сравнение в „Снежинки“.",
+      "usage": "published"
+    },
+    {
+      "id": "ab-2023-g4-08.png",
+      "path": "assets/AB/2023/ab-2023-g4-08.png",
+      "sha256": "db0a487aa035b506e5f84b510ccef66cd2051d90f93f13def7dfc74563dea990",
+      "size": 39323,
+      "width": 878,
+      "height": 326,
+      "alt": "Задача 8 от „Аз и буквите“, 4. клас. Липсващи препинателни знаци.",
+      "usage": "published"
+    },
+    {
+      "id": "ab-2023-g4-09.png",
+      "path": "assets/AB/2023/ab-2023-g4-09.png",
+      "sha256": "9059c76f2e3433bcbdb69ad4fabbf70337b95ac3d438af6951153480b0a5d502",
+      "size": 57489,
+      "width": 878,
+      "height": 303,
+      "alt": "Задача 9 от „Аз и буквите“, 4. клас. Преносно значение.",
+      "usage": "published"
+    },
+    {
+      "id": "ab-2023-g4-10.png",
+      "path": "assets/AB/2023/ab-2023-g4-10.png",
+      "sha256": "170d553ddb34cb467eb715fc6a0ad3c15811d63549766709cdec6e375e630d75",
+      "size": 61394,
+      "width": 878,
+      "height": 446,
+      "alt": "Задача 10 от „Аз и буквите“, 4. клас. Сложна дума от ударени срички.",
+      "usage": "published"
+    },
+    {
+      "id": "ab-2023-g4-11.png",
+      "path": "assets/AB/2023/ab-2023-g4-11.png",
+      "sha256": "a9797c0431b712b1b651ef076aca9176c02e41638cd0b204f0c248739070f1e8",
+      "size": 29633,
+      "width": 878,
+      "height": 265,
+      "alt": "Задача 11 от „Аз и буквите“, 4. клас. Автор на басни.",
+      "usage": "published"
+    },
+    {
+      "id": "ab-2023-g4-12.png",
+      "path": "assets/AB/2023/ab-2023-g4-12.png",
+      "sha256": "81d42bc4137148e9bca584da153fce8a6e57ff50fa8a7344bf682dce5baf756e",
+      "size": 26917,
+      "width": 878,
+      "height": 265,
+      "alt": "Задача 12 от „Аз и буквите“, 4. клас. Герой на Андерсен.",
+      "usage": "published"
+    },
+    {
+      "id": "ab-2023-g4-13.png",
+      "path": "assets/AB/2023/ab-2023-g4-13.png",
+      "sha256": "bc325cb51dbd0211a984e123cde48839ad05be2938af5d828dd5535ec751389d",
+      "size": 40889,
+      "width": 878,
+      "height": 254,
+      "alt": "Задача 13 от „Аз и буквите“, 4. клас. Значение на пословици.",
+      "usage": "published"
+    },
+    {
+      "id": "ab-2024-g1-01.png",
+      "path": "assets/AB/2024/ab-2024-g1-01.png",
+      "sha256": "06403f5ac9f0df6144bf185a7792f30fe169d8a3db449a152d2972a2dc3c71da",
+      "size": 86371,
+      "width": 878,
+      "height": 542,
+      "alt": "Задача 1 от „Аз и буквите“, 1. клас. Мими и Дани.",
+      "usage": "published"
+    },
+    {
+      "id": "ab-2024-g1-02.png",
+      "path": "assets/AB/2024/ab-2024-g1-02.png",
+      "sha256": "e78ad211cb3193f3764bb2a40a36b9d7c9ca70874abf639fd54904cfa0d26794",
+      "size": 41428,
+      "width": 878,
+      "height": 338,
+      "alt": "Задача 2 от „Аз и буквите“, 1. клас. Думи в изречения.",
+      "usage": "published"
+    },
+    {
+      "id": "ab-2024-g1-03.png",
+      "path": "assets/AB/2024/ab-2024-g1-03.png",
+      "sha256": "00273cabe8ffa3ddead87eac2fe2d72ebc3bc0e7f1a6fc5e14f7738895a1bd36",
+      "size": 63914,
+      "width": 878,
+      "height": 611,
+      "alt": "Задача 3 от „Аз и буквите“, 1. клас. Букви в правилен ред.",
+      "usage": "published"
+    },
+    {
+      "id": "ab-2024-g1-04.png",
+      "path": "assets/AB/2024/ab-2024-g1-04.png",
+      "sha256": "6bfeb2f843ffe676078631ce6644e9ac972c7837e30ed3866c20269ebe484d5d",
+      "size": 63704,
+      "width": 878,
+      "height": 606,
+      "alt": "Задача 4 от „Аз и буквите“, 1. клас. Брой срички.",
+      "usage": "published"
+    },
+    {
+      "id": "ab-2024-g1-05.png",
+      "path": "assets/AB/2024/ab-2024-g1-05.png",
+      "sha256": "0e0f7b5a0f7d8546bd22edd4021bbba1ff610e024c94d7cdb6afc2a453089db1",
+      "size": 26095,
+      "width": 878,
+      "height": 369,
+      "alt": "Задача 5 от „Аз и буквите“, 1. клас. Три скрити думи.",
+      "usage": "published"
+    },
+    {
+      "id": "ab-2024-g1-06.png",
+      "path": "assets/AB/2024/ab-2024-g1-06.png",
+      "sha256": "947951edd6e615013d36b3728ecb68eac3521cddbb07869ea48cdbc8205c59b4",
+      "size": 82048,
+      "width": 878,
+      "height": 353,
+      "alt": "Отляво надясно са нарисувани пеперуда, заек и топка.",
+      "usage": "published"
+    },
+    {
+      "id": "ab-2024-g1-07.png",
+      "path": "assets/AB/2024/ab-2024-g1-07.png",
+      "sha256": "211827b25c9bc12f2cdf22f53cb591164e7a6dc0ae0514be19f1cf2914fd4106",
+      "size": 99072,
+      "width": 878,
+      "height": 496,
+      "alt": "Коте, лисица, куче и рак с букви в квадратчета под всяка картинка.",
+      "usage": "published"
+    },
+    {
+      "id": "ab-2024-g1-08.png",
+      "path": "assets/AB/2024/ab-2024-g1-08.png",
+      "sha256": "f8c3b8574cdefd644e0da8bdae3fbb3e2aea5b1613783b3fc681d0c0a533d730",
+      "size": 74236,
+      "width": 878,
+      "height": 406,
+      "alt": "Четири думи и контур на пеперуда за оцветяване.",
+      "usage": "published"
+    },
+    {
+      "id": "ab-2024-g1-09.png",
+      "path": "assets/AB/2024/ab-2024-g1-09.png",
+      "sha256": "502b4658a6b5f355f3500eb6bd7bdc1ff64f85cd047921a2eb4777717f805eda",
+      "size": 49187,
+      "width": 878,
+      "height": 463,
+      "alt": "Задача 9 от „Аз и буквите“, 1. клас. В, във, с или със.",
+      "usage": "published"
+    },
+    {
+      "id": "ab-2024-g1-10.png",
+      "path": "assets/AB/2024/ab-2024-g1-10.png",
+      "sha256": "ac4f06715e5da1fc839caf6d879c40b164f30ef8b881339c2b4443b00c0d9d17",
+      "size": 116248,
+      "width": 878,
+      "height": 349,
+      "alt": "Задача 10 от „Аз и буквите“, 1. клас. Пропуснати букви.",
+      "usage": "published"
+    },
+    {
+      "id": "ab-2024-g2-01.png",
+      "path": "assets/AB/2024/ab-2024-g2-01.png",
+      "sha256": "62300a298ab2bc2a60d71bcea90942b10014473f9bf772950f9ced7d0408f0d6",
+      "size": 170865,
+      "width": 878,
+      "height": 879,
+      "alt": "Задача 1 от „Аз и буквите“, 2. клас. Въпроси към „Буквички“.",
+      "usage": "published"
+    },
+    {
+      "id": "ab-2024-g2-02.png",
+      "path": "assets/AB/2024/ab-2024-g2-02.png",
+      "sha256": "d396832272fdbb8eb3d3dfb7caf9ba06e3c6cdaf99055ae823a7367dac106b0f",
+      "size": 71814,
+      "width": 878,
+      "height": 481,
+      "alt": "Задача 2 от „Аз и буквите“, 2. клас. Части на народни мъдрости.",
+      "usage": "published"
+    },
+    {
+      "id": "ab-2024-g2-03.png",
+      "path": "assets/AB/2024/ab-2024-g2-03.png",
+      "sha256": "c9b354b15f7d7ffc8219ff51d1d6894e825a0bf1781c55641fc6124524575d05",
+      "size": 14293,
+      "width": 878,
+      "height": 183,
+      "alt": "Задача 3 от „Аз и буквите“, 2. клас. Пренос на дума.",
+      "usage": "published"
+    },
+    {
+      "id": "ab-2024-g2-04.png",
+      "path": "assets/AB/2024/ab-2024-g2-04.png",
+      "sha256": "b9c24766cb566dc0649350a02d30b75650e4d3cdc60b1aeea165ab91316f672c",
+      "size": 36194,
+      "width": 878,
+      "height": 309,
+      "alt": "Задача 4 от „Аз и буквите“, 2. клас. Нарицателни имена.",
+      "usage": "published"
+    },
+    {
+      "id": "ab-2024-g2-05.png",
+      "path": "assets/AB/2024/ab-2024-g2-05.png",
+      "sha256": "a40027432825d6c6cd8329935726643603c43c96896cac18e3b7a27246055a3d",
+      "size": 23816,
+      "width": 878,
+      "height": 248,
+      "alt": "Задача 5 от „Аз и буквите“, 2. клас. Излишна буква.",
+      "usage": "published"
+    },
+    {
+      "id": "ab-2024-g2-06.png",
+      "path": "assets/AB/2024/ab-2024-g2-06.png",
+      "sha256": "a4ef659cc636a33303d15fb75f430069e695f4d1094cb51753909100433f8002",
+      "size": 107166,
+      "width": 878,
+      "height": 416,
+      "alt": "Задача 6 от „Аз и буквите“, 2. клас. Пчели и кошери.",
+      "usage": "published"
+    },
+    {
+      "id": "ab-2024-g2-07.png",
+      "path": "assets/AB/2024/ab-2024-g2-07.png",
+      "sha256": "d19ec3189714be08dd399b49b8f4143e56e0123de7b7fdf6347a54828c4f04ce",
+      "size": 79439,
+      "width": 878,
+      "height": 507,
+      "alt": "Задача 7 от „Аз и буквите“, 2. клас. Числа с думи в „Художник“.",
+      "usage": "published"
+    },
+    {
+      "id": "ab-2024-g2-08.png",
+      "path": "assets/AB/2024/ab-2024-g2-08.png",
+      "sha256": "730e10f383d50678bb8fb46756cf398d7ea6d9d732eae4c9ca876b2b65272923",
+      "size": 43413,
+      "width": 878,
+      "height": 292,
+      "alt": "Задача 8 от „Аз и буквите“, 2. клас. Изговор и правопис на глаголи.",
+      "usage": "published"
+    },
+    {
+      "id": "ab-2024-g2-09.png",
+      "path": "assets/AB/2024/ab-2024-g2-09.png",
+      "sha256": "d29fc767f7b2ef096215484075fabdba48550dc8c5ae48cfb79fa4b468af2576",
+      "size": 50785,
+      "width": 878,
+      "height": 419,
+      "alt": "Задача 9 от „Аз и буквите“, 2. клас. Граници на изречения в текст.",
+      "usage": "published"
+    },
+    {
+      "id": "ab-2024-g2-10.png",
+      "path": "assets/AB/2024/ab-2024-g2-10.png",
+      "sha256": "64cf9891de6f32277195f1975592e3d8d288fbe003fd5c78bd1ff6d334785bdf",
+      "size": 27355,
+      "width": 878,
+      "height": 223,
+      "alt": "Задача 10 от „Аз и буквите“, 2. клас. Неподходящо заглавие.",
+      "usage": "published"
+    },
+    {
+      "id": "ab-2024-g2-11.png",
+      "path": "assets/AB/2024/ab-2024-g2-11.png",
+      "sha256": "1dd6654c5b5c020ba1fcdc76017781d7d911095455d4fa8ef6241340f9e96bf6",
+      "size": 77923,
+      "width": 878,
+      "height": 582,
+      "alt": "Задача 11 от „Аз и буквите“, 2. клас. Съществителни и прилагателни.",
+      "usage": "published"
+    },
+    {
+      "id": "ab-2024-g4-01.png",
+      "path": "assets/AB/2024/ab-2024-g4-01.png",
+      "sha256": "fea5300a037e70abfa18db57bfaba6647eb4d348c62f9656b7593d660a7bf1dd",
+      "size": 146973,
+      "width": 878,
+      "height": 857,
+      "alt": "Задача 1 от „Аз и буквите“, 4. клас. Реч на герои от народна приказка.",
+      "usage": "published"
+    },
+    {
+      "id": "ab-2024-g4-02.png",
+      "path": "assets/AB/2024/ab-2024-g4-02.png",
+      "sha256": "8c5500e5ba1ead3da05c44988c748a22485a53c3849880e9316d6cc619072b13",
+      "size": 121368,
+      "width": 878,
+      "height": 470,
+      "alt": "Задача 2 от „Аз и буквите“, 4. клас. Сродни думи в игрословица.",
+      "usage": "published"
+    },
+    {
+      "id": "ab-2024-g4-03.png",
+      "path": "assets/AB/2024/ab-2024-g4-03.png",
+      "sha256": "5a4de52ad60d6b5bb2da0a3d41feb2d915b14ac431a723ec1b9ff42ca15b895b",
+      "size": 54998,
+      "width": 878,
+      "height": 373,
+      "alt": "Задача 3 от „Аз и буквите“, 4. клас. Езикови правила.",
+      "usage": "published"
+    },
+    {
+      "id": "ab-2024-g4-04.png",
+      "path": "assets/AB/2024/ab-2024-g4-04.png",
+      "sha256": "868ca5361e9db557c6a0f068471c193b85484645170365349b091c7a96e0a6e0",
+      "size": 41121,
+      "width": 878,
+      "height": 375,
+      "alt": "Задача 4 от „Аз и буквите“, 4. клас. Римувани двойки.",
+      "usage": "published"
+    },
+    {
+      "id": "ab-2024-g4-05.png",
+      "path": "assets/AB/2024/ab-2024-g4-05.png",
+      "sha256": "9e08ca96d3c68da451325dab038f170cb117125aa9a42fe70c37f5ec9ffe7a63",
+      "size": 59085,
+      "width": 878,
+      "height": 461,
+      "alt": "Задача 5 от „Аз и буквите“, 4. клас. Имена на писатели.",
+      "usage": "published"
+    },
+    {
+      "id": "ab-2024-g4-06.png",
+      "path": "assets/AB/2024/ab-2024-g4-06.png",
+      "sha256": "56ea33bfdfc9f32d5cefc67aa347c6778f8416134a9b5404000110961b80a542",
+      "size": 52795,
+      "width": 878,
+      "height": 463,
+      "alt": "Задача 6 от „Аз и буквите“, 4. клас. От сложно към прости изречения.",
+      "usage": "published"
+    },
+    {
+      "id": "ab-2024-g4-07.png",
+      "path": "assets/AB/2024/ab-2024-g4-07.png",
+      "sha256": "6d116f54fef6d6a7c120bb7dac9f2e9e93afea4a974d834b4ee2d142917984e0",
+      "size": 32242,
+      "width": 878,
+      "height": 294,
+      "alt": "Задача 7 от „Аз и буквите“, 4. клас. Въпросително и подбудително изречение.",
+      "usage": "published"
+    },
+    {
+      "id": "ab-2024-g4-08.png",
+      "path": "assets/AB/2024/ab-2024-g4-08.png",
+      "sha256": "6351b6ff58b1257d7da396495ab5c43e55752b51b0aa19fb03c7aea704202059",
+      "size": 91100,
+      "width": 878,
+      "height": 342,
+      "alt": "Задача 8 от „Аз и буквите“, 4. клас. Игри на литературни герои.",
+      "usage": "published"
+    },
+    {
+      "id": "ab-2024-g4-09.png",
+      "path": "assets/AB/2024/ab-2024-g4-09.png",
+      "sha256": "b659f66426e6d3a551bb80a429a597fb477fc3c33c733ad1a549ef037416f891",
+      "size": 42410,
+      "width": 878,
+      "height": 285,
+      "alt": "Задача 9 от „Аз и буквите“, 4. клас. Изразно средство в „Гост“.",
+      "usage": "published"
+    },
+    {
+      "id": "ab-2024-g4-10.png",
+      "path": "assets/AB/2024/ab-2024-g4-10.png",
+      "sha256": "81dc1ca733391f8f9d83409e9da1cb63f9f2d02322e0ea5e84818697cd5ad547",
+      "size": 14294,
+      "width": 878,
+      "height": 159,
+      "alt": "Задача 10 от „Аз и буквите“, 4. клас. Синоними на две думи.",
+      "usage": "published"
+    },
+    {
+      "id": "ab-2024-g4-11.png",
+      "path": "assets/AB/2024/ab-2024-g4-11.png",
+      "sha256": "8a6f4dcb9664c57214c6448bab8ccf17f94b91bba90add85be26c3a626bbcef2",
+      "size": 30238,
+      "width": 878,
+      "height": 203,
+      "alt": "Задача 11 от „Аз и буквите“, 4. клас. Определителен член.",
+      "usage": "published"
+    },
+    {
+      "id": "ab-2024-g4-12.png",
+      "path": "assets/AB/2024/ab-2024-g4-12.png",
+      "sha256": "54905f37f91bd7843e3e71fbdd18420b693d1414992a36e5c4fa4c998a531db1",
+      "size": 24976,
+      "width": 878,
+      "height": 230,
+      "alt": "Задача 12 от „Аз и буквите“, 4. клас. Промяна на числото на глаголи.",
+      "usage": "published"
+    },
+    {
+      "id": "ab-2025-g2-01.png",
+      "path": "assets/AB/2025/ab-2025-g2-01.png",
+      "sha256": "0c599928a9893aa39d8bd6308875933dafe708276e22e31646f6f5e2ebbc3c76",
+      "size": 164490,
+      "width": 878,
+      "height": 600,
+      "alt": "Задача 1 от „Аз и буквите“, 2. клас. Поправка на „Поход в планината“.",
+      "usage": "published"
+    },
+    {
+      "id": "ab-2025-g2-02.png",
+      "path": "assets/AB/2025/ab-2025-g2-02.png",
+      "sha256": "030ccd2b8f615ae5797e6341b4413240a38b63af403e2f14f5d94b31926608f1",
+      "size": 48686,
+      "width": 878,
+      "height": 287,
+      "alt": "Задача 2 от „Аз и буквите“, 2. клас. Изходно съобщително изречение.",
+      "usage": "published"
+    },
+    {
+      "id": "ab-2025-g2-03.png",
+      "path": "assets/AB/2025/ab-2025-g2-03.png",
+      "sha256": "8349a6aabc514809664f9f7cb8f512c3a7e8abe21eaf3c40f87836e1cb1420ef",
+      "size": 68153,
+      "width": 878,
+      "height": 474,
+      "alt": "Задача 3 от „Аз и буквите“, 2. клас. Съществителни по род.",
+      "usage": "published"
+    },
+    {
+      "id": "ab-2025-g2-04.png",
+      "path": "assets/AB/2025/ab-2025-g2-04.png",
+      "sha256": "2abb54950d427f50100f640ba844598fb0cae01d99d8da070bbe75c47c53bada",
+      "size": 34510,
+      "width": 878,
+      "height": 267,
+      "alt": "Задача 4 от „Аз и буквите“, 2. клас. Подреждане на народна мъдрост.",
+      "usage": "published"
+    },
+    {
+      "id": "ab-2025-g2-05.png",
+      "path": "assets/AB/2025/ab-2025-g2-05.png",
+      "sha256": "075aad0549f5431906837c75b068109abc413fddeffa65fbfa3e3be33963ff71",
+      "size": 29113,
+      "width": 878,
+      "height": 205,
+      "alt": "Задача 5 от „Аз и буквите“, 2. клас. Съществителни от среден род.",
+      "usage": "published"
+    },
+    {
+      "id": "ab-2025-g2-06.png",
+      "path": "assets/AB/2025/ab-2025-g2-06.png",
+      "sha256": "7bdba142d7b233f0377807997707c6fb7229a5ec778c00a95b86ba20fd9597d0",
+      "size": 30540,
+      "width": 878,
+      "height": 278,
+      "alt": "Задача 6 от „Аз и буквите“, 2. клас. Пренасяне на нов ред.",
+      "usage": "published"
+    },
+    {
+      "id": "ab-2025-g2-07.png",
+      "path": "assets/AB/2025/ab-2025-g2-07.png",
+      "sha256": "ea6317e83e95d4055802c60522c30f18b39cc75c62a04e4a24137ce221d4b35b",
+      "size": 44977,
+      "width": 878,
+      "height": 335,
+      "alt": "Задача 7 от „Аз и буквите“, 2. клас. Глаголи в множествено число.",
+      "usage": "published"
+    },
+    {
+      "id": "ab-2025-g2-08.png",
+      "path": "assets/AB/2025/ab-2025-g2-08.png",
+      "sha256": "a97e3c70c541c2f3baa221239516105e023eb62b9bd74afc67c5a95fa4cc6657",
+      "size": 58249,
+      "width": 878,
+      "height": 476,
+      "alt": "Задача 8 от „Аз и буквите“, 2. клас. Излишни думи по части на речта.",
+      "usage": "published"
+    },
+    {
+      "id": "ab-2025-g2-09.png",
+      "path": "assets/AB/2025/ab-2025-g2-09.png",
+      "sha256": "541a9be6a23b32f061975719f779d1783a03a25db6a512a6a56d124efb095a8f",
+      "size": 108256,
+      "width": 878,
+      "height": 413,
+      "alt": "Задача 9 от „Аз и буквите“, 2. клас. Съществителни в таблица.",
+      "usage": "published"
+    },
+    {
+      "id": "ab-2025-g2-10.png",
+      "path": "assets/AB/2025/ab-2025-g2-10.png",
+      "sha256": "51e90225c39e496632d748cd0da30e32484417cba374b65ab46d0dc70279b70d",
+      "size": 64774,
+      "width": 878,
+      "height": 377,
+      "alt": "Четири моливчета с група от по три думи, от които да се избере една група.",
+      "usage": "published"
+    },
+    {
+      "id": "ab-2025-g2-11.png",
+      "path": "assets/AB/2025/ab-2025-g2-11.png",
+      "sha256": "7e161c080c43178ee5ddbe809d062ad2c9ab5242c1a507acbc45a8e9fb15bf46",
+      "size": 88863,
+      "width": 878,
+      "height": 524,
+      "alt": "Задача 11 от „Аз и буквите“, 2. клас. Въпроси към „Кос и мече“.",
+      "usage": "published"
+    },
+    {
+      "id": "ab-2025-g2-12.png",
+      "path": "assets/AB/2025/ab-2025-g2-12.png",
+      "sha256": "54f48358e7e208d5acbf788e13ff4339b4f033b40912cc438da9553ad6af0e8b",
+      "size": 31008,
+      "width": 878,
+      "height": 322,
+      "alt": "Задача 12 от „Аз и буквите“, 2. клас. Изречение от думи.",
+      "usage": "published"
+    },
+    {
+      "id": "ab-2025-g3-01.png",
+      "path": "assets/AB/2025/ab-2025-g3-01.png",
+      "sha256": "c4cedc2ff0a5dac53c24b2cb606afbfed71e2033d44ab69e367232811edc0544",
+      "size": 80729,
+      "width": 878,
+      "height": 326,
+      "alt": "Задача 1 от „Аз и буквите“, 3. клас. Правопис на прилагателни имена.",
+      "usage": "published"
+    },
+    {
+      "id": "ab-2025-g3-02.png",
+      "path": "assets/AB/2025/ab-2025-g3-02.png",
+      "sha256": "914a2a0c977fd5df40e49f60973406609ec0fb63d729e8d52e108be472c90f2a",
+      "size": 74638,
+      "width": 878,
+      "height": 396,
+      "alt": "Задача 2 от „Аз и буквите“, 3. клас. Пряко и преносно значение.",
+      "usage": "published"
+    },
+    {
+      "id": "ab-2025-g3-03.png",
+      "path": "assets/AB/2025/ab-2025-g3-03.png",
+      "sha256": "8331e511d0c87d553a8e0cd785b3954c0c383061e41bcecdf08c5507e88dc734",
+      "size": 24470,
+      "width": 878,
+      "height": 157,
+      "alt": "Задача 3 от „Аз и буквите“, 3. клас. Степенуване на прилагателни.",
+      "usage": "published"
+    },
+    {
+      "id": "ab-2025-g3-04.png",
+      "path": "assets/AB/2025/ab-2025-g3-04.png",
+      "sha256": "bc74bd1fb25ee7c0129be090eb5356533ce1afd18c10afa2e4069eecc6b24123",
+      "size": 59243,
+      "width": 878,
+      "height": 388,
+      "alt": "Задача 4 от „Аз и буквите“, 3. клас. Думи от кръстословица.",
+      "usage": "published"
+    },
+    {
+      "id": "ab-2025-g3-05.png",
+      "path": "assets/AB/2025/ab-2025-g3-05.png",
+      "sha256": "9c0fe1de0b7ef5ec3dba1010a7d338d67420ab42f4d8516adb97e54530f828ab",
+      "size": 141596,
+      "width": 878,
+      "height": 692,
+      "alt": "Задача 5 от „Аз и буквите“, 3. клас. Въпроси към текст за Маша.",
+      "usage": "published"
+    },
+    {
+      "id": "ab-2025-g3-06.png",
+      "path": "assets/AB/2025/ab-2025-g3-06.png",
+      "sha256": "226fde0ebb55fa0f9c0261e1ca1d2503292e1942d564799afd2f6ba9f8427bf5",
+      "size": 15852,
+      "width": 878,
+      "height": 140,
+      "alt": "Задача 6 от „Аз и буквите“, 3. клас. Род на личните местоимения.",
+      "usage": "published"
+    },
+    {
+      "id": "ab-2025-g3-07.png",
+      "path": "assets/AB/2025/ab-2025-g3-07.png",
+      "sha256": "44f8fe8b2e0cb4c97124552467c494228f4b3125e83af510e50910a06a515d17",
+      "size": 36943,
+      "width": 878,
+      "height": 232,
+      "alt": "Задача 7 от „Аз и буквите“, 3. клас. Подходящи епитети.",
+      "usage": "published"
+    },
+    {
+      "id": "ab-2025-g3-08.png",
+      "path": "assets/AB/2025/ab-2025-g3-08.png",
+      "sha256": "30403a9717d35324ec4ce9c3bcf2725c1e9c3a87e93d0c0e698db2ca0e4272ce",
+      "size": 46463,
+      "width": 878,
+      "height": 417,
+      "alt": "Задача 8 от „Аз и буквите“, 3. клас. Редактиране на текст за птиците.",
+      "usage": "published"
+    },
+    {
+      "id": "ab-2025-g3-09.png",
+      "path": "assets/AB/2025/ab-2025-g3-09.png",
+      "sha256": "b03d135914c65a513792479609d55f8e52ce33fe55bfb026d695d00a74361329",
+      "size": 52417,
+      "width": 878,
+      "height": 350,
+      "alt": "Задача 9 от „Аз и буквите“, 3. клас. Сродни думи с представки.",
+      "usage": "published"
+    },
+    {
+      "id": "ab-2025-g3-10.png",
+      "path": "assets/AB/2025/ab-2025-g3-10.png",
+      "sha256": "8b45be76ec02f7020a246a26ad5b0703b4bb959bf7e50008afb3d7602328943f",
+      "size": 26876,
+      "width": 878,
+      "height": 223,
+      "alt": "Задача 10 от „Аз и буквите“, 3. клас. Липсващи букви.",
+      "usage": "published"
+    },
+    {
+      "id": "ab-2025-g3-11.png",
+      "path": "assets/AB/2025/ab-2025-g3-11.png",
+      "sha256": "a009c622493ce472ff429eb03818c66daf83be0300cf76b741fb569d7db2a50d",
+      "size": 51096,
+      "width": 878,
+      "height": 397,
+      "alt": "Задача 11 от „Аз и буквите“, 3. клас. Изречения на Пипи Дългото чорапче.",
+      "usage": "published"
+    },
+    {
+      "id": "ab-2025-g3-12.png",
+      "path": "assets/AB/2025/ab-2025-g3-12.png",
+      "sha256": "0b7bad07e2b4cb272cc763355a7157bf19a71672797a63888894472aaf1f41dc",
+      "size": 125713,
+      "width": 878,
+      "height": 522,
+      "alt": "Задача 12 от „Аз и буквите“, 3. клас. Думи от първи букви.",
+      "usage": "published"
+    },
+    {
+      "id": "ab-2025-g3-13.png",
+      "path": "assets/AB/2025/ab-2025-g3-13.png",
+      "sha256": "9820443550950a231bfd3ae70b65f6aa24e8c9a17a814a2f55dbf8963462f7e2",
+      "size": 33922,
+      "width": 878,
+      "height": 303,
+      "alt": "Задача 13 от „Аз и буквите“, 3. клас. Глаголи на всеки ред.",
+      "usage": "published"
+    },
+    {
+      "id": "ab-2025-g4-01.png",
+      "path": "assets/AB/2025/ab-2025-g4-01.png",
+      "sha256": "86b65c3a77bffc97dff348404190a65e09a703c856f977c4713352dcdfa4912f",
+      "size": 281404,
+      "width": 878,
+      "height": 892,
+      "alt": "Задача 1 от „Аз и буквите“, 4. клас. Поучителна история за костенурка и заек.",
+      "usage": "published"
+    },
+    {
+      "id": "ab-2025-g4-02.png",
+      "path": "assets/AB/2025/ab-2025-g4-02.png",
+      "sha256": "a4200b326eb25c796111b591aafdfffdb2b8071ef983480db457d8a62c7c9198",
+      "size": 37951,
+      "width": 878,
+      "height": 170,
+      "alt": "Задача 2 от „Аз и буквите“, 4. клас. Сложни прилагателни имена.",
+      "usage": "published"
+    },
+    {
+      "id": "ab-2025-g4-03.png",
+      "path": "assets/AB/2025/ab-2025-g4-03.png",
+      "sha256": "2ae0284b25eb52223fc385dce6e63b2175920065cbc577b2dc48df8e402d6489",
+      "size": 36816,
+      "width": 878,
+      "height": 241,
+      "alt": "Задача 3 от „Аз и буквите“, 4. клас. Думи само в множествено число.",
+      "usage": "published"
+    },
+    {
+      "id": "ab-2025-g4-04.png",
+      "path": "assets/AB/2025/ab-2025-g4-04.png",
+      "sha256": "528623992cd58775f4990d631e9d2b92e9af05f6b6efe4e86142db66840addfd",
+      "size": 37362,
+      "width": 878,
+      "height": 245,
+      "alt": "Задача 4 от „Аз и буквите“, 4. клас. Членуване на ден.",
+      "usage": "published"
+    },
+    {
+      "id": "ab-2025-g4-05.png",
+      "path": "assets/AB/2025/ab-2025-g4-05.png",
+      "sha256": "774fcb07e7267aeb170eb7593731a4a4641a9331ec175a8e36cca5fd0688c273",
+      "size": 47066,
+      "width": 878,
+      "height": 234,
+      "alt": "Задача 5 от „Аз и буквите“, 4. клас. Пословици с еднакъв смисъл.",
+      "usage": "published"
+    },
+    {
+      "id": "ab-2025-g4-06.png",
+      "path": "assets/AB/2025/ab-2025-g4-06.png",
+      "sha256": "f0b69e3c3b58d070e31d27b5b0358498e7778b207f2fcbd772f0a86cec83adc0",
+      "size": 58551,
+      "width": 878,
+      "height": 336,
+      "alt": "Задача 6 от „Аз и буквите“, 4. клас. Гатанка и сложни изречения.",
+      "usage": "published"
+    },
+    {
+      "id": "ab-2025-g4-07.png",
+      "path": "assets/AB/2025/ab-2025-g4-07.png",
+      "sha256": "f390e9086216daf94b431802f008c7f492836a09063727d8577afaed2a80f1e2",
+      "size": 48582,
+      "width": 878,
+      "height": 262,
+      "alt": "Задача 7 от „Аз и буквите“, 4. клас. Значение на леко.",
+      "usage": "published"
+    },
+    {
+      "id": "ab-2025-g4-08.png",
+      "path": "assets/AB/2025/ab-2025-g4-08.png",
+      "sha256": "f1a8227082e3569d6dad2f696cd03ab13015d75b067d7e39f993616a2edb1587",
+      "size": 34711,
+      "width": 878,
+      "height": 253,
+      "alt": "Задача 8 от „Аз и буквите“, 4. клас. Синоними на прилагателни.",
+      "usage": "published"
+    },
+    {
+      "id": "ab-2025-g4-09.png",
+      "path": "assets/AB/2025/ab-2025-g4-09.png",
+      "sha256": "8a8dd0db3e4cf2f3346b2d7a64f21ada88aa4306c091f083a2f7f26ae005a661",
+      "size": 177210,
+      "width": 878,
+      "height": 707,
+      "alt": "Задача 9 от „Аз и буквите“, 4. клас. Подчертани думи в „Предвестници“.",
+      "usage": "published"
+    },
+    {
+      "id": "ab-2025-g4-10.png",
+      "path": "assets/AB/2025/ab-2025-g4-10.png",
+      "sha256": "2ca336072b1cbaecc19c5b3f19e7ed31b3bc989e8fdb8033de4f9341c478fa96",
+      "size": 26138,
+      "width": 878,
+      "height": 174,
+      "alt": "Задача 10 от „Аз и буквите“, 4. клас. Основно значение на думата.",
+      "usage": "published"
+    },
+    {
+      "id": "ab-2025-g4-11.png",
+      "path": "assets/AB/2025/ab-2025-g4-11.png",
+      "sha256": "7cb9d83af0118a9b8b6dd41f651d3f4b911819714753fec08fde07cf37da8d1c",
+      "size": 31486,
+      "width": 878,
+      "height": 273,
+      "alt": "Задача 11 от „Аз и буквите“, 4. клас. Числа с думи.",
+      "usage": "published"
+    },
+    {
+      "id": "ab-2025-g4-12.png",
+      "path": "assets/AB/2025/ab-2025-g4-12.png",
+      "sha256": "1ceffc334dffc6734f341cff33ec396fc32b60f69d339b87da48202438aa9ef3",
+      "size": 102776,
+      "width": 878,
+      "height": 501,
+      "alt": "Задача 12 от „Аз и буквите“, 4. клас. Глаголи в първо лице множествено число.",
+      "usage": "published"
+    },
+    {
+      "id": "ab-2025-g4-13.png",
+      "path": "assets/AB/2025/ab-2025-g4-13.png",
+      "sha256": "4a2fb35ab2f668e50e7797238a63e59ff7d0be2f775b4f5fb8f7748e8ce449c3",
+      "size": 35641,
+      "width": 878,
+      "height": 276,
+      "alt": "Задача 13 от „Аз и буквите“, 4. клас. Подлог и сказуемо.",
+      "usage": "published"
+    },
+    {
+      "id": "ab-2026-g1-01.png",
+      "path": "assets/AB/2026/ab-2026-g1-01.png",
+      "sha256": "9ee8c53ea36250802396ed9c956c778ed8a5edd72bc49259d0b5d671838f160f",
+      "size": 134225,
+      "width": 878,
+      "height": 716,
+      "alt": "Задача 1 от „Аз и буквите“, 1. клас. Въпроси към текст за зимата.",
+      "usage": "published"
+    },
+    {
+      "id": "ab-2026-g1-02.png",
+      "path": "assets/AB/2026/ab-2026-g1-02.png",
+      "sha256": "05f7d9a2145946df43303d63fdd596f8e749f592f7a2cd4982a276cb1dff1959",
+      "size": 14663,
+      "width": 878,
+      "height": 151,
+      "alt": "Задача 2 от „Аз и буквите“, 1. клас. Гласни звукове в КОЛА.",
+      "usage": "published"
+    },
+    {
+      "id": "ab-2026-g1-03.png",
+      "path": "assets/AB/2026/ab-2026-g1-03.png",
+      "sha256": "58b36f326435a2680210a8fc495ceb0b7807d446aa7806d222425e698337d2f8",
+      "size": 92405,
+      "width": 878,
+      "height": 623,
+      "alt": "Череши, кокиче и мечета до три модела от по шест квадратчета с отбелязани граници на срички.",
+      "usage": "published"
+    },
+    {
+      "id": "ab-2026-g1-04.png",
+      "path": "assets/AB/2026/ab-2026-g1-04.png",
+      "sha256": "5ccb80e44cf51160dc3bda0532b416d88104d291be45e8ba5ec5f734f9dab93c",
+      "size": 39056,
+      "width": 878,
+      "height": 319,
+      "alt": "Задача 4 от „Аз и буквите“, 1. клас. Гатанка за предмет с крака.",
+      "usage": "published"
+    },
+    {
+      "id": "ab-2026-g1-05.png",
+      "path": "assets/AB/2026/ab-2026-g1-05.png",
+      "sha256": "b2f39f84c55bb40cf525c18eeec0b03a519a8f2ba4d23636b11647514657de99",
+      "size": 32706,
+      "width": 878,
+      "height": 278,
+      "alt": "Задача 5 от „Аз и буквите“, 1. клас. Граници на думите.",
+      "usage": "published"
+    },
+    {
+      "id": "ab-2026-g1-06.png",
+      "path": "assets/AB/2026/ab-2026-g1-06.png",
+      "sha256": "287a90fb36186dd0dd0814abe0f3d41c79af80eb1039cfb787fcf16c28269f33",
+      "size": 40430,
+      "width": 878,
+      "height": 258,
+      "alt": "Задача 6 от „Аз и буквите“, 1. клас. Букви на гласни звукове.",
+      "usage": "published"
+    },
+    {
+      "id": "ab-2026-g1-07.png",
+      "path": "assets/AB/2026/ab-2026-g1-07.png",
+      "sha256": "6168a9da57db6b807830201e134cd50bfc68e0af607b3b9a6de8494c297b7a34",
+      "size": 34480,
+      "width": 878,
+      "height": 303,
+      "alt": "Задача 7 от „Аз и буквите“, 1. клас. Подреждане на изречение.",
+      "usage": "published"
+    },
+    {
+      "id": "ab-2026-g1-08.png",
+      "path": "assets/AB/2026/ab-2026-g1-08.png",
+      "sha256": "23ea5da5b8360fb4fc0fad6f42efca13b14359867bf3ce4d4d613c501d97500c",
+      "size": 93443,
+      "width": 878,
+      "height": 661,
+      "alt": "Гума с числото 7 и ръкописен пример. Ножица, линия и четка с числата 2, 3 и 5 и редове за писане.",
+      "usage": "published"
+    },
+    {
+      "id": "ab-2026-g1-09.png",
+      "path": "assets/AB/2026/ab-2026-g1-09.png",
+      "sha256": "208a61f3f12f88620e2bc36ce2c76dd00c8621c013717db6c28147b885f14152",
+      "size": 49664,
+      "width": 878,
+      "height": 386,
+      "alt": "Задача 9 от „Аз и буквите“, 1. клас. Нова дума от първи срички.",
+      "usage": "published"
+    },
+    {
+      "id": "ab-2026-g1-10.png",
+      "path": "assets/AB/2026/ab-2026-g1-10.png",
+      "sha256": "01ca5c4423eb49577670f1900bf8775b26df65d6364f5a5a66863f827d5aa3d9",
+      "size": 30718,
+      "width": 878,
+      "height": 274,
+      "alt": "Задача 10 от „Аз и буквите“, 1. клас. Различни букви в двойки думи.",
+      "usage": "published"
+    },
+    {
+      "id": "ab-2026-g1-11.png",
+      "path": "assets/AB/2026/ab-2026-g1-11.png",
+      "sha256": "b38bc97d4d70f5568c44d4e98a434fb0a7f339e3fb73ec0eefba5ce9f8fbe0ce",
+      "size": 26146,
+      "width": 878,
+      "height": 194,
+      "alt": "Задача 11 от „Аз и буквите“, 1. клас. Я или Ю.",
+      "usage": "published"
+    },
+    {
+      "id": "ab-2026-g1-12.png",
+      "path": "assets/AB/2026/ab-2026-g1-12.png",
+      "sha256": "de7a7bae5d47ebd052b45155a180db6c9da1cbee0b6f65c5714eb752445fbc50",
+      "size": 44428,
+      "width": 878,
+      "height": 369,
+      "alt": "Задача 12 от „Аз и буквите“, 1. клас. Избор на предлог.",
+      "usage": "published"
+    },
+    {
+      "id": "ab-2026-g2-01.png",
+      "path": "assets/AB/2026/ab-2026-g2-01.png",
+      "sha256": "820367ab9653eacd6e70bbeec64aa138e20d7f1ca156e777a687a18709949799",
+      "size": 76956,
+      "width": 878,
+      "height": 348,
+      "alt": "Задача 1 от „Аз и буквите“, 2. клас. Проверка на съгласните.",
+      "usage": "published"
+    },
+    {
+      "id": "ab-2026-g2-02.png",
+      "path": "assets/AB/2026/ab-2026-g2-02.png",
+      "sha256": "da3a2209d0c79c82046cfe4ace7a4f46d91d58618c5520bd2c258e9fc93fd98f",
+      "size": 61125,
+      "width": 878,
+      "height": 503,
+      "alt": "Задача 2 от „Аз и буквите“, 2. клас. Части на речта в буквена редица.",
+      "usage": "published"
+    },
+    {
+      "id": "ab-2026-g2-03.png",
+      "path": "assets/AB/2026/ab-2026-g2-03.png",
+      "sha256": "73aecbf698ee2596b259801269bf8db04ab2a303844a15ebf3758ffe9068ef8e",
+      "size": 24306,
+      "width": 878,
+      "height": 179,
+      "alt": "Задача 3 от „Аз и буквите“, 2. клас. Йо или ьо.",
+      "usage": "published"
+    },
+    {
+      "id": "ab-2026-g2-04.png",
+      "path": "assets/AB/2026/ab-2026-g2-04.png",
+      "sha256": "61579e8932d2e829810527091cfbbd8cae4bdd759210a8b46119240bbfbca27a",
+      "size": 170166,
+      "width": 878,
+      "height": 588,
+      "alt": "Задача 4 от „Аз и буквите“, 2. клас. Случка в парка.",
+      "usage": "published"
+    },
+    {
+      "id": "ab-2026-g2-05.png",
+      "path": "assets/AB/2026/ab-2026-g2-05.png",
+      "sha256": "be7854d7ec28d9823df497e790469207127cc7fb5bc13feec8a763b56660c619",
+      "size": 64708,
+      "width": 878,
+      "height": 448,
+      "alt": "Задача 5 от „Аз и буквите“, 2. клас. Заглавия на приказки.",
+      "usage": "published"
+    },
+    {
+      "id": "ab-2026-g2-06.png",
+      "path": "assets/AB/2026/ab-2026-g2-06.png",
+      "sha256": "738ff3135a69958eec1c8926a5b6db6b8098d1db2c0f378128ed116274c04c0a",
+      "size": 49768,
+      "width": 878,
+      "height": 379,
+      "alt": "Задача 6 от „Аз и буквите“, 2. клас. Въпросителни изречения.",
+      "usage": "published"
+    },
+    {
+      "id": "ab-2026-g2-07.png",
+      "path": "assets/AB/2026/ab-2026-g2-07.png",
+      "sha256": "2c990a6a996dc61c46401aa5e97e3ebef08e2a9faaafa703e5d9678514d844a1",
+      "size": 63656,
+      "width": 878,
+      "height": 421,
+      "alt": "Задача 7 от „Аз и буквите“, 2. клас. Преобразуване на съгласни в пословица.",
+      "usage": "published"
+    },
+    {
+      "id": "ab-2026-g2-08.png",
+      "path": "assets/AB/2026/ab-2026-g2-08.png",
+      "sha256": "6236909878bd67032bf5ce978c00ec44b625fcaf4b434556c6b16e677ef526bd",
+      "size": 49418,
+      "width": 878,
+      "height": 198,
+      "alt": "Задача 8 от „Аз и буквите“, 2. клас. Умалителни съществителни.",
+      "usage": "published"
+    },
+    {
+      "id": "ab-2026-g2-09.png",
+      "path": "assets/AB/2026/ab-2026-g2-09.png",
+      "sha256": "c909afda418ba14b636d67e2167b45376b2d93657587328e16db7e3a135eeab0",
+      "size": 50705,
+      "width": 878,
+      "height": 223,
+      "alt": "Задача 9 от „Аз и буквите“, 2. клас. Правопис на глагол.",
+      "usage": "published"
+    },
+    {
+      "id": "ab-2026-g2-10.png",
+      "path": "assets/AB/2026/ab-2026-g2-10.png",
+      "sha256": "099da1edad0b5439152a31d8ea7f6b34805ab4cc20605e10b6c3b161bdfbaf5a",
+      "size": 29276,
+      "width": 878,
+      "height": 212,
+      "alt": "Задача 10 от „Аз и буквите“, 2. клас. Съществителни от среден род.",
+      "usage": "published"
+    },
+    {
+      "id": "ab-2026-g2-11.png",
+      "path": "assets/AB/2026/ab-2026-g2-11.png",
+      "sha256": "61beb4b033332d080f0c64c026e62ed7bc11059b064d547e476b2126b22e99d9",
+      "size": 60753,
+      "width": 878,
+      "height": 291,
+      "alt": "Задача 11 от „Аз и буквите“, 2. клас. Глаголи в изречение.",
+      "usage": "published"
+    },
+    {
+      "id": "ab-2026-g2-12.png",
+      "path": "assets/AB/2026/ab-2026-g2-12.png",
+      "sha256": "cb66c679dd0a38a24159b8d28f359ca714cfb609a8c6bc3ee6d0476368bf3db5",
+      "size": 28496,
+      "width": 878,
+      "height": 247,
+      "alt": "Задача 12 от „Аз и буквите“, 2. клас. Цветя по азбучен ред.",
+      "usage": "published"
+    },
+    {
+      "id": "ab-2026-g2-13.png",
+      "path": "assets/AB/2026/ab-2026-g2-13.png",
+      "sha256": "e10ea8eb12276662da0238939df64538dce649c7f09937e18e352e1f72ac5676",
+      "size": 63747,
+      "width": 878,
+      "height": 472,
+      "alt": "Кръстословица с две хоризонтални и две вертикални думи и четири определения.",
+      "usage": "published"
+    },
+    {
+      "id": "ab-2026-g3-01.png",
+      "path": "assets/AB/2026/ab-2026-g3-01.png",
+      "sha256": "a1c464ea5775ec05620a722ea4a0ab975939437d7808410f198c9bc6c2821cfb",
+      "size": 33562,
+      "width": 878,
+      "height": 216,
+      "alt": "Задача 1 от „Аз и буквите“, 3. клас. Форми на глагола СЪМ.",
+      "usage": "published"
+    },
+    {
+      "id": "ab-2026-g3-02.png",
+      "path": "assets/AB/2026/ab-2026-g3-02.png",
+      "sha256": "0951f868bba41b302271b7d6ae7127d3b5a3426829efc68b1b0a34ce9bfe2411",
+      "size": 193094,
+      "width": 878,
+      "height": 415,
+      "alt": "Задача 2 от „Аз и буквите“, 3. клас. Грешки в текст за разходка.",
+      "usage": "published"
+    },
+    {
+      "id": "ab-2026-g3-03.png",
+      "path": "assets/AB/2026/ab-2026-g3-03.png",
+      "sha256": "79922c76ccd0fe7e740ebc339a050e4a61b93e4d94cd2ef6dec52aa25e696b85",
+      "size": 26540,
+      "width": 878,
+      "height": 208,
+      "alt": "Задача 3 от „Аз и буквите“, 3. клас. Думи с представка.",
+      "usage": "published"
+    },
+    {
+      "id": "ab-2026-g3-04.png",
+      "path": "assets/AB/2026/ab-2026-g3-04.png",
+      "sha256": "538134e7da79fed799be4cd27a2efded72b1ee92d407c8a7a280360e99caa5d6",
+      "size": 61092,
+      "width": 878,
+      "height": 339,
+      "alt": "Задача 4 от „Аз и буквите“, 3. клас. Пропуснати думи в стихове на Дора Габе.",
+      "usage": "published"
+    },
+    {
+      "id": "ab-2026-g3-05.png",
+      "path": "assets/AB/2026/ab-2026-g3-05.png",
+      "sha256": "56dd91e3665dd3c066c4ed16d979da9a74d8f376a63099d888b30ad7c30d4a79",
+      "size": 74363,
+      "width": 878,
+      "height": 322,
+      "alt": "Задача 5 от „Аз и буквите“, 3. клас. Сродни глаголи с представки.",
+      "usage": "published"
+    },
+    {
+      "id": "ab-2026-g3-06.png",
+      "path": "assets/AB/2026/ab-2026-g3-06.png",
+      "sha256": "c54e6805ae2c903dd27429de3fb77625100c5f15b00dd987a73bdacd36e2f6eb",
+      "size": 38248,
+      "width": 878,
+      "height": 284,
+      "alt": "Задача 6 от „Аз и буквите“, 3. клас. Изречение без преносно значение.",
+      "usage": "published"
+    },
+    {
+      "id": "ab-2026-g3-07.png",
+      "path": "assets/AB/2026/ab-2026-g3-07.png",
+      "sha256": "86eafa05c26bf227103baad11bb98d3975cfc8c99521914c1fd595c17439021a",
+      "size": 34483,
+      "width": 878,
+      "height": 278,
+      "alt": "Задача 7 от „Аз и буквите“, 3. клас. Липсващи букви и проверка.",
+      "usage": "published"
+    },
+    {
+      "id": "ab-2026-g3-08.png",
+      "path": "assets/AB/2026/ab-2026-g3-08.png",
+      "sha256": "2b69d4c1c8ce5a58a2e28ceebc8862faeac40776b43b7f4f1b1a4c326830225c",
+      "size": 45410,
+      "width": 878,
+      "height": 348,
+      "alt": "Задача 8 от „Аз и буквите“, 3. клас. Промяна на числото на глаголи.",
+      "usage": "published"
+    },
+    {
+      "id": "ab-2026-g3-09.png",
+      "path": "assets/AB/2026/ab-2026-g3-09.png",
+      "sha256": "2d244c2a89e7ba3ccb1fe7d11a83b175eb92bb1fc9a50428826799b4af484b69",
+      "size": 240043,
+      "width": 878,
+      "height": 703,
+      "alt": "Задача 9 от „Аз и буквите“, 3. клас. Въпроси за малкото таласъмче.",
+      "usage": "published"
+    },
+    {
+      "id": "ab-2026-g3-10.png",
+      "path": "assets/AB/2026/ab-2026-g3-10.png",
+      "sha256": "85ab73995caffd8a7d99f781ae17accefd45c2a9bd3256decd9d2e90f17ed697",
+      "size": 22055,
+      "width": 878,
+      "height": 173,
+      "alt": "Задача 10 от „Аз и буквите“, 3. клас. Прилагателни без степенуване.",
+      "usage": "published"
+    },
+    {
+      "id": "ab-2026-g3-11.png",
+      "path": "assets/AB/2026/ab-2026-g3-11.png",
+      "sha256": "8d167626e08dff3976df30f2df4574b1f859a5a2a8fa90d8f7cec25cf7527b0c",
+      "size": 87384,
+      "width": 878,
+      "height": 335,
+      "alt": "Задача 11 от „Аз и буквите“, 3. клас. Тире при степенуване.",
+      "usage": "published"
+    },
+    {
+      "id": "ab-2026-g3-12.png",
+      "path": "assets/AB/2026/ab-2026-g3-12.png",
+      "sha256": "c633cd441b5bfe190248aab498407679310128d1ef0e1f608c18751e854c40dc",
+      "size": 69887,
+      "width": 878,
+      "height": 344,
+      "alt": "Задача 12 от „Аз и буквите“, 3. клас. Произведение по цитати.",
+      "usage": "published"
+    },
+    {
+      "id": "ab-2026-g3-13.png",
+      "path": "assets/AB/2026/ab-2026-g3-13.png",
+      "sha256": "885db75ab0683ff8a1896ec119d0dc9d987f5d28b292864ef0e1678a0aba0386",
+      "size": 52169,
+      "width": 878,
+      "height": 545,
+      "alt": "Задача 13 от „Аз и буквите“, 3. клас. Премахване на лични местоимения.",
+      "usage": "published"
+    },
+    {
+      "id": "ab-2026-g4-01.png",
+      "path": "assets/AB/2026/ab-2026-g4-01.png",
+      "sha256": "085894c930364bc54b313acabf5e8b031a170a516b4a8657b5d25fc44b96d246",
+      "size": 130347,
+      "width": 878,
+      "height": 322,
+      "alt": "Задача 1 от „Аз и буквите“, 4. клас. Правописни грешки в текст за Зайчо.",
+      "usage": "published"
+    },
+    {
+      "id": "ab-2026-g4-02.png",
+      "path": "assets/AB/2026/ab-2026-g4-02.png",
+      "sha256": "f54981e0074d77eb6775e9b2e7c3a2fc2648d75f478ee2fb94a367f0cc16a013",
+      "size": 163132,
+      "width": 878,
+      "height": 388,
+      "alt": "Задача 2 от „Аз и буквите“, 4. клас. Членуване на съществителни.",
+      "usage": "published"
+    },
+    {
+      "id": "ab-2026-g4-03.png",
+      "path": "assets/AB/2026/ab-2026-g4-03.png",
+      "sha256": "87aa19dee536a85730fce2f550329d04933fb104fab150af6047b3721a15c4b1",
+      "size": 22444,
+      "width": 878,
+      "height": 157,
+      "alt": "Задача 3 от „Аз и буквите“, 4. клас. Твърдения за синоними и словоред.",
+      "usage": "published"
+    },
+    {
+      "id": "ab-2026-g4-04.png",
+      "path": "assets/AB/2026/ab-2026-g4-04.png",
+      "sha256": "246af769a475047b37f971e357b0bced9f7b506498f33db4de09a58efb2a4639",
+      "size": 67945,
+      "width": 878,
+      "height": 443,
+      "alt": "Задача 4 от „Аз и буквите“, 4. клас. Пословици според смисъла.",
+      "usage": "published"
+    },
+    {
+      "id": "ab-2026-g4-05.png",
+      "path": "assets/AB/2026/ab-2026-g4-05.png",
+      "sha256": "206e8cb0a6839e6aa31655467fa9aaeb727838dfa2f9f50fd21272f7a2bc4c1e",
+      "size": 191700,
+      "width": 878,
+      "height": 448,
+      "alt": "Задача 5 от „Аз и буквите“, 4. клас. Епитети в текст за овчар.",
+      "usage": "published"
+    },
+    {
+      "id": "ab-2026-g4-06.png",
+      "path": "assets/AB/2026/ab-2026-g4-06.png",
+      "sha256": "5bfa875e2fef2b22b05df38f3e796aaf826464ec049b16c856fc9575076ed419",
+      "size": 78992,
+      "width": 878,
+      "height": 331,
+      "alt": "Задача 6 от „Аз и буквите“, 4. клас. Антоними.",
+      "usage": "published"
+    },
+    {
+      "id": "ab-2026-g4-07.png",
+      "path": "assets/AB/2026/ab-2026-g4-07.png",
+      "sha256": "6d0a62696e397ee38305da0ea5111d7ee83c929d60763ad7818b4d9253a23bd7",
+      "size": 293286,
+      "width": 878,
+      "height": 841,
+      "alt": "Задача 7 от „Аз и буквите“, 4. клас. Четене на текст за енциклопедия.",
+      "usage": "published"
+    },
+    {
+      "id": "ab-2026-g4-08.png",
+      "path": "assets/AB/2026/ab-2026-g4-08.png",
+      "sha256": "775d35b6d1159cf091a6993fafa16bcba9cf445da8dec9acbfb2bf357cde348d",
+      "size": 43520,
+      "width": 878,
+      "height": 382,
+      "alt": "Задача 8 от „Аз и буквите“, 4. клас. Образуване на сложни думи.",
+      "usage": "published"
+    },
+    {
+      "id": "ab-2026-g4-09.png",
+      "path": "assets/AB/2026/ab-2026-g4-09.png",
+      "sha256": "0e68c34381d43b6f309cd17b178d6b1c1f3d5f2c8801f8fe695631323968bad9",
+      "size": 35492,
+      "width": 878,
+      "height": 181,
+      "alt": "Задача 9 от „Аз и буквите“, 4. клас. Ред от сложни думи.",
+      "usage": "published"
+    },
+    {
+      "id": "ab-2026-g4-10.png",
+      "path": "assets/AB/2026/ab-2026-g4-10.png",
+      "sha256": "53ea3b9bd935d70413f9e76d6e4e23701bbf1dee345d4598a79ee0e98a171b2d",
+      "size": 38748,
+      "width": 878,
+      "height": 238,
+      "alt": "Задача 10 от „Аз и буквите“, 4. клас. Вид на изречението по състав.",
+      "usage": "published"
+    },
+    {
+      "id": "ab-2026-g4-11.png",
+      "path": "assets/AB/2026/ab-2026-g4-11.png",
+      "sha256": "59567f1f63a0e38a17b50ae0e7a102d230bad770c79fb474c884f28d0c471dcd",
+      "size": 24726,
+      "width": 878,
+      "height": 212,
+      "alt": "Задача 11 от „Аз и буквите“, 4. клас. Приписване на човешки качества.",
+      "usage": "published"
+    },
+    {
+      "id": "ab-2026-g4-12.png",
+      "path": "assets/AB/2026/ab-2026-g4-12.png",
+      "sha256": "cb1919e63b84892bd1f95dfff678bdb0632b13ef8a65d197f25d5c59f90eb73d",
+      "size": 82975,
+      "width": 878,
+      "height": 344,
+      "alt": "Задача 12 от „Аз и буквите“, 4. клас. Глаголи в множествено число.",
+      "usage": "published"
+    },
+    {
+      "id": "ab-2026-g4-13.png",
+      "path": "assets/AB/2026/ab-2026-g4-13.png",
+      "sha256": "4601902f38f3b94a8a8f0558a9dd31260ace893824adf51f7a774dd7eb9d9709",
+      "size": 30863,
+      "width": 878,
+      "height": 245,
+      "alt": "Задача 13 от „Аз и буквите“, 4. клас. Автор на басни.",
+      "usage": "published"
+    },
+    {
+      "id": "ntbel-2008-main-7-paper-p1.png",
+      "path": "assets/NTBEL/2008/ntbel-2008-main-7-paper-p1.png",
+      "sha256": "a11ce744ae7206780c3df2bae31c391d8c500df076d8943afcc5d3fcfe24983d",
+      "size": 405531,
+      "width": 1309,
+      "height": 1853,
+      "alt": "Тест по БЕЛ, 7. клас, 19.04.2008 г., с. 1 от PDF. Задачи 1–5. Текстът е за водопада Ейнджъл. Подчертан е изразът „това чудо на природата“.",
+      "usage": "published"
+    },
+    {
+      "id": "ntbel-2008-main-7-paper-p2.png",
+      "path": "assets/NTBEL/2008/ntbel-2008-main-7-paper-p2.png",
+      "sha256": "f3498f0c84588dd3054148944c01dcead7f4a5cfd4312be185e81a83b7082d27",
+      "size": 322871,
+      "width": 1309,
+      "height": 1853,
+      "alt": "Тест по БЕЛ, 7. клас, 19.04.2008 г., с. 2 от PDF. Задачи 5–12. Подчертани са „Лъжата“, „истината“, „индийци“, „индианци“ и „Усмихвайки се“.",
+      "usage": "published"
+    },
+    {
+      "id": "ntbel-2008-main-7-paper-p3.png",
+      "path": "assets/NTBEL/2008/ntbel-2008-main-7-paper-p3.png",
+      "sha256": "7a9a67d445a805403ba1b07b910f2f75d458e72737f7d6047aa4b5db2dfa6811",
+      "size": 327802,
+      "width": 1309,
+      "height": 1853,
+      "alt": "Тест по БЕЛ, 7. клас, 19.04.2008 г., с. 3 от PDF. Задачи 13–19. Думите за избор са означени с букви в скоби.",
+      "usage": "published"
+    },
+    {
+      "id": "ntbel-2008-main-7-paper-p4.png",
+      "path": "assets/NTBEL/2008/ntbel-2008-main-7-paper-p4.png",
+      "sha256": "dc54a17dc5e47dfb44808422fda3a9980122e5ae6fd9fb3ae1187d5d26029b1f",
+      "size": 382048,
+      "width": 1309,
+      "height": 1853,
+      "alt": "Тест по БЕЛ, 7. клас, 19.04.2008 г., с. 4 от PDF. Задачи 20–28. Думите за избор са означени с букви в скоби.",
+      "usage": "published"
+    },
+    {
+      "id": "ntbel-2008-main-7-paper-p5.png",
+      "path": "assets/NTBEL/2008/ntbel-2008-main-7-paper-p5.png",
+      "sha256": "de350343c945436c8938e2b917dd8d407100262749f502c157951da154ebb931",
+      "size": 416129,
+      "width": 1309,
+      "height": 1853,
+      "alt": "Тест по БЕЛ, 7. клас, 19.04.2008 г., с. 5 от PDF. Задачи 28–35.",
+      "usage": "published"
+    },
+    {
+      "id": "ntbel-2008-main-7-paper-p6.png",
+      "path": "assets/NTBEL/2008/ntbel-2008-main-7-paper-p6.png",
+      "sha256": "34961662d50a498d876accd668dbee649fbdc319e067db329d6424837e863d23",
+      "size": 307220,
+      "width": 1309,
+      "height": 1853,
+      "alt": "Тест по БЕЛ, 7. клас, 19.04.2008 г., с. 6 от PDF. Задачи 35–40. В задача 39 са подчертани „ще напиша“ и „ще играя“.",
+      "usage": "published"
+    },
+    {
+      "id": "ntbel-2008-main-7-paper-p7.png",
+      "path": "assets/NTBEL/2008/ntbel-2008-main-7-paper-p7.png",
+      "sha256": "0ec3ad8a1ce7ab2a0d90a913129363403d8c1dbde1374772d5dac5d8724cfab7",
+      "size": 306279,
+      "width": 1309,
+      "height": 1853,
+      "alt": "Тест по БЕЛ, 7. клас, 19.04.2008 г., с. 7 от PDF. Задачи 41–46.",
+      "usage": "published"
+    },
+    {
+      "id": "ntbel-2008-main-7-paper-p8.png",
+      "path": "assets/NTBEL/2008/ntbel-2008-main-7-paper-p8.png",
+      "sha256": "f4a43225502173146332d25765124a64f3c8ccb9ac944cb4c16ff343b3c9de1a",
+      "size": 303705,
+      "width": 1309,
+      "height": 1853,
+      "alt": "Тест по БЕЛ, 7. клас, 19.04.2008 г., с. 8 от PDF. Задачи 46–51. Подчертани са „хоро весело“ и „... идат като тигри, бягат като овци“.",
+      "usage": "published"
+    },
+    {
+      "id": "ntbel-2008-main-7-paper-p9.png",
+      "path": "assets/NTBEL/2008/ntbel-2008-main-7-paper-p9.png",
+      "sha256": "92b6e84fd73135bc44c7c21229bbac0a912451320d0e48068fd353a0fa47b18f",
+      "size": 331127,
+      "width": 1309,
+      "height": 1853,
+      "alt": "Тест по БЕЛ, 7. клас, 19.04.2008 г., с. 9 от PDF. Задачи 51–57.",
+      "usage": "published"
+    },
+    {
+      "id": "ntbel-2008-main-7-paper-p10.png",
+      "path": "assets/NTBEL/2008/ntbel-2008-main-7-paper-p10.png",
+      "sha256": "e0f2fbc70df2853f950355b862e345a2096e59662ea3e07c0c8e2094045ae23b",
+      "size": 134994,
+      "width": 1309,
+      "height": 1853,
+      "alt": "Тест по БЕЛ, 7. клас, 19.04.2008 г., с. 10 от PDF. Задачи 58–60.",
+      "usage": "published"
+    },
+    {
+      "id": "ntbel-2008-main-7-key-p11.png",
+      "path": "assets/NTBEL/2008/ntbel-2008-main-7-key-p11.png",
+      "sha256": "15a7b46ffc862cf2b05b1b83018227e6573e91f25c1dd024061cc044f0e840b8",
+      "size": 97672,
+      "width": 1309,
+      "height": 1853,
+      "alt": "Тест по БЕЛ, 7. клас, 19.04.2008 г., с. 11 от PDF. Официален ключ, отговори и точки за задачи 1–46.",
+      "usage": "published"
+    },
+    {
+      "id": "ntbel-2008-main-7-key-p12.png",
+      "path": "assets/NTBEL/2008/ntbel-2008-main-7-key-p12.png",
+      "sha256": "a8ddbd3e77b1527630602b4423615160627b60f2134fca859873527f02901e23",
+      "size": 52664,
+      "width": 1309,
+      "height": 1853,
+      "alt": "Тест по БЕЛ, 7. клас, 19.04.2008 г., с. 12 от PDF. Официален ключ, отговори и точки за задачи 47–60.",
+      "usage": "published"
+    },
+    {
+      "id": "ntbel-2009-final-7-paper-p1.png",
+      "path": "assets/NTBEL/2009/ntbel-2009-final-7-paper-p1.png",
+      "sha256": "95ab89bf6d123c5bccbfdcce485443c15fdebf6c6c94a8fd59ccf175b244cd65",
+      "size": 471107,
+      "width": 1309,
+      "height": 1853,
+      "alt": "Тест по БЕЛ, 7. клас, национален кръг, 26.04.2009 г., с. 1 от PDF. Задачи 1–6. В текста за Дейвид Ливингстън са подчертани „кралица“ и „непоносими картини“.",
+      "usage": "published"
+    },
+    {
+      "id": "ntbel-2009-final-7-paper-p2.png",
+      "path": "assets/NTBEL/2009/ntbel-2009-final-7-paper-p2.png",
+      "sha256": "d41ed7b1f7bdd21403df1338e7dc96f16cdb2c62b7bbe7372ee8b9ff79d99375",
+      "size": 352176,
+      "width": 1309,
+      "height": 1853,
+      "alt": "Тест по БЕЛ, 7. клас, национален кръг, 26.04.2009 г., с. 2 от PDF. Задачи 6–14. Подчертани са „икономични“ и „икономически“.",
+      "usage": "published"
+    },
+    {
+      "id": "ntbel-2009-final-7-paper-p3.png",
+      "path": "assets/NTBEL/2009/ntbel-2009-final-7-paper-p3.png",
+      "sha256": "5218df2dae132c058f4a565da20ba6d8ac878307fa628a20f44cf68e9a397fb2",
+      "size": 463661,
+      "width": 1309,
+      "height": 1853,
+      "alt": "Тест по БЕЛ, 7. клас, национален кръг, 26.04.2009 г., с. 3 от PDF. Задачи 15–23. Думите за избор са означени с букви в скоби.",
+      "usage": "published"
+    },
+    {
+      "id": "ntbel-2009-final-7-paper-p4.png",
+      "path": "assets/NTBEL/2009/ntbel-2009-final-7-paper-p4.png",
+      "sha256": "0af31b650469c4671c3c9007d2fb8a9c947df8253a230b70b23013347818585e",
+      "size": 457813,
+      "width": 1309,
+      "height": 1853,
+      "alt": "Тест по БЕЛ, 7. клас, национален кръг, 26.04.2009 г., с. 4 от PDF. Задачи 24–30.",
+      "usage": "published"
+    },
+    {
+      "id": "ntbel-2009-final-7-paper-p5.png",
+      "path": "assets/NTBEL/2009/ntbel-2009-final-7-paper-p5.png",
+      "sha256": "f2106892f4c2db8a9e5143a8c8432397bb5b297ce3881510990d811190dc974f",
+      "size": 401197,
+      "width": 1309,
+      "height": 1853,
+      "alt": "Тест по БЕЛ, 7. клас, национален кръг, 26.04.2009 г., с. 5 от PDF. Задачи 30–35. Условието над задачите за дядо Йоцо продължава на следващата страница.",
+      "usage": "published"
+    },
+    {
+      "id": "ntbel-2009-final-7-paper-p6.png",
+      "path": "assets/NTBEL/2009/ntbel-2009-final-7-paper-p6.png",
+      "sha256": "4a3ae1b7e3eefb2a00c8eab3b8dd8669f4a73eb7e40ec1aae75e2bdce25b8280",
+      "size": 363369,
+      "width": 1309,
+      "height": 1853,
+      "alt": "Тест по БЕЛ, 7. клас, национален кръг, 26.04.2009 г., с. 6 от PDF. Задачи 36–43. Изречението за дядо Йоцо служи за задачи 36 и 37.",
+      "usage": "published"
+    },
+    {
+      "id": "ntbel-2009-final-7-paper-p7.png",
+      "path": "assets/NTBEL/2009/ntbel-2009-final-7-paper-p7.png",
+      "sha256": "4ece46a5f83e4b6e2068a178943665b49c43b0b62dfebea5b1e804ff3168c931",
+      "size": 374878,
+      "width": 1309,
+      "height": 1853,
+      "alt": "Тест по БЕЛ, 7. клас, национален кръг, 26.04.2009 г., с. 7 от PDF. Задачи 43–50.",
+      "usage": "published"
+    },
+    {
+      "id": "ntbel-2009-final-7-paper-p8.png",
+      "path": "assets/NTBEL/2009/ntbel-2009-final-7-paper-p8.png",
+      "sha256": "2ab30115cf38cd3a483cea5e58751786c3604ccf6d24f1b859e573e410b4f560",
+      "size": 390828,
+      "width": 1309,
+      "height": 1853,
+      "alt": "Тест по БЕЛ, 7. клас, национален кръг, 26.04.2009 г., с. 8 от PDF. Задачи 50–58.",
+      "usage": "published"
+    },
+    {
+      "id": "ntbel-2009-final-7-paper-p9.png",
+      "path": "assets/NTBEL/2009/ntbel-2009-final-7-paper-p9.png",
+      "sha256": "34edb2002f334d0a64998d5d00f57421c7bf9cf16b5a288c0281e36ce45d07ae",
+      "size": 242269,
+      "width": 1309,
+      "height": 1853,
+      "alt": "Тест по БЕЛ, 7. клас, национален кръг, 26.04.2009 г., с. 9 от PDF. Задачи 58–60.",
+      "usage": "published"
+    },
+    {
+      "id": "ntbel-2009-final-7-key-p10.png",
+      "path": "assets/NTBEL/2009/ntbel-2009-final-7-key-p10.png",
+      "sha256": "b856a46314375997ab65f05c0a7022e672e3de43d586a8ee46bb1f732342ccf1",
+      "size": 108039,
+      "width": 1309,
+      "height": 1853,
+      "alt": "Тест по БЕЛ, 7. клас, национален кръг, 26.04.2009 г., с. 10 от PDF. Официален ключ, отговори и точки за задачи 1–46.",
+      "usage": "published"
+    },
+    {
+      "id": "ntbel-2009-final-7-key-p11.png",
+      "path": "assets/NTBEL/2009/ntbel-2009-final-7-key-p11.png",
+      "sha256": "291560b8d1a1ba7bc55c3f97ae7fc951f8966ccecddf781cf4c330de190d97f4",
+      "size": 42292,
+      "width": 1309,
+      "height": 1853,
+      "alt": "Тест по БЕЛ, 7. клас, национален кръг, 26.04.2009 г., с. 11 от PDF. Официален ключ, отговори и точки за задачи 47–60.",
+      "usage": "published"
+    },
+    {
+      "id": "ntbel-2010-final-7-paper-p1.png",
+      "path": "assets/NTBEL/2010/ntbel-2010-final-7-paper-p1.png",
+      "sha256": "2fe8909f51967b681ccbd98d7b37bff21faf2f716b85629e5bd6f592076a4013",
+      "size": 493502,
+      "width": 1309,
+      "height": 1853,
+      "alt": "Тест по БЕЛ, 7. клас, национален кръг, 25.04.2010 г., с. 1 от PDF. Задачи 1–3. В текста за Олимпийските игри е подчертана думата „видни“.",
+      "usage": "published"
+    },
+    {
+      "id": "ntbel-2010-final-7-paper-p2.png",
+      "path": "assets/NTBEL/2010/ntbel-2010-final-7-paper-p2.png",
+      "sha256": "5eced6c141ca45f0a2d207617f1e96e5582cc0ad9b396df6e9f88554ce197b9e",
+      "size": 341879,
+      "width": 1309,
+      "height": 1853,
+      "alt": "Тест по БЕЛ, 7. клас, национален кръг, 25.04.2010 г., с. 2 от PDF. Задачи 4–11. Подчертани са „лъжа“, „измама“ и „да вляза в огъня“.",
+      "usage": "published"
+    },
+    {
+      "id": "ntbel-2010-final-7-paper-p3.png",
+      "path": "assets/NTBEL/2010/ntbel-2010-final-7-paper-p3.png",
+      "sha256": "c94269cb36ac2243f577b40680afe5475c05f61ad9caac336f9635738eef8141",
+      "size": 369209,
+      "width": 1309,
+      "height": 1853,
+      "alt": "Тест по БЕЛ, 7. клас, национален кръг, 25.04.2010 г., с. 3 от PDF. Задачи 12–18. В изречението към задачи 14–17 е подчертана думата „лекарят“.",
+      "usage": "published"
+    },
+    {
+      "id": "ntbel-2010-final-7-paper-p4.png",
+      "path": "assets/NTBEL/2010/ntbel-2010-final-7-paper-p4.png",
+      "sha256": "ec25da54b5495c7207aca7adf7c0023913d1532cf16158dfa17fb9e7f9b03cf9",
+      "size": 443636,
+      "width": 1309,
+      "height": 1853,
+      "alt": "Тест по БЕЛ, 7. клас, национален кръг, 25.04.2010 г., с. 4 от PDF. Задачи 19–27. Думите за избор са означени с букви в скоби.",
+      "usage": "published"
+    },
+    {
+      "id": "ntbel-2010-final-7-paper-p5.png",
+      "path": "assets/NTBEL/2010/ntbel-2010-final-7-paper-p5.png",
+      "sha256": "8b1ef7161647f384cc83bc0e1210b9db979ff0b46679c8489f859e4cf49466f2",
+      "size": 334194,
+      "width": 1309,
+      "height": 1853,
+      "alt": "Тест по БЕЛ, 7. клас, национален кръг, 25.04.2010 г., с. 5 от PDF. Задачи 28–33.",
+      "usage": "published"
+    },
+    {
+      "id": "ntbel-2010-final-7-paper-p6.png",
+      "path": "assets/NTBEL/2010/ntbel-2010-final-7-paper-p6.png",
+      "sha256": "fd5d9510e1130f2bf1360f4642f3a166e907ab4fe5f94c8a9d1350e432ab6bb4",
+      "size": 428160,
+      "width": 1309,
+      "height": 1853,
+      "alt": "Тест по БЕЛ, 7. клас, национален кръг, 25.04.2010 г., с. 6 от PDF. Задачи 34–41.",
+      "usage": "published"
+    },
+    {
+      "id": "ntbel-2010-final-7-paper-p7.png",
+      "path": "assets/NTBEL/2010/ntbel-2010-final-7-paper-p7.png",
+      "sha256": "1ff25e2ccb9a0a5fc58488b3bcfe4dedf0a11c8e345561aa1be8eb6c61f94e11",
+      "size": 352418,
+      "width": 1309,
+      "height": 1853,
+      "alt": "Тест по БЕЛ, 7. клас, национален кръг, 25.04.2010 г., с. 7 от PDF. Задачи 42–49.",
+      "usage": "published"
+    },
+    {
+      "id": "ntbel-2010-final-7-paper-p8.png",
+      "path": "assets/NTBEL/2010/ntbel-2010-final-7-paper-p8.png",
+      "sha256": "a67603f433bf57b959c998503c8b199c642d520a3a85bc8440d088286f4f53ef",
+      "size": 362645,
+      "width": 1309,
+      "height": 1853,
+      "alt": "Тест по БЕЛ, 7. клас, национален кръг, 25.04.2010 г., с. 8 от PDF. Задачи 50–56.",
+      "usage": "published"
+    },
+    {
+      "id": "ntbel-2010-final-7-paper-p9.png",
+      "path": "assets/NTBEL/2010/ntbel-2010-final-7-paper-p9.png",
+      "sha256": "b878c88b14fa67e4beb97f425941f464e440c0cd4ccc78805b6e00485b845fb9",
+      "size": 187659,
+      "width": 1309,
+      "height": 1853,
+      "alt": "Тест по БЕЛ, 7. клас, национален кръг, 25.04.2010 г., с. 9 от PDF. Задачи 57–60. Стиховете от „Заточеници“ към задачи 57 и 58 са отпечатани след въпрос 57. В задача 60 е подчертана думата „сърца“.",
+      "usage": "published"
+    },
+    {
+      "id": "ntbel-2010-final-7-key-p10.png",
+      "path": "assets/NTBEL/2010/ntbel-2010-final-7-key-p10.png",
+      "sha256": "6b34f5b3e6ae481a1f24ab940f57d666a07574800084c04e0675a0d1e77597d7",
+      "size": 127879,
+      "width": 1309,
+      "height": 1853,
+      "alt": "Тест по БЕЛ, 7. клас, национален кръг, 25.04.2010 г., с. 10 от PDF. Официален ключ, отговори и точки за задачи 1–41.",
+      "usage": "published"
+    },
+    {
+      "id": "ntbel-2010-final-7-key-p11.png",
+      "path": "assets/NTBEL/2010/ntbel-2010-final-7-key-p11.png",
+      "sha256": "a35d95cf722d48ffd2b342ef5e44005fe8521ce18c3a5bd7803c115a431cf6cb",
+      "size": 79792,
+      "width": 1309,
+      "height": 1853,
+      "alt": "Тест по БЕЛ, 7. клас, национален кръг, 25.04.2010 г., с. 11 от PDF. Официален ключ, отговори и точки за задачи 42–60.",
+      "usage": "published"
+    },
+    {
+      "id": "ntbel-2010-mun-7-burgas-paper-p1.png",
+      "path": "assets/NTBEL/2010/ntbel-2010-mun-7-burgas-paper-p1.png",
+      "sha256": "a012f1b2693a7dc9b0fe3c149c228941300c9bda25e9c0c8699db16e381ea764",
+      "size": 491272,
+      "width": 1309,
+      "height": 1853,
+      "alt": "Тест по БЕЛ, 7. клас, общински кръг, Бургас, 20.02.2010 г., с. 1 от PDF. Указания за работа с теста. В текста за Нютон е подчертано „започвал да пише“.",
+      "usage": "published"
+    },
+    {
+      "id": "ntbel-2010-mun-7-burgas-paper-p2.png",
+      "path": "assets/NTBEL/2010/ntbel-2010-mun-7-burgas-paper-p2.png",
+      "sha256": "dbc969d0bd652a83099e10af054f869329115f7642fd82223cef7e43a7a4886f",
+      "size": 352029,
+      "width": 1309,
+      "height": 1853,
+      "alt": "Тест по БЕЛ, 7. клас, общински кръг, Бургас, 20.02.2010 г., с. 2 от PDF. Задачи 1–10.",
+      "usage": "published"
+    },
+    {
+      "id": "ntbel-2010-mun-7-burgas-paper-p3.png",
+      "path": "assets/NTBEL/2010/ntbel-2010-mun-7-burgas-paper-p3.png",
+      "sha256": "820d5879cb4bddd8c34b7ce00e6fd76fc853dfc54ed4bc9722e5b4c0ecd12290",
+      "size": 390848,
+      "width": 1309,
+      "height": 1853,
+      "alt": "Тест по БЕЛ, 7. клас, общински кръг, Бургас, 20.02.2010 г., с. 3 от PDF. Задачи 11–21. В задача 13 има четири означения, но само думата „постоянно“ е подчертана.",
+      "usage": "published"
+    },
+    {
+      "id": "ntbel-2010-mun-7-burgas-paper-p4.png",
+      "path": "assets/NTBEL/2010/ntbel-2010-mun-7-burgas-paper-p4.png",
+      "sha256": "3b1d0a116aa54e66b395172a9fdc4a1fe3ae51f16ba89554feecf08be6db6d61",
+      "size": 365330,
+      "width": 1309,
+      "height": 1853,
+      "alt": "Тест по БЕЛ, 7. клас, общински кръг, Бургас, 20.02.2010 г., с. 4 от PDF. Задачи 22–30.",
+      "usage": "published"
+    },
+    {
+      "id": "ntbel-2010-mun-7-burgas-paper-p5.png",
+      "path": "assets/NTBEL/2010/ntbel-2010-mun-7-burgas-paper-p5.png",
+      "sha256": "ba83977793f439194d58c293984762650d6619dedb002ab489010a0be8588998",
+      "size": 391550,
+      "width": 1309,
+      "height": 1853,
+      "alt": "Тест по БЕЛ, 7. клас, общински кръг, Бургас, 20.02.2010 г., с. 5 от PDF. Задачи 31–38. В задача 33 е подчертан изразът „да речем“.",
+      "usage": "published"
+    },
+    {
+      "id": "ntbel-2010-mun-7-burgas-paper-p6.png",
+      "path": "assets/NTBEL/2010/ntbel-2010-mun-7-burgas-paper-p6.png",
+      "sha256": "05c89c7264991f7cf9f6550e1287a56470f7d64ad1c2ee22d969bca6e55e9f5a",
+      "size": 392000,
+      "width": 1309,
+      "height": 1853,
+      "alt": "Тест по БЕЛ, 7. клас, общински кръг, Бургас, 20.02.2010 г., с. 6 от PDF. Задачи 39–45.",
+      "usage": "published"
+    },
+    {
+      "id": "ntbel-2010-mun-7-burgas-paper-p7.png",
+      "path": "assets/NTBEL/2010/ntbel-2010-mun-7-burgas-paper-p7.png",
+      "sha256": "3c0a59b6a79f5c3fdeef3f44f9526bc21f20d74ae31e080af93dc43ef3786bd2",
+      "size": 405912,
+      "width": 1309,
+      "height": 1853,
+      "alt": "Тест по БЕЛ, 7. клас, общински кръг, Бургас, 20.02.2010 г., с. 7 от PDF. Задачи 46–53. Подчертани са „бащино ми огнище“ и „урвата дива“.",
+      "usage": "published"
+    },
+    {
+      "id": "ntbel-2010-mun-7-burgas-paper-p8.png",
+      "path": "assets/NTBEL/2010/ntbel-2010-mun-7-burgas-paper-p8.png",
+      "sha256": "ec75c9f12beb7b645d40ce2f00d354a0f4eb9f2103c519c5493b049ed46369e8",
+      "size": 392073,
+      "width": 1309,
+      "height": 1853,
+      "alt": "Тест по БЕЛ, 7. клас, общински кръг, Бургас, 20.02.2010 г., с. 8 от PDF. Задачи 54–60.",
+      "usage": "published"
+    },
+    {
+      "id": "ntbel-2010-mun-7-kardzhali-paper-p1.png",
+      "path": "assets/NTBEL/2010/ntbel-2010-mun-7-kardzhali-paper-p1.png",
+      "sha256": "84b52716853c40f2dc18db69c896aa0129c2da2ddf296d725363d826f6474d9a",
+      "size": 515099,
+      "width": 1309,
+      "height": 1853,
+      "alt": "Тест по БЕЛ, 7. клас, общински кръг, Кърджали, 20.02.2010 г., с. 1 от PDF. Задачи 1–3. В текста за Царевец е подчертано изречението, което започва с „Дворцовият комплекс“.",
+      "usage": "published"
+    },
+    {
+      "id": "ntbel-2010-mun-7-kardzhali-paper-p2.png",
+      "path": "assets/NTBEL/2010/ntbel-2010-mun-7-kardzhali-paper-p2.png",
+      "sha256": "fc0cfb4e021f23dfb4f35b3af26e6c0ba121d0900709e701e0b1ed4e35f81155",
+      "size": 353601,
+      "width": 1309,
+      "height": 1853,
+      "alt": "Тест по БЕЛ, 7. клас, общински кръг, Кърджали, 20.02.2010 г., с. 2 от PDF. Задачи 4–11. Думите за избор са означени с букви в скоби.",
+      "usage": "published"
+    },
+    {
+      "id": "ntbel-2010-mun-7-kardzhali-paper-p3.png",
+      "path": "assets/NTBEL/2010/ntbel-2010-mun-7-kardzhali-paper-p3.png",
+      "sha256": "4e873b82875f4a352314ac754433f64e0eb512b7701700d3ef5ac1d57000ed89",
+      "size": 325282,
+      "width": 1309,
+      "height": 1853,
+      "alt": "Тест по БЕЛ, 7. клас, общински кръг, Кърджали, 20.02.2010 г., с. 3 от PDF. Задачи 12–20. Под празните места в задачи 13–15 са дадени думите в скоби.",
+      "usage": "published"
+    },
+    {
+      "id": "ntbel-2010-mun-7-kardzhali-paper-p4.png",
+      "path": "assets/NTBEL/2010/ntbel-2010-mun-7-kardzhali-paper-p4.png",
+      "sha256": "401f85786f676257414ba52ddd4d105148cf1b28f96e61c28e11083180ffd699",
+      "size": 363012,
+      "width": 1309,
+      "height": 1853,
+      "alt": "Тест по БЕЛ, 7. клас, общински кръг, Кърджали, 20.02.2010 г., с. 4 от PDF. Задачи 21–27.",
+      "usage": "published"
+    },
+    {
+      "id": "ntbel-2010-mun-7-kardzhali-paper-p5.png",
+      "path": "assets/NTBEL/2010/ntbel-2010-mun-7-kardzhali-paper-p5.png",
+      "sha256": "337ba1b41b565151ab9c6537172e4a0a0174514ff1072073104a3710174d7412",
+      "size": 380566,
+      "width": 1309,
+      "height": 1853,
+      "alt": "Тест по БЕЛ, 7. клас, общински кръг, Кърджали, 20.02.2010 г., с. 5 от PDF. Задачи 28–34.",
+      "usage": "published"
+    },
+    {
+      "id": "ntbel-2010-mun-7-kardzhali-paper-p6.png",
+      "path": "assets/NTBEL/2010/ntbel-2010-mun-7-kardzhali-paper-p6.png",
+      "sha256": "964d28b12da35a865029ed0ff8d019dae591ef254762425751d51f738ab7b2a2",
+      "size": 369872,
+      "width": 1309,
+      "height": 1853,
+      "alt": "Тест по БЕЛ, 7. клас, общински кръг, Кърджали, 20.02.2010 г., с. 6 от PDF. Задачи 35–40. Задача 36 има четири празни места с отделни списъци от думи. В задача 39 е подчертано „куршум пропей“.",
+      "usage": "published"
+    },
+    {
+      "id": "ntbel-2010-mun-7-kardzhali-paper-p7.png",
+      "path": "assets/NTBEL/2010/ntbel-2010-mun-7-kardzhali-paper-p7.png",
+      "sha256": "180f3a4dd078a95d2c9c020edd9a41729f7a6bbaef8adfd6ed504c82b9f86e84",
+      "size": 327955,
+      "width": 1309,
+      "height": 1853,
+      "alt": "Тест по БЕЛ, 7. клас, общински кръг, Кърджали, 20.02.2010 г., с. 7 от PDF. Задачи 41–45. Четирите откъса към задача 42 са номерирани.",
+      "usage": "published"
+    },
+    {
+      "id": "ntbel-2010-mun-7-kardzhali-paper-p8.png",
+      "path": "assets/NTBEL/2010/ntbel-2010-mun-7-kardzhali-paper-p8.png",
+      "sha256": "672c064830d4ea327194b16f1da7d2b3ed26ce3882b1fa27778c8728689c4934",
+      "size": 338819,
+      "width": 1309,
+      "height": 1853,
+      "alt": "Тест по БЕЛ, 7. клас, общински кръг, Кърджали, 20.02.2010 г., с. 8 от PDF. Задачи 46–51.",
+      "usage": "published"
+    },
+    {
+      "id": "ntbel-2010-mun-7-kardzhali-paper-p9.png",
+      "path": "assets/NTBEL/2010/ntbel-2010-mun-7-kardzhali-paper-p9.png",
+      "sha256": "37ec69cd9dbe240026d79b4645a427bd623863a35adb5aef8b90f673e204b154",
+      "size": 304864,
+      "width": 1309,
+      "height": 1853,
+      "alt": "Тест по БЕЛ, 7. клас, общински кръг, Кърджали, 20.02.2010 г., с. 9 от PDF. Задачи 52–58.",
+      "usage": "published"
+    },
+    {
+      "id": "ntbel-2010-mun-7-kardzhali-paper-p10.png",
+      "path": "assets/NTBEL/2010/ntbel-2010-mun-7-kardzhali-paper-p10.png",
+      "sha256": "3816035f1cf1b8c2b49c88d086b5d61413ce3a2161e7fff04c95a2bb8be05c8a",
+      "size": 117867,
+      "width": 1309,
+      "height": 1853,
+      "alt": "Тест по БЕЛ, 7. клас, общински кръг, Кърджали, 20.02.2010 г., с. 10 от PDF. Задачи 59–60.",
+      "usage": "published"
+    },
+    {
+      "id": "ntbel-2010-mun-7-kardzhali-key-p11.png",
+      "path": "assets/NTBEL/2010/ntbel-2010-mun-7-kardzhali-key-p11.png",
+      "sha256": "257574607d22121766566276a1fd3e8f6b1ea9d93c19a28f99ea923385e98380",
+      "size": 202324,
+      "width": 1309,
+      "height": 1853,
+      "alt": "Тест по БЕЛ, 7. клас, общински кръг, Кърджали, 20.02.2010 г., с. 11 от PDF. Официален ключ, отговори и точки за задачи 1–60.",
+      "usage": "published"
+    },
+    {
+      "id": "ntbel-2010-mun-7-montana-paper-p1.png",
+      "path": "assets/NTBEL/2010/ntbel-2010-mun-7-montana-paper-p1.png",
+      "sha256": "a2fb62df900bafe5bb82bcf03eac3759810a5919f8f081e09b4c98e30ff1cfe5",
+      "size": 436050,
+      "width": 1309,
+      "height": 1853,
+      "alt": "Тест по БЕЛ, 7. клас, общински кръг, Монтана, 20.02.2010 г., с. 1 от PDF. Указания за работа с теста. Задачи 1–2. Текстът на Елин Пелин е за върбата в двора на нане Стоичко.",
+      "usage": "published"
+    },
+    {
+      "id": "ntbel-2010-mun-7-montana-paper-p2.png",
+      "path": "assets/NTBEL/2010/ntbel-2010-mun-7-montana-paper-p2.png",
+      "sha256": "ce54df802797c5487c841336655a6c49b9441ce73a1265f69b70372368c4e9f6",
+      "size": 363637,
+      "width": 1309,
+      "height": 1853,
+      "alt": "Тест по БЕЛ, 7. клас, общински кръг, Монтана, 20.02.2010 г., с. 2 от PDF. Задачи 3–10.",
+      "usage": "published"
+    },
+    {
+      "id": "ntbel-2010-mun-7-montana-paper-p3.png",
+      "path": "assets/NTBEL/2010/ntbel-2010-mun-7-montana-paper-p3.png",
+      "sha256": "b2487c471a90280f99f3f09822ef5361662901e69044ee208839ad66c50bec3d",
+      "size": 265850,
+      "width": 1309,
+      "height": 1853,
+      "alt": "Тест по БЕЛ, 7. клас, общински кръг, Монтана, 20.02.2010 г., с. 3 от PDF. Задачи 11–19.",
+      "usage": "published"
+    },
+    {
+      "id": "ntbel-2010-mun-7-montana-paper-p4.png",
+      "path": "assets/NTBEL/2010/ntbel-2010-mun-7-montana-paper-p4.png",
+      "sha256": "7a339a196755da032c3a233a48f0c90d2006c08394ed80fd6a52dafaefbef0ae",
+      "size": 335804,
+      "width": 1309,
+      "height": 1853,
+      "alt": "Тест по БЕЛ, 7. клас, общински кръг, Монтана, 20.02.2010 г., с. 4 от PDF. Задачи 20–29. Условието, отпечатано при задача 25, се отнася и за задача 26.",
+      "usage": "published"
+    },
+    {
+      "id": "ntbel-2010-mun-7-montana-paper-p5.png",
+      "path": "assets/NTBEL/2010/ntbel-2010-mun-7-montana-paper-p5.png",
+      "sha256": "6942262a93316a6e494d7c63e81f972126c27d08f01e48e01b4574e4a66de1aa",
+      "size": 412972,
+      "width": 1309,
+      "height": 1853,
+      "alt": "Тест по БЕЛ, 7. клас, общински кръг, Монтана, 20.02.2010 г., с. 5 от PDF. Задачи 30–37.",
+      "usage": "published"
+    },
+    {
+      "id": "ntbel-2010-mun-7-montana-paper-p6.png",
+      "path": "assets/NTBEL/2010/ntbel-2010-mun-7-montana-paper-p6.png",
+      "sha256": "7bba9af4fc6670f6c825e8084235928b1eabf1a064f66b94c0a6db71c208b3ad",
+      "size": 361652,
+      "width": 1309,
+      "height": 1853,
+      "alt": "Тест по БЕЛ, 7. клас, общински кръг, Монтана, 20.02.2010 г., с. 6 от PDF. Задачи 38–46.",
+      "usage": "published"
+    },
+    {
+      "id": "ntbel-2010-mun-7-montana-paper-p7.png",
+      "path": "assets/NTBEL/2010/ntbel-2010-mun-7-montana-paper-p7.png",
+      "sha256": "72408beb2b7052eef481f8926767271c113e93bbb01b1e5336e693f9b95a5a72",
+      "size": 309666,
+      "width": 1309,
+      "height": 1853,
+      "alt": "Тест по БЕЛ, 7. клас, общински кръг, Монтана, 20.02.2010 г., с. 7 от PDF. Задачи 47–54.",
+      "usage": "published"
+    },
+    {
+      "id": "ntbel-2010-mun-7-montana-paper-p8.png",
+      "path": "assets/NTBEL/2010/ntbel-2010-mun-7-montana-paper-p8.png",
+      "sha256": "f40bd884f0f1637d1e24b4a53e717cc3abe26b07460b72a0c5cb2c158ecccca1",
+      "size": 311007,
+      "width": 1309,
+      "height": 1853,
+      "alt": "Тест по БЕЛ, 7. клас, общински кръг, Монтана, 20.02.2010 г., с. 8 от PDF. Задачи 55–60.",
+      "usage": "published"
+    },
+    {
+      "id": "ntbel-2010-mun-7-montana-key-p9.png",
+      "path": "assets/NTBEL/2010/ntbel-2010-mun-7-montana-key-p9.png",
+      "sha256": "35978f92014a9db921205ba4909e43884101ab52df83624475c924b87ce16887",
+      "size": 177476,
+      "width": 1309,
+      "height": 1853,
+      "alt": "Тест по БЕЛ, 7. клас, общински кръг, Монтана, 20.02.2010 г., с. 9 от PDF. Официален ключ, отговори и точки за задачи 1–60. Под последния отговор е посочено разпределението на точките.",
+      "usage": "published"
+    },
+    {
+      "id": "ntbel-2010-mun-7-plovdiv-paper-p1.png",
+      "path": "assets/NTBEL/2010/ntbel-2010-mun-7-plovdiv-paper-p1.png",
+      "sha256": "1060579f79f8854be08bbef2c279ea6ce68542ec28fc7a8415cfc295ec01a2ab",
+      "size": 320904,
+      "width": 1309,
+      "height": 1853,
+      "alt": "Тест по БЕЛ, 7. клас, общински кръг, Пловдив, 20.02.2010 г., с. 1 от PDF. Указания за работа с теста.",
+      "usage": "published"
+    },
+    {
+      "id": "ntbel-2010-mun-7-plovdiv-paper-p2.png",
+      "path": "assets/NTBEL/2010/ntbel-2010-mun-7-plovdiv-paper-p2.png",
+      "sha256": "26e46c00fd69fb2c5c623bd09a3c9c09dc575cbd1fdaf02f68599504bdb3b6fb",
+      "size": 584583,
+      "width": 1309,
+      "height": 1853,
+      "alt": "Тест по БЕЛ, 7. клас, общински кръг, Пловдив, 20.02.2010 г., с. 2 от PDF. Задачи 1–3. Два откъса за Орфей и Евридика. Подчертан е изразът „Ухапана от отровна змия“.",
+      "usage": "published"
+    },
+    {
+      "id": "ntbel-2010-mun-7-plovdiv-paper-p3.png",
+      "path": "assets/NTBEL/2010/ntbel-2010-mun-7-plovdiv-paper-p3.png",
+      "sha256": "e9c35540894014b483c0f58b066bdb1260a1713a7da7bbbafd79fda96a6e85a5",
+      "size": 346774,
+      "width": 1309,
+      "height": 1853,
+      "alt": "Тест по БЕЛ, 7. клас, общински кръг, Пловдив, 20.02.2010 г., с. 3 от PDF. Задачи 4–13. Думите за избор са означени с букви в скоби.",
+      "usage": "published"
+    },
+    {
+      "id": "ntbel-2010-mun-7-plovdiv-paper-p4.png",
+      "path": "assets/NTBEL/2010/ntbel-2010-mun-7-plovdiv-paper-p4.png",
+      "sha256": "7dc3b759eff920bd157984eaa837c237988ec48ab18d276a8bc52d4891a1f87d",
+      "size": 366797,
+      "width": 1309,
+      "height": 1853,
+      "alt": "Тест по БЕЛ, 7. клас, общински кръг, Пловдив, 20.02.2010 г., с. 4 от PDF. Задачи 14–23. Думите за избор са означени с букви в скоби.",
+      "usage": "published"
+    },
+    {
+      "id": "ntbel-2010-mun-7-plovdiv-paper-p5.png",
+      "path": "assets/NTBEL/2010/ntbel-2010-mun-7-plovdiv-paper-p5.png",
+      "sha256": "d772b56c81108958c072802612e84b5f890b79ac43b3cf1d63901bdc2afdbaee",
+      "size": 290989,
+      "width": 1309,
+      "height": 1853,
+      "alt": "Тест по БЕЛ, 7. клас, общински кръг, Пловдив, 20.02.2010 г., с. 5 от PDF. Задачи 24–31.",
+      "usage": "published"
+    },
+    {
+      "id": "ntbel-2010-mun-7-plovdiv-paper-p6.png",
+      "path": "assets/NTBEL/2010/ntbel-2010-mun-7-plovdiv-paper-p6.png",
+      "sha256": "752568f393ed94b0f1f5862885abe4ae94f7c902f77c202668a02906f68f52ba",
+      "size": 307865,
+      "width": 1309,
+      "height": 1853,
+      "alt": "Тест по БЕЛ, 7. клас, общински кръг, Пловдив, 20.02.2010 г., с. 6 от PDF. Задачи 32–39. Подчертани са „ни се води, ни се кара“, „Моканина“ и „Вървейки по улицата“.",
+      "usage": "published"
+    },
+    {
+      "id": "ntbel-2010-mun-7-plovdiv-paper-p7.png",
+      "path": "assets/NTBEL/2010/ntbel-2010-mun-7-plovdiv-paper-p7.png",
+      "sha256": "7147cc6bcc2d4afabddbc3a3b44502d0ea87179bca4c96e9296a16bfdc0ed577",
+      "size": 378481,
+      "width": 1309,
+      "height": 1853,
+      "alt": "Тест по БЕЛ, 7. клас, общински кръг, Пловдив, 20.02.2010 г., с. 7 от PDF. Задачи 40–47. Подчертани са „За непрякото допълнение“ и „мъчително“.",
+      "usage": "published"
+    },
+    {
+      "id": "ntbel-2010-mun-7-plovdiv-paper-p8.png",
+      "path": "assets/NTBEL/2010/ntbel-2010-mun-7-plovdiv-paper-p8.png",
+      "sha256": "87e5bcfbb2e85a129a3a91b6c4ae6b172648cc6cfa2803ee98550e764eedd909",
+      "size": 409247,
+      "width": 1309,
+      "height": 1853,
+      "alt": "Тест по БЕЛ, 7. клас, общински кръг, Пловдив, 20.02.2010 г., с. 8 от PDF. Задачи 48–52. Задача 51 съдържа шест начала и шест края на изречения, означени с арабски и римски цифри.",
+      "usage": "published"
+    },
+    {
+      "id": "ntbel-2010-mun-7-plovdiv-paper-p9.png",
+      "path": "assets/NTBEL/2010/ntbel-2010-mun-7-plovdiv-paper-p9.png",
+      "sha256": "64712b89224635740f112b5fc351f1b7d7d8b3c7582774d15d13d54bb630c6d9",
+      "size": 431819,
+      "width": 1309,
+      "height": 1853,
+      "alt": "Тест по БЕЛ, 7. клас, общински кръг, Пловдив, 20.02.2010 г., с. 9 от PDF. Задачи 53–58.",
+      "usage": "published"
+    },
+    {
+      "id": "ntbel-2010-mun-7-plovdiv-paper-p10.png",
+      "path": "assets/NTBEL/2010/ntbel-2010-mun-7-plovdiv-paper-p10.png",
+      "sha256": "faf2980a101d943498b651935a7a053e938a5ce7760213ff44948dac9cf89372",
+      "size": 229766,
+      "width": 1309,
+      "height": 1853,
+      "alt": "Тест по БЕЛ, 7. клас, общински кръг, Пловдив, 20.02.2010 г., с. 10 от PDF. Задачи 59–60. Четирите отговора на задача 60 са стихотворни откъси.",
+      "usage": "published"
+    },
+    {
+      "id": "ntbel-2010-mun-7-ruse-paper-p1.png",
+      "path": "assets/NTBEL/2010/ntbel-2010-mun-7-ruse-paper-p1.png",
+      "sha256": "b82cd77191423642701bf2593708b78bae011379fa34d9b10c7e1fb5ba08d188",
+      "size": 400163,
+      "width": 1309,
+      "height": 1853,
+      "alt": "Тест по БЕЛ, 7. клас, общински кръг, Русе, 20.02.2010 г., с. 1 от PDF. Указания за работа с теста. Задача 1. Текстът за потребителите на интернет е подписан от Денислав Цонев.",
+      "usage": "published"
+    },
+    {
+      "id": "ntbel-2010-mun-7-ruse-paper-p2.png",
+      "path": "assets/NTBEL/2010/ntbel-2010-mun-7-ruse-paper-p2.png",
+      "sha256": "5dddca545b0fd04c7d2b3cba05e62b1fe3034b07252c37f9ebba12584357e36e",
+      "size": 326598,
+      "width": 1309,
+      "height": 1853,
+      "alt": "Тест по БЕЛ, 7. клас, общински кръг, Русе, 20.02.2010 г., с. 2 от PDF. Задачи 2–9.",
+      "usage": "published"
+    },
+    {
+      "id": "ntbel-2010-mun-7-ruse-paper-p3.png",
+      "path": "assets/NTBEL/2010/ntbel-2010-mun-7-ruse-paper-p3.png",
+      "sha256": "76a35ace4b8b0b5dae7a3575768185a7f8d4846b063f26b338c078bc6f3adff3",
+      "size": 319432,
+      "width": 1309,
+      "height": 1853,
+      "alt": "Тест по БЕЛ, 7. клас, общински кръг, Русе, 20.02.2010 г., с. 3 от PDF. Задачи 10–15.",
+      "usage": "published"
+    },
+    {
+      "id": "ntbel-2010-mun-7-ruse-paper-p4.png",
+      "path": "assets/NTBEL/2010/ntbel-2010-mun-7-ruse-paper-p4.png",
+      "sha256": "058234a7d0be3a91d80e66b9bd70ece5a6a57d7509b75083acb5f9f2a2b95259",
+      "size": 305257,
+      "width": 1309,
+      "height": 1853,
+      "alt": "Тест по БЕЛ, 7. клас, общински кръг, Русе, 20.02.2010 г., с. 4 от PDF. Задачи 16–23.",
+      "usage": "published"
+    },
+    {
+      "id": "ntbel-2010-mun-7-ruse-paper-p5.png",
+      "path": "assets/NTBEL/2010/ntbel-2010-mun-7-ruse-paper-p5.png",
+      "sha256": "e3f7083d71d84cf1ff1632b884d16222c67a564df67191212b810ccb8cd65fbd",
+      "size": 327157,
+      "width": 1309,
+      "height": 1853,
+      "alt": "Тест по БЕЛ, 7. клас, общински кръг, Русе, 20.02.2010 г., с. 5 от PDF. Задачи 24–32.",
+      "usage": "published"
+    },
+    {
+      "id": "ntbel-2010-mun-7-ruse-paper-p6.png",
+      "path": "assets/NTBEL/2010/ntbel-2010-mun-7-ruse-paper-p6.png",
+      "sha256": "5a5c416c75bab8a1ba2ca820f3047d8dcbd64f32366471e6f3cc2594cbe1fc54",
+      "size": 339357,
+      "width": 1309,
+      "height": 1853,
+      "alt": "Тест по БЕЛ, 7. клас, общински кръг, Русе, 20.02.2010 г., с. 6 от PDF. Задачи 33–42. Думите за избор са означени с букви в скоби.",
+      "usage": "published"
+    },
+    {
+      "id": "ntbel-2010-mun-7-ruse-paper-p7.png",
+      "path": "assets/NTBEL/2010/ntbel-2010-mun-7-ruse-paper-p7.png",
+      "sha256": "e57cc4e57065d4281dccb747ba09dcfed7b75c227b538d42bb241bc32c9a046b",
+      "size": 342922,
+      "width": 1309,
+      "height": 1853,
+      "alt": "Тест по БЕЛ, 7. клас, общински кръг, Русе, 20.02.2010 г., с. 7 от PDF. Задачи 42–48.",
+      "usage": "published"
+    },
+    {
+      "id": "ntbel-2010-mun-7-ruse-paper-p8.png",
+      "path": "assets/NTBEL/2010/ntbel-2010-mun-7-ruse-paper-p8.png",
+      "sha256": "23f2574b28f818850472a1850ebaa1d21ed3e8155b83accee1cc0b5b6611507f",
+      "size": 325093,
+      "width": 1309,
+      "height": 1853,
+      "alt": "Тест по БЕЛ, 7. клас, общински кръг, Русе, 20.02.2010 г., с. 8 от PDF. Задачи 49–55.",
+      "usage": "published"
+    },
+    {
+      "id": "ntbel-2010-mun-7-ruse-paper-p9.png",
+      "path": "assets/NTBEL/2010/ntbel-2010-mun-7-ruse-paper-p9.png",
+      "sha256": "4833decd5da7a52f30f4244e4fed442b168379b58a78db5f872d1ad0061fdafc",
+      "size": 254752,
+      "width": 1309,
+      "height": 1853,
+      "alt": "Тест по БЕЛ, 7. клас, общински кръг, Русе, 20.02.2010 г., с. 9 от PDF. Задачи 56–60. В задача 58 са подчертани „великодушната“ и „чието сърце беше разбито“.",
+      "usage": "published"
+    },
+    {
+      "id": "ntbel-2010-mun-7-ruse-guidance-p10.png",
+      "path": "assets/NTBEL/2010/ntbel-2010-mun-7-ruse-guidance-p10.png",
+      "sha256": "b578389ca7ddfa65ba01fa0c6e699f9ffabcd4647c4bc38dce5f9017b66d37ce",
+      "size": 367077,
+      "width": 1309,
+      "height": 1853,
+      "alt": "Тест по БЕЛ, 7. клас, общински кръг, Русе, 20.02.2010 г., с. 10 от PDF. Указание за проверка и оценка на задачите.",
+      "usage": "published"
+    },
+    {
+      "id": "ntbel-2010-mun-7-ruse-key-p11.png",
+      "path": "assets/NTBEL/2010/ntbel-2010-mun-7-ruse-key-p11.png",
+      "sha256": "af8bf517c484a9b8a89946f723aac69cc8894e9a864e15bd83c3b345fe4901fe",
+      "size": 212504,
+      "width": 1309,
+      "height": 1853,
+      "alt": "Тест по БЕЛ, 7. клас, общински кръг, Русе, 20.02.2010 г., с. 11 от PDF. Официален ключ, отговори и точки за задачи 1–60. Таблица в две колони и забележка за частично верен отговор.",
+      "usage": "published"
+    },
+    {
+      "id": "ntbel-2010-reg-7-paper-p1.png",
+      "path": "assets/NTBEL/2010/ntbel-2010-reg-7-paper-p1.png",
+      "sha256": "e7003d319cc4561e32e42dbe4d4e5b988047981a3d57d51135bcc8f9d66095dd",
+      "size": 453566,
+      "width": 1309,
+      "height": 1853,
+      "alt": "Тест по БЕЛ, 7. клас, областен кръг, 14.03.2010 г., с. 1 от PDF. Задачи 1–3. В текста за първи април е подчертана думата „циничен“.",
+      "usage": "published"
+    },
+    {
+      "id": "ntbel-2010-reg-7-paper-p2.png",
+      "path": "assets/NTBEL/2010/ntbel-2010-reg-7-paper-p2.png",
+      "sha256": "d68f3785e20134526347ec977ee16b68a7ab11494cfdb2929063449cf7c67221",
+      "size": 366069,
+      "width": 1309,
+      "height": 1853,
+      "alt": "Тест по БЕЛ, 7. клас, областен кръг, 14.03.2010 г., с. 2 от PDF. Задачи 4–12. Подчертани са „духов“, „духовен“ и „с лека ръка“.",
+      "usage": "published"
+    },
+    {
+      "id": "ntbel-2010-reg-7-paper-p3.png",
+      "path": "assets/NTBEL/2010/ntbel-2010-reg-7-paper-p3.png",
+      "sha256": "7cbf0cba583a6288dd78f4dc6e573746f17bec40b9665056aaec2ca67e22c460",
+      "size": 400409,
+      "width": 1309,
+      "height": 1853,
+      "alt": "Тест по БЕЛ, 7. клас, областен кръг, 14.03.2010 г., с. 3 от PDF. Задачи 12–19. В общото изречение към задачи 14–16 е подчертан изразът „на меню“.",
+      "usage": "published"
+    },
+    {
+      "id": "ntbel-2010-reg-7-paper-p4.png",
+      "path": "assets/NTBEL/2010/ntbel-2010-reg-7-paper-p4.png",
+      "sha256": "22ddc8a207097b89dbef72ebe91fa12c359b3bb6db4d49a99802a73e22a518aa",
+      "size": 417457,
+      "width": 1309,
+      "height": 1853,
+      "alt": "Тест по БЕЛ, 7. клас, областен кръг, 14.03.2010 г., с. 4 от PDF. Задачи 19–28. Думите за избор са означени с букви в скоби.",
+      "usage": "published"
+    },
+    {
+      "id": "ntbel-2010-reg-7-paper-p5.png",
+      "path": "assets/NTBEL/2010/ntbel-2010-reg-7-paper-p5.png",
+      "sha256": "cec4b71965655a5a6942e6f2063baffab2bb984991f24bc0834e1a20d3c9fb56",
+      "size": 335248,
+      "width": 1309,
+      "height": 1853,
+      "alt": "Тест по БЕЛ, 7. клас, областен кръг, 14.03.2010 г., с. 5 от PDF. Задачи 29–35.",
+      "usage": "published"
+    },
+    {
+      "id": "ntbel-2010-reg-7-paper-p6.png",
+      "path": "assets/NTBEL/2010/ntbel-2010-reg-7-paper-p6.png",
+      "sha256": "feeaf5b9c32dc8e4bb9ae0bcf25de60e3afe11df35ce0c06198d18bc5e933552",
+      "size": 368517,
+      "width": 1309,
+      "height": 1853,
+      "alt": "Тест по БЕЛ, 7. клас, областен кръг, 14.03.2010 г., с. 6 от PDF. Задачи 36–43.",
+      "usage": "published"
+    },
+    {
+      "id": "ntbel-2010-reg-7-paper-p7.png",
+      "path": "assets/NTBEL/2010/ntbel-2010-reg-7-paper-p7.png",
+      "sha256": "143ff19c6fa4347fc0889441c5b8b9a3c41d8465f8afdd2fb5be076680c08505",
+      "size": 358859,
+      "width": 1309,
+      "height": 1853,
+      "alt": "Тест по БЕЛ, 7. клас, областен кръг, 14.03.2010 г., с. 7 от PDF. Задачи 44–51.",
+      "usage": "published"
+    },
+    {
+      "id": "ntbel-2010-reg-7-paper-p8.png",
+      "path": "assets/NTBEL/2010/ntbel-2010-reg-7-paper-p8.png",
+      "sha256": "e6dbfee0ba89b00fdd0d03864eb9133f4405a4babe539b30ff464aa398689c18",
+      "size": 375364,
+      "width": 1309,
+      "height": 1853,
+      "alt": "Тест по БЕЛ, 7. клас, областен кръг, 14.03.2010 г., с. 8 от PDF. Задачи 52–58.",
+      "usage": "published"
+    },
+    {
+      "id": "ntbel-2010-reg-7-paper-p9.png",
+      "path": "assets/NTBEL/2010/ntbel-2010-reg-7-paper-p9.png",
+      "sha256": "e1045dfbf2f68a91a8672362109bb97585f89d37fc8f717c9e35de1c6dce5439",
+      "size": 251577,
+      "width": 1309,
+      "height": 1853,
+      "alt": "Тест по БЕЛ, 7. клас, областен кръг, 14.03.2010 г., с. 9 от PDF. Задачи 58–60.",
+      "usage": "published"
+    },
+    {
+      "id": "ntbel-2010-reg-7-key-p10.png",
+      "path": "assets/NTBEL/2010/ntbel-2010-reg-7-key-p10.png",
+      "sha256": "3fe7d3ed417bf26326bfa7040b757dce80df622e1baf6535504dc7835ba9e06d",
+      "size": 144567,
+      "width": 1309,
+      "height": 1853,
+      "alt": "Тест по БЕЛ, 7. клас, областен кръг, 14.03.2010 г., с. 10 от PDF. Официален ключ, отговори и точки за задачи 1–43. Ред 43 продължава на следващата страница.",
+      "usage": "published"
+    },
+    {
+      "id": "ntbel-2010-reg-7-key-p11.png",
+      "path": "assets/NTBEL/2010/ntbel-2010-reg-7-key-p11.png",
+      "sha256": "89e5c2c469acab68515018a2d8c14dea07ecac76fdbe28cb8ba3a739f1e79047",
+      "size": 67185,
+      "width": 1309,
+      "height": 1853,
+      "alt": "Тест по БЕЛ, 7. клас, областен кръг, 14.03.2010 г., с. 11 от PDF. Официален ключ, отговори и точки за задачи 43–60. Таблицата започва с края на отговора на задача 43.",
+      "usage": "published"
+    },
+    {
+      "id": "ntbel-2011-final-7-paper-p1.png",
+      "path": "assets/NTBEL/2011/ntbel-2011-final-7-paper-p1.png",
+      "sha256": "b655d15bc9fbd76becb1b671af33523783a30eae61fee12d2e899bca3d94ba50",
+      "size": 414929,
+      "width": 1309,
+      "height": 1853,
+      "alt": "Тест по БЕЛ, 7. клас, национален кръг, 30.04.2011 г., с. 1 от PDF. Задачи 1–5. В текста за котето е подчертано изречението, започващо със „За да свикне котето“. В текста за сетера е подчертано „попитал“.",
+      "usage": "published"
+    },
+    {
+      "id": "ntbel-2011-final-7-paper-p2.png",
+      "path": "assets/NTBEL/2011/ntbel-2011-final-7-paper-p2.png",
+      "sha256": "991bd3584a22d722f29652bcbb1eb960a4c264089c53f8292e9e5e689f82bbb9",
+      "size": 322760,
+      "width": 1309,
+      "height": 1853,
+      "alt": "Тест по БЕЛ, 7. клас, национален кръг, 30.04.2011 г., с. 2 от PDF. Задачи 6–12. Подчертани са „повярват“, „Върви!“ и „Дай тук болното!“.",
+      "usage": "published"
+    },
+    {
+      "id": "ntbel-2011-final-7-paper-p3.png",
+      "path": "assets/NTBEL/2011/ntbel-2011-final-7-paper-p3.png",
+      "sha256": "a45a4e2d7e9065c05b547dff6d57945841a35ff7e2bd438f45bf77df8d0175ba",
+      "size": 313626,
+      "width": 1309,
+      "height": 1853,
+      "alt": "Тест по БЕЛ, 7. клас, национален кръг, 30.04.2011 г., с. 3 от PDF. Задачи 13–20. Думите за избор са означени с букви в скоби.",
+      "usage": "published"
+    },
+    {
+      "id": "ntbel-2011-final-7-paper-p4.png",
+      "path": "assets/NTBEL/2011/ntbel-2011-final-7-paper-p4.png",
+      "sha256": "a8054f81907a52f6fd25e553026fd874ca40798e50c943c1663ea4013cb92025",
+      "size": 354285,
+      "width": 1309,
+      "height": 1853,
+      "alt": "Тест по БЕЛ, 7. клас, национален кръг, 30.04.2011 г., с. 4 от PDF. Задачи 21–29. Запетаите в изречението към задачи 21 и 22 са означени с букви.",
+      "usage": "published"
+    },
+    {
+      "id": "ntbel-2011-final-7-paper-p5.png",
+      "path": "assets/NTBEL/2011/ntbel-2011-final-7-paper-p5.png",
+      "sha256": "46db3126ebf0a00c62b64db68e8054500ecfe80750437be4487e3df2d2551907",
+      "size": 425506,
+      "width": 1309,
+      "height": 1853,
+      "alt": "Тест по БЕЛ, 7. клас, национален кръг, 30.04.2011 г., с. 5 от PDF. Задачи 29–36. Думите за избор са означени с букви в скоби.",
+      "usage": "published"
+    },
+    {
+      "id": "ntbel-2011-final-7-paper-p6.png",
+      "path": "assets/NTBEL/2011/ntbel-2011-final-7-paper-p6.png",
+      "sha256": "19004884ff0fae2d699613da59cf247bc0dd566b2286c3859fb4c453732190d5",
+      "size": 382040,
+      "width": 1309,
+      "height": 1853,
+      "alt": "Тест по БЕЛ, 7. клас, национален кръг, 30.04.2011 г., с. 6 от PDF. Задачи 36–42.",
+      "usage": "published"
+    },
+    {
+      "id": "ntbel-2011-final-7-paper-p7.png",
+      "path": "assets/NTBEL/2011/ntbel-2011-final-7-paper-p7.png",
+      "sha256": "52f352f3aef6b965452d20f5451b4c378c30c3acacda07cd6396a2343f0d4f68",
+      "size": 334769,
+      "width": 1309,
+      "height": 1853,
+      "alt": "Тест по БЕЛ, 7. клас, национален кръг, 30.04.2011 г., с. 7 от PDF. Задачи 42–48. Думите за избор са означени с букви в скоби.",
+      "usage": "published"
+    },
+    {
+      "id": "ntbel-2011-final-7-paper-p8.png",
+      "path": "assets/NTBEL/2011/ntbel-2011-final-7-paper-p8.png",
+      "sha256": "cada1a1a7c073b28d8ddf7b8f906eabc51ad80b2aecb25f3e8b8de9a73893590",
+      "size": 355084,
+      "width": 1309,
+      "height": 1853,
+      "alt": "Тест по БЕЛ, 7. клас, национален кръг, 30.04.2011 г., с. 8 от PDF. Задачи 49–54.",
+      "usage": "published"
+    },
+    {
+      "id": "ntbel-2011-final-7-paper-p9.png",
+      "path": "assets/NTBEL/2011/ntbel-2011-final-7-paper-p9.png",
+      "sha256": "53b65523c4021958837257cfcc2f45f6e357dff0dfea1b597b558ecd3814fee2",
+      "size": 387672,
+      "width": 1309,
+      "height": 1853,
+      "alt": "Тест по БЕЛ, 7. клас, национален кръг, 30.04.2011 г., с. 9 от PDF. Задачи 55–60.",
+      "usage": "published"
+    },
+    {
+      "id": "ntbel-2011-final-7-key-p10.png",
+      "path": "assets/NTBEL/2011/ntbel-2011-final-7-key-p10.png",
+      "sha256": "b7e16ea97ca7ab0973c7543a3aa80e13dba628fd4f8f2ba9bb991706f700b52b",
+      "size": 112261,
+      "width": 1309,
+      "height": 1853,
+      "alt": "Тест по БЕЛ, 7. клас, национален кръг, 30.04.2011 г., с. 10 от PDF. Официален ключ, отговори и точки за задачи 1–42.",
+      "usage": "published"
+    },
+    {
+      "id": "ntbel-2011-final-7-key-p11.png",
+      "path": "assets/NTBEL/2011/ntbel-2011-final-7-key-p11.png",
+      "sha256": "9b1cafa6f7fc67d11647c177959d903ec781a0436bbc47acad69d134102e07b1",
+      "size": 46414,
+      "width": 1309,
+      "height": 1853,
+      "alt": "Тест по БЕЛ, 7. клас, национален кръг, 30.04.2011 г., с. 11 от PDF. Официален ключ, отговори и точки за задачи 43–60.",
+      "usage": "published"
+    },
+    {
+      "id": "ntbel-2011-reg-7-paper-p1.png",
+      "path": "assets/NTBEL/2011/ntbel-2011-reg-7-paper-p1.png",
+      "sha256": "eda32539a1257def0adbff404287d5df1eea266076c81e9c4c505ada3f43635d",
+      "size": 449638,
+      "width": 1309,
+      "height": 1853,
+      "alt": "Тест по БЕЛ, 7. клас, областен кръг, 12.03.2011 г., с. 1 от PDF. Задачи 1–3. В текста за Енрике Иглесиас са подчертани „е запретнал ръкави“, „е прекарал“ и цитатът, започващ с „Едно нещо е сигурно“.",
+      "usage": "published"
+    },
+    {
+      "id": "ntbel-2011-reg-7-paper-p2.png",
+      "path": "assets/NTBEL/2011/ntbel-2011-reg-7-paper-p2.png",
+      "sha256": "0947642090869e76374655bfb91a28a2564600556a288a3f8bdb48a6da8c505c",
+      "size": 352717,
+      "width": 1309,
+      "height": 1853,
+      "alt": "Тест по БЕЛ, 7. клас, областен кръг, 12.03.2011 г., с. 2 от PDF. Задачи 4–11. Думите за избор са означени с букви в скоби.",
+      "usage": "published"
+    },
+    {
+      "id": "ntbel-2011-reg-7-paper-p3.png",
+      "path": "assets/NTBEL/2011/ntbel-2011-reg-7-paper-p3.png",
+      "sha256": "ec405641ee12f748cc94f136b4b17659bfaa019c8b215e178a0ac01e648f5592",
+      "size": 375280,
+      "width": 1309,
+      "height": 1853,
+      "alt": "Тест по БЕЛ, 7. клас, областен кръг, 12.03.2011 г., с. 3 от PDF. Задачи 12–18. Думите за избор са означени с букви в скоби.",
+      "usage": "published"
+    },
+    {
+      "id": "ntbel-2011-reg-7-paper-p4.png",
+      "path": "assets/NTBEL/2011/ntbel-2011-reg-7-paper-p4.png",
+      "sha256": "e66cc1ef4aafcba876cbb1e17ac2138a08d79f8ae6ed384c0b6c0ed25771ab5e",
+      "size": 412193,
+      "width": 1309,
+      "height": 1853,
+      "alt": "Тест по БЕЛ, 7. клас, областен кръг, 12.03.2011 г., с. 4 от PDF. Задачи 19–24. В края на страницата е отпечатано общото условие към задачи 25–28.",
+      "usage": "published"
+    },
+    {
+      "id": "ntbel-2011-reg-7-paper-p5.png",
+      "path": "assets/NTBEL/2011/ntbel-2011-reg-7-paper-p5.png",
+      "sha256": "ccea6c07686fb161b353528e2739078c9e284370d67a78f496c14f8321c6a5e7",
+      "size": 363901,
+      "width": 1309,
+      "height": 1853,
+      "alt": "Тест по БЕЛ, 7. клас, областен кръг, 12.03.2011 г., с. 5 от PDF. Задачи 25–33. Изречения за преписване с поправки. В задача 29 са подчертани „следеше“ и „наближи“.",
+      "usage": "published"
+    },
+    {
+      "id": "ntbel-2011-reg-7-paper-p6.png",
+      "path": "assets/NTBEL/2011/ntbel-2011-reg-7-paper-p6.png",
+      "sha256": "97dc33272be0560d1e6c0886f394339d94914fe7cc894842a1fa2db04af4bfeb",
+      "size": 349733,
+      "width": 1309,
+      "height": 1853,
+      "alt": "Тест по БЕЛ, 7. клас, областен кръг, 12.03.2011 г., с. 6 от PDF. Задачи 34–40. Думите за избор са означени с букви в скоби.",
+      "usage": "published"
+    },
+    {
+      "id": "ntbel-2011-reg-7-paper-p7.png",
+      "path": "assets/NTBEL/2011/ntbel-2011-reg-7-paper-p7.png",
+      "sha256": "53a7bf05d0201e6a6bb980f8d762205f4b8b8169b801920dc2ece286aacb049d",
+      "size": 363082,
+      "width": 1309,
+      "height": 1853,
+      "alt": "Тест по БЕЛ, 7. клас, областен кръг, 12.03.2011 г., с. 7 от PDF. Задачи 41–48.",
+      "usage": "published"
+    },
+    {
+      "id": "ntbel-2011-reg-7-paper-p8.png",
+      "path": "assets/NTBEL/2011/ntbel-2011-reg-7-paper-p8.png",
+      "sha256": "dc2b23f3bcea36d17ae54b229979ac9f3e9eef80bff2e9a703c889f10ef9035d",
+      "size": 406185,
+      "width": 1309,
+      "height": 1853,
+      "alt": "Тест по БЕЛ, 7. клас, областен кръг, 12.03.2011 г., с. 8 от PDF. Задачи 49–54. Подчертани са глаголите „ври, кипи, беснува се, гърми“ в откъса за Ниагарския водопад.",
+      "usage": "published"
+    },
+    {
+      "id": "ntbel-2011-reg-7-paper-p9.png",
+      "path": "assets/NTBEL/2011/ntbel-2011-reg-7-paper-p9.png",
+      "sha256": "8d5c7f4cf9166e93eb57972fae18d11e71ae7ef41578cdaaec70af584a615414",
+      "size": 320036,
+      "width": 1309,
+      "height": 1853,
+      "alt": "Тест по БЕЛ, 7. клас, областен кръг, 12.03.2011 г., с. 9 от PDF. Задачи 55–60.",
+      "usage": "published"
+    },
+    {
+      "id": "ntbel-2011-reg-7-sheet-p1.png",
+      "path": "assets/NTBEL/2011/ntbel-2011-reg-7-sheet-p1.png",
+      "sha256": "4a61b63e54bcef642852623d64ad60a0f70a45a188f8be62d3ee847fd62d0634",
+      "size": 237767,
+      "width": 1309,
+      "height": 1853,
+      "alt": "Тест по БЕЛ, 7. клас, областен кръг, 12.03.2011 г., с. 1 от PDF. Празен лист за отговори, задачи 1–32 и указания за попълване.",
+      "usage": "published"
+    },
+    {
+      "id": "ntbel-2011-reg-7-sheet-p2.png",
+      "path": "assets/NTBEL/2011/ntbel-2011-reg-7-sheet-p2.png",
+      "sha256": "b4b7237451c063c240444e62ed1a4d9b48d4cd7b20987a63ed80df686a45fc35",
+      "size": 107359,
+      "width": 1309,
+      "height": 1853,
+      "alt": "Тест по БЕЛ, 7. клас, областен кръг, 12.03.2011 г., с. 2 от PDF. Празен лист за отговори, задачи 33–60 и поле за общия брой точки.",
+      "usage": "published"
+    },
+    {
+      "id": "ntbel-2011-reg-7-key-p1.png",
+      "path": "assets/NTBEL/2011/ntbel-2011-reg-7-key-p1.png",
+      "sha256": "da0d5f1d11f3298de7c426e12c512a769ce0c02457eb75252346257bbdc79fe2",
+      "size": 228717,
+      "width": 1309,
+      "height": 1853,
+      "alt": "Тест по БЕЛ, 7. клас, областен кръг, 12.03.2011 г., с. 1 от PDF. Официален ключ, отговори и точки за задачи 1–37. За задача 5 е даден пример. При задачи 25–28 точките са означени с „1/2“.",
+      "usage": "published"
+    },
+    {
+      "id": "ntbel-2011-reg-7-key-p2.png",
+      "path": "assets/NTBEL/2011/ntbel-2011-reg-7-key-p2.png",
+      "sha256": "d9f4ce66b53b0513130929dfe11192708472fa0343af67f5967899749070c880",
+      "size": 68611,
+      "width": 1309,
+      "height": 1853,
+      "alt": "Тест по БЕЛ, 7. клас, областен кръг, 12.03.2011 г., с. 2 от PDF. Официален ключ, отговори и точки за задачи 38–60. При задача 52 точките са означени с „1/2“.",
+      "usage": "published"
+    },
+    {
+      "id": "obel-2010-reg-5-passage-p2.png",
+      "path": "assets/OBEL/2010/obel-2010-reg-5-passage-p2.png",
+      "sha256": "b162a397f92432420dd5c2763dc0165e28fde60b65f2f09562584021e83967fd",
+      "size": 282364,
+      "width": 1190,
+      "height": 1684,
+      "alt": "Разказът „Урок“ и речникови пояснения. Областен кръг на олимпиадата по БЕЛ, 5. клас, 2010 г., с. 2 от PDF.",
+      "usage": "published"
+    },
+    {
+      "id": "obel-2010-reg-5-passage-p3.png",
+      "path": "assets/OBEL/2010/obel-2010-reg-5-passage-p3.png",
+      "sha256": "b80695cbb72b3642eeb4e172ea39b3b9d5cf796849e29e93d4d4d224107362aa",
+      "size": 317026,
+      "width": 1190,
+      "height": 1684,
+      "alt": "Разказът „Урок“ и речникови пояснения. Областен кръг на олимпиадата по БЕЛ, 5. клас, 2010 г., с. 3 от PDF.",
+      "usage": "published"
+    },
+    {
+      "id": "obel-2010-reg-5-passage-p4.png",
+      "path": "assets/OBEL/2010/obel-2010-reg-5-passage-p4.png",
+      "sha256": "f0a6a9f70da1cb95c7434aabb110bc5d043590df8b9f0bc149f326a953df0219",
+      "size": 147434,
+      "width": 1190,
+      "height": 1684,
+      "alt": "Разказът „Урок“ и речникови пояснения. Областен кръг на олимпиадата по БЕЛ, 5. клас, 2010 г., с. 4 от PDF.",
+      "usage": "published"
+    },
+    {
+      "id": "obel-2010-reg-5-topic-p1.png",
+      "path": "assets/OBEL/2010/obel-2010-reg-5-topic-p1.png",
+      "sha256": "44534c9787d854c582c9c989d757ec9058de936c409a579c3f84a2b1e10b792b",
+      "size": 19861,
+      "width": 711,
+      "height": 181,
+      "alt": "Темата на преразказа и указанията за работа. Областен кръг на олимпиадата по БЕЛ, 5. клас, 2010 г., с. 1 от PDF.",
+      "usage": "published"
+    },
+    {
+      "id": "obel-2010-reg-6-passage-p5.png",
+      "path": "assets/OBEL/2010/obel-2010-reg-6-passage-p5.png",
+      "sha256": "1baa6035f6e2301ca7697ad75f0b62e2c89aba7e0eaaa1479093a0c10384e0bd",
+      "size": 330576,
+      "width": 1190,
+      "height": 1684,
+      "alt": "Разказът „Мостът“. Областен кръг на олимпиадата по БЕЛ, 6. клас, 2010 г., с. 5 от PDF.",
+      "usage": "published"
+    },
+    {
+      "id": "obel-2010-reg-6-passage-p6.png",
+      "path": "assets/OBEL/2010/obel-2010-reg-6-passage-p6.png",
+      "sha256": "6b302a99b9c8bfa59a0fc70e5461909d333faa65e655e31d1fbaeed76a7d6bd3",
+      "size": 136356,
+      "width": 1190,
+      "height": 1684,
+      "alt": "Разказът „Мостът“. Областен кръг на олимпиадата по БЕЛ, 6. клас, 2010 г., с. 6 от PDF.",
+      "usage": "published"
+    },
+    {
+      "id": "obel-2010-reg-6-topic-p1.png",
+      "path": "assets/OBEL/2010/obel-2010-reg-6-topic-p1.png",
+      "sha256": "2857c47b3396ecbbfa6c20e837d5eca6bce13160608035837f6fd234a348f135",
+      "size": 28326,
+      "width": 672,
+      "height": 181,
+      "alt": "Темата на преразказа и указанията за работа. Областен кръг на олимпиадата по БЕЛ, 6. клас, 2010 г., с. 1 от PDF.",
+      "usage": "published"
+    },
+    {
+      "id": "obel-2010-reg-7-topic-p1.png",
+      "path": "assets/OBEL/2010/obel-2010-reg-7-topic-p1.png",
+      "sha256": "d28d44273b71f4cd249339fe24118107614dd641f72743e7771e4fbbcdae564e",
+      "size": 49026,
+      "width": 711,
+      "height": 466,
+      "alt": "Литературна тема с посочения вид на писмената работа. Областен кръг на олимпиадата по БЕЛ, 7. клас, 2010 г., с. 1 от PDF.",
+      "usage": "published"
+    },
+    {
+      "id": "obel-2010-reg-8-topic-p1.png",
+      "path": "assets/OBEL/2010/obel-2010-reg-8-topic-p1.png",
+      "sha256": "723c97f6ea86050b3ac0ece7242490895ae58171285340383c225da1a11a1962",
+      "size": 80998,
+      "width": 672,
+      "height": 466,
+      "alt": "Двете теми за интерпретативно съчинение и есе. Областен кръг на олимпиадата по БЕЛ, 8. клас, 2010 г., с. 1 от PDF.",
+      "usage": "published"
+    },
+    {
+      "id": "obel-2010-reg-9-topic-p1.png",
+      "path": "assets/OBEL/2010/obel-2010-reg-9-topic-p1.png",
+      "sha256": "05fe2b920c24d46ec7dafa8cb0fdc48ca03e577a8b94d5949dff7a2f5cd55276",
+      "size": 35322,
+      "width": 711,
+      "height": 259,
+      "alt": "Литературна тема с посочения вид на писмената работа. Областен кръг на олимпиадата по БЕЛ, 9. клас, 2010 г., с. 1 от PDF.",
+      "usage": "published"
+    },
+    {
+      "id": "obel-2010-reg-10-topic-p1.png",
+      "path": "assets/OBEL/2010/obel-2010-reg-10-topic-p1.png",
+      "sha256": "724f38ea8c9b6e60dfb0ebc26087a42b5351b7c9b3eeee79da4c99728df856e9",
+      "size": 47629,
+      "width": 672,
+      "height": 259,
+      "alt": "Литературна тема с посочения вид на писмената работа. Областен кръг на олимпиадата по БЕЛ, 10. клас, 2010 г., с. 1 от PDF.",
+      "usage": "published"
+    },
+    {
+      "id": "obel-2010-reg-11-topic-p1.png",
+      "path": "assets/OBEL/2010/obel-2010-reg-11-topic-p1.png",
+      "sha256": "abc2e90f3e95f6dbe690eed55e974e70a5932d6d7e0d3e40a8760a0b6185b45e",
+      "size": 60633,
+      "width": 711,
+      "height": 425,
+      "alt": "Двете теми за интерпретативно съчинение и есе. Областен кръг на олимпиадата по БЕЛ, 11. клас, 2010 г., с. 1 от PDF.",
+      "usage": "published"
+    },
+    {
+      "id": "obel-2010-reg-12-topic-p1.png",
+      "path": "assets/OBEL/2010/obel-2010-reg-12-topic-p1.png",
+      "sha256": "85151e570d0d7e429c0b412307ee8df8de1e6c64deb253e22d05bc240e35943f",
+      "size": 68653,
+      "width": 672,
+      "height": 425,
+      "alt": "Двете теми за интерпретативно съчинение и есе. Областен кръг на олимпиадата по БЕЛ, 12. клас, 2010 г., с. 1 от PDF.",
+      "usage": "published"
+    },
+    {
+      "id": "obel-2011-reg-5-passage-p1.png",
+      "path": "assets/OBEL/2011/obel-2011-reg-5-passage-p1.png",
+      "sha256": "931409ea13cc12ca15012198a35ce69891a00a20058b6ef25c6ccc96b31cba4a",
+      "size": 257647,
+      "width": 1191,
+      "height": 1684,
+      "alt": "Откъс от „Рибарят и неговата душа“. Областен кръг на олимпиадата по БЕЛ, 5. клас, 2011 г., с. 1 от PDF.",
+      "usage": "published"
+    },
+    {
+      "id": "obel-2011-reg-5-topic-p1.png",
+      "path": "assets/OBEL/2011/obel-2011-reg-5-topic-p1.png",
+      "sha256": "596e65a3a8a4d2b257a7ece9d41ed30d2187f15bd3b7c75cebd9fe1468c021bd",
+      "size": 27142,
+      "width": 1617,
+      "height": 136,
+      "alt": "Темата на преразказа и указанията за работа. Областен кръг на олимпиадата по БЕЛ, 5. клас, 2011 г., с. 1 от PDF.",
+      "usage": "published"
+    },
+    {
+      "id": "obel-2011-reg-6-passage-p1.png",
+      "path": "assets/OBEL/2011/obel-2011-reg-6-passage-p1.png",
+      "sha256": "93691fc40c0f574dca366a2b9042cf2d4c339cbf8929ab2952252ea72e56e0b6",
+      "size": 386516,
+      "width": 1684,
+      "height": 1191,
+      "alt": "„Снежната топка“ из „Сърце“. Областен кръг на олимпиадата по БЕЛ, 6. клас, 2011 г., с. 1 от PDF.",
+      "usage": "published"
+    },
+    {
+      "id": "obel-2011-reg-6-topic-p1.png",
+      "path": "assets/OBEL/2011/obel-2011-reg-6-topic-p1.png",
+      "sha256": "b5bb439e051f9635a11889b398255917a2aceb8449cae8c58b67eedddd53c38f",
+      "size": 36184,
+      "width": 1617,
+      "height": 187,
+      "alt": "Темата на преразказа и указанията за работа. Областен кръг на олимпиадата по БЕЛ, 6. клас, 2011 г., с. 1 от PDF.",
+      "usage": "published"
+    },
+    {
+      "id": "obel-2011-reg-7-topic-p1.png",
+      "path": "assets/OBEL/2011/obel-2011-reg-7-topic-p1.png",
+      "sha256": "df245b176a6b7066ef8b5de2aa334f96d669f30f1fbd366b8d2c6c4f3b17fe9b",
+      "size": 41635,
+      "width": 1617,
+      "height": 186,
+      "alt": "Литературна тема с посочения вид на писмената работа. Областен кръг на олимпиадата по БЕЛ, 7. клас, 2011 г., с. 1 от PDF.",
+      "usage": "published"
+    },
+    {
+      "id": "obel-2011-reg-8-topic-p1.png",
+      "path": "assets/OBEL/2011/obel-2011-reg-8-topic-p1.png",
+      "sha256": "d13f23e6ab4b48e06c07a6c6e09eb1417c56cfd48b311bc373775261df4d67a0",
+      "size": 73254,
+      "width": 1617,
+      "height": 351,
+      "alt": "Двете теми за интерпретативно съчинение и есе. Областен кръг на олимпиадата по БЕЛ, 8. клас, 2011 г., с. 1 от PDF.",
+      "usage": "published"
+    },
+    {
+      "id": "obel-2011-reg-9-topic-p1.png",
+      "path": "assets/OBEL/2011/obel-2011-reg-9-topic-p1.png",
+      "sha256": "529df61cfc205956daba67463038e0e6b00dbddc49a49bdf842dccc5a1baa362",
+      "size": 47524,
+      "width": 1617,
+      "height": 269,
+      "alt": "Двете теми за интерпретативно съчинение и есе. Областен кръг на олимпиадата по БЕЛ, 9. клас, 2011 г., с. 1 от PDF.",
+      "usage": "published"
+    },
+    {
+      "id": "obel-2011-reg-10-topic-p1.png",
+      "path": "assets/OBEL/2011/obel-2011-reg-10-topic-p1.png",
+      "sha256": "9e48fb734eded6d832cee1c236bb88acc3315e8dcdb3589034693d81d0989aca",
+      "size": 62022,
+      "width": 1617,
+      "height": 310,
+      "alt": "Двете теми за интерпретативно съчинение и есе. Областен кръг на олимпиадата по БЕЛ, 10. клас, 2011 г., с. 1 от PDF.",
+      "usage": "published"
+    },
+    {
+      "id": "obel-2011-reg-11-topic-p1.png",
+      "path": "assets/OBEL/2011/obel-2011-reg-11-topic-p1.png",
+      "sha256": "0e5338da39bdb5d72da5e240101a871280c939ec5eec15fcb760c1660ffa4a4e",
+      "size": 59013,
+      "width": 1617,
+      "height": 269,
+      "alt": "Двете теми за интерпретативно съчинение и есе. Областен кръг на олимпиадата по БЕЛ, 11. клас, 2011 г., с. 1 от PDF.",
+      "usage": "published"
+    },
+    {
+      "id": "obel-2011-reg-12-topic-p1.png",
+      "path": "assets/OBEL/2011/obel-2011-reg-12-topic-p1.png",
+      "sha256": "fd5bd7d7cbdf397f5331456a5e05e9ecb58c0e58f45949404476d2d575987dc3",
+      "size": 63296,
+      "width": 1617,
+      "height": 352,
+      "alt": "Двете теми за интерпретативно съчинение и есе. Областен кръг на олимпиадата по БЕЛ, 12. клас, 2011 г., с. 1 от PDF.",
+      "usage": "published"
+    },
+    {
+      "id": "obel-2012-reg-5-passage-p2.png",
+      "path": "assets/OBEL/2012/obel-2012-reg-5-passage-p2.png",
+      "sha256": "09f7d0409e6724e2c0b102dcb8053efef734962444f16089428cd74d9ec6af28",
+      "size": 497389,
+      "width": 1684,
+      "height": 1190,
+      "alt": "Разказът „Болният лебед“ и указанието за преразказ. Областен кръг на олимпиадата по БЕЛ, 5. клас, 2012 г., с. 2 от PDF.",
+      "usage": "published"
+    },
+    {
+      "id": "obel-2012-reg-5-topic-p1.png",
+      "path": "assets/OBEL/2012/obel-2012-reg-5-topic-p1.png",
+      "sha256": "fe4285670052f817c5eae8f093af3672acfe4350b1910468ffce9af56f83ee6f",
+      "size": 32107,
+      "width": 1617,
+      "height": 186,
+      "alt": "Темата на преразказа и указанията за работа. Областен кръг на олимпиадата по БЕЛ, 5. клас, 2012 г., с. 1 от PDF.",
+      "usage": "published"
+    },
+    {
+      "id": "obel-2012-reg-7-test-p3.png",
+      "path": "assets/OBEL/2012/obel-2012-reg-7-test-p3.png",
+      "sha256": "7f1e8bdf473251e60af4ed8c8c807edd30176dd3c81c0a2ea56e47d419122931",
+      "size": 239687,
+      "width": 1190,
+      "height": 1684,
+      "alt": "Указания за теста и отговора на литературен въпрос. Областен кръг на олимпиадата по БЕЛ, 7. клас, 2012 г., с. 3 от PDF.",
+      "usage": "published"
+    },
+    {
+      "id": "obel-2012-reg-7-test-p4.png",
+      "path": "assets/OBEL/2012/obel-2012-reg-7-test-p4.png",
+      "sha256": "d84f3d8d7e4b3adc3b314e8c47c4b6305767f8cd92e6613c2acc4135c2b55b73",
+      "size": 421436,
+      "width": 1190,
+      "height": 1684,
+      "alt": "Текст и таблица за водата с началото на задача №1. Областен кръг на олимпиадата по БЕЛ, 7. клас, 2012 г., с. 4 от PDF.",
+      "usage": "published"
+    },
+    {
+      "id": "obel-2012-reg-7-topic-p1.png",
+      "path": "assets/OBEL/2012/obel-2012-reg-7-topic-p1.png",
+      "sha256": "e4a7e0537d1dcbeda097b1d96c0c06385d35c7efc7eed349c7a521489b2ac6d2",
+      "size": 30927,
+      "width": 1617,
+      "height": 227,
+      "alt": "Указание към теста и темата за отговор на литературен въпрос. Областен кръг на олимпиадата по БЕЛ, 7. клас, 2012 г., с. 1 от PDF.",
+      "usage": "published"
+    },
+    {
+      "id": "obel-2012-reg-7-key-p10.png",
+      "path": "assets/OBEL/2012/obel-2012-reg-7-key-p10.png",
+      "sha256": "c3a05478c618635395f5a7a38241329a95f8dc4515cd63d2523ca7aa1f02855c",
+      "size": 169994,
+      "width": 1190,
+      "height": 1684,
+      "alt": "Ключ и точки за №1–20. Поправките в текста на №20 са отбелязани в червено. Областен кръг на олимпиадата по БЕЛ, 7. клас, 2012 г., с. 10 от PDF.",
+      "usage": "published"
+    },
+    {
+      "id": "obel-2012-reg-7-test-p5.png",
+      "path": "assets/OBEL/2012/obel-2012-reg-7-test-p5.png",
+      "sha256": "13d1db8dac8be307b55dc877807511a5098bfa19218a0e286ee94c1b969a8e3d",
+      "size": 313770,
+      "width": 1190,
+      "height": 1684,
+      "alt": "Продължение на №1 и задачи №2–8. Областен кръг на олимпиадата по БЕЛ, 7. клас, 2012 г., с. 5 от PDF.",
+      "usage": "published"
+    },
+    {
+      "id": "obel-2012-reg-7-test-p6.png",
+      "path": "assets/OBEL/2012/obel-2012-reg-7-test-p6.png",
+      "sha256": "c5a223d00cce79a131a4bec2f899a4c7f8c3c54209e84e59e0c5ace86eee16f1",
+      "size": 382617,
+      "width": 1190,
+      "height": 1684,
+      "alt": "Задачи №9–15 за езикови особености и пунктуация. Областен кръг на олимпиадата по БЕЛ, 7. клас, 2012 г., с. 6 от PDF.",
+      "usage": "published"
+    },
+    {
+      "id": "obel-2012-reg-7-test-p7.png",
+      "path": "assets/OBEL/2012/obel-2012-reg-7-test-p7.png",
+      "sha256": "852952fea824c03f0048a16f82e8db57cade336c4eaef6d9a6a736f5074852a7",
+      "size": 281197,
+      "width": 1190,
+      "height": 1684,
+      "alt": "Задачи №16–21 и начало на №22. В №16 са подчертани „е годна“. В №21 се попълва таблица за авторите и жанровете. Областен кръг на олимпиадата по БЕЛ, 7. клас, 2012 г., с. 7 от PDF.",
+      "usage": "published"
+    },
+    {
+      "id": "obel-2012-reg-7-key-p11.png",
+      "path": "assets/OBEL/2012/obel-2012-reg-7-key-p11.png",
+      "sha256": "fb53c73fa61620d72df342ac8264558315327b936d5ffd1bfdad36c663e97343",
+      "size": 76860,
+      "width": 1190,
+      "height": 1684,
+      "alt": "Ключ и точки за №21–30, включително отговорите по подточки и общият брой точки. Областен кръг на олимпиадата по БЕЛ, 7. клас, 2012 г., с. 11 от PDF.",
+      "usage": "published"
+    },
+    {
+      "id": "obel-2012-reg-7-test-p8.png",
+      "path": "assets/OBEL/2012/obel-2012-reg-7-test-p8.png",
+      "sha256": "70a69b6a1c5a65f32ebef288504d12bb0021e69c3dfb0d63f38be93c66c5e840",
+      "size": 276662,
+      "width": 1190,
+      "height": 1684,
+      "alt": "Продължение на съпоставянето на откъси със заглавия в №22 и задачи №23–25. Областен кръг на олимпиадата по БЕЛ, 7. клас, 2012 г., с. 8 от PDF.",
+      "usage": "published"
+    },
+    {
+      "id": "obel-2012-reg-7-test-p9.png",
+      "path": "assets/OBEL/2012/obel-2012-reg-7-test-p9.png",
+      "sha256": "b22e18c5b5e585ba3f8469844ce1b33f3ccf870492748ea6a075fa3c42337dd1",
+      "size": 257178,
+      "width": 1190,
+      "height": 1684,
+      "alt": "Задачи №26–30 и въпросът за Македонски. В №27 са подчертани „бащино ми огнище“, „Върхът“ и „златното поле“. Областен кръг на олимпиадата по БЕЛ, 7. клас, 2012 г., с. 9 от PDF.",
+      "usage": "published"
+    },
+    {
+      "id": "obel-2012-reg-8-topic-p1.png",
+      "path": "assets/OBEL/2012/obel-2012-reg-8-topic-p1.png",
+      "sha256": "973893c8091fee766bbed3ac9dda8ab96dd636412422f3a2ee473c92d812307e",
+      "size": 41441,
+      "width": 1617,
+      "height": 228,
+      "alt": "Литературна тема с посочения вид на писмената работа. Областен кръг на олимпиадата по БЕЛ, 8. клас, 2012 г., с. 1 от PDF.",
+      "usage": "published"
+    },
+    {
+      "id": "obel-2012-reg-9-topic-p1.png",
+      "path": "assets/OBEL/2012/obel-2012-reg-9-topic-p1.png",
+      "sha256": "9ecad5f3661fb85d1e51956610192ada6e20d738fc0040f579b71587ea61b5cf",
+      "size": 32895,
+      "width": 1617,
+      "height": 186,
+      "alt": "Литературна тема с посочения вид на писмената работа. Областен кръг на олимпиадата по БЕЛ, 9. клас, 2012 г., с. 1 от PDF.",
+      "usage": "published"
+    },
+    {
+      "id": "obel-2012-reg-10-topic-p1.png",
+      "path": "assets/OBEL/2012/obel-2012-reg-10-topic-p1.png",
+      "sha256": "238da87746d0176ba20bbd3b56cc43e260abb402969cea025b7e3f3436b567d9",
+      "size": 35184,
+      "width": 1617,
+      "height": 186,
+      "alt": "Литературна тема с посочения вид на писмената работа. Областен кръг на олимпиадата по БЕЛ, 10. клас, 2012 г., с. 1 от PDF.",
+      "usage": "published"
+    },
+    {
+      "id": "obel-2012-reg-11-topic-p1.png",
+      "path": "assets/OBEL/2012/obel-2012-reg-11-topic-p1.png",
+      "sha256": "f77eff3cb976d11986a85651984414e9b1541caddd2b26d1c33aea37f376117a",
+      "size": 31482,
+      "width": 1617,
+      "height": 145,
+      "alt": "Литературна тема с посочения вид на писмената работа. Областен кръг на олимпиадата по БЕЛ, 11. клас, 2012 г., с. 1 от PDF.",
+      "usage": "published"
+    },
+    {
+      "id": "obel-2012-reg-12-topic-p1.png",
+      "path": "assets/OBEL/2012/obel-2012-reg-12-topic-p1.png",
+      "sha256": "6d95bb8ef72c03cb5787c354d50f8293c01066a3e8bdcb4609da05289e3da895",
+      "size": 31261,
+      "width": 1617,
+      "height": 145,
+      "alt": "Литературна тема с посочения вид на писмената работа. Областен кръг на олимпиадата по БЕЛ, 12. клас, 2012 г., с. 1 от PDF.",
+      "usage": "published"
+    },
+    {
+      "id": "obel-2013-reg-5-passage-p1.png",
+      "path": "assets/OBEL/2013/obel-2013-reg-5-passage-p1.png",
+      "sha256": "31d266d8fcb34c2961b3e61fa095cafa69bdadf1c1b9c2785fa7f0eda94ebf1d",
+      "size": 431710,
+      "width": 1684,
+      "height": 1190,
+      "alt": "Разказът „Коледен дух“. Областен кръг на олимпиадата по БЕЛ, 5. клас, 2013 г., с. 1 от PDF.",
+      "usage": "published"
+    },
+    {
+      "id": "obel-2013-reg-5-passage-p2.png",
+      "path": "assets/OBEL/2013/obel-2013-reg-5-passage-p2.png",
+      "sha256": "c576d8502c711435175d9e83a06ea28627bacd1e0d4d02f86e3ba0654f1a3d89",
+      "size": 175730,
+      "width": 1684,
+      "height": 1190,
+      "alt": "Разказът „Коледен дух“. Областен кръг на олимпиадата по БЕЛ, 5. клас, 2013 г., с. 2 от PDF.",
+      "usage": "published"
+    },
+    {
+      "id": "obel-2013-reg-5-topic-p1.png",
+      "path": "assets/OBEL/2013/obel-2013-reg-5-topic-p1.png",
+      "sha256": "aabaa66fa661a1c9af7efabad4046c6f814690f9dbb12b8007ec0d90555e8c19",
+      "size": 33122,
+      "width": 1617,
+      "height": 145,
+      "alt": "Темата на преразказа и указанията за работа. Областен кръг на олимпиадата по БЕЛ, 5. клас, 2013 г., с. 1 от PDF.",
+      "usage": "published"
+    },
+    {
+      "id": "obel-2013-reg-7-test-p1.png",
+      "path": "assets/OBEL/2013/obel-2013-reg-7-test-p1.png",
+      "sha256": "64926d63327a77a0f6375e968e629944a08a1d741f7b01353e1838843c0e47f6",
+      "size": 287430,
+      "width": 1190,
+      "height": 1684,
+      "alt": "Указания за теста и отговора на литературен въпрос. Областен кръг на олимпиадата по БЕЛ, 7. клас, 2013 г., с. 1 от PDF.",
+      "usage": "published"
+    },
+    {
+      "id": "obel-2013-reg-7-test-p2.png",
+      "path": "assets/OBEL/2013/obel-2013-reg-7-test-p2.png",
+      "sha256": "f1286ded6f998396767892bc370a124d2e7f5ae2bdaa16e609916f47c2ff48a6",
+      "size": 332199,
+      "width": 1190,
+      "height": 1684,
+      "alt": "Въпроси №1–5 с избираем отговор. Областен кръг на олимпиадата по БЕЛ, 7. клас, 2013 г., с. 2 от PDF.",
+      "usage": "published"
+    },
+    {
+      "id": "obel-2013-reg-7-test-p6.png",
+      "path": "assets/OBEL/2013/obel-2013-reg-7-test-p6.png",
+      "sha256": "03b5d5b5dd319381cd91ed480afd9e95fdeaad7cf4e9645a184631ff71d22762",
+      "size": 207630,
+      "width": 1190,
+      "height": 1684,
+      "alt": "Задачи №16–21 по текста и таблицата за най-ниските точки в света. Областен кръг на олимпиадата по БЕЛ, 7. клас, 2013 г., с. 6 от PDF.",
+      "usage": "published"
+    },
+    {
+      "id": "obel-2013-reg-7-test-p4.png",
+      "path": "assets/OBEL/2013/obel-2013-reg-7-test-p4.png",
+      "sha256": "3ed399bc3e78414b5b0eaebd308b9d6a3592ab9f67edbb99b78e4207bc43a7aa",
+      "size": 339608,
+      "width": 1190,
+      "height": 1684,
+      "alt": "Задачи №11 и №12 и текстът за Мъртво море. Областен кръг на олимпиадата по БЕЛ, 7. клас, 2013 г., с. 4 от PDF.",
+      "usage": "published"
+    },
+    {
+      "id": "obel-2013-reg-7-test-p5.png",
+      "path": "assets/OBEL/2013/obel-2013-reg-7-test-p5.png",
+      "sha256": "889ed4b6ec706f9dc410c0300ec11f9d9be0bda4a67f369d9d9cba516c0118cd",
+      "size": 297964,
+      "width": 1190,
+      "height": 1684,
+      "alt": "Таблица за най-ниските точки в света и задачи №13–15. Областен кръг на олимпиадата по БЕЛ, 7. клас, 2013 г., с. 5 от PDF.",
+      "usage": "published"
+    },
+    {
+      "id": "obel-2013-reg-7-topic-p1.png",
+      "path": "assets/OBEL/2013/obel-2013-reg-7-topic-p1.png",
+      "sha256": "a551c537981933359eda938c80db39a91586a93b92d6edefd22e109a4a70bbf3",
+      "size": 27710,
+      "width": 1617,
+      "height": 145,
+      "alt": "Указание към теста и темата за отговор на литературен въпрос. Областен кръг на олимпиадата по БЕЛ, 7. клас, 2013 г., с. 1 от PDF.",
+      "usage": "published"
+    },
+    {
+      "id": "obel-2013-reg-7-key-p1.png",
+      "path": "assets/OBEL/2013/obel-2013-reg-7-key-p1.png",
+      "sha256": "b6f4e5f1c58f1b4324651a1dfcb3fdf1f38ee4516a03c3a3e995ed10d8103a4d",
+      "size": 123637,
+      "width": 1190,
+      "height": 1684,
+      "alt": "Ключ и точки за №1–24, включително примерни отговори за №23 и №24. Областен кръг на олимпиадата по БЕЛ, 7. клас, 2013 г., с. 1 от PDF.",
+      "usage": "published"
+    },
+    {
+      "id": "obel-2013-reg-7-test-p3.png",
+      "path": "assets/OBEL/2013/obel-2013-reg-7-test-p3.png",
+      "sha256": "247b0363b472ebbcf9c2bdc61606bac9b6b69892218ccbd2bae18256403e12de",
+      "size": 288975,
+      "width": 1190,
+      "height": 1684,
+      "alt": "Въпроси №6–10 за думи и литературни произведения. Областен кръг на олимпиадата по БЕЛ, 7. клас, 2013 г., с. 3 от PDF.",
+      "usage": "published"
+    },
+    {
+      "id": "obel-2013-reg-7-test-p7.png",
+      "path": "assets/OBEL/2013/obel-2013-reg-7-test-p7.png",
+      "sha256": "67202c52802ea8ec7f63c80cad70fd3a6498df356ccb2175cb31c36c0db59f36",
+      "size": 205338,
+      "width": 1190,
+      "height": 1684,
+      "alt": "Задачи №22–26. В №23 е подчертан изразът „Пет пари не даваше“. В №25 се подчертават глаголи. Областен кръг на олимпиадата по БЕЛ, 7. клас, 2013 г., с. 7 от PDF.",
+      "usage": "published"
+    },
+    {
+      "id": "obel-2013-reg-7-key-p2.png",
+      "path": "assets/OBEL/2013/obel-2013-reg-7-key-p2.png",
+      "sha256": "e5ee1d2185218a7144c4d4fd3ba8d690382d54a3b33d879242925f2e47730c65",
+      "size": 134873,
+      "width": 1190,
+      "height": 1684,
+      "alt": "Ключ и точки за №25–30. Поправките в текста на №26 са отбелязани в червено. Областен кръг на олимпиадата по БЕЛ, 7. клас, 2013 г., с. 2 от PDF.",
+      "usage": "published"
+    },
+    {
+      "id": "obel-2013-reg-7-test-p8.png",
+      "path": "assets/OBEL/2013/obel-2013-reg-7-test-p8.png",
+      "sha256": "fc362c9127ae4287f1cf8009736cb24dc4e3695092a55b641c89a172deb7d3ea",
+      "size": 195456,
+      "width": 1190,
+      "height": 1684,
+      "alt": "Място за отговор на №26, задачи №27–30 и въпрос за родното в „Немили-недраги“. Областен кръг на олимпиадата по БЕЛ, 7. клас, 2013 г., с. 8 от PDF.",
+      "usage": "published"
+    },
+    {
+      "id": "obel-2013-reg-8-topic-p1.png",
+      "path": "assets/OBEL/2013/obel-2013-reg-8-topic-p1.png",
+      "sha256": "76ed79711e10584d371cf3aa828c066cf288f241636008bb55e2603ddcb23526",
+      "size": 43141,
+      "width": 1617,
+      "height": 186,
+      "alt": "Литературна тема с посочения вид на писмената работа. Областен кръг на олимпиадата по БЕЛ, 8. клас, 2013 г., с. 1 от PDF.",
+      "usage": "published"
+    },
+    {
+      "id": "obel-2013-reg-9-topic-p1.png",
+      "path": "assets/OBEL/2013/obel-2013-reg-9-topic-p1.png",
+      "sha256": "ce5c66f6728f5ec61b02b8d2f0d1fa9a8060f0130a14b4780a5f3b4e28e0ebcf",
+      "size": 35514,
+      "width": 1617,
+      "height": 227,
+      "alt": "Двете теми за интерпретативно съчинение и есе. Областен кръг на олимпиадата по БЕЛ, 9. клас, 2013 г., с. 1 от PDF.",
+      "usage": "published"
+    },
+    {
+      "id": "obel-2013-reg-10-topic-p1.png",
+      "path": "assets/OBEL/2013/obel-2013-reg-10-topic-p1.png",
+      "sha256": "334ed0b5288356044c1b51cb2fe188050e0e2f79deeb5f22e2829863e4b251c7",
+      "size": 35472,
+      "width": 1617,
+      "height": 227,
+      "alt": "Двете теми за интерпретативно съчинение и есе. Областен кръг на олимпиадата по БЕЛ, 10. клас, 2013 г., с. 1 от PDF.",
+      "usage": "published"
+    },
+    {
+      "id": "obel-2013-reg-11-topic-p1.png",
+      "path": "assets/OBEL/2013/obel-2013-reg-11-topic-p1.png",
+      "sha256": "ed5b7c8c98eaa98cb87ced5e068d1964002218328fcee08a6221ff7bccd5ea20",
+      "size": 43500,
+      "width": 1617,
+      "height": 185,
+      "alt": "Литературна тема с посочения вид на писмената работа. Областен кръг на олимпиадата по БЕЛ, 11. клас, 2013 г., с. 1 от PDF.",
+      "usage": "published"
+    },
+    {
+      "id": "obel-2013-reg-12-topic-p1.png",
+      "path": "assets/OBEL/2013/obel-2013-reg-12-topic-p1.png",
+      "sha256": "c5aabf2f4b2cdc2ecc15b974e8013745822d029598c0b2d177f59b123898fb83",
+      "size": 32234,
+      "width": 1617,
+      "height": 145,
+      "alt": "Литературна тема с посочения вид на писмената работа. Областен кръг на олимпиадата по БЕЛ, 12. клас, 2013 г., с. 1 от PDF.",
+      "usage": "published"
+    },
+    {
+      "id": "obel-2014-reg-5-passage-p1.png",
+      "path": "assets/OBEL/2014/obel-2014-reg-5-passage-p1.png",
+      "sha256": "0294a02edb227cb011158f358928df8e42cd542e7bd1de0df653878f24df559c",
+      "size": 455672,
+      "width": 1684,
+      "height": 1190,
+      "alt": "Разказът „Ако цветовете бяха сиви“. Областен кръг на олимпиадата по БЕЛ, 5. клас, 2014 г., с. 1 от PDF.",
+      "usage": "published"
+    },
+    {
+      "id": "obel-2014-reg-5-topic-p1.png",
+      "path": "assets/OBEL/2014/obel-2014-reg-5-topic-p1.png",
+      "sha256": "9dc6b53349daaa9f51848fd408bd9aade40f505722199164fa9880cf69a664bc",
+      "size": 34601,
+      "width": 1617,
+      "height": 145,
+      "alt": "Темата на преразказа и указанията за работа. Областен кръг на олимпиадата по БЕЛ, 5. клас, 2014 г., с. 1 от PDF.",
+      "usage": "published"
+    },
+    {
+      "id": "obel-2014-reg-7-test-p1.png",
+      "path": "assets/OBEL/2014/obel-2014-reg-7-test-p1.png",
+      "sha256": "e85d92db73d171f129d8a510e144a457465b90e9047d5e45c72a734fd19db1a2",
+      "size": 273915,
+      "width": 1190,
+      "height": 1684,
+      "alt": "Указания за теста и отговора на литературен въпрос. Областен кръг на олимпиадата по БЕЛ, 7. клас, 2014 г., с. 1 от PDF.",
+      "usage": "published"
+    },
+    {
+      "id": "obel-2014-reg-7-test-p2.png",
+      "path": "assets/OBEL/2014/obel-2014-reg-7-test-p2.png",
+      "sha256": "35ae1a472d0cc98bf907dece370f9baae79cd32f973f8056440d8adee63aaff1",
+      "size": 405872,
+      "width": 1190,
+      "height": 1684,
+      "alt": "Задачи №1–6 с избираем отговор. Областен кръг на олимпиадата по БЕЛ, 7. клас, 2014 г., с. 2 от PDF.",
+      "usage": "published"
+    },
+    {
+      "id": "obel-2014-reg-7-test-p5.png",
+      "path": "assets/OBEL/2014/obel-2014-reg-7-test-p5.png",
+      "sha256": "a2f05bcacab2099117bf28bcf0270c6e27b2798e747c8d8df47bb5d07723788a",
+      "size": 271850,
+      "width": 1190,
+      "height": 1684,
+      "alt": "Задачи №14–20 и общото указание за №20 и №21. Областен кръг на олимпиадата по БЕЛ, 7. клас, 2014 г., с. 5 от PDF.",
+      "usage": "published"
+    },
+    {
+      "id": "obel-2014-reg-7-test-p3.png",
+      "path": "assets/OBEL/2014/obel-2014-reg-7-test-p3.png",
+      "sha256": "97490dde3f0980b1ce969f68d998f21d7391cb10adedffce58dd925d2516a0f7",
+      "size": 319348,
+      "width": 1190,
+      "height": 1684,
+      "alt": "Задачи №7–11 и началото на текст 1 с пропуснато числително име. Областен кръг на олимпиадата по БЕЛ, 7. клас, 2014 г., с. 3 от PDF.",
+      "usage": "published"
+    },
+    {
+      "id": "obel-2014-reg-7-test-p4.png",
+      "path": "assets/OBEL/2014/obel-2014-reg-7-test-p4.png",
+      "sha256": "95cd88d47a3e0011491aba0b12c4b0b6c9cc172e94c204eda58eda7a54696d13",
+      "size": 526606,
+      "width": 1190,
+      "height": 1684,
+      "alt": "Продължение на текст 1, текст 2 за българската експедиция и задачи №12–13. Областен кръг на олимпиадата по БЕЛ, 7. клас, 2014 г., с. 4 от PDF.",
+      "usage": "published"
+    },
+    {
+      "id": "obel-2014-reg-7-topic-p1.png",
+      "path": "assets/OBEL/2014/obel-2014-reg-7-topic-p1.png",
+      "sha256": "5ba4eab04c4332537265f16e1437d199aaac46426510053180cc7325f233b1d4",
+      "size": 26220,
+      "width": 1617,
+      "height": 145,
+      "alt": "Указание към теста и темата за отговор на литературен въпрос. Областен кръг на олимпиадата по БЕЛ, 7. клас, 2014 г., с. 1 от PDF.",
+      "usage": "published"
+    },
+    {
+      "id": "obel-2014-reg-7-test-p6.png",
+      "path": "assets/OBEL/2014/obel-2014-reg-7-test-p6.png",
+      "sha256": "12728e3b391acf25fe0ec5ff1df0fd08dc28c8755bb9bdea43f788115b9057d7",
+      "size": 199298,
+      "width": 1190,
+      "height": 1684,
+      "alt": "Задачи №21–26. В №24 е подчертан изразът „зяпаше в устата“. Областен кръг на олимпиадата по БЕЛ, 7. клас, 2014 г., с. 6 от PDF.",
+      "usage": "published"
+    },
+    {
+      "id": "obel-2014-reg-7-test-p7.png",
+      "path": "assets/OBEL/2014/obel-2014-reg-7-test-p7.png",
+      "sha256": "0ad081cf90e72eff0208986466fb35ff7d9ebb87e7f149909b920b63a8918df8",
+      "size": 258897,
+      "width": 1190,
+      "height": 1684,
+      "alt": "Задачи №27–30, включително таблици за имената на герои и заглавията на творби. Областен кръг на олимпиадата по БЕЛ, 7. клас, 2014 г., с. 7 от PDF.",
+      "usage": "published"
+    },
+    {
+      "id": "obel-2014-reg-7-test-p8.png",
+      "path": "assets/OBEL/2014/obel-2014-reg-7-test-p8.png",
+      "sha256": "74688292acd59d937ad30e27825456aa9e70adea995aa21ff41b8dc5db72aec8",
+      "size": 42114,
+      "width": 1190,
+      "height": 1684,
+      "alt": "Въпрос за внушенията на цитат от „Немили-недраги“ на Иван Вазов. Областен кръг на олимпиадата по БЕЛ, 7. клас, 2014 г., с. 8 от PDF.",
+      "usage": "published"
+    },
+    {
+      "id": "obel-2014-reg-8-topic-p1.png",
+      "path": "assets/OBEL/2014/obel-2014-reg-8-topic-p1.png",
+      "sha256": "99edb9667f0d08f64119933f0ad1d782ff33ee6d21c11f8eae7efd05ed61afc7",
+      "size": 41735,
+      "width": 1617,
+      "height": 187,
+      "alt": "Литературна тема с посочения вид на писмената работа. Областен кръг на олимпиадата по БЕЛ, 8. клас, 2014 г., с. 1 от PDF.",
+      "usage": "published"
+    },
+    {
+      "id": "obel-2014-reg-9-topic-p1.png",
+      "path": "assets/OBEL/2014/obel-2014-reg-9-topic-p1.png",
+      "sha256": "e1e0a3b38c1f1da06a8aa8a82d249fea20870b677db489021e8f113643f0b4ac",
+      "size": 39223,
+      "width": 1617,
+      "height": 187,
+      "alt": "Литературна тема с посочения вид на писмената работа. Областен кръг на олимпиадата по БЕЛ, 9. клас, 2014 г., с. 1 от PDF.",
+      "usage": "published"
+    },
+    {
+      "id": "obel-2014-reg-10-topic-p1.png",
+      "path": "assets/OBEL/2014/obel-2014-reg-10-topic-p1.png",
+      "sha256": "d3692b00cef5757b52d5ff7d52b71e32ab8b81cf95403d17cb9d8f9b423295cc",
+      "size": 38160,
+      "width": 1617,
+      "height": 187,
+      "alt": "Литературна тема с посочения вид на писмената работа. Областен кръг на олимпиадата по БЕЛ, 10. клас, 2014 г., с. 1 от PDF.",
+      "usage": "published"
+    },
+    {
+      "id": "obel-2014-reg-11-topic-p1.png",
+      "path": "assets/OBEL/2014/obel-2014-reg-11-topic-p1.png",
+      "sha256": "1ed715e22662d603d2487d794fec29f7f4536f1a5cc902f95d82ecc7dbb8a165",
+      "size": 41761,
+      "width": 1617,
+      "height": 186,
+      "alt": "Литературна тема с посочения вид на писмената работа. Областен кръг на олимпиадата по БЕЛ, 11. клас, 2014 г., с. 1 от PDF.",
+      "usage": "published"
+    },
+    {
+      "id": "obel-2014-reg-12-topic-p1.png",
+      "path": "assets/OBEL/2014/obel-2014-reg-12-topic-p1.png",
+      "sha256": "a198e149fc3fda05ba51d4f1627545d6795c168646d0086cf9fb45d0b38fb586",
+      "size": 52511,
+      "width": 1617,
+      "height": 228,
+      "alt": "Литературна тема с посочения вид на писмената работа. Областен кръг на олимпиадата по БЕЛ, 12. клас, 2014 г., с. 1 от PDF.",
+      "usage": "published"
+    },
+    {
+      "id": "sn-2019-first-5-task-01.png",
+      "path": "assets/SN/2019/sn-2019-first-5-task-01.png",
+      "sha256": "8c9f00606eb08988e5c6f6464c86cddedfddb0bd60de1c8ffa9dde72b02c45ad",
+      "size": 19346,
+      "width": 891,
+      "height": 174,
+      "alt": "Вид на изречението „Я вижте, братя…“. Условие и варианти за избор.",
+      "usage": "published"
+    },
+    {
+      "id": "sn-2019-first-5-task-09.png",
+      "path": "assets/SN/2019/sn-2019-first-5-task-09.png",
+      "sha256": "eb1e457d8074c8ac19963fd19a3ce9dee165169bbc0558dec934047ba7a40397",
+      "size": 20911,
+      "width": 891,
+      "height": 171,
+      "alt": "Глаголно време в изречението за песента. Условие и варианти за избор.",
+      "usage": "published"
+    },
+    {
+      "id": "sn-2019-first-5-task-16.png",
+      "path": "assets/SN/2019/sn-2019-first-5-task-16.png",
+      "sha256": "40b06d102db4bef734db621ae399c4a487ced9d435d7f21ed29e343ba2bf50ab",
+      "size": 27865,
+      "width": 891,
+      "height": 197,
+      "alt": "Съдържание на откъса за Левски. Условие и варианти за избор.",
+      "usage": "published"
+    },
+    {
+      "id": "sn-2019-first-6-task-01.png",
+      "path": "assets/SN/2019/sn-2019-first-6-task-01.png",
+      "sha256": "c0a7a8b9739eddbf0290d1f9c4a4628cc2f5928d83f5825bfe1b74f0e2995b0d",
+      "size": 22751,
+      "width": 891,
+      "height": 197,
+      "alt": "Части на речта в изречението за мъжкия глас. Подчертаване на „се обади“, „потъна“.",
+      "usage": "published"
+    },
+    {
+      "id": "sn-2019-first-6-task-03.png",
+      "path": "assets/SN/2019/sn-2019-first-6-task-03.png",
+      "sha256": "0274b3fe88c0b98d33a558e8a3a0789379a65b38785abd709335ac4e925990c2",
+      "size": 12704,
+      "width": 891,
+      "height": 161,
+      "alt": "Свързване на синоними. Две колони за свързване.",
+      "usage": "published"
+    },
+    {
+      "id": "sn-2019-first-6-task-04.png",
+      "path": "assets/SN/2019/sn-2019-first-6-task-04.png",
+      "sha256": "d312e382d3c959e3757237f4814d741c1fb1169aed5e3b888ef5e1130e978ead",
+      "size": 14811,
+      "width": 891,
+      "height": 145,
+      "alt": "Антоним на подчертаната дума. Подчертаване на „заключи“.",
+      "usage": "published"
+    },
+    {
+      "id": "sn-2019-first-6-task-05.png",
+      "path": "assets/SN/2019/sn-2019-first-6-task-05.png",
+      "sha256": "46a3b2acf623579bd5292ec716378f7f7044cc2b7f974d9d980376c2b3835b40",
+      "size": 20488,
+      "width": 891,
+      "height": 174,
+      "alt": "Морфеми в „подводен“. Условие и варианти за избор.",
+      "usage": "published"
+    },
+    {
+      "id": "sn-2019-first-6-task-06.png",
+      "path": "assets/SN/2019/sn-2019-first-6-task-06.png",
+      "sha256": "cac6bf62877cfe8c3a702d6e0d49974c4aeaef4d9b3ff04a50d3973be061802a",
+      "size": 7829,
+      "width": 891,
+      "height": 116,
+      "alt": "Избор между А и Ъ. Под всяка подчертана буква стои втора възможност за избор.",
+      "usage": "published"
+    },
+    {
+      "id": "sn-2019-first-6-task-07.png",
+      "path": "assets/SN/2019/sn-2019-first-6-task-07.png",
+      "sha256": "7ea34c5dee5e77c352ff7744ec1ff081a2fa28378f74b645362419c426c0a446",
+      "size": 15137,
+      "width": 891,
+      "height": 122,
+      "alt": "Замяна на „себе си“. Подчертаване на „себе си:“, „себе си“.",
+      "usage": "published"
+    },
+    {
+      "id": "sn-2019-first-6-task-08.png",
+      "path": "assets/SN/2019/sn-2019-first-6-task-08.png",
+      "sha256": "9c4ac864803b09968cb1dfede8d6e9b2b7a6a081995570bad47d9cf8790e1408",
+      "size": 22050,
+      "width": 891,
+      "height": 193,
+      "alt": "Замяна на собствените имена с местоимение. Подчертаване на „Атос, Портос и Арамис“.",
+      "usage": "published"
+    },
+    {
+      "id": "sn-2019-first-6-task-10.png",
+      "path": "assets/SN/2019/sn-2019-first-6-task-10.png",
+      "sha256": "f1dc088a08edf333c33b27ac74ee64a4b1b4919d373f24446bb9532f4d099295",
+      "size": 24791,
+      "width": 891,
+      "height": 197,
+      "alt": "Глаголно време в изречението за песента. Условие и варианти за избор.",
+      "usage": "published"
+    },
+    {
+      "id": "sn-2019-first-6-task-11.png",
+      "path": "assets/SN/2019/sn-2019-first-6-task-11.png",
+      "sha256": "07927f459d02413c915d24aa02794a3d61bb31e6fd4e5102aa36f124f334fc6e",
+      "size": 22635,
+      "width": 891,
+      "height": 200,
+      "alt": "Части на речта в изречението за Котарака. Подчертаване на „станал“, „тичал“.",
+      "usage": "published"
+    },
+    {
+      "id": "sn-2019-first-6-task-12.png",
+      "path": "assets/SN/2019/sn-2019-first-6-task-12.png",
+      "sha256": "d1113c52d5e9bf6edb711d21f227bdf34cb605b344ebb3faa7d19c17140e2407",
+      "size": 20114,
+      "width": 891,
+      "height": 197,
+      "alt": "Подлог и сказуемо в изречението за кладенчето. Условие и варианти за избор.",
+      "usage": "published"
+    },
+    {
+      "id": "sn-2019-first-6-task-13.png",
+      "path": "assets/SN/2019/sn-2019-first-6-task-13.png",
+      "sha256": "5da6bbfdab13e3221da63840ceffb6ba38b786bd2add7bedf7cf1fa125cee40a",
+      "size": 15763,
+      "width": 891,
+      "height": 145,
+      "alt": "Брой и местоположение на правописните грешки. Условие и варианти за избор.",
+      "usage": "published"
+    },
+    {
+      "id": "sn-2019-first-6-task-14.png",
+      "path": "assets/SN/2019/sn-2019-first-6-task-14.png",
+      "sha256": "bca79d16a8a09141b633e1e88dacc390f370ccb249569b4942160a32269da099",
+      "size": 12471,
+      "width": 891,
+      "height": 97,
+      "alt": "Определения в изречението за листата. Оформление на условието и мястото за отговор.",
+      "usage": "published"
+    },
+    {
+      "id": "sn-2019-first-6-task-15.png",
+      "path": "assets/SN/2019/sn-2019-first-6-task-15.png",
+      "sha256": "31c6bfd28c191496cde25e830717310ca5fca91ca98900a496c38bebc09d1727",
+      "size": 19620,
+      "width": 891,
+      "height": 183,
+      "alt": "Синтактичен анализ на изречението за лястовичките. Оформление на условието и мястото за отговор.",
+      "usage": "published"
+    },
+    {
+      "id": "sn-2019-first-6-task-17.png",
+      "path": "assets/SN/2019/sn-2019-first-6-task-17.png",
+      "sha256": "ae5015350580ca782c8e9478e370e74584a23d7d2a614587adb1cb06a607b5e7",
+      "size": 23017,
+      "width": 891,
+      "height": 161,
+      "alt": "Творби и техните автори. Две колони за свързване.",
+      "usage": "published"
+    },
+    {
+      "id": "sn-2019-first-6-task-19.png",
+      "path": "assets/SN/2019/sn-2019-first-6-task-19.png",
+      "sha256": "098947fd03b6bb5eb42d9af95375194ffa9c21bee0d3134433a016c51bcaa45c",
+      "size": 22962,
+      "width": 891,
+      "height": 161,
+      "alt": "Творби и техните герои. Две колони за свързване.",
+      "usage": "published"
+    },
+    {
+      "id": "sn-2019-first-7-task-01.png",
+      "path": "assets/SN/2019/sn-2019-first-7-task-01.png",
+      "sha256": "54316207d008c745ec96c1d62e7b159a4e750405e7154a61849bce394575e24a",
+      "size": 20475,
+      "width": 891,
+      "height": 197,
+      "alt": "Вид на подчертаните местоимения. Подчертаване на „Тоз“, „той“.",
+      "usage": "published"
+    },
+    {
+      "id": "sn-2019-first-7-task-03.png",
+      "path": "assets/SN/2019/sn-2019-first-7-task-03.png",
+      "sha256": "5b9ed636cf529f538e517ba358f5dfb6e52d84430a14d0882b1f67c65668e1f8",
+      "size": 15088,
+      "width": 891,
+      "height": 174,
+      "alt": "Местоимения в стиховете за Чавдар войвода. Оформление на условието и мястото за отговор.",
+      "usage": "published"
+    },
+    {
+      "id": "sn-2019-first-7-task-04.png",
+      "path": "assets/SN/2019/sn-2019-first-7-task-04.png",
+      "sha256": "433eeeefa9e38a28e8a74df543761867524c814da948fed27c8ebe1997ee329b",
+      "size": 5649,
+      "width": 891,
+      "height": 122,
+      "alt": "Род и число на местоименията от откъса. Два реда с по две полета за отговор.",
+      "usage": "published"
+    },
+    {
+      "id": "sn-2019-first-7-task-05.png",
+      "path": "assets/SN/2019/sn-2019-first-7-task-05.png",
+      "sha256": "af74a80b66c07f8165f3cacddc96fc14ff2e41205a440e82736bb712e2c5755b",
+      "size": 36369,
+      "width": 891,
+      "height": 197,
+      "alt": "Роля на „което“ в сложното изречение. Условие и варианти за избор.",
+      "usage": "published"
+    },
+    {
+      "id": "sn-2019-first-7-task-07.png",
+      "path": "assets/SN/2019/sn-2019-first-7-task-07.png",
+      "sha256": "834226d8514f7879afa22f3ead6df025f19b2568afff2d3b4fce842a23728a31",
+      "size": 16595,
+      "width": 891,
+      "height": 145,
+      "alt": "Замяна с обобщително местоимение. Оформление на условието и мястото за отговор.",
+      "usage": "published"
+    },
+    {
+      "id": "sn-2019-first-7-task-08.png",
+      "path": "assets/SN/2019/sn-2019-first-7-task-08.png",
+      "sha256": "4042c86254c56c8c27d8fa04097c84b6fc414e21e6b750051f63e137ca8d7b06",
+      "size": 9835,
+      "width": 891,
+      "height": 116,
+      "alt": "Избор между Я и Е. Под всяка подчертана буква стои втора възможност за избор.",
+      "usage": "published"
+    },
+    {
+      "id": "sn-2019-first-7-task-10.png",
+      "path": "assets/SN/2019/sn-2019-first-7-task-10.png",
+      "sha256": "fd8385ab4427d6095063634c7d24d3533335a03cce3c0f5055e5edf83a4f9541",
+      "size": 23861,
+      "width": 891,
+      "height": 197,
+      "alt": "Граматична характеристика на „прелиствайки“. Условие и варианти за избор.",
+      "usage": "published"
+    },
+    {
+      "id": "sn-2019-first-7-task-12.png",
+      "path": "assets/SN/2019/sn-2019-first-7-task-12.png",
+      "sha256": "3a9fce0be25c6ee7d7fc8079bb28627e42d952d1185603dbf4ef623e6c8d83b4",
+      "size": 22838,
+      "width": 891,
+      "height": 174,
+      "alt": "Време на глагола „щях да отида“. Подчертаване на „Щях да отида“.",
+      "usage": "published"
+    },
+    {
+      "id": "sn-2019-first-7-task-13.png",
+      "path": "assets/SN/2019/sn-2019-first-7-task-13.png",
+      "sha256": "01f1f6cd4bc18dd09ae388ee15a98f8754c1b2cb51ddabb0658f4b9b797d512d",
+      "size": 13226,
+      "width": 891,
+      "height": 119,
+      "alt": "Глаголни времена на две сказуеми. Подчертаване на „Изгледах“, „ще“, „гледам“.",
+      "usage": "published"
+    },
+    {
+      "id": "sn-2019-first-7-task-14.png",
+      "path": "assets/SN/2019/sn-2019-first-7-task-14.png",
+      "sha256": "417190326d31d828b91b0b93e866b6a84f60971e850c82e2de365f80fcd85841",
+      "size": 9267,
+      "width": 891,
+      "height": 97,
+      "alt": "Частица в изречението за замъка. Оформление на условието и мястото за отговор.",
+      "usage": "published"
+    },
+    {
+      "id": "sn-2019-first-7-task-18.png",
+      "path": "assets/SN/2019/sn-2019-first-7-task-18.png",
+      "sha256": "7dffefc31906da3f0fe93ae0966b966981345abeaac79b80c022df1c8e0b0159",
+      "size": 23351,
+      "width": 891,
+      "height": 161,
+      "alt": "Автори и литературни произведения. Две колони за свързване.",
+      "usage": "published"
+    },
+    {
+      "id": "sn-2019-first-7-task-20.png",
+      "path": "assets/SN/2019/sn-2019-first-7-task-20.png",
+      "sha256": "aef78715a46bb6e70214975f7eff07b03411fb6befc22992e9e9b217811d26cc",
+      "size": 18098,
+      "width": 891,
+      "height": 161,
+      "alt": "Автори и литературни герои. Две колони за свързване.",
+      "usage": "published"
+    },
+    {
+      "id": "sn-2019-first-8-task-02.png",
+      "path": "assets/SN/2019/sn-2019-first-8-task-02.png",
+      "sha256": "72025f04ff227815f25594d24886adece13c26e81032bef753172adffd6e706b",
+      "size": 16177,
+      "width": 891,
+      "height": 122,
+      "alt": "Дума без грешка в изречението за гробницата. Подчертаване на „Таината“, „раскрита“, „разкопки.““.",
+      "usage": "published"
+    },
+    {
+      "id": "sn-2019-first-8-task-03.png",
+      "path": "assets/SN/2019/sn-2019-first-8-task-03.png",
+      "sha256": "e5aee4423a9013926d24859d9d9ba8c973b779411d547253d9701d712a935411",
+      "size": 16562,
+      "width": 891,
+      "height": 119,
+      "alt": "Правопис на подчертаните думи. Подчертаване на „За вчера“, „в къщи“, „без да“.",
+      "usage": "published"
+    },
+    {
+      "id": "sn-2019-first-8-task-04.png",
+      "path": "assets/SN/2019/sn-2019-first-8-task-04.png",
+      "sha256": "5045b27877deb499ac45b0fa126f3b7b1b1ebb162f2939051491b7cd005830e8",
+      "size": 17869,
+      "width": 891,
+      "height": 222,
+      "alt": "Пропуснати запетаи в сложното изречение. Условие и варианти за избор.",
+      "usage": "published"
+    },
+    {
+      "id": "sn-2019-first-8-task-06.png",
+      "path": "assets/SN/2019/sn-2019-first-8-task-06.png",
+      "sha256": "dc6d6c5332dcc2c0c482736f75c1462b64aa1dc3ed5c63d94d42aff0a90f962f",
+      "size": 9756,
+      "width": 891,
+      "height": 97,
+      "alt": "Наклонение на глагола в изречението за книгата. Оформление на условието и мястото за отговор.",
+      "usage": "published"
+    },
+    {
+      "id": "sn-2019-first-8-task-08.png",
+      "path": "assets/SN/2019/sn-2019-first-8-task-08.png",
+      "sha256": "9747615609c305cbb1fa19f7078d1d1a367831afd1181420a78e4813bc89982b",
+      "size": 14948,
+      "width": 891,
+      "height": 148,
+      "alt": "Наклонение на глагола в учтив въпрос. Условие и варианти за избор.",
+      "usage": "published"
+    },
+    {
+      "id": "sn-2019-first-8-task-11.png",
+      "path": "assets/SN/2019/sn-2019-first-8-task-11.png",
+      "sha256": "f1c6953d81014ccc038cde581476b2085fe2a9d09886ad80c60041b280a54847",
+      "size": 9819,
+      "width": 891,
+      "height": 71,
+      "alt": "Главни части на изречението. Оформление на условието и мястото за отговор.",
+      "usage": "published"
+    },
+    {
+      "id": "sn-2019-first-8-task-12.png",
+      "path": "assets/SN/2019/sn-2019-first-8-task-12.png",
+      "sha256": "74c166cb311df84de2a365a456fb09b1a49552b6eabe03bc4cc3a0e874348878",
+      "size": 22779,
+      "width": 891,
+      "height": 174,
+      "alt": "Синтактична роля на „трябва да стигнем“. Условие и варианти за избор.",
+      "usage": "published"
+    },
+    {
+      "id": "sn-2019-first-8-task-13.png",
+      "path": "assets/SN/2019/sn-2019-first-8-task-13.png",
+      "sha256": "d6891a847f2dffbfab80eea7ecd4343a44170cb4c305f3a523b1256a45aa9147",
+      "size": 9690,
+      "width": 891,
+      "height": 97,
+      "alt": "Дума за основното действие. Оформление на условието и мястото за отговор.",
+      "usage": "published"
+    },
+    {
+      "id": "sn-2019-first-8-task-14.png",
+      "path": "assets/SN/2019/sn-2019-first-8-task-14.png",
+      "sha256": "87555e4b18f5bc6c33c0f2e7af07477b739e1ffcbc91f8157dc78a93624b0cfa",
+      "size": 17078,
+      "width": 891,
+      "height": 122,
+      "alt": "Отделяне на обособената част. Оформление на условието и мястото за отговор.",
+      "usage": "published"
+    },
+    {
+      "id": "sn-2019-first-8-task-15.png",
+      "path": "assets/SN/2019/sn-2019-first-8-task-15.png",
+      "sha256": "1a2236b62b61164f9950cbfb87a68e9bd6fafaf12d09bc442867ca5ced915c73",
+      "size": 23114,
+      "width": 891,
+      "height": 197,
+      "alt": "Вид на изречението за изгрева. Условие и варианти за избор.",
+      "usage": "published"
+    },
+    {
+      "id": "sn-2019-first-8-task-16.png",
+      "path": "assets/SN/2019/sn-2019-first-8-task-16.png",
+      "sha256": "99cc0d87d3dc3cbe206cdcd1a1f1188a6c2ce9e02737683b10358503ec2626bb",
+      "size": 12820,
+      "width": 891,
+      "height": 148,
+      "alt": "Преобразуване на непряка реч в пряка. Оформление на условието и мястото за отговор.",
+      "usage": "published"
+    },
+    {
+      "id": "sn-2019-first-8-task-19.png",
+      "path": "assets/SN/2019/sn-2019-first-8-task-19.png",
+      "sha256": "6f181351452e9a08e76333e652994ae1743999766220a20783f1c9186921dbcf",
+      "size": 15342,
+      "width": 891,
+      "height": 174,
+      "alt": "Писателят с псевдоним Щастливеца. Условие и варианти за избор.",
+      "usage": "published"
+    },
+    {
+      "id": "sn-2019-first-8-task-22.png",
+      "path": "assets/SN/2019/sn-2019-first-8-task-22.png",
+      "sha256": "d678cd301e0d9640f90d02a21c6780ce5c8e0b74cf634d99a88f58cfe9908066",
+      "size": 22303,
+      "width": 891,
+      "height": 161,
+      "alt": "Автори и литературни произведения. Две колони за свързване.",
+      "usage": "published"
+    },
+    {
+      "id": "sn-2019-first-9-task-03.png",
+      "path": "assets/SN/2019/sn-2019-first-9-task-03.png",
+      "sha256": "77eb3879df981e8c3aef7a711d9fc82ada25b2d5d4b6c09619a88653d3c508ce",
+      "size": 17277,
+      "width": 891,
+      "height": 174,
+      "alt": "Синоними на „безхарактерен“. Подчертаване на „безхарактерен“.",
+      "usage": "published"
+    },
+    {
+      "id": "sn-2019-first-9-task-12.png",
+      "path": "assets/SN/2019/sn-2019-first-9-task-12.png",
+      "sha256": "1e365afbfc3b05cb1a635dc1c4d11d1bd9fa12e0f8b11c244918c2a6dd6a4600",
+      "size": 20816,
+      "width": 891,
+      "height": 161,
+      "alt": "Произведения и автори. Две колони за свързване.",
+      "usage": "published"
+    },
+    {
+      "id": "sn-2019-first-9-task-16.png",
+      "path": "assets/SN/2019/sn-2019-first-9-task-16.png",
+      "sha256": "f9c0934e576ab8de02b01fadd9e15362bf8f21026d6dd51530735390fc7efd54",
+      "size": 18954,
+      "width": 891,
+      "height": 161,
+      "alt": "Произведения и герои. Две колони за свързване.",
+      "usage": "published"
+    },
+    {
+      "id": "sn-2019-first-10-task-15.png",
+      "path": "assets/SN/2019/sn-2019-first-10-task-15.png",
+      "sha256": "39856e3fffba7020d7f48d45fd28572dc63c38187f386b988055ea7042da8884",
+      "size": 41151,
+      "width": 891,
+      "height": 242,
+      "alt": "Културно направление по описание. Условие и варианти за избор.",
+      "usage": "published"
+    },
+    {
+      "id": "sn-2019-first-10-task-16.png",
+      "path": "assets/SN/2019/sn-2019-first-10-task-16.png",
+      "sha256": "470a322f9e9683e033dd1faf44f5a259baba729372d39d81c3bfdc2b0d4466d8",
+      "size": 22442,
+      "width": 891,
+      "height": 161,
+      "alt": "Автори и произведения. Две колони за свързване.",
+      "usage": "published"
+    },
+    {
+      "id": "sn-2019-first-10-task-21.png",
+      "path": "assets/SN/2019/sn-2019-first-10-task-21.png",
+      "sha256": "a4a4cdaccce3cf60f91843c676b46c8609c352506456766982ad8a44c1effea3",
+      "size": 21494,
+      "width": 891,
+      "height": 197,
+      "alt": "Литературен похват в „Майце си“. Условие и варианти за избор.",
+      "usage": "published"
+    },
+    {
+      "id": "sn-2019-first-10-task-25.png",
+      "path": "assets/SN/2019/sn-2019-first-10-task-25.png",
+      "sha256": "0fcf2a7c8ecd9c7c1b72386c864f6f9ad8e6c9f7e7bb925be751c3bc2298c395",
+      "size": 29071,
+      "width": 891,
+      "height": 277,
+      "alt": "Разпознаване на Ботево стихотворение по откъс. Условие и варианти за избор.",
+      "usage": "published"
+    },
+    {
+      "id": "sn-2019-first-11-task-15.png",
+      "path": "assets/SN/2019/sn-2019-first-11-task-15.png",
+      "sha256": "9e92fd9f4232551fc2e64d048609d118ec729c82624c9264e8ade3cba4104e26",
+      "size": 20668,
+      "width": 891,
+      "height": 161,
+      "alt": "Произведения и жанрове. Две колони за свързване.",
+      "usage": "published"
+    },
+    {
+      "id": "sn-2019-first-11-task-16.png",
+      "path": "assets/SN/2019/sn-2019-first-11-task-16.png",
+      "sha256": "e3f158d3f0060044e039b96bc45b0c2358421a20734ce3d75c2c0fafa9492831",
+      "size": 22218,
+      "width": 891,
+      "height": 161,
+      "alt": "Автори и произведения. Две колони за свързване.",
+      "usage": "published"
+    },
+    {
+      "id": "sn-2019-first-12-task-05.png",
+      "path": "assets/SN/2019/sn-2019-first-12-task-05.png",
+      "sha256": "4406fb0d15f95cd0db83ccc3e838128ae97b22d107910e423236c4f38e495e6c",
+      "size": 39071,
+      "width": 891,
+      "height": 197,
+      "alt": "Изречение със същия смисъл. Условие и варианти за избор.",
+      "usage": "published"
+    },
+    {
+      "id": "sn-2019-first-12-task-08.png",
+      "path": "assets/SN/2019/sn-2019-first-12-task-08.png",
+      "sha256": "d423cfe6b43dc045e0244f4e1fb6d6a817782023814dd5454119124be752972c",
+      "size": 13770,
+      "width": 891,
+      "height": 174,
+      "alt": "Изразното средство в „идат като тигри“. Подчертаване на „идат като тигри“.",
+      "usage": "published"
+    },
+    {
+      "id": "sn-2019-first-12-task-10.png",
+      "path": "assets/SN/2019/sn-2019-first-12-task-10.png",
+      "sha256": "86331845508d44bb5c707761fb641c01de1c41498f797110353f00a5f0e1ae12",
+      "size": 17300,
+      "width": 891,
+      "height": 174,
+      "alt": "Синоними на „пародирам“. Подчертаване на „пародирам“.",
+      "usage": "published"
+    },
+    {
+      "id": "sn-2019-first-12-task-11.png",
+      "path": "assets/SN/2019/sn-2019-first-12-task-11.png",
+      "sha256": "995b83ec2c65192396188b12aeaeff2d85e27863ab913efd846aeae006aefec1",
+      "size": 20449,
+      "width": 891,
+      "height": 174,
+      "alt": "Метафори на робството. Условие и варианти за избор.",
+      "usage": "published"
+    },
+    {
+      "id": "sn-2019-first-12-task-13.png",
+      "path": "assets/SN/2019/sn-2019-first-12-task-13.png",
+      "sha256": "3021cc5fcbd76ecf86d34736407766faaf77da20f99e7934157de88079013f81",
+      "size": 27986,
+      "width": 891,
+      "height": 197,
+      "alt": "Поет от кръга „Мисъл“. Условие и варианти за избор.",
+      "usage": "published"
+    },
+    {
+      "id": "sn-2019-first-12-task-14.png",
+      "path": "assets/SN/2019/sn-2019-first-12-task-14.png",
+      "sha256": "6633c5f29ee190153516d1e7789daf40da989d4ae6e2a6fd83d8920420fa0c87",
+      "size": 32113,
+      "width": 891,
+      "height": 277,
+      "alt": "Цитат от „Епопея на забравените“. Условие и варианти за избор.",
+      "usage": "published"
+    },
+    {
+      "id": "sn-2019-first-12-task-17.png",
+      "path": "assets/SN/2019/sn-2019-first-12-task-17.png",
+      "sha256": "2c2f66c357f2daa2ebdbee7009cbcc0a1d2756a0961439acb3eaf7595e8ae70d",
+      "size": 20968,
+      "width": 891,
+      "height": 161,
+      "alt": "Автори и произведения. Две колони за свързване.",
+      "usage": "published"
+    },
+    {
+      "id": "sn-2025-final-5-passage.png",
+      "path": "assets/SN/2025/sn-2025-final-5-passage.png",
+      "sha256": "79102f5d33fca6fab950cbf41ec5c64a4e62db60c75fe818784a67a33215bf31",
+      "size": 375831,
+      "width": 1187,
+      "height": 619,
+      "alt": "Текст за града, главатаря и чудната мома. Подчертан е изразът за златото и жителите на града.",
+      "usage": "published"
+    },
+    {
+      "id": "sn-2025-final-5-task-06.png",
+      "path": "assets/SN/2025/sn-2025-final-5-task-06.png",
+      "sha256": "f7837488dbef311bb0112a7af1b33bf21671e22d0a303aadd90b715bb8d638d8",
+      "size": 16616,
+      "width": 1187,
+      "height": 106,
+      "alt": "Думата „вредом“ в първото изречение. Условие и варианти за избор.",
+      "usage": "published"
+    },
+    {
+      "id": "sn-2025-final-5-task-07.png",
+      "path": "assets/SN/2025/sn-2025-final-5-task-07.png",
+      "sha256": "63f3c4caf9f964da33d6859fa71c950937078dced5b2ca2fd1aafb757d97969b",
+      "size": 18929,
+      "width": 1187,
+      "height": 109,
+      "alt": "Прости изречения в последното изречение. Условие и варианти за избор.",
+      "usage": "published"
+    },
+    {
+      "id": "sn-2025-final-5-task-08.png",
+      "path": "assets/SN/2025/sn-2025-final-5-task-08.png",
+      "sha256": "76cdf63c4409d5710a3c0f5a6e0ce255d43536b897edfe91db61045b5ee49a59",
+      "size": 33045,
+      "width": 1187,
+      "height": 109,
+      "alt": "Местоимение вместо „златото“. Условие и варианти за избор.",
+      "usage": "published"
+    },
+    {
+      "id": "sn-2025-final-5-task-10.png",
+      "path": "assets/SN/2025/sn-2025-final-5-task-10.png",
+      "sha256": "4655fedf488635dcc7deaa7237e8b8c0ce190008388267671a07730f7963aceb",
+      "size": 28908,
+      "width": 1187,
+      "height": 111,
+      "alt": "Глаголи в подчертаното изречение. Условие и варианти за избор.",
+      "usage": "published"
+    },
+    {
+      "id": "sn-2025-final-5-task-13.png",
+      "path": "assets/SN/2025/sn-2025-final-5-task-13.png",
+      "sha256": "722ffb2d7735a204cf1e0d917bdf5ca3989daea7629987d9d56cd8e44065f589",
+      "size": 17445,
+      "width": 1187,
+      "height": 179,
+      "alt": "Главни и второстепенни части на изречението. Две колони за отговор с надписи „ГЛАВНИ“ и „ВТОРОСТЕПЕННИ“.",
+      "usage": "published"
+    },
+    {
+      "id": "sn-2025-final-6-passage.png",
+      "path": "assets/SN/2025/sn-2025-final-6-passage.png",
+      "sha256": "9987f0341facbc4e49a7846164dfef28cf6ab0ffc1223a0069987338fa300890",
+      "size": 207864,
+      "width": 1187,
+      "height": 425,
+      "alt": "Текст за детството на Рада. Второто изречение е подчертано.",
+      "usage": "published"
+    },
+    {
+      "id": "sn-2025-final-6-task-06.png",
+      "path": "assets/SN/2025/sn-2025-final-6-task-06.png",
+      "sha256": "c3e79e604d20e0d7090a86c9390f083506fb6c905acda380961ebcedee5f8fa5",
+      "size": 26578,
+      "width": 1187,
+      "height": 113,
+      "alt": "Вид на подчертаната дума. Условие и варианти за избор.",
+      "usage": "published"
+    },
+    {
+      "id": "sn-2025-final-6-task-08.png",
+      "path": "assets/SN/2025/sn-2025-final-6-task-08.png",
+      "sha256": "d33ab4841bd392f9eccc09097060770ac14104c837b9150b28d5b0734ea215c1",
+      "size": 33234,
+      "width": 1187,
+      "height": 182,
+      "alt": "Местоимения и техният вид. Три реда за местоимения и техните видове.",
+      "usage": "published"
+    },
+    {
+      "id": "sn-2025-final-6-task-10.png",
+      "path": "assets/SN/2025/sn-2025-final-6-task-10.png",
+      "sha256": "47844b16dcf683f86fe9f07bd84742314322e240958ea7784c4a4890e92538f7",
+      "size": 41838,
+      "width": 1187,
+      "height": 110,
+      "alt": "Вид на местоимението „всяка“. Условие и варианти за избор.",
+      "usage": "published"
+    },
+    {
+      "id": "sn-2025-final-6-task-12.png",
+      "path": "assets/SN/2025/sn-2025-final-6-task-12.png",
+      "sha256": "88e15e18423ca6e08790962a12b2227f4574174a00829b075cbfa85dfaa2f8f4",
+      "size": 68520,
+      "width": 1187,
+      "height": 148,
+      "alt": "Сказуеми и глаголни времена. Подчертани сказуеми и две полета за отговор.",
+      "usage": "published"
+    },
+    {
+      "id": "sn-2025-final-6-task-15.png",
+      "path": "assets/SN/2025/sn-2025-final-6-task-15.png",
+      "sha256": "b14f56905a7befa749295b8b76bc5eee120d3b127e2f5c243e72d5b0a9442a36",
+      "size": 18980,
+      "width": 1187,
+      "height": 175,
+      "alt": "Автор на произведението за Благолажът. Условие и варианти за избор.",
+      "usage": "published"
+    },
+    {
+      "id": "sn-2025-final-6-task-17.png",
+      "path": "assets/SN/2025/sn-2025-final-6-task-17.png",
+      "sha256": "d591280aef91a45b8a57462d32f1af954213858e518072a9b7e5b442cfa424ad",
+      "size": 23533,
+      "width": 1187,
+      "height": 236,
+      "alt": "Заглавие на творба по четиристишие. Четиристишие и ред за отговор.",
+      "usage": "published"
+    },
+    {
+      "id": "sn-2025-final-7-passage.png",
+      "path": "assets/SN/2025/sn-2025-final-7-passage.png",
+      "sha256": "8772d42b8bab03e0dd5ba05973bb6bd36a6401eea2388f4fd68095d689508c6b",
+      "size": 151806,
+      "width": 1187,
+      "height": 392,
+      "alt": "Откъс за Никола и Пенка. Подчертано е изречението за класовете.",
+      "usage": "published"
+    },
+    {
+      "id": "sn-2025-final-7-task-10.png",
+      "path": "assets/SN/2025/sn-2025-final-7-task-10.png",
+      "sha256": "10a8a6dd8d2629ed3bb99a8142173079370b511184080eafc51a57859c6482ad",
+      "size": 31255,
+      "width": 1187,
+      "height": 87,
+      "alt": "Пропуснати запетаи в изречението за зидовете. Условие на задачата.",
+      "usage": "published"
+    },
+    {
+      "id": "sn-2025-final-7-task-12.png",
+      "path": "assets/SN/2025/sn-2025-final-7-task-12.png",
+      "sha256": "7b42e75713f0d7088415c2df9aeb68947fa6661ef7bb90690cb80b64a414e835",
+      "size": 39371,
+      "width": 1187,
+      "height": 117,
+      "alt": "Дума без грешка в изречението за автомобилите. Изречение с три подчертани думи и ред за отговор.",
+      "usage": "published"
+    },
+    {
+      "id": "sn-2025-final-7-task-13.png",
+      "path": "assets/SN/2025/sn-2025-final-7-task-13.png",
+      "sha256": "820606595b8774c1f556657476a28c6981e939bbc1b71c425e68adf215e38858",
+      "size": 57781,
+      "width": 1187,
+      "height": 135,
+      "alt": "Преобразуване в изявително наклонение. Условие на задачата.",
+      "usage": "published"
+    },
+    {
+      "id": "sn-2025-final-7-task-14.png",
+      "path": "assets/SN/2025/sn-2025-final-7-task-14.png",
+      "sha256": "4fd02154a9c6fc8521621888d6de85538bb1bfd0db66a0b363ec91782442b5a3",
+      "size": 55905,
+      "width": 1187,
+      "height": 106,
+      "alt": "Наклонение на глагола „елате“. Условие и варианти за избор.",
+      "usage": "published"
+    },
+    {
+      "id": "sn-2025-final-7-verse.png",
+      "path": "assets/SN/2025/sn-2025-final-7-verse.png",
+      "sha256": "ec2c40616b0a4156ec24a806f0f9597c830aab50a2b6c700f4130e0a82e9d35d",
+      "size": 43772,
+      "width": 1187,
+      "height": 269,
+      "alt": "Осем стиха от „Рушители на гнет вековен“ до „край твоя свят олтар.“",
+      "usage": "published"
+    },
+    {
+      "id": "sn-2025-final-7-task-25.png",
+      "path": "assets/SN/2025/sn-2025-final-7-task-25.png",
+      "sha256": "103ec6815b7da4b25c86dd1e88e3bb1e976f2dce36a77676ce1fd7ab05415c9d",
+      "size": 33880,
+      "width": 1187,
+      "height": 204,
+      "alt": "Автори и произведения. Имената на четирима автори са вляво, а заглавията на творбите са вдясно.",
+      "usage": "published"
     }
   ]
 }

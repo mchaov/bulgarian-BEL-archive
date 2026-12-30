@@ -2,5 +2,4753 @@
   "$schema": "../../schemas/paper.schema.json",
   "version": 1,
   "competitionId": "NTBEL",
-  "papers": []
+  "papers": [
+    {
+      "id": "NTBEL-2008-MAIN-7",
+      "year": 2008,
+      "roundCode": "MAIN",
+      "collectionIds": [
+        7
+      ],
+      "date": "2008-04-19",
+      "dateLabel": "19 април 2008 г.",
+      "title": "Национално състезание тест по български език и литература за ученици от VII клас",
+      "credit": "Министерство на образованието и науката",
+      "documentIds": [
+        "b6cb845d23ad6986666ac2f2699fa34fa31217e5979c12eecf4decffb07a847b"
+      ],
+      "urls": [
+        "https://www.mon.bg/nfs/2018/01/2008_test_nac_sastezanie_bel_7kl.pdf"
+      ],
+      "positions": [
+        {
+          "position": "1",
+          "status": "published",
+          "problemId": "NTBEL-2008-MAIN-7-01",
+          "question": "2008_test_nac_sastezanie_bel_7kl.pdf · задача № 1, с. 1",
+          "key": "2008_test_nac_sastezanie_bel_7kl.pdf · ключ, ред 1, с. 11"
+        },
+        {
+          "position": "2",
+          "status": "published",
+          "problemId": "NTBEL-2008-MAIN-7-02",
+          "question": "2008_test_nac_sastezanie_bel_7kl.pdf · задача № 2, с. 1",
+          "key": "2008_test_nac_sastezanie_bel_7kl.pdf · ключ, ред 2, с. 11"
+        },
+        {
+          "position": "3",
+          "status": "published",
+          "problemId": "NTBEL-2008-MAIN-7-03",
+          "question": "2008_test_nac_sastezanie_bel_7kl.pdf · задача № 3, с. 1",
+          "key": "2008_test_nac_sastezanie_bel_7kl.pdf · ключ, ред 3, с. 11"
+        },
+        {
+          "position": "4",
+          "status": "published",
+          "problemId": "NTBEL-2008-MAIN-7-04",
+          "question": "2008_test_nac_sastezanie_bel_7kl.pdf · задача № 4, с. 1",
+          "key": "2008_test_nac_sastezanie_bel_7kl.pdf · ключ, ред 4, с. 11"
+        },
+        {
+          "position": "5",
+          "status": "published",
+          "problemId": "NTBEL-2008-MAIN-7-05",
+          "question": "2008_test_nac_sastezanie_bel_7kl.pdf · задача № 5, с. 1, 2",
+          "key": "2008_test_nac_sastezanie_bel_7kl.pdf · ключ, ред 5, с. 11"
+        },
+        {
+          "position": "6",
+          "status": "published",
+          "problemId": "NTBEL-2008-MAIN-7-06",
+          "question": "2008_test_nac_sastezanie_bel_7kl.pdf · задача № 6, с. 2",
+          "key": "2008_test_nac_sastezanie_bel_7kl.pdf · ключ, ред 6, с. 11"
+        },
+        {
+          "position": "7",
+          "status": "published",
+          "problemId": "NTBEL-2008-MAIN-7-07",
+          "question": "2008_test_nac_sastezanie_bel_7kl.pdf · задача № 7, с. 2",
+          "key": "2008_test_nac_sastezanie_bel_7kl.pdf · ключ, ред 7, с. 11"
+        },
+        {
+          "position": "8",
+          "status": "published",
+          "problemId": "NTBEL-2008-MAIN-7-08",
+          "question": "2008_test_nac_sastezanie_bel_7kl.pdf · задача № 8, с. 2",
+          "key": "2008_test_nac_sastezanie_bel_7kl.pdf · ключ, ред 8, с. 11"
+        },
+        {
+          "position": "9",
+          "status": "published",
+          "problemId": "NTBEL-2008-MAIN-7-09",
+          "question": "2008_test_nac_sastezanie_bel_7kl.pdf · задача № 9, с. 2",
+          "key": "2008_test_nac_sastezanie_bel_7kl.pdf · ключ, ред 9, с. 11"
+        },
+        {
+          "position": "10",
+          "status": "published",
+          "problemId": "NTBEL-2008-MAIN-7-10",
+          "question": "2008_test_nac_sastezanie_bel_7kl.pdf · задача № 10, с. 2",
+          "key": "2008_test_nac_sastezanie_bel_7kl.pdf · ключ, ред 10, с. 11"
+        },
+        {
+          "position": "11",
+          "status": "published",
+          "problemId": "NTBEL-2008-MAIN-7-11",
+          "question": "2008_test_nac_sastezanie_bel_7kl.pdf · задача № 11, с. 2",
+          "key": "2008_test_nac_sastezanie_bel_7kl.pdf · ключ, ред 11, с. 11"
+        },
+        {
+          "position": "12",
+          "status": "published",
+          "problemId": "NTBEL-2008-MAIN-7-12",
+          "question": "2008_test_nac_sastezanie_bel_7kl.pdf · задача № 12, с. 2",
+          "key": "2008_test_nac_sastezanie_bel_7kl.pdf · ключ, ред 12, с. 11"
+        },
+        {
+          "position": "13",
+          "status": "published",
+          "problemId": "NTBEL-2008-MAIN-7-13",
+          "question": "2008_test_nac_sastezanie_bel_7kl.pdf · задача № 13, с. 3",
+          "key": "2008_test_nac_sastezanie_bel_7kl.pdf · ключ, ред 13, с. 11"
+        },
+        {
+          "position": "14",
+          "status": "published",
+          "problemId": "NTBEL-2008-MAIN-7-14",
+          "question": "2008_test_nac_sastezanie_bel_7kl.pdf · задача № 14, с. 3",
+          "key": "2008_test_nac_sastezanie_bel_7kl.pdf · ключ, ред 14, с. 11"
+        },
+        {
+          "position": "15",
+          "status": "published",
+          "problemId": "NTBEL-2008-MAIN-7-15",
+          "question": "2008_test_nac_sastezanie_bel_7kl.pdf · задача № 15, с. 3",
+          "key": "2008_test_nac_sastezanie_bel_7kl.pdf · ключ, ред 15, с. 11"
+        },
+        {
+          "position": "16",
+          "status": "published",
+          "problemId": "NTBEL-2008-MAIN-7-16",
+          "question": "2008_test_nac_sastezanie_bel_7kl.pdf · задача № 16, с. 3",
+          "key": "2008_test_nac_sastezanie_bel_7kl.pdf · ключ, ред 16, с. 11"
+        },
+        {
+          "position": "17",
+          "status": "published",
+          "problemId": "NTBEL-2008-MAIN-7-17",
+          "question": "2008_test_nac_sastezanie_bel_7kl.pdf · задача № 17, с. 3",
+          "key": "2008_test_nac_sastezanie_bel_7kl.pdf · ключ, ред 17, с. 11"
+        },
+        {
+          "position": "18",
+          "status": "published",
+          "problemId": "NTBEL-2008-MAIN-7-18",
+          "question": "2008_test_nac_sastezanie_bel_7kl.pdf · задача № 18, с. 3",
+          "key": "2008_test_nac_sastezanie_bel_7kl.pdf · ключ, ред 18, с. 11"
+        },
+        {
+          "position": "19",
+          "status": "published",
+          "problemId": "NTBEL-2008-MAIN-7-19",
+          "question": "2008_test_nac_sastezanie_bel_7kl.pdf · задача № 19, с. 3",
+          "key": "2008_test_nac_sastezanie_bel_7kl.pdf · ключ, ред 19, с. 11"
+        },
+        {
+          "position": "20",
+          "status": "published",
+          "problemId": "NTBEL-2008-MAIN-7-20",
+          "question": "2008_test_nac_sastezanie_bel_7kl.pdf · задача № 20, с. 4",
+          "key": "2008_test_nac_sastezanie_bel_7kl.pdf · ключ, ред 20, с. 11"
+        },
+        {
+          "position": "21",
+          "status": "published",
+          "problemId": "NTBEL-2008-MAIN-7-21",
+          "question": "2008_test_nac_sastezanie_bel_7kl.pdf · задача № 21, с. 4",
+          "key": "2008_test_nac_sastezanie_bel_7kl.pdf · ключ, ред 21, с. 11"
+        },
+        {
+          "position": "22",
+          "status": "published",
+          "problemId": "NTBEL-2008-MAIN-7-22",
+          "question": "2008_test_nac_sastezanie_bel_7kl.pdf · задача № 22, с. 4",
+          "key": "2008_test_nac_sastezanie_bel_7kl.pdf · ключ, ред 22, с. 11"
+        },
+        {
+          "position": "23",
+          "status": "published",
+          "problemId": "NTBEL-2008-MAIN-7-23",
+          "question": "2008_test_nac_sastezanie_bel_7kl.pdf · задача № 23, с. 4",
+          "key": "2008_test_nac_sastezanie_bel_7kl.pdf · ключ, ред 23, с. 11"
+        },
+        {
+          "position": "24",
+          "status": "published",
+          "problemId": "NTBEL-2008-MAIN-7-24",
+          "question": "2008_test_nac_sastezanie_bel_7kl.pdf · задача № 24, с. 4",
+          "key": "2008_test_nac_sastezanie_bel_7kl.pdf · ключ, ред 24, с. 11"
+        },
+        {
+          "position": "25",
+          "status": "published",
+          "problemId": "NTBEL-2008-MAIN-7-25",
+          "question": "2008_test_nac_sastezanie_bel_7kl.pdf · задача № 25, с. 4",
+          "key": "2008_test_nac_sastezanie_bel_7kl.pdf · ключ, ред 25, с. 11"
+        },
+        {
+          "position": "26",
+          "status": "published",
+          "problemId": "NTBEL-2008-MAIN-7-26",
+          "question": "2008_test_nac_sastezanie_bel_7kl.pdf · задача № 26, с. 4",
+          "key": "2008_test_nac_sastezanie_bel_7kl.pdf · ключ, ред 26, с. 11"
+        },
+        {
+          "position": "27",
+          "status": "published",
+          "problemId": "NTBEL-2008-MAIN-7-27",
+          "question": "2008_test_nac_sastezanie_bel_7kl.pdf · задача № 27, с. 4",
+          "key": "2008_test_nac_sastezanie_bel_7kl.pdf · ключ, ред 27, с. 11"
+        },
+        {
+          "position": "28",
+          "status": "published",
+          "problemId": "NTBEL-2008-MAIN-7-28",
+          "question": "2008_test_nac_sastezanie_bel_7kl.pdf · задача № 28, с. 4, 5",
+          "key": "2008_test_nac_sastezanie_bel_7kl.pdf · ключ, ред 28, с. 11"
+        },
+        {
+          "position": "29",
+          "status": "published",
+          "problemId": "NTBEL-2008-MAIN-7-29",
+          "question": "2008_test_nac_sastezanie_bel_7kl.pdf · задача № 29, с. 5",
+          "key": "2008_test_nac_sastezanie_bel_7kl.pdf · ключ, ред 29, с. 11"
+        },
+        {
+          "position": "30",
+          "status": "published",
+          "problemId": "NTBEL-2008-MAIN-7-30",
+          "question": "2008_test_nac_sastezanie_bel_7kl.pdf · задача № 30, с. 5",
+          "key": "2008_test_nac_sastezanie_bel_7kl.pdf · ключ, ред 30, с. 11"
+        },
+        {
+          "position": "31",
+          "status": "published",
+          "problemId": "NTBEL-2008-MAIN-7-31",
+          "question": "2008_test_nac_sastezanie_bel_7kl.pdf · задача № 31, с. 5",
+          "key": "2008_test_nac_sastezanie_bel_7kl.pdf · ключ, ред 31, с. 11"
+        },
+        {
+          "position": "32",
+          "status": "published",
+          "problemId": "NTBEL-2008-MAIN-7-32",
+          "question": "2008_test_nac_sastezanie_bel_7kl.pdf · задача № 32, с. 5",
+          "key": "2008_test_nac_sastezanie_bel_7kl.pdf · ключ, ред 32, с. 11"
+        },
+        {
+          "position": "33",
+          "status": "published",
+          "problemId": "NTBEL-2008-MAIN-7-33",
+          "question": "2008_test_nac_sastezanie_bel_7kl.pdf · задача № 33, с. 5",
+          "key": "2008_test_nac_sastezanie_bel_7kl.pdf · ключ, ред 33, с. 11"
+        },
+        {
+          "position": "34",
+          "status": "published",
+          "problemId": "NTBEL-2008-MAIN-7-34",
+          "question": "2008_test_nac_sastezanie_bel_7kl.pdf · задача № 34, с. 5",
+          "key": "2008_test_nac_sastezanie_bel_7kl.pdf · ключ, ред 34, с. 11"
+        },
+        {
+          "position": "35",
+          "status": "published",
+          "problemId": "NTBEL-2008-MAIN-7-35",
+          "question": "2008_test_nac_sastezanie_bel_7kl.pdf · задача № 35, с. 5, 6",
+          "key": "2008_test_nac_sastezanie_bel_7kl.pdf · ключ, ред 35, с. 11"
+        },
+        {
+          "position": "36",
+          "status": "published",
+          "problemId": "NTBEL-2008-MAIN-7-36",
+          "question": "2008_test_nac_sastezanie_bel_7kl.pdf · задача № 36, с. 6",
+          "key": "2008_test_nac_sastezanie_bel_7kl.pdf · ключ, ред 36, с. 11"
+        },
+        {
+          "position": "37",
+          "status": "published",
+          "problemId": "NTBEL-2008-MAIN-7-37",
+          "question": "2008_test_nac_sastezanie_bel_7kl.pdf · задача № 37, с. 6",
+          "key": "2008_test_nac_sastezanie_bel_7kl.pdf · ключ, ред 37, с. 11"
+        },
+        {
+          "position": "38",
+          "status": "published",
+          "problemId": "NTBEL-2008-MAIN-7-38",
+          "question": "2008_test_nac_sastezanie_bel_7kl.pdf · задача № 38, с. 6",
+          "key": "2008_test_nac_sastezanie_bel_7kl.pdf · ключ, ред 38, с. 11"
+        },
+        {
+          "position": "39",
+          "status": "published",
+          "problemId": "NTBEL-2008-MAIN-7-39",
+          "question": "2008_test_nac_sastezanie_bel_7kl.pdf · задача № 39, с. 6",
+          "key": "2008_test_nac_sastezanie_bel_7kl.pdf · ключ, ред 39, с. 11"
+        },
+        {
+          "position": "40",
+          "status": "published",
+          "problemId": "NTBEL-2008-MAIN-7-40",
+          "question": "2008_test_nac_sastezanie_bel_7kl.pdf · задача № 40, с. 6",
+          "key": "2008_test_nac_sastezanie_bel_7kl.pdf · ключ, ред 40, с. 11"
+        },
+        {
+          "position": "41",
+          "status": "published",
+          "problemId": "NTBEL-2008-MAIN-7-41",
+          "question": "2008_test_nac_sastezanie_bel_7kl.pdf · задача № 41, с. 7",
+          "key": "2008_test_nac_sastezanie_bel_7kl.pdf · ключ, ред 41, с. 11"
+        },
+        {
+          "position": "42",
+          "status": "published",
+          "problemId": "NTBEL-2008-MAIN-7-42",
+          "question": "2008_test_nac_sastezanie_bel_7kl.pdf · задача № 42, с. 7",
+          "key": "2008_test_nac_sastezanie_bel_7kl.pdf · ключ, ред 42, с. 11"
+        },
+        {
+          "position": "43",
+          "status": "published",
+          "problemId": "NTBEL-2008-MAIN-7-43",
+          "question": "2008_test_nac_sastezanie_bel_7kl.pdf · задача № 43, с. 7",
+          "key": "2008_test_nac_sastezanie_bel_7kl.pdf · ключ, ред 43, с. 11"
+        },
+        {
+          "position": "44",
+          "status": "published",
+          "problemId": "NTBEL-2008-MAIN-7-44",
+          "question": "2008_test_nac_sastezanie_bel_7kl.pdf · задача № 44, с. 7",
+          "key": "2008_test_nac_sastezanie_bel_7kl.pdf · ключ, ред 44, с. 11"
+        },
+        {
+          "position": "45",
+          "status": "published",
+          "problemId": "NTBEL-2008-MAIN-7-45",
+          "question": "2008_test_nac_sastezanie_bel_7kl.pdf · задача № 45, с. 7",
+          "key": "2008_test_nac_sastezanie_bel_7kl.pdf · ключ, ред 45, с. 11"
+        },
+        {
+          "position": "46",
+          "status": "published",
+          "problemId": "NTBEL-2008-MAIN-7-46",
+          "question": "2008_test_nac_sastezanie_bel_7kl.pdf · задача № 46, с. 7, 8",
+          "key": "2008_test_nac_sastezanie_bel_7kl.pdf · ключ, ред 46, с. 11"
+        },
+        {
+          "position": "47",
+          "status": "published",
+          "problemId": "NTBEL-2008-MAIN-7-47",
+          "question": "2008_test_nac_sastezanie_bel_7kl.pdf · задача № 47, с. 8",
+          "key": "2008_test_nac_sastezanie_bel_7kl.pdf · ключ, ред 47, с. 12"
+        },
+        {
+          "position": "48",
+          "status": "published",
+          "problemId": "NTBEL-2008-MAIN-7-48",
+          "question": "2008_test_nac_sastezanie_bel_7kl.pdf · задача № 48, с. 8",
+          "key": "2008_test_nac_sastezanie_bel_7kl.pdf · ключ, ред 48, с. 12"
+        },
+        {
+          "position": "49",
+          "status": "published",
+          "problemId": "NTBEL-2008-MAIN-7-49",
+          "question": "2008_test_nac_sastezanie_bel_7kl.pdf · задача № 49, с. 8",
+          "key": "2008_test_nac_sastezanie_bel_7kl.pdf · ключ, ред 49, с. 12"
+        },
+        {
+          "position": "50",
+          "status": "published",
+          "problemId": "NTBEL-2008-MAIN-7-50",
+          "question": "2008_test_nac_sastezanie_bel_7kl.pdf · задача № 50, с. 8",
+          "key": "2008_test_nac_sastezanie_bel_7kl.pdf · ключ, ред 50, с. 12"
+        },
+        {
+          "position": "51",
+          "status": "published",
+          "problemId": "NTBEL-2008-MAIN-7-51",
+          "question": "2008_test_nac_sastezanie_bel_7kl.pdf · задача № 51, с. 8, 9",
+          "key": "2008_test_nac_sastezanie_bel_7kl.pdf · ключ, ред 51, с. 12"
+        },
+        {
+          "position": "52",
+          "status": "published",
+          "problemId": "NTBEL-2008-MAIN-7-52",
+          "question": "2008_test_nac_sastezanie_bel_7kl.pdf · задача № 52, с. 9",
+          "key": "2008_test_nac_sastezanie_bel_7kl.pdf · ключ, ред 52, с. 12"
+        },
+        {
+          "position": "53",
+          "status": "published",
+          "problemId": "NTBEL-2008-MAIN-7-53",
+          "question": "2008_test_nac_sastezanie_bel_7kl.pdf · задача № 53, с. 9",
+          "key": "2008_test_nac_sastezanie_bel_7kl.pdf · ключ, ред 53, с. 12"
+        },
+        {
+          "position": "54",
+          "status": "published",
+          "problemId": "NTBEL-2008-MAIN-7-54",
+          "question": "2008_test_nac_sastezanie_bel_7kl.pdf · задача № 54, с. 9",
+          "key": "2008_test_nac_sastezanie_bel_7kl.pdf · ключ, ред 54, с. 12"
+        },
+        {
+          "position": "55",
+          "status": "published",
+          "problemId": "NTBEL-2008-MAIN-7-55",
+          "question": "2008_test_nac_sastezanie_bel_7kl.pdf · задача № 55, с. 9",
+          "key": "2008_test_nac_sastezanie_bel_7kl.pdf · ключ, ред 55, с. 12"
+        },
+        {
+          "position": "56",
+          "status": "published",
+          "problemId": "NTBEL-2008-MAIN-7-56",
+          "question": "2008_test_nac_sastezanie_bel_7kl.pdf · задача № 56, с. 9",
+          "key": "2008_test_nac_sastezanie_bel_7kl.pdf · ключ, ред 56, с. 12"
+        },
+        {
+          "position": "57",
+          "status": "published",
+          "problemId": "NTBEL-2008-MAIN-7-57",
+          "question": "2008_test_nac_sastezanie_bel_7kl.pdf · задача № 57, с. 9",
+          "key": "2008_test_nac_sastezanie_bel_7kl.pdf · ключ, ред 57, с. 12"
+        },
+        {
+          "position": "58",
+          "status": "published",
+          "problemId": "NTBEL-2008-MAIN-7-58",
+          "question": "2008_test_nac_sastezanie_bel_7kl.pdf · задача № 58, с. 10",
+          "key": "2008_test_nac_sastezanie_bel_7kl.pdf · ключ, ред 58, с. 12"
+        },
+        {
+          "position": "59",
+          "status": "published",
+          "problemId": "NTBEL-2008-MAIN-7-59",
+          "question": "2008_test_nac_sastezanie_bel_7kl.pdf · задача № 59, с. 10",
+          "key": "2008_test_nac_sastezanie_bel_7kl.pdf · ключ, ред 59, с. 12"
+        },
+        {
+          "position": "60",
+          "status": "published",
+          "problemId": "NTBEL-2008-MAIN-7-60",
+          "question": "2008_test_nac_sastezanie_bel_7kl.pdf · задача № 60, с. 10",
+          "key": "2008_test_nac_sastezanie_bel_7kl.pdf · ключ, ред 60, с. 12"
+        }
+      ],
+      "note": "The PDF begins with the reading passage. The event date and paper identification come from the Ministry subject index at https://www.mon.bg/dyasno-menyu/olimpiadi-i-sastezaniya/izpitni-materiali-i-resheniya/arhiv-izpitni-materiali-i-resheniya-po-predmeti-za-olimpiadi-i-natsionalni-sastezaniya/balgarski-ezik-i-literatura/"
+    },
+    {
+      "id": "NTBEL-2009-FINAL-7",
+      "year": 2009,
+      "roundCode": "FINAL",
+      "collectionIds": [
+        7
+      ],
+      "date": "2009-04-26",
+      "dateLabel": "26 април 2009 г.",
+      "title": "Национално състезание тест по български език и литература за ученици от VII клас",
+      "credit": "Министерство на образованието и науката",
+      "documentIds": [
+        "6ecf1b2cce12999ec478cc2568f25c0a56d5d2df22ae915b5bc7b3ff2d3a02c7"
+      ],
+      "urls": [
+        "https://www.mon.bg/nfs/2018/01/2009_test_nac_sastezanie_bel_7kl.pdf"
+      ],
+      "positions": [
+        {
+          "position": "1",
+          "status": "published",
+          "problemId": "NTBEL-2009-FINAL-7-01",
+          "question": "2009_test_nac_sastezanie_bel_7kl.pdf · задача № 1, с. 1",
+          "key": "2009_test_nac_sastezanie_bel_7kl.pdf · ключ, ред 1, с. 10"
+        },
+        {
+          "position": "2",
+          "status": "published",
+          "problemId": "NTBEL-2009-FINAL-7-02",
+          "question": "2009_test_nac_sastezanie_bel_7kl.pdf · задача № 2, с. 1",
+          "key": "2009_test_nac_sastezanie_bel_7kl.pdf · ключ, ред 2, с. 10"
+        },
+        {
+          "position": "3",
+          "status": "published",
+          "problemId": "NTBEL-2009-FINAL-7-03",
+          "question": "2009_test_nac_sastezanie_bel_7kl.pdf · задача № 3, с. 1",
+          "key": "2009_test_nac_sastezanie_bel_7kl.pdf · ключ, ред 3, с. 10"
+        },
+        {
+          "position": "4",
+          "status": "published",
+          "problemId": "NTBEL-2009-FINAL-7-04",
+          "question": "2009_test_nac_sastezanie_bel_7kl.pdf · задача № 4, с. 1",
+          "key": "2009_test_nac_sastezanie_bel_7kl.pdf · ключ, ред 4, с. 10"
+        },
+        {
+          "position": "5",
+          "status": "published",
+          "problemId": "NTBEL-2009-FINAL-7-05",
+          "question": "2009_test_nac_sastezanie_bel_7kl.pdf · задача № 5, с. 1",
+          "key": "2009_test_nac_sastezanie_bel_7kl.pdf · ключ, ред 5, с. 10"
+        },
+        {
+          "position": "6",
+          "status": "published",
+          "problemId": "NTBEL-2009-FINAL-7-06",
+          "question": "2009_test_nac_sastezanie_bel_7kl.pdf · задача № 6, с. 1, 2",
+          "key": "2009_test_nac_sastezanie_bel_7kl.pdf · ключ, ред 6, с. 10"
+        },
+        {
+          "position": "7",
+          "status": "published",
+          "problemId": "NTBEL-2009-FINAL-7-07",
+          "question": "2009_test_nac_sastezanie_bel_7kl.pdf · задача № 7, с. 2",
+          "key": "2009_test_nac_sastezanie_bel_7kl.pdf · ключ, ред 7, с. 10"
+        },
+        {
+          "position": "8",
+          "status": "published",
+          "problemId": "NTBEL-2009-FINAL-7-08",
+          "question": "2009_test_nac_sastezanie_bel_7kl.pdf · задача № 8, с. 2",
+          "key": "2009_test_nac_sastezanie_bel_7kl.pdf · ключ, ред 8, с. 10"
+        },
+        {
+          "position": "9",
+          "status": "published",
+          "problemId": "NTBEL-2009-FINAL-7-09",
+          "question": "2009_test_nac_sastezanie_bel_7kl.pdf · задача № 9, с. 2",
+          "key": "2009_test_nac_sastezanie_bel_7kl.pdf · ключ, ред 9, с. 10"
+        },
+        {
+          "position": "10",
+          "status": "published",
+          "problemId": "NTBEL-2009-FINAL-7-10",
+          "question": "2009_test_nac_sastezanie_bel_7kl.pdf · задача № 10, с. 2",
+          "key": "2009_test_nac_sastezanie_bel_7kl.pdf · ключ, ред 10, с. 10"
+        },
+        {
+          "position": "11",
+          "status": "published",
+          "problemId": "NTBEL-2009-FINAL-7-11",
+          "question": "2009_test_nac_sastezanie_bel_7kl.pdf · задача № 11, с. 2",
+          "key": "2009_test_nac_sastezanie_bel_7kl.pdf · ключ, ред 11, с. 10"
+        },
+        {
+          "position": "12",
+          "status": "published",
+          "problemId": "NTBEL-2009-FINAL-7-12",
+          "question": "2009_test_nac_sastezanie_bel_7kl.pdf · задача № 12, с. 2",
+          "key": "2009_test_nac_sastezanie_bel_7kl.pdf · ключ, ред 12, с. 10"
+        },
+        {
+          "position": "13",
+          "status": "published",
+          "problemId": "NTBEL-2009-FINAL-7-13",
+          "question": "2009_test_nac_sastezanie_bel_7kl.pdf · задача № 13, с. 2",
+          "key": "2009_test_nac_sastezanie_bel_7kl.pdf · ключ, ред 13, с. 10"
+        },
+        {
+          "position": "14",
+          "status": "published",
+          "problemId": "NTBEL-2009-FINAL-7-14",
+          "question": "2009_test_nac_sastezanie_bel_7kl.pdf · задача № 14, с. 2",
+          "key": "2009_test_nac_sastezanie_bel_7kl.pdf · ключ, ред 14, с. 10"
+        },
+        {
+          "position": "15",
+          "status": "published",
+          "problemId": "NTBEL-2009-FINAL-7-15",
+          "question": "2009_test_nac_sastezanie_bel_7kl.pdf · задача № 15, с. 3",
+          "key": "2009_test_nac_sastezanie_bel_7kl.pdf · ключ, ред 15, с. 10"
+        },
+        {
+          "position": "16",
+          "status": "published",
+          "problemId": "NTBEL-2009-FINAL-7-16",
+          "question": "2009_test_nac_sastezanie_bel_7kl.pdf · задача № 16, с. 3",
+          "key": "2009_test_nac_sastezanie_bel_7kl.pdf · ключ, ред 16, с. 10"
+        },
+        {
+          "position": "17",
+          "status": "published",
+          "problemId": "NTBEL-2009-FINAL-7-17",
+          "question": "2009_test_nac_sastezanie_bel_7kl.pdf · задача № 17, с. 3",
+          "key": "2009_test_nac_sastezanie_bel_7kl.pdf · ключ, ред 17, с. 10"
+        },
+        {
+          "position": "18",
+          "status": "published",
+          "problemId": "NTBEL-2009-FINAL-7-18",
+          "question": "2009_test_nac_sastezanie_bel_7kl.pdf · задача № 18, с. 3",
+          "key": "2009_test_nac_sastezanie_bel_7kl.pdf · ключ, ред 18, с. 10"
+        },
+        {
+          "position": "19",
+          "status": "published",
+          "problemId": "NTBEL-2009-FINAL-7-19",
+          "question": "2009_test_nac_sastezanie_bel_7kl.pdf · задача № 19, с. 3",
+          "key": "2009_test_nac_sastezanie_bel_7kl.pdf · ключ, ред 19, с. 10"
+        },
+        {
+          "position": "20",
+          "status": "published",
+          "problemId": "NTBEL-2009-FINAL-7-20",
+          "question": "2009_test_nac_sastezanie_bel_7kl.pdf · задача № 20, с. 3",
+          "key": "2009_test_nac_sastezanie_bel_7kl.pdf · ключ, ред 20, с. 10"
+        },
+        {
+          "position": "21",
+          "status": "published",
+          "problemId": "NTBEL-2009-FINAL-7-21",
+          "question": "2009_test_nac_sastezanie_bel_7kl.pdf · задача № 21, с. 3",
+          "key": "2009_test_nac_sastezanie_bel_7kl.pdf · ключ, ред 21, с. 10"
+        },
+        {
+          "position": "22",
+          "status": "published",
+          "problemId": "NTBEL-2009-FINAL-7-22",
+          "question": "2009_test_nac_sastezanie_bel_7kl.pdf · задача № 22, с. 3",
+          "key": "2009_test_nac_sastezanie_bel_7kl.pdf · ключ, ред 22, с. 10"
+        },
+        {
+          "position": "23",
+          "status": "published",
+          "problemId": "NTBEL-2009-FINAL-7-23",
+          "question": "2009_test_nac_sastezanie_bel_7kl.pdf · задача № 23, с. 3",
+          "key": "2009_test_nac_sastezanie_bel_7kl.pdf · ключ, ред 23, с. 10"
+        },
+        {
+          "position": "24",
+          "status": "published",
+          "problemId": "NTBEL-2009-FINAL-7-24",
+          "question": "2009_test_nac_sastezanie_bel_7kl.pdf · задача № 24, с. 4",
+          "key": "2009_test_nac_sastezanie_bel_7kl.pdf · ключ, ред 24, с. 10"
+        },
+        {
+          "position": "25",
+          "status": "published",
+          "problemId": "NTBEL-2009-FINAL-7-25",
+          "question": "2009_test_nac_sastezanie_bel_7kl.pdf · задача № 25, с. 4",
+          "key": "2009_test_nac_sastezanie_bel_7kl.pdf · ключ, ред 25, с. 10"
+        },
+        {
+          "position": "26",
+          "status": "published",
+          "problemId": "NTBEL-2009-FINAL-7-26",
+          "question": "2009_test_nac_sastezanie_bel_7kl.pdf · задача № 26, с. 4",
+          "key": "2009_test_nac_sastezanie_bel_7kl.pdf · ключ, ред 26, с. 10"
+        },
+        {
+          "position": "27",
+          "status": "published",
+          "problemId": "NTBEL-2009-FINAL-7-27",
+          "question": "2009_test_nac_sastezanie_bel_7kl.pdf · задача № 27, с. 4",
+          "key": "2009_test_nac_sastezanie_bel_7kl.pdf · ключ, ред 27, с. 10"
+        },
+        {
+          "position": "28",
+          "status": "published",
+          "problemId": "NTBEL-2009-FINAL-7-28",
+          "question": "2009_test_nac_sastezanie_bel_7kl.pdf · задача № 28, с. 4",
+          "key": "2009_test_nac_sastezanie_bel_7kl.pdf · ключ, ред 28, с. 10"
+        },
+        {
+          "position": "29",
+          "status": "published",
+          "problemId": "NTBEL-2009-FINAL-7-29",
+          "question": "2009_test_nac_sastezanie_bel_7kl.pdf · задача № 29, с. 4",
+          "key": "2009_test_nac_sastezanie_bel_7kl.pdf · ключ, ред 29, с. 10"
+        },
+        {
+          "position": "30",
+          "status": "published",
+          "problemId": "NTBEL-2009-FINAL-7-30",
+          "question": "2009_test_nac_sastezanie_bel_7kl.pdf · задача № 30, с. 4, 5",
+          "key": "2009_test_nac_sastezanie_bel_7kl.pdf · ключ, ред 30, с. 10"
+        },
+        {
+          "position": "31",
+          "status": "published",
+          "problemId": "NTBEL-2009-FINAL-7-31",
+          "question": "2009_test_nac_sastezanie_bel_7kl.pdf · задача № 31, с. 5",
+          "key": "2009_test_nac_sastezanie_bel_7kl.pdf · ключ, ред 31, с. 10"
+        },
+        {
+          "position": "32",
+          "status": "published",
+          "problemId": "NTBEL-2009-FINAL-7-32",
+          "question": "2009_test_nac_sastezanie_bel_7kl.pdf · задача № 32, с. 5",
+          "key": "2009_test_nac_sastezanie_bel_7kl.pdf · ключ, ред 32, с. 10"
+        },
+        {
+          "position": "33",
+          "status": "published",
+          "problemId": "NTBEL-2009-FINAL-7-33",
+          "question": "2009_test_nac_sastezanie_bel_7kl.pdf · задача № 33, с. 5",
+          "key": "2009_test_nac_sastezanie_bel_7kl.pdf · ключ, ред 33, с. 10"
+        },
+        {
+          "position": "34",
+          "status": "published",
+          "problemId": "NTBEL-2009-FINAL-7-34",
+          "question": "2009_test_nac_sastezanie_bel_7kl.pdf · задача № 34, с. 5",
+          "key": "2009_test_nac_sastezanie_bel_7kl.pdf · ключ, ред 34, с. 10"
+        },
+        {
+          "position": "35",
+          "status": "published",
+          "problemId": "NTBEL-2009-FINAL-7-35",
+          "question": "2009_test_nac_sastezanie_bel_7kl.pdf · задача № 35, с. 5",
+          "key": "2009_test_nac_sastezanie_bel_7kl.pdf · ключ, ред 35, с. 10"
+        },
+        {
+          "position": "36",
+          "status": "published",
+          "problemId": "NTBEL-2009-FINAL-7-36",
+          "question": "2009_test_nac_sastezanie_bel_7kl.pdf · задача № 36, с. 6",
+          "key": "2009_test_nac_sastezanie_bel_7kl.pdf · ключ, ред 36, с. 10"
+        },
+        {
+          "position": "37",
+          "status": "published",
+          "problemId": "NTBEL-2009-FINAL-7-37",
+          "question": "2009_test_nac_sastezanie_bel_7kl.pdf · задача № 37, с. 6",
+          "key": "2009_test_nac_sastezanie_bel_7kl.pdf · ключ, ред 37, с. 10"
+        },
+        {
+          "position": "38",
+          "status": "published",
+          "problemId": "NTBEL-2009-FINAL-7-38",
+          "question": "2009_test_nac_sastezanie_bel_7kl.pdf · задача № 38, с. 6",
+          "key": "2009_test_nac_sastezanie_bel_7kl.pdf · ключ, ред 38, с. 10"
+        },
+        {
+          "position": "39",
+          "status": "published",
+          "problemId": "NTBEL-2009-FINAL-7-39",
+          "question": "2009_test_nac_sastezanie_bel_7kl.pdf · задача № 39, с. 6",
+          "key": "2009_test_nac_sastezanie_bel_7kl.pdf · ключ, ред 39, с. 10"
+        },
+        {
+          "position": "40",
+          "status": "published",
+          "problemId": "NTBEL-2009-FINAL-7-40",
+          "question": "2009_test_nac_sastezanie_bel_7kl.pdf · задача № 40, с. 6",
+          "key": "2009_test_nac_sastezanie_bel_7kl.pdf · ключ, ред 40, с. 10"
+        },
+        {
+          "position": "41",
+          "status": "published",
+          "problemId": "NTBEL-2009-FINAL-7-41",
+          "question": "2009_test_nac_sastezanie_bel_7kl.pdf · задача № 41, с. 6",
+          "key": "2009_test_nac_sastezanie_bel_7kl.pdf · ключ, ред 41, с. 10"
+        },
+        {
+          "position": "42",
+          "status": "published",
+          "problemId": "NTBEL-2009-FINAL-7-42",
+          "question": "2009_test_nac_sastezanie_bel_7kl.pdf · задача № 42, с. 6",
+          "key": "2009_test_nac_sastezanie_bel_7kl.pdf · ключ, ред 42, с. 10"
+        },
+        {
+          "position": "43",
+          "status": "published",
+          "problemId": "NTBEL-2009-FINAL-7-43",
+          "question": "2009_test_nac_sastezanie_bel_7kl.pdf · задача № 43, с. 6, 7",
+          "key": "2009_test_nac_sastezanie_bel_7kl.pdf · ключ, ред 43, с. 10"
+        },
+        {
+          "position": "44",
+          "status": "published",
+          "problemId": "NTBEL-2009-FINAL-7-44",
+          "question": "2009_test_nac_sastezanie_bel_7kl.pdf · задача № 44, с. 7",
+          "key": "2009_test_nac_sastezanie_bel_7kl.pdf · ключ, ред 44, с. 10"
+        },
+        {
+          "position": "45",
+          "status": "published",
+          "problemId": "NTBEL-2009-FINAL-7-45",
+          "question": "2009_test_nac_sastezanie_bel_7kl.pdf · задача № 45, с. 7",
+          "key": "2009_test_nac_sastezanie_bel_7kl.pdf · ключ, ред 45, с. 10"
+        },
+        {
+          "position": "46",
+          "status": "published",
+          "problemId": "NTBEL-2009-FINAL-7-46",
+          "question": "2009_test_nac_sastezanie_bel_7kl.pdf · задача № 46, с. 7",
+          "key": "2009_test_nac_sastezanie_bel_7kl.pdf · ключ, ред 46, с. 10"
+        },
+        {
+          "position": "47",
+          "status": "published",
+          "problemId": "NTBEL-2009-FINAL-7-47",
+          "question": "2009_test_nac_sastezanie_bel_7kl.pdf · задача № 47, с. 7",
+          "key": "2009_test_nac_sastezanie_bel_7kl.pdf · ключ, ред 47, с. 11"
+        },
+        {
+          "position": "48",
+          "status": "published",
+          "problemId": "NTBEL-2009-FINAL-7-48",
+          "question": "2009_test_nac_sastezanie_bel_7kl.pdf · задача № 48, с. 7",
+          "key": "2009_test_nac_sastezanie_bel_7kl.pdf · ключ, ред 48, с. 11"
+        },
+        {
+          "position": "49",
+          "status": "published",
+          "problemId": "NTBEL-2009-FINAL-7-49",
+          "question": "2009_test_nac_sastezanie_bel_7kl.pdf · задача № 49, с. 7",
+          "key": "2009_test_nac_sastezanie_bel_7kl.pdf · ключ, ред 49, с. 11"
+        },
+        {
+          "position": "50",
+          "status": "published",
+          "problemId": "NTBEL-2009-FINAL-7-50",
+          "question": "2009_test_nac_sastezanie_bel_7kl.pdf · задача № 50, с. 7, 8",
+          "key": "2009_test_nac_sastezanie_bel_7kl.pdf · ключ, ред 50, с. 11"
+        },
+        {
+          "position": "51",
+          "status": "published",
+          "problemId": "NTBEL-2009-FINAL-7-51",
+          "question": "2009_test_nac_sastezanie_bel_7kl.pdf · задача № 51, с. 8",
+          "key": "2009_test_nac_sastezanie_bel_7kl.pdf · ключ, ред 51, с. 11"
+        },
+        {
+          "position": "52",
+          "status": "published",
+          "problemId": "NTBEL-2009-FINAL-7-52",
+          "question": "2009_test_nac_sastezanie_bel_7kl.pdf · задача № 52, с. 8",
+          "key": "2009_test_nac_sastezanie_bel_7kl.pdf · ключ, ред 52, с. 11"
+        },
+        {
+          "position": "53",
+          "status": "published",
+          "problemId": "NTBEL-2009-FINAL-7-53",
+          "question": "2009_test_nac_sastezanie_bel_7kl.pdf · задача № 53, с. 8",
+          "key": "2009_test_nac_sastezanie_bel_7kl.pdf · ключ, ред 53, с. 11"
+        },
+        {
+          "position": "54",
+          "status": "published",
+          "problemId": "NTBEL-2009-FINAL-7-54",
+          "question": "2009_test_nac_sastezanie_bel_7kl.pdf · задача № 54, с. 8",
+          "key": "2009_test_nac_sastezanie_bel_7kl.pdf · ключ, ред 54, с. 11"
+        },
+        {
+          "position": "55",
+          "status": "published",
+          "problemId": "NTBEL-2009-FINAL-7-55",
+          "question": "2009_test_nac_sastezanie_bel_7kl.pdf · задача № 55, с. 8",
+          "key": "2009_test_nac_sastezanie_bel_7kl.pdf · ключ, ред 55, с. 11"
+        },
+        {
+          "position": "56",
+          "status": "published",
+          "problemId": "NTBEL-2009-FINAL-7-56",
+          "question": "2009_test_nac_sastezanie_bel_7kl.pdf · задача № 56, с. 8",
+          "key": "2009_test_nac_sastezanie_bel_7kl.pdf · ключ, ред 56, с. 11"
+        },
+        {
+          "position": "57",
+          "status": "published",
+          "problemId": "NTBEL-2009-FINAL-7-57",
+          "question": "2009_test_nac_sastezanie_bel_7kl.pdf · задача № 57, с. 8",
+          "key": "2009_test_nac_sastezanie_bel_7kl.pdf · ключ, ред 57, с. 11"
+        },
+        {
+          "position": "58",
+          "status": "published",
+          "problemId": "NTBEL-2009-FINAL-7-58",
+          "question": "2009_test_nac_sastezanie_bel_7kl.pdf · задача № 58, с. 8, 9",
+          "key": "2009_test_nac_sastezanie_bel_7kl.pdf · ключ, ред 58, с. 11"
+        },
+        {
+          "position": "59",
+          "status": "published",
+          "problemId": "NTBEL-2009-FINAL-7-59",
+          "question": "2009_test_nac_sastezanie_bel_7kl.pdf · задача № 59, с. 9",
+          "key": "2009_test_nac_sastezanie_bel_7kl.pdf · ключ, ред 59, с. 11"
+        },
+        {
+          "position": "60",
+          "status": "published",
+          "problemId": "NTBEL-2009-FINAL-7-60",
+          "question": "2009_test_nac_sastezanie_bel_7kl.pdf · задача № 60, с. 9",
+          "key": "2009_test_nac_sastezanie_bel_7kl.pdf · ключ, ред 60, с. 11"
+        }
+      ],
+      "round": "Национален кръг",
+      "note": "The PDF begins with the reading passage. The event date and paper identification come from the Ministry subject index at https://www.mon.bg/dyasno-menyu/olimpiadi-i-sastezaniya/izpitni-materiali-i-resheniya/arhiv-izpitni-materiali-i-resheniya-po-predmeti-za-olimpiadi-i-natsionalni-sastezaniya/balgarski-ezik-i-literatura/ The first character in position 39 on PDF page 6 is the Cyrillic letter З in the text layer. The key on page 10 numbers the row 39."
+    },
+    {
+      "id": "NTBEL-2010-FINAL-7",
+      "year": 2010,
+      "roundCode": "FINAL",
+      "collectionIds": [
+        7
+      ],
+      "date": "2010-04-25",
+      "dateLabel": "25 април 2010 г.",
+      "title": "Национално състезание тест по български език и литература за ученици от VII клас",
+      "credit": "Министерство на образованието и науката",
+      "documentIds": [
+        "7cdb33b8cec971d19b25082825f6ec9b6d39ce7cadc838c2ce36968f907dbb0b"
+      ],
+      "urls": [
+        "https://www.mon.bg/nfs/2018/01/2010_bel_7kl_nac.pdf"
+      ],
+      "positions": [
+        {
+          "position": "1",
+          "status": "published",
+          "problemId": "NTBEL-2010-FINAL-7-01",
+          "question": "2010_bel_7kl_nac.pdf · задача № 1, с. 1",
+          "key": "2010_bel_7kl_nac.pdf · ключ, ред 1, с. 10"
+        },
+        {
+          "position": "2",
+          "status": "published",
+          "problemId": "NTBEL-2010-FINAL-7-02",
+          "question": "2010_bel_7kl_nac.pdf · задача № 2, с. 1",
+          "key": "2010_bel_7kl_nac.pdf · ключ, ред 2, с. 10"
+        },
+        {
+          "position": "3",
+          "status": "published",
+          "problemId": "NTBEL-2010-FINAL-7-03",
+          "question": "2010_bel_7kl_nac.pdf · задача № 3, с. 1",
+          "key": "2010_bel_7kl_nac.pdf · ключ, ред 3, с. 10"
+        },
+        {
+          "position": "4",
+          "status": "published",
+          "problemId": "NTBEL-2010-FINAL-7-04",
+          "question": "2010_bel_7kl_nac.pdf · задача № 4, с. 2",
+          "key": "2010_bel_7kl_nac.pdf · ключ, ред 4, с. 10"
+        },
+        {
+          "position": "5",
+          "status": "published",
+          "problemId": "NTBEL-2010-FINAL-7-05",
+          "question": "2010_bel_7kl_nac.pdf · задача № 5, с. 2",
+          "key": "2010_bel_7kl_nac.pdf · ключ, ред 5, с. 10"
+        },
+        {
+          "position": "6",
+          "status": "published",
+          "problemId": "NTBEL-2010-FINAL-7-06",
+          "question": "2010_bel_7kl_nac.pdf · задача № 6, с. 2",
+          "key": "2010_bel_7kl_nac.pdf · ключ, ред 6, с. 10"
+        },
+        {
+          "position": "7",
+          "status": "published",
+          "problemId": "NTBEL-2010-FINAL-7-07",
+          "question": "2010_bel_7kl_nac.pdf · задача № 7, с. 2",
+          "key": "2010_bel_7kl_nac.pdf · ключ, ред 7, с. 10"
+        },
+        {
+          "position": "8",
+          "status": "published",
+          "problemId": "NTBEL-2010-FINAL-7-08",
+          "question": "2010_bel_7kl_nac.pdf · задача № 8, с. 2",
+          "key": "2010_bel_7kl_nac.pdf · ключ, ред 8, с. 10"
+        },
+        {
+          "position": "9",
+          "status": "published",
+          "problemId": "NTBEL-2010-FINAL-7-09",
+          "question": "2010_bel_7kl_nac.pdf · задача № 9, с. 2",
+          "key": "2010_bel_7kl_nac.pdf · ключ, ред 9, с. 10"
+        },
+        {
+          "position": "10",
+          "status": "published",
+          "problemId": "NTBEL-2010-FINAL-7-10",
+          "question": "2010_bel_7kl_nac.pdf · задача № 10, с. 2",
+          "key": "2010_bel_7kl_nac.pdf · ключ, ред 10, с. 10"
+        },
+        {
+          "position": "11",
+          "status": "published",
+          "problemId": "NTBEL-2010-FINAL-7-11",
+          "question": "2010_bel_7kl_nac.pdf · задача № 11, с. 2",
+          "key": "2010_bel_7kl_nac.pdf · ключ, ред 11, с. 10"
+        },
+        {
+          "position": "12",
+          "status": "published",
+          "problemId": "NTBEL-2010-FINAL-7-12",
+          "question": "2010_bel_7kl_nac.pdf · задача № 12, с. 3",
+          "key": "2010_bel_7kl_nac.pdf · ключ, ред 12, с. 10"
+        },
+        {
+          "position": "13",
+          "status": "published",
+          "problemId": "NTBEL-2010-FINAL-7-13",
+          "question": "2010_bel_7kl_nac.pdf · задача № 13, с. 3",
+          "key": "2010_bel_7kl_nac.pdf · ключ, ред 13, с. 10"
+        },
+        {
+          "position": "14",
+          "status": "published",
+          "problemId": "NTBEL-2010-FINAL-7-14",
+          "question": "2010_bel_7kl_nac.pdf · задача № 14, с. 3",
+          "key": "2010_bel_7kl_nac.pdf · ключ, ред 14, с. 10"
+        },
+        {
+          "position": "15",
+          "status": "published",
+          "problemId": "NTBEL-2010-FINAL-7-15",
+          "question": "2010_bel_7kl_nac.pdf · задача № 15, с. 3",
+          "key": "2010_bel_7kl_nac.pdf · ключ, ред 15, с. 10"
+        },
+        {
+          "position": "16",
+          "status": "published",
+          "problemId": "NTBEL-2010-FINAL-7-16",
+          "question": "2010_bel_7kl_nac.pdf · задача № 16, с. 3",
+          "key": "2010_bel_7kl_nac.pdf · ключ, ред 16, с. 10"
+        },
+        {
+          "position": "17",
+          "status": "published",
+          "problemId": "NTBEL-2010-FINAL-7-17",
+          "question": "2010_bel_7kl_nac.pdf · задача № 17, с. 3",
+          "key": "2010_bel_7kl_nac.pdf · ключ, ред 17, с. 10"
+        },
+        {
+          "position": "18",
+          "status": "published",
+          "problemId": "NTBEL-2010-FINAL-7-18",
+          "question": "2010_bel_7kl_nac.pdf · задача № 18, с. 3",
+          "key": "2010_bel_7kl_nac.pdf · ключ, ред 18, с. 10"
+        },
+        {
+          "position": "19",
+          "status": "published",
+          "problemId": "NTBEL-2010-FINAL-7-19",
+          "question": "2010_bel_7kl_nac.pdf · задача № 19, с. 4",
+          "key": "2010_bel_7kl_nac.pdf · ключ, ред 19, с. 10"
+        },
+        {
+          "position": "20",
+          "status": "published",
+          "problemId": "NTBEL-2010-FINAL-7-20",
+          "question": "2010_bel_7kl_nac.pdf · задача № 20, с. 4",
+          "key": "2010_bel_7kl_nac.pdf · ключ, ред 20, с. 10"
+        },
+        {
+          "position": "21",
+          "status": "published",
+          "problemId": "NTBEL-2010-FINAL-7-21",
+          "question": "2010_bel_7kl_nac.pdf · задача № 21, с. 4",
+          "key": "2010_bel_7kl_nac.pdf · ключ, ред 21, с. 10"
+        },
+        {
+          "position": "22",
+          "status": "published",
+          "problemId": "NTBEL-2010-FINAL-7-22",
+          "question": "2010_bel_7kl_nac.pdf · задача № 22, с. 4",
+          "key": "2010_bel_7kl_nac.pdf · ключ, ред 22, с. 10"
+        },
+        {
+          "position": "23",
+          "status": "published",
+          "problemId": "NTBEL-2010-FINAL-7-23",
+          "question": "2010_bel_7kl_nac.pdf · задача № 23, с. 4",
+          "key": "2010_bel_7kl_nac.pdf · ключ, ред 23, с. 10"
+        },
+        {
+          "position": "24",
+          "status": "published",
+          "problemId": "NTBEL-2010-FINAL-7-24",
+          "question": "2010_bel_7kl_nac.pdf · задача № 24, с. 4",
+          "key": "2010_bel_7kl_nac.pdf · ключ, ред 24, с. 10"
+        },
+        {
+          "position": "25",
+          "status": "published",
+          "problemId": "NTBEL-2010-FINAL-7-25",
+          "question": "2010_bel_7kl_nac.pdf · задача № 25, с. 4",
+          "key": "2010_bel_7kl_nac.pdf · ключ, ред 25, с. 10"
+        },
+        {
+          "position": "26",
+          "status": "published",
+          "problemId": "NTBEL-2010-FINAL-7-26",
+          "question": "2010_bel_7kl_nac.pdf · задача № 26, с. 4",
+          "key": "2010_bel_7kl_nac.pdf · ключ, ред 26, с. 10"
+        },
+        {
+          "position": "27",
+          "status": "published",
+          "problemId": "NTBEL-2010-FINAL-7-27",
+          "question": "2010_bel_7kl_nac.pdf · задача № 27, с. 4",
+          "key": "2010_bel_7kl_nac.pdf · ключ, ред 27, с. 10"
+        },
+        {
+          "position": "28",
+          "status": "published",
+          "problemId": "NTBEL-2010-FINAL-7-28",
+          "question": "2010_bel_7kl_nac.pdf · задача № 28, с. 5",
+          "key": "2010_bel_7kl_nac.pdf · ключ, ред 28, с. 10"
+        },
+        {
+          "position": "29",
+          "status": "published",
+          "problemId": "NTBEL-2010-FINAL-7-29",
+          "question": "2010_bel_7kl_nac.pdf · задача № 29, с. 5",
+          "key": "2010_bel_7kl_nac.pdf · ключ, ред 29, с. 10"
+        },
+        {
+          "position": "30",
+          "status": "published",
+          "problemId": "NTBEL-2010-FINAL-7-30",
+          "question": "2010_bel_7kl_nac.pdf · задача № 30, с. 5",
+          "key": "2010_bel_7kl_nac.pdf · ключ, ред 30, с. 10"
+        },
+        {
+          "position": "31",
+          "status": "published",
+          "problemId": "NTBEL-2010-FINAL-7-31",
+          "question": "2010_bel_7kl_nac.pdf · задача № 31, с. 5",
+          "key": "2010_bel_7kl_nac.pdf · ключ, ред 31, с. 10"
+        },
+        {
+          "position": "32",
+          "status": "published",
+          "problemId": "NTBEL-2010-FINAL-7-32",
+          "question": "2010_bel_7kl_nac.pdf · задача № 32, с. 5",
+          "key": "2010_bel_7kl_nac.pdf · ключ, ред 32, с. 10"
+        },
+        {
+          "position": "33",
+          "status": "published",
+          "problemId": "NTBEL-2010-FINAL-7-33",
+          "question": "2010_bel_7kl_nac.pdf · задача № 33, с. 5",
+          "key": "2010_bel_7kl_nac.pdf · ключ, ред 33, с. 10"
+        },
+        {
+          "position": "34",
+          "status": "published",
+          "problemId": "NTBEL-2010-FINAL-7-34",
+          "question": "2010_bel_7kl_nac.pdf · задача № 34, с. 6",
+          "key": "2010_bel_7kl_nac.pdf · ключ, ред 34, с. 10"
+        },
+        {
+          "position": "35",
+          "status": "published",
+          "problemId": "NTBEL-2010-FINAL-7-35",
+          "question": "2010_bel_7kl_nac.pdf · задача № 35, с. 6",
+          "key": "2010_bel_7kl_nac.pdf · ключ, ред 35, с. 10"
+        },
+        {
+          "position": "36",
+          "status": "published",
+          "problemId": "NTBEL-2010-FINAL-7-36",
+          "question": "2010_bel_7kl_nac.pdf · задача № 36, с. 6",
+          "key": "2010_bel_7kl_nac.pdf · ключ, ред 36, с. 10"
+        },
+        {
+          "position": "37",
+          "status": "published",
+          "problemId": "NTBEL-2010-FINAL-7-37",
+          "question": "2010_bel_7kl_nac.pdf · задача № 37, с. 6",
+          "key": "2010_bel_7kl_nac.pdf · ключ, ред 37, с. 10"
+        },
+        {
+          "position": "38",
+          "status": "published",
+          "problemId": "NTBEL-2010-FINAL-7-38",
+          "question": "2010_bel_7kl_nac.pdf · задача № 38, с. 6",
+          "key": "2010_bel_7kl_nac.pdf · ключ, ред 38, с. 10"
+        },
+        {
+          "position": "39",
+          "status": "published",
+          "problemId": "NTBEL-2010-FINAL-7-39",
+          "question": "2010_bel_7kl_nac.pdf · задача № 39, с. 6",
+          "key": "2010_bel_7kl_nac.pdf · ключ, ред 39, с. 10"
+        },
+        {
+          "position": "40",
+          "status": "published",
+          "problemId": "NTBEL-2010-FINAL-7-40",
+          "question": "2010_bel_7kl_nac.pdf · задача № 40, с. 6",
+          "key": "2010_bel_7kl_nac.pdf · ключ, ред 40, с. 10"
+        },
+        {
+          "position": "41",
+          "status": "published",
+          "problemId": "NTBEL-2010-FINAL-7-41",
+          "question": "2010_bel_7kl_nac.pdf · задача № 41, с. 6",
+          "key": "2010_bel_7kl_nac.pdf · ключ, ред 41, с. 10"
+        },
+        {
+          "position": "42",
+          "status": "published",
+          "problemId": "NTBEL-2010-FINAL-7-42",
+          "question": "2010_bel_7kl_nac.pdf · задача № 42, с. 7",
+          "key": "2010_bel_7kl_nac.pdf · ключ, ред 42, с. 11"
+        },
+        {
+          "position": "43",
+          "status": "published",
+          "problemId": "NTBEL-2010-FINAL-7-43",
+          "question": "2010_bel_7kl_nac.pdf · задача № 43, с. 7",
+          "key": "2010_bel_7kl_nac.pdf · ключ, ред 43, с. 11"
+        },
+        {
+          "position": "44",
+          "status": "published",
+          "problemId": "NTBEL-2010-FINAL-7-44",
+          "question": "2010_bel_7kl_nac.pdf · задача № 44, с. 7",
+          "key": "2010_bel_7kl_nac.pdf · ключ, ред 44, с. 11"
+        },
+        {
+          "position": "45",
+          "status": "published",
+          "problemId": "NTBEL-2010-FINAL-7-45",
+          "question": "2010_bel_7kl_nac.pdf · задача № 45, с. 7",
+          "key": "2010_bel_7kl_nac.pdf · ключ, ред 45, с. 11"
+        },
+        {
+          "position": "46",
+          "status": "published",
+          "problemId": "NTBEL-2010-FINAL-7-46",
+          "question": "2010_bel_7kl_nac.pdf · задача № 46, с. 7",
+          "key": "2010_bel_7kl_nac.pdf · ключ, ред 46, с. 11"
+        },
+        {
+          "position": "47",
+          "status": "published",
+          "problemId": "NTBEL-2010-FINAL-7-47",
+          "question": "2010_bel_7kl_nac.pdf · задача № 47, с. 7",
+          "key": "2010_bel_7kl_nac.pdf · ключ, ред 47, с. 11"
+        },
+        {
+          "position": "48",
+          "status": "published",
+          "problemId": "NTBEL-2010-FINAL-7-48",
+          "question": "2010_bel_7kl_nac.pdf · задача № 48, с. 7",
+          "key": "2010_bel_7kl_nac.pdf · ключ, ред 48, с. 11"
+        },
+        {
+          "position": "49",
+          "status": "published",
+          "problemId": "NTBEL-2010-FINAL-7-49",
+          "question": "2010_bel_7kl_nac.pdf · задача № 49, с. 7",
+          "key": "2010_bel_7kl_nac.pdf · ключ, ред 49, с. 11"
+        },
+        {
+          "position": "50",
+          "status": "published",
+          "problemId": "NTBEL-2010-FINAL-7-50",
+          "question": "2010_bel_7kl_nac.pdf · задача № 50, с. 8",
+          "key": "2010_bel_7kl_nac.pdf · ключ, ред 50, с. 11"
+        },
+        {
+          "position": "51",
+          "status": "published",
+          "problemId": "NTBEL-2010-FINAL-7-51",
+          "question": "2010_bel_7kl_nac.pdf · задача № 51, с. 8",
+          "key": "2010_bel_7kl_nac.pdf · ключ, ред 51, с. 11"
+        },
+        {
+          "position": "52",
+          "status": "published",
+          "problemId": "NTBEL-2010-FINAL-7-52",
+          "question": "2010_bel_7kl_nac.pdf · задача № 52, с. 8",
+          "key": "2010_bel_7kl_nac.pdf · ключ, ред 52, с. 11"
+        },
+        {
+          "position": "53",
+          "status": "published",
+          "problemId": "NTBEL-2010-FINAL-7-53",
+          "question": "2010_bel_7kl_nac.pdf · задача № 53, с. 8",
+          "key": "2010_bel_7kl_nac.pdf · ключ, ред 53, с. 11"
+        },
+        {
+          "position": "54",
+          "status": "published",
+          "problemId": "NTBEL-2010-FINAL-7-54",
+          "question": "2010_bel_7kl_nac.pdf · задача № 54, с. 8",
+          "key": "2010_bel_7kl_nac.pdf · ключ, ред 54, с. 11"
+        },
+        {
+          "position": "55",
+          "status": "published",
+          "problemId": "NTBEL-2010-FINAL-7-55",
+          "question": "2010_bel_7kl_nac.pdf · задача № 55, с. 8",
+          "key": "2010_bel_7kl_nac.pdf · ключ, ред 55, с. 11"
+        },
+        {
+          "position": "56",
+          "status": "published",
+          "problemId": "NTBEL-2010-FINAL-7-56",
+          "question": "2010_bel_7kl_nac.pdf · задача № 56, с. 8",
+          "key": "2010_bel_7kl_nac.pdf · ключ, ред 56, с. 11"
+        },
+        {
+          "position": "57",
+          "status": "published",
+          "problemId": "NTBEL-2010-FINAL-7-57",
+          "question": "2010_bel_7kl_nac.pdf · задача № 57, с. 9",
+          "key": "2010_bel_7kl_nac.pdf · ключ, ред 57, с. 11"
+        },
+        {
+          "position": "58",
+          "status": "published",
+          "problemId": "NTBEL-2010-FINAL-7-58",
+          "question": "2010_bel_7kl_nac.pdf · задача № 58, с. 9",
+          "key": "2010_bel_7kl_nac.pdf · ключ, ред 58, с. 11"
+        },
+        {
+          "position": "59",
+          "status": "published",
+          "problemId": "NTBEL-2010-FINAL-7-59",
+          "question": "2010_bel_7kl_nac.pdf · задача № 59, с. 9",
+          "key": "2010_bel_7kl_nac.pdf · ключ, ред 59, с. 11"
+        },
+        {
+          "position": "60",
+          "status": "published",
+          "problemId": "NTBEL-2010-FINAL-7-60",
+          "question": "2010_bel_7kl_nac.pdf · задача № 60, с. 9",
+          "key": "2010_bel_7kl_nac.pdf · ключ, ред 60, с. 11"
+        }
+      ],
+      "round": "Национален кръг",
+      "note": "The PDF begins with the reading passage. The event date and paper identification come from the Ministry subject index at https://www.mon.bg/dyasno-menyu/olimpiadi-i-sastezaniya/izpitni-materiali-i-resheniya/arhiv-izpitni-materiali-i-resheniya-po-predmeti-za-olimpiadi-i-natsionalni-sastezaniya/balgarski-ezik-i-literatura/"
+    },
+    {
+      "id": "NTBEL-2010-MUN-7-BURGAS",
+      "year": 2010,
+      "roundCode": "MUN",
+      "collectionIds": [
+        7
+      ],
+      "date": "2010-02-20",
+      "dateLabel": "20.02.2010 г.",
+      "title": "Национално състезание тест по български език и литература за ученици от 7. клас",
+      "credit": "Министерство на образованието, младежта и науката, Регионален инспекторат по образованието - Бургас",
+      "documentIds": [
+        "1c3d2576992d9840c5f6e69688bfef8b178dd3084433ef247e6425469379cce9"
+      ],
+      "urls": [
+        "https://www.mon.bg/nfs/2018/01/2010_bel_7kl_rio_burgas.pdf"
+      ],
+      "positions": [
+        {
+          "position": "1",
+          "status": "published",
+          "problemId": "NTBEL-2010-MUN-7-BURGAS-01",
+          "question": "2010_bel_7kl_rio_burgas.pdf · задача № 1, с. 2"
+        },
+        {
+          "position": "2",
+          "status": "published",
+          "problemId": "NTBEL-2010-MUN-7-BURGAS-02",
+          "question": "2010_bel_7kl_rio_burgas.pdf · задача № 2, с. 2"
+        },
+        {
+          "position": "3",
+          "status": "published",
+          "problemId": "NTBEL-2010-MUN-7-BURGAS-03",
+          "question": "2010_bel_7kl_rio_burgas.pdf · задача № 3, с. 2"
+        },
+        {
+          "position": "4",
+          "status": "published",
+          "problemId": "NTBEL-2010-MUN-7-BURGAS-04",
+          "question": "2010_bel_7kl_rio_burgas.pdf · задача № 4, с. 2"
+        },
+        {
+          "position": "5",
+          "status": "published",
+          "problemId": "NTBEL-2010-MUN-7-BURGAS-05",
+          "question": "2010_bel_7kl_rio_burgas.pdf · задача № 5, с. 2"
+        },
+        {
+          "position": "6",
+          "status": "published",
+          "problemId": "NTBEL-2010-MUN-7-BURGAS-06",
+          "question": "2010_bel_7kl_rio_burgas.pdf · задача № 6, с. 2"
+        },
+        {
+          "position": "7",
+          "status": "published",
+          "problemId": "NTBEL-2010-MUN-7-BURGAS-07",
+          "question": "2010_bel_7kl_rio_burgas.pdf · задача № 7, с. 2"
+        },
+        {
+          "position": "8",
+          "status": "published",
+          "problemId": "NTBEL-2010-MUN-7-BURGAS-08",
+          "question": "2010_bel_7kl_rio_burgas.pdf · задача № 8, с. 2"
+        },
+        {
+          "position": "9",
+          "status": "published",
+          "problemId": "NTBEL-2010-MUN-7-BURGAS-09",
+          "question": "2010_bel_7kl_rio_burgas.pdf · задача № 9, с. 2"
+        },
+        {
+          "position": "10",
+          "status": "published",
+          "problemId": "NTBEL-2010-MUN-7-BURGAS-10",
+          "question": "2010_bel_7kl_rio_burgas.pdf · задача № 10, с. 2"
+        },
+        {
+          "position": "11",
+          "status": "published",
+          "problemId": "NTBEL-2010-MUN-7-BURGAS-11",
+          "question": "2010_bel_7kl_rio_burgas.pdf · задача № 11, с. 3"
+        },
+        {
+          "position": "12",
+          "status": "published",
+          "problemId": "NTBEL-2010-MUN-7-BURGAS-12",
+          "question": "2010_bel_7kl_rio_burgas.pdf · задача № 12, с. 3"
+        },
+        {
+          "position": "13",
+          "status": "published",
+          "problemId": "NTBEL-2010-MUN-7-BURGAS-13",
+          "question": "2010_bel_7kl_rio_burgas.pdf · задача № 13, с. 3"
+        },
+        {
+          "position": "14",
+          "status": "published",
+          "problemId": "NTBEL-2010-MUN-7-BURGAS-14",
+          "question": "2010_bel_7kl_rio_burgas.pdf · задача № 14, с. 3"
+        },
+        {
+          "position": "15",
+          "status": "published",
+          "problemId": "NTBEL-2010-MUN-7-BURGAS-15",
+          "question": "2010_bel_7kl_rio_burgas.pdf · задача № 15, с. 3"
+        },
+        {
+          "position": "16",
+          "status": "published",
+          "problemId": "NTBEL-2010-MUN-7-BURGAS-16",
+          "question": "2010_bel_7kl_rio_burgas.pdf · задача № 16, с. 3"
+        },
+        {
+          "position": "17",
+          "status": "published",
+          "problemId": "NTBEL-2010-MUN-7-BURGAS-17",
+          "question": "2010_bel_7kl_rio_burgas.pdf · задача № 17, с. 3"
+        },
+        {
+          "position": "18",
+          "status": "published",
+          "problemId": "NTBEL-2010-MUN-7-BURGAS-18",
+          "question": "2010_bel_7kl_rio_burgas.pdf · задача № 18, с. 3"
+        },
+        {
+          "position": "19",
+          "status": "published",
+          "problemId": "NTBEL-2010-MUN-7-BURGAS-19",
+          "question": "2010_bel_7kl_rio_burgas.pdf · задача № 19, с. 3"
+        },
+        {
+          "position": "20",
+          "status": "published",
+          "problemId": "NTBEL-2010-MUN-7-BURGAS-20",
+          "question": "2010_bel_7kl_rio_burgas.pdf · задача № 20, с. 3"
+        },
+        {
+          "position": "21",
+          "status": "published",
+          "problemId": "NTBEL-2010-MUN-7-BURGAS-21",
+          "question": "2010_bel_7kl_rio_burgas.pdf · задача № 21, с. 3"
+        },
+        {
+          "position": "22",
+          "status": "published",
+          "problemId": "NTBEL-2010-MUN-7-BURGAS-22",
+          "question": "2010_bel_7kl_rio_burgas.pdf · задача № 22, с. 4"
+        },
+        {
+          "position": "23",
+          "status": "published",
+          "problemId": "NTBEL-2010-MUN-7-BURGAS-23",
+          "question": "2010_bel_7kl_rio_burgas.pdf · задача № 23, с. 4"
+        },
+        {
+          "position": "24",
+          "status": "published",
+          "problemId": "NTBEL-2010-MUN-7-BURGAS-24",
+          "question": "2010_bel_7kl_rio_burgas.pdf · задача № 24, с. 4"
+        },
+        {
+          "position": "25",
+          "status": "published",
+          "problemId": "NTBEL-2010-MUN-7-BURGAS-25",
+          "question": "2010_bel_7kl_rio_burgas.pdf · задача № 25, с. 4"
+        },
+        {
+          "position": "26",
+          "status": "published",
+          "problemId": "NTBEL-2010-MUN-7-BURGAS-26",
+          "question": "2010_bel_7kl_rio_burgas.pdf · задача № 26, с. 4"
+        },
+        {
+          "position": "27",
+          "status": "published",
+          "problemId": "NTBEL-2010-MUN-7-BURGAS-27",
+          "question": "2010_bel_7kl_rio_burgas.pdf · задача № 27, с. 4"
+        },
+        {
+          "position": "28",
+          "status": "published",
+          "problemId": "NTBEL-2010-MUN-7-BURGAS-28",
+          "question": "2010_bel_7kl_rio_burgas.pdf · задача № 28, с. 4"
+        },
+        {
+          "position": "29",
+          "status": "published",
+          "problemId": "NTBEL-2010-MUN-7-BURGAS-29",
+          "question": "2010_bel_7kl_rio_burgas.pdf · задача № 29, с. 4"
+        },
+        {
+          "position": "30",
+          "status": "published",
+          "problemId": "NTBEL-2010-MUN-7-BURGAS-30",
+          "question": "2010_bel_7kl_rio_burgas.pdf · задача № 30, с. 4"
+        },
+        {
+          "position": "31",
+          "status": "published",
+          "problemId": "NTBEL-2010-MUN-7-BURGAS-31",
+          "question": "2010_bel_7kl_rio_burgas.pdf · задача № 31, с. 5"
+        },
+        {
+          "position": "32",
+          "status": "published",
+          "problemId": "NTBEL-2010-MUN-7-BURGAS-32",
+          "question": "2010_bel_7kl_rio_burgas.pdf · задача № 32, с. 5"
+        },
+        {
+          "position": "33",
+          "status": "published",
+          "problemId": "NTBEL-2010-MUN-7-BURGAS-33",
+          "question": "2010_bel_7kl_rio_burgas.pdf · задача № 33, с. 5"
+        },
+        {
+          "position": "34",
+          "status": "published",
+          "problemId": "NTBEL-2010-MUN-7-BURGAS-34",
+          "question": "2010_bel_7kl_rio_burgas.pdf · задача № 34, с. 5"
+        },
+        {
+          "position": "35",
+          "status": "published",
+          "problemId": "NTBEL-2010-MUN-7-BURGAS-35",
+          "question": "2010_bel_7kl_rio_burgas.pdf · задача № 35, с. 5"
+        },
+        {
+          "position": "36",
+          "status": "published",
+          "problemId": "NTBEL-2010-MUN-7-BURGAS-36",
+          "question": "2010_bel_7kl_rio_burgas.pdf · задача № 36, с. 5"
+        },
+        {
+          "position": "37",
+          "status": "published",
+          "problemId": "NTBEL-2010-MUN-7-BURGAS-37",
+          "question": "2010_bel_7kl_rio_burgas.pdf · задача № 37, с. 5"
+        },
+        {
+          "position": "38",
+          "status": "published",
+          "problemId": "NTBEL-2010-MUN-7-BURGAS-38",
+          "question": "2010_bel_7kl_rio_burgas.pdf · задача № 38, с. 5"
+        },
+        {
+          "position": "39",
+          "status": "published",
+          "problemId": "NTBEL-2010-MUN-7-BURGAS-39",
+          "question": "2010_bel_7kl_rio_burgas.pdf · задача № 39, с. 6"
+        },
+        {
+          "position": "40",
+          "status": "published",
+          "problemId": "NTBEL-2010-MUN-7-BURGAS-40",
+          "question": "2010_bel_7kl_rio_burgas.pdf · задача № 40, с. 6"
+        },
+        {
+          "position": "41",
+          "status": "published",
+          "problemId": "NTBEL-2010-MUN-7-BURGAS-41",
+          "question": "2010_bel_7kl_rio_burgas.pdf · задача № 41, с. 6"
+        },
+        {
+          "position": "42",
+          "status": "published",
+          "problemId": "NTBEL-2010-MUN-7-BURGAS-42",
+          "question": "2010_bel_7kl_rio_burgas.pdf · задача № 42, с. 6"
+        },
+        {
+          "position": "43",
+          "status": "published",
+          "problemId": "NTBEL-2010-MUN-7-BURGAS-43",
+          "question": "2010_bel_7kl_rio_burgas.pdf · задача № 43, с. 6"
+        },
+        {
+          "position": "44",
+          "status": "published",
+          "problemId": "NTBEL-2010-MUN-7-BURGAS-44",
+          "question": "2010_bel_7kl_rio_burgas.pdf · задача № 44, с. 6"
+        },
+        {
+          "position": "45",
+          "status": "published",
+          "problemId": "NTBEL-2010-MUN-7-BURGAS-45",
+          "question": "2010_bel_7kl_rio_burgas.pdf · задача № 45, с. 6"
+        },
+        {
+          "position": "46",
+          "status": "published",
+          "problemId": "NTBEL-2010-MUN-7-BURGAS-46",
+          "question": "2010_bel_7kl_rio_burgas.pdf · задача № 46, с. 7"
+        },
+        {
+          "position": "47",
+          "status": "published",
+          "problemId": "NTBEL-2010-MUN-7-BURGAS-47",
+          "question": "2010_bel_7kl_rio_burgas.pdf · задача № 47, с. 7"
+        },
+        {
+          "position": "48",
+          "status": "published",
+          "problemId": "NTBEL-2010-MUN-7-BURGAS-48",
+          "question": "2010_bel_7kl_rio_burgas.pdf · задача № 48, с. 7"
+        },
+        {
+          "position": "49",
+          "status": "published",
+          "problemId": "NTBEL-2010-MUN-7-BURGAS-49",
+          "question": "2010_bel_7kl_rio_burgas.pdf · задача № 49, с. 7"
+        },
+        {
+          "position": "50",
+          "status": "published",
+          "problemId": "NTBEL-2010-MUN-7-BURGAS-50",
+          "question": "2010_bel_7kl_rio_burgas.pdf · задача № 50, с. 7"
+        },
+        {
+          "position": "51",
+          "status": "published",
+          "problemId": "NTBEL-2010-MUN-7-BURGAS-51",
+          "question": "2010_bel_7kl_rio_burgas.pdf · задача № 51, с. 7"
+        },
+        {
+          "position": "52",
+          "status": "published",
+          "problemId": "NTBEL-2010-MUN-7-BURGAS-52",
+          "question": "2010_bel_7kl_rio_burgas.pdf · задача № 52, с. 7"
+        },
+        {
+          "position": "53",
+          "status": "published",
+          "problemId": "NTBEL-2010-MUN-7-BURGAS-53",
+          "question": "2010_bel_7kl_rio_burgas.pdf · задача № 53, с. 7"
+        },
+        {
+          "position": "54",
+          "status": "published",
+          "problemId": "NTBEL-2010-MUN-7-BURGAS-54",
+          "question": "2010_bel_7kl_rio_burgas.pdf · задача № 54, с. 8"
+        },
+        {
+          "position": "55",
+          "status": "published",
+          "problemId": "NTBEL-2010-MUN-7-BURGAS-55",
+          "question": "2010_bel_7kl_rio_burgas.pdf · задача № 55, с. 8"
+        },
+        {
+          "position": "56",
+          "status": "published",
+          "problemId": "NTBEL-2010-MUN-7-BURGAS-56",
+          "question": "2010_bel_7kl_rio_burgas.pdf · задача № 56, с. 8"
+        },
+        {
+          "position": "57",
+          "status": "published",
+          "problemId": "NTBEL-2010-MUN-7-BURGAS-57",
+          "question": "2010_bel_7kl_rio_burgas.pdf · задача № 57, с. 8"
+        },
+        {
+          "position": "58",
+          "status": "published",
+          "problemId": "NTBEL-2010-MUN-7-BURGAS-58",
+          "question": "2010_bel_7kl_rio_burgas.pdf · задача № 58, с. 8"
+        },
+        {
+          "position": "59",
+          "status": "published",
+          "problemId": "NTBEL-2010-MUN-7-BURGAS-59",
+          "question": "2010_bel_7kl_rio_burgas.pdf · задача № 59, с. 8"
+        },
+        {
+          "position": "60",
+          "status": "published",
+          "problemId": "NTBEL-2010-MUN-7-BURGAS-60",
+          "question": "2010_bel_7kl_rio_burgas.pdf · задача № 60, с. 8"
+        }
+      ],
+      "round": "Общински кръг",
+      "variant": "Бургас",
+      "note": "The supplied file gives directions and general scoring rules on page 1. It ends with question 60 and does not include a key. In question 13, only постоянно is underlined, though four words carry labels."
+    },
+    {
+      "id": "NTBEL-2010-MUN-7-KARDZHALI",
+      "year": 2010,
+      "roundCode": "MUN",
+      "collectionIds": [
+        7
+      ],
+      "date": "2010-02-20",
+      "dateLabel": "20.02.2010 г.",
+      "title": "Национално състезание – тест по български език и литература за VІІ клас",
+      "credit": "Регионален инспекторат по образованието – гр. Кърджали",
+      "documentIds": [
+        "45e6ed549e713055ea0dade189e9f1a027bf82cf9567b91d131d3fe2d39821da"
+      ],
+      "urls": [
+        "https://www.mon.bg/nfs/2018/01/2010_bel_7kl_rio_kardzhali.pdf"
+      ],
+      "positions": [
+        {
+          "position": "1",
+          "status": "published",
+          "problemId": "NTBEL-2010-MUN-7-KARDZHALI-01",
+          "question": "2010_bel_7kl_rio_kardzhali.pdf · задача № 1, с. 1",
+          "key": "2010_bel_7kl_rio_kardzhali.pdf · ключ, ред 1, с. 11"
+        },
+        {
+          "position": "2",
+          "status": "published",
+          "problemId": "NTBEL-2010-MUN-7-KARDZHALI-02",
+          "question": "2010_bel_7kl_rio_kardzhali.pdf · задача № 2, с. 1",
+          "key": "2010_bel_7kl_rio_kardzhali.pdf · ключ, ред 2, с. 11"
+        },
+        {
+          "position": "3",
+          "status": "published",
+          "problemId": "NTBEL-2010-MUN-7-KARDZHALI-03",
+          "question": "2010_bel_7kl_rio_kardzhali.pdf · задача № 3, с. 1",
+          "key": "2010_bel_7kl_rio_kardzhali.pdf · ключ, ред 3, с. 11"
+        },
+        {
+          "position": "4",
+          "status": "published",
+          "problemId": "NTBEL-2010-MUN-7-KARDZHALI-04",
+          "question": "2010_bel_7kl_rio_kardzhali.pdf · задача № 4, с. 2",
+          "key": "2010_bel_7kl_rio_kardzhali.pdf · ключ, ред 4, с. 11"
+        },
+        {
+          "position": "5",
+          "status": "published",
+          "problemId": "NTBEL-2010-MUN-7-KARDZHALI-05",
+          "question": "2010_bel_7kl_rio_kardzhali.pdf · задача № 5, с. 2",
+          "key": "2010_bel_7kl_rio_kardzhali.pdf · ключ, ред 5, с. 11"
+        },
+        {
+          "position": "6",
+          "status": "published",
+          "problemId": "NTBEL-2010-MUN-7-KARDZHALI-06",
+          "question": "2010_bel_7kl_rio_kardzhali.pdf · задача № 6, с. 2",
+          "key": "2010_bel_7kl_rio_kardzhali.pdf · ключ, ред 6, с. 11"
+        },
+        {
+          "position": "7",
+          "status": "published",
+          "problemId": "NTBEL-2010-MUN-7-KARDZHALI-07",
+          "question": "2010_bel_7kl_rio_kardzhali.pdf · задача № 7, с. 2",
+          "key": "2010_bel_7kl_rio_kardzhali.pdf · ключ, ред 7, с. 11"
+        },
+        {
+          "position": "8",
+          "status": "published",
+          "problemId": "NTBEL-2010-MUN-7-KARDZHALI-08",
+          "question": "2010_bel_7kl_rio_kardzhali.pdf · задача № 8, с. 2",
+          "key": "2010_bel_7kl_rio_kardzhali.pdf · ключ, ред 8, с. 11"
+        },
+        {
+          "position": "9",
+          "status": "published",
+          "problemId": "NTBEL-2010-MUN-7-KARDZHALI-09",
+          "question": "2010_bel_7kl_rio_kardzhali.pdf · задача № 9, с. 2",
+          "key": "2010_bel_7kl_rio_kardzhali.pdf · ключ, ред 9, с. 11"
+        },
+        {
+          "position": "10",
+          "status": "published",
+          "problemId": "NTBEL-2010-MUN-7-KARDZHALI-10",
+          "question": "2010_bel_7kl_rio_kardzhali.pdf · задача № 10, с. 2",
+          "key": "2010_bel_7kl_rio_kardzhali.pdf · ключ, ред 10, с. 11"
+        },
+        {
+          "position": "11",
+          "status": "published",
+          "problemId": "NTBEL-2010-MUN-7-KARDZHALI-11",
+          "question": "2010_bel_7kl_rio_kardzhali.pdf · задача № 11, с. 2",
+          "key": "2010_bel_7kl_rio_kardzhali.pdf · ключ, ред 11, с. 11"
+        },
+        {
+          "position": "12",
+          "status": "published",
+          "problemId": "NTBEL-2010-MUN-7-KARDZHALI-12",
+          "question": "2010_bel_7kl_rio_kardzhali.pdf · задача № 12, с. 3",
+          "key": "2010_bel_7kl_rio_kardzhali.pdf · ключ, ред 12, с. 11"
+        },
+        {
+          "position": "13",
+          "status": "published",
+          "problemId": "NTBEL-2010-MUN-7-KARDZHALI-13",
+          "question": "2010_bel_7kl_rio_kardzhali.pdf · задача № 13, с. 3",
+          "key": "2010_bel_7kl_rio_kardzhali.pdf · ключ, ред 13, с. 11"
+        },
+        {
+          "position": "14",
+          "status": "published",
+          "problemId": "NTBEL-2010-MUN-7-KARDZHALI-14",
+          "question": "2010_bel_7kl_rio_kardzhali.pdf · задача № 14, с. 3",
+          "key": "2010_bel_7kl_rio_kardzhali.pdf · ключ, ред 14, с. 11"
+        },
+        {
+          "position": "15",
+          "status": "published",
+          "problemId": "NTBEL-2010-MUN-7-KARDZHALI-15",
+          "question": "2010_bel_7kl_rio_kardzhali.pdf · задача № 15, с. 3",
+          "key": "2010_bel_7kl_rio_kardzhali.pdf · ключ, ред 15, с. 11"
+        },
+        {
+          "position": "16",
+          "status": "published",
+          "problemId": "NTBEL-2010-MUN-7-KARDZHALI-16",
+          "question": "2010_bel_7kl_rio_kardzhali.pdf · задача № 16, с. 3",
+          "key": "2010_bel_7kl_rio_kardzhali.pdf · ключ, ред 16, с. 11"
+        },
+        {
+          "position": "17",
+          "status": "published",
+          "problemId": "NTBEL-2010-MUN-7-KARDZHALI-17",
+          "question": "2010_bel_7kl_rio_kardzhali.pdf · задача № 17, с. 3",
+          "key": "2010_bel_7kl_rio_kardzhali.pdf · ключ, ред 17, с. 11"
+        },
+        {
+          "position": "18",
+          "status": "published",
+          "problemId": "NTBEL-2010-MUN-7-KARDZHALI-18",
+          "question": "2010_bel_7kl_rio_kardzhali.pdf · задача № 18, с. 3",
+          "key": "2010_bel_7kl_rio_kardzhali.pdf · ключ, ред 18, с. 11"
+        },
+        {
+          "position": "19",
+          "status": "published",
+          "problemId": "NTBEL-2010-MUN-7-KARDZHALI-19",
+          "question": "2010_bel_7kl_rio_kardzhali.pdf · задача № 19, с. 3",
+          "key": "2010_bel_7kl_rio_kardzhali.pdf · ключ, ред 19, с. 11"
+        },
+        {
+          "position": "20",
+          "status": "published",
+          "problemId": "NTBEL-2010-MUN-7-KARDZHALI-20",
+          "question": "2010_bel_7kl_rio_kardzhali.pdf · задача № 20, с. 3",
+          "key": "2010_bel_7kl_rio_kardzhali.pdf · ключ, ред 20, с. 11"
+        },
+        {
+          "position": "21",
+          "status": "published",
+          "problemId": "NTBEL-2010-MUN-7-KARDZHALI-21",
+          "question": "2010_bel_7kl_rio_kardzhali.pdf · задача № 21, с. 4",
+          "key": "2010_bel_7kl_rio_kardzhali.pdf · ключ, ред 21, с. 11"
+        },
+        {
+          "position": "22",
+          "status": "published",
+          "problemId": "NTBEL-2010-MUN-7-KARDZHALI-22",
+          "question": "2010_bel_7kl_rio_kardzhali.pdf · задача № 22, с. 4",
+          "key": "2010_bel_7kl_rio_kardzhali.pdf · ключ, ред 22, с. 11"
+        },
+        {
+          "position": "23",
+          "status": "published",
+          "problemId": "NTBEL-2010-MUN-7-KARDZHALI-23",
+          "question": "2010_bel_7kl_rio_kardzhali.pdf · задача № 23, с. 4",
+          "key": "2010_bel_7kl_rio_kardzhali.pdf · ключ, ред 23, с. 11"
+        },
+        {
+          "position": "24",
+          "status": "published",
+          "problemId": "NTBEL-2010-MUN-7-KARDZHALI-24",
+          "question": "2010_bel_7kl_rio_kardzhali.pdf · задача № 24, с. 4",
+          "key": "2010_bel_7kl_rio_kardzhali.pdf · ключ, ред 24, с. 11"
+        },
+        {
+          "position": "25",
+          "status": "published",
+          "problemId": "NTBEL-2010-MUN-7-KARDZHALI-25",
+          "question": "2010_bel_7kl_rio_kardzhali.pdf · задача № 25, с. 4",
+          "key": "2010_bel_7kl_rio_kardzhali.pdf · ключ, ред 25, с. 11"
+        },
+        {
+          "position": "26",
+          "status": "published",
+          "problemId": "NTBEL-2010-MUN-7-KARDZHALI-26",
+          "question": "2010_bel_7kl_rio_kardzhali.pdf · задача № 26, с. 4",
+          "key": "2010_bel_7kl_rio_kardzhali.pdf · ключ, ред 26, с. 11"
+        },
+        {
+          "position": "27",
+          "status": "published",
+          "problemId": "NTBEL-2010-MUN-7-KARDZHALI-27",
+          "question": "2010_bel_7kl_rio_kardzhali.pdf · задача № 27, с. 4",
+          "key": "2010_bel_7kl_rio_kardzhali.pdf · ключ, ред 27, с. 11"
+        },
+        {
+          "position": "28",
+          "status": "published",
+          "problemId": "NTBEL-2010-MUN-7-KARDZHALI-28",
+          "question": "2010_bel_7kl_rio_kardzhali.pdf · задача № 28, с. 5",
+          "key": "2010_bel_7kl_rio_kardzhali.pdf · ключ, ред 28, с. 11"
+        },
+        {
+          "position": "29",
+          "status": "published",
+          "problemId": "NTBEL-2010-MUN-7-KARDZHALI-29",
+          "question": "2010_bel_7kl_rio_kardzhali.pdf · задача № 29, с. 5",
+          "key": "2010_bel_7kl_rio_kardzhali.pdf · ключ, ред 29, с. 11"
+        },
+        {
+          "position": "30",
+          "status": "published",
+          "problemId": "NTBEL-2010-MUN-7-KARDZHALI-30",
+          "question": "2010_bel_7kl_rio_kardzhali.pdf · задача № 30, с. 5",
+          "key": "2010_bel_7kl_rio_kardzhali.pdf · ключ, ред 30, с. 11"
+        },
+        {
+          "position": "31",
+          "status": "published",
+          "problemId": "NTBEL-2010-MUN-7-KARDZHALI-31",
+          "question": "2010_bel_7kl_rio_kardzhali.pdf · задача № 31, с. 5",
+          "key": "2010_bel_7kl_rio_kardzhali.pdf · ключ, ред 31, с. 11"
+        },
+        {
+          "position": "32",
+          "status": "published",
+          "problemId": "NTBEL-2010-MUN-7-KARDZHALI-32",
+          "question": "2010_bel_7kl_rio_kardzhali.pdf · задача № 32, с. 5",
+          "key": "2010_bel_7kl_rio_kardzhali.pdf · ключ, ред 32, с. 11"
+        },
+        {
+          "position": "33",
+          "status": "published",
+          "problemId": "NTBEL-2010-MUN-7-KARDZHALI-33",
+          "question": "2010_bel_7kl_rio_kardzhali.pdf · задача № 33, с. 5",
+          "key": "2010_bel_7kl_rio_kardzhali.pdf · ключ, ред 33, с. 11"
+        },
+        {
+          "position": "34",
+          "status": "published",
+          "problemId": "NTBEL-2010-MUN-7-KARDZHALI-34",
+          "question": "2010_bel_7kl_rio_kardzhali.pdf · задача № 34, с. 5",
+          "key": "2010_bel_7kl_rio_kardzhali.pdf · ключ, ред 34, с. 11"
+        },
+        {
+          "position": "35",
+          "status": "published",
+          "problemId": "NTBEL-2010-MUN-7-KARDZHALI-35",
+          "question": "2010_bel_7kl_rio_kardzhali.pdf · задача № 35, с. 6",
+          "key": "2010_bel_7kl_rio_kardzhali.pdf · ключ, ред 35, с. 11"
+        },
+        {
+          "position": "36",
+          "status": "published",
+          "problemId": "NTBEL-2010-MUN-7-KARDZHALI-36",
+          "question": "2010_bel_7kl_rio_kardzhali.pdf · задача № 36, с. 6",
+          "key": "2010_bel_7kl_rio_kardzhali.pdf · ключ, ред 36, с. 11"
+        },
+        {
+          "position": "37",
+          "status": "published",
+          "problemId": "NTBEL-2010-MUN-7-KARDZHALI-37",
+          "question": "2010_bel_7kl_rio_kardzhali.pdf · задача № 37, с. 6",
+          "key": "2010_bel_7kl_rio_kardzhali.pdf · ключ, ред 37, с. 11"
+        },
+        {
+          "position": "38",
+          "status": "published",
+          "problemId": "NTBEL-2010-MUN-7-KARDZHALI-38",
+          "question": "2010_bel_7kl_rio_kardzhali.pdf · задача № 38, с. 6",
+          "key": "2010_bel_7kl_rio_kardzhali.pdf · ключ, ред 38, с. 11"
+        },
+        {
+          "position": "39",
+          "status": "published",
+          "problemId": "NTBEL-2010-MUN-7-KARDZHALI-39",
+          "question": "2010_bel_7kl_rio_kardzhali.pdf · задача № 39, с. 6",
+          "key": "2010_bel_7kl_rio_kardzhali.pdf · ключ, ред 39, с. 11"
+        },
+        {
+          "position": "40",
+          "status": "published",
+          "problemId": "NTBEL-2010-MUN-7-KARDZHALI-40",
+          "question": "2010_bel_7kl_rio_kardzhali.pdf · задача № 40, с. 6",
+          "key": "2010_bel_7kl_rio_kardzhali.pdf · ключ, ред 40, с. 11"
+        },
+        {
+          "position": "41",
+          "status": "published",
+          "problemId": "NTBEL-2010-MUN-7-KARDZHALI-41",
+          "question": "2010_bel_7kl_rio_kardzhali.pdf · задача № 41, с. 7",
+          "key": "2010_bel_7kl_rio_kardzhali.pdf · ключ, ред 41, с. 11"
+        },
+        {
+          "position": "42",
+          "status": "published",
+          "problemId": "NTBEL-2010-MUN-7-KARDZHALI-42",
+          "question": "2010_bel_7kl_rio_kardzhali.pdf · задача № 42, с. 7",
+          "key": "2010_bel_7kl_rio_kardzhali.pdf · ключ, ред 42, с. 11"
+        },
+        {
+          "position": "43",
+          "status": "published",
+          "problemId": "NTBEL-2010-MUN-7-KARDZHALI-43",
+          "question": "2010_bel_7kl_rio_kardzhali.pdf · задача № 43, с. 7",
+          "key": "2010_bel_7kl_rio_kardzhali.pdf · ключ, ред 43, с. 11"
+        },
+        {
+          "position": "44",
+          "status": "published",
+          "problemId": "NTBEL-2010-MUN-7-KARDZHALI-44",
+          "question": "2010_bel_7kl_rio_kardzhali.pdf · задача № 44, с. 7",
+          "key": "2010_bel_7kl_rio_kardzhali.pdf · ключ, ред 44, с. 11"
+        },
+        {
+          "position": "45",
+          "status": "published",
+          "problemId": "NTBEL-2010-MUN-7-KARDZHALI-45",
+          "question": "2010_bel_7kl_rio_kardzhali.pdf · задача № 45, с. 7",
+          "key": "2010_bel_7kl_rio_kardzhali.pdf · ключ, ред 45, с. 11"
+        },
+        {
+          "position": "46",
+          "status": "published",
+          "problemId": "NTBEL-2010-MUN-7-KARDZHALI-46",
+          "question": "2010_bel_7kl_rio_kardzhali.pdf · задача № 46, с. 8",
+          "key": "2010_bel_7kl_rio_kardzhali.pdf · ключ, ред 46, с. 11"
+        },
+        {
+          "position": "47",
+          "status": "published",
+          "problemId": "NTBEL-2010-MUN-7-KARDZHALI-47",
+          "question": "2010_bel_7kl_rio_kardzhali.pdf · задача № 47, с. 8",
+          "key": "2010_bel_7kl_rio_kardzhali.pdf · ключ, ред 47, с. 11"
+        },
+        {
+          "position": "48",
+          "status": "duplicate",
+          "problemId": "NTBEL-2010-MUN-7-BURGAS-55",
+          "question": "2010_bel_7kl_rio_kardzhali.pdf · задача № 48, с. 8",
+          "key": "2010_bel_7kl_rio_kardzhali.pdf · ключ, ред 48, с. 11"
+        },
+        {
+          "position": "49",
+          "status": "published",
+          "problemId": "NTBEL-2010-MUN-7-KARDZHALI-49",
+          "question": "2010_bel_7kl_rio_kardzhali.pdf · задача № 49, с. 8",
+          "key": "2010_bel_7kl_rio_kardzhali.pdf · ключ, ред 49, с. 11"
+        },
+        {
+          "position": "50",
+          "status": "published",
+          "problemId": "NTBEL-2010-MUN-7-KARDZHALI-50",
+          "question": "2010_bel_7kl_rio_kardzhali.pdf · задача № 50, с. 8",
+          "key": "2010_bel_7kl_rio_kardzhali.pdf · ключ, ред 50, с. 11"
+        },
+        {
+          "position": "51",
+          "status": "published",
+          "problemId": "NTBEL-2010-MUN-7-KARDZHALI-51",
+          "question": "2010_bel_7kl_rio_kardzhali.pdf · задача № 51, с. 8",
+          "key": "2010_bel_7kl_rio_kardzhali.pdf · ключ, ред 51, с. 11"
+        },
+        {
+          "position": "52",
+          "status": "published",
+          "problemId": "NTBEL-2010-MUN-7-KARDZHALI-52",
+          "question": "2010_bel_7kl_rio_kardzhali.pdf · задача № 52, с. 9",
+          "key": "2010_bel_7kl_rio_kardzhali.pdf · ключ, ред 52, с. 11"
+        },
+        {
+          "position": "53",
+          "status": "published",
+          "problemId": "NTBEL-2010-MUN-7-KARDZHALI-53",
+          "question": "2010_bel_7kl_rio_kardzhali.pdf · задача № 53, с. 9",
+          "key": "2010_bel_7kl_rio_kardzhali.pdf · ключ, ред 53, с. 11"
+        },
+        {
+          "position": "54",
+          "status": "published",
+          "problemId": "NTBEL-2010-MUN-7-KARDZHALI-54",
+          "question": "2010_bel_7kl_rio_kardzhali.pdf · задача № 54, с. 9",
+          "key": "2010_bel_7kl_rio_kardzhali.pdf · ключ, ред 54, с. 11"
+        },
+        {
+          "position": "55",
+          "status": "published",
+          "problemId": "NTBEL-2010-MUN-7-KARDZHALI-55",
+          "question": "2010_bel_7kl_rio_kardzhali.pdf · задача № 55, с. 9",
+          "key": "2010_bel_7kl_rio_kardzhali.pdf · ключ, ред 55, с. 11"
+        },
+        {
+          "position": "56",
+          "status": "published",
+          "problemId": "NTBEL-2010-MUN-7-KARDZHALI-56",
+          "question": "2010_bel_7kl_rio_kardzhali.pdf · задача № 56, с. 9",
+          "key": "2010_bel_7kl_rio_kardzhali.pdf · ключ, ред 56, с. 11"
+        },
+        {
+          "position": "57",
+          "status": "published",
+          "problemId": "NTBEL-2010-MUN-7-KARDZHALI-57",
+          "question": "2010_bel_7kl_rio_kardzhali.pdf · задача № 57, с. 9",
+          "key": "2010_bel_7kl_rio_kardzhali.pdf · ключ, ред 57, с. 11"
+        },
+        {
+          "position": "58",
+          "status": "published",
+          "problemId": "NTBEL-2010-MUN-7-KARDZHALI-58",
+          "question": "2010_bel_7kl_rio_kardzhali.pdf · задача № 58, с. 9",
+          "key": "2010_bel_7kl_rio_kardzhali.pdf · ключ, ред 58, с. 11"
+        },
+        {
+          "position": "59",
+          "status": "published",
+          "problemId": "NTBEL-2010-MUN-7-KARDZHALI-59",
+          "question": "2010_bel_7kl_rio_kardzhali.pdf · задача № 59, с. 10",
+          "key": "2010_bel_7kl_rio_kardzhali.pdf · ключ, ред 59, с. 11"
+        },
+        {
+          "position": "60",
+          "status": "published",
+          "problemId": "NTBEL-2010-MUN-7-KARDZHALI-60",
+          "question": "2010_bel_7kl_rio_kardzhali.pdf · задача № 60, с. 10",
+          "key": "2010_bel_7kl_rio_kardzhali.pdf · ключ, ред 60, с. 11"
+        }
+      ],
+      "round": "Общински кръг",
+      "variant": "Кърджали"
+    },
+    {
+      "id": "NTBEL-2010-MUN-7-MONTANA",
+      "year": 2010,
+      "roundCode": "MUN",
+      "collectionIds": [
+        7
+      ],
+      "date": "2010-02-20",
+      "dateLabel": "20.02.2010 г.",
+      "title": "Тест за национално състезание по български език и литература за учениците от VІІ клас",
+      "credit": "Министерство на образованието, младежта и науката, Регионален инспекторат по образование – Монтана",
+      "documentIds": [
+        "0e1a1055c3407ba4529aa437b549379edc215044b7cc8f7f2587a0ad17be66d3"
+      ],
+      "urls": [
+        "https://www.mon.bg/nfs/2018/01/2010_bel_7kl_rio_montana.pdf"
+      ],
+      "positions": [
+        {
+          "position": "1",
+          "status": "published",
+          "problemId": "NTBEL-2010-MUN-7-MONTANA-01",
+          "question": "2010_bel_7kl_rio_montana.pdf · задача № 1, с. 1",
+          "key": "2010_bel_7kl_rio_montana.pdf · ключ, ред 1, с. 9"
+        },
+        {
+          "position": "2",
+          "status": "published",
+          "problemId": "NTBEL-2010-MUN-7-MONTANA-02",
+          "question": "2010_bel_7kl_rio_montana.pdf · задача № 2, с. 1",
+          "key": "2010_bel_7kl_rio_montana.pdf · ключ, ред 2, с. 9"
+        },
+        {
+          "position": "3",
+          "status": "published",
+          "problemId": "NTBEL-2010-MUN-7-MONTANA-03",
+          "question": "2010_bel_7kl_rio_montana.pdf · задача № 3, с. 2",
+          "key": "2010_bel_7kl_rio_montana.pdf · ключ, ред 3, с. 9"
+        },
+        {
+          "position": "4",
+          "status": "published",
+          "problemId": "NTBEL-2010-MUN-7-MONTANA-04",
+          "question": "2010_bel_7kl_rio_montana.pdf · задача № 4, с. 2",
+          "key": "2010_bel_7kl_rio_montana.pdf · ключ, ред 4, с. 9"
+        },
+        {
+          "position": "5",
+          "status": "published",
+          "problemId": "NTBEL-2010-MUN-7-MONTANA-05",
+          "question": "2010_bel_7kl_rio_montana.pdf · задача № 5, с. 2",
+          "key": "2010_bel_7kl_rio_montana.pdf · ключ, ред 5, с. 9"
+        },
+        {
+          "position": "6",
+          "status": "published",
+          "problemId": "NTBEL-2010-MUN-7-MONTANA-06",
+          "question": "2010_bel_7kl_rio_montana.pdf · задача № 6, с. 2",
+          "key": "2010_bel_7kl_rio_montana.pdf · ключ, ред 6, с. 9"
+        },
+        {
+          "position": "7",
+          "status": "published",
+          "problemId": "NTBEL-2010-MUN-7-MONTANA-07",
+          "question": "2010_bel_7kl_rio_montana.pdf · задача № 7, с. 2",
+          "key": "2010_bel_7kl_rio_montana.pdf · ключ, ред 7, с. 9"
+        },
+        {
+          "position": "8",
+          "status": "published",
+          "problemId": "NTBEL-2010-MUN-7-MONTANA-08",
+          "question": "2010_bel_7kl_rio_montana.pdf · задача № 8, с. 2",
+          "key": "2010_bel_7kl_rio_montana.pdf · ключ, ред 8, с. 9"
+        },
+        {
+          "position": "9",
+          "status": "published",
+          "problemId": "NTBEL-2010-MUN-7-MONTANA-09",
+          "question": "2010_bel_7kl_rio_montana.pdf · задача № 9, с. 2",
+          "key": "2010_bel_7kl_rio_montana.pdf · ключ, ред 9, с. 9"
+        },
+        {
+          "position": "10",
+          "status": "published",
+          "problemId": "NTBEL-2010-MUN-7-MONTANA-10",
+          "question": "2010_bel_7kl_rio_montana.pdf · задача № 10, с. 2",
+          "key": "2010_bel_7kl_rio_montana.pdf · ключ, ред 10, с. 9"
+        },
+        {
+          "position": "11",
+          "status": "published",
+          "problemId": "NTBEL-2010-MUN-7-MONTANA-11",
+          "question": "2010_bel_7kl_rio_montana.pdf · задача № 11, с. 3",
+          "key": "2010_bel_7kl_rio_montana.pdf · ключ, ред 11, с. 9"
+        },
+        {
+          "position": "12",
+          "status": "published",
+          "problemId": "NTBEL-2010-MUN-7-MONTANA-12",
+          "question": "2010_bel_7kl_rio_montana.pdf · задача № 12, с. 3",
+          "key": "2010_bel_7kl_rio_montana.pdf · ключ, ред 12, с. 9"
+        },
+        {
+          "position": "13",
+          "status": "published",
+          "problemId": "NTBEL-2010-MUN-7-MONTANA-13",
+          "question": "2010_bel_7kl_rio_montana.pdf · задача № 13, с. 3",
+          "key": "2010_bel_7kl_rio_montana.pdf · ключ, ред 13, с. 9"
+        },
+        {
+          "position": "14",
+          "status": "published",
+          "problemId": "NTBEL-2010-MUN-7-MONTANA-14",
+          "question": "2010_bel_7kl_rio_montana.pdf · задача № 14, с. 3",
+          "key": "2010_bel_7kl_rio_montana.pdf · ключ, ред 14, с. 9"
+        },
+        {
+          "position": "15",
+          "status": "published",
+          "problemId": "NTBEL-2010-MUN-7-MONTANA-15",
+          "question": "2010_bel_7kl_rio_montana.pdf · задача № 15, с. 3",
+          "key": "2010_bel_7kl_rio_montana.pdf · ключ, ред 15, с. 9"
+        },
+        {
+          "position": "16",
+          "status": "published",
+          "problemId": "NTBEL-2010-MUN-7-MONTANA-16",
+          "question": "2010_bel_7kl_rio_montana.pdf · задача № 16, с. 3",
+          "key": "2010_bel_7kl_rio_montana.pdf · ключ, ред 16, с. 9"
+        },
+        {
+          "position": "17",
+          "status": "published",
+          "problemId": "NTBEL-2010-MUN-7-MONTANA-17",
+          "question": "2010_bel_7kl_rio_montana.pdf · задача № 17, с. 3",
+          "key": "2010_bel_7kl_rio_montana.pdf · ключ, ред 17, с. 9"
+        },
+        {
+          "position": "18",
+          "status": "published",
+          "problemId": "NTBEL-2010-MUN-7-MONTANA-18",
+          "question": "2010_bel_7kl_rio_montana.pdf · задача № 18, с. 3",
+          "key": "2010_bel_7kl_rio_montana.pdf · ключ, ред 18, с. 9"
+        },
+        {
+          "position": "19",
+          "status": "published",
+          "problemId": "NTBEL-2010-MUN-7-MONTANA-19",
+          "question": "2010_bel_7kl_rio_montana.pdf · задача № 19, с. 3",
+          "key": "2010_bel_7kl_rio_montana.pdf · ключ, ред 19, с. 9"
+        },
+        {
+          "position": "20",
+          "status": "published",
+          "problemId": "NTBEL-2010-MUN-7-MONTANA-20",
+          "question": "2010_bel_7kl_rio_montana.pdf · задача № 20, с. 4",
+          "key": "2010_bel_7kl_rio_montana.pdf · ключ, ред 20, с. 9"
+        },
+        {
+          "position": "21",
+          "status": "published",
+          "problemId": "NTBEL-2010-MUN-7-MONTANA-21",
+          "question": "2010_bel_7kl_rio_montana.pdf · задача № 21, с. 4",
+          "key": "2010_bel_7kl_rio_montana.pdf · ключ, ред 21, с. 9"
+        },
+        {
+          "position": "22",
+          "status": "published",
+          "problemId": "NTBEL-2010-MUN-7-MONTANA-22",
+          "question": "2010_bel_7kl_rio_montana.pdf · задача № 22, с. 4",
+          "key": "2010_bel_7kl_rio_montana.pdf · ключ, ред 22, с. 9"
+        },
+        {
+          "position": "23",
+          "status": "published",
+          "problemId": "NTBEL-2010-MUN-7-MONTANA-23",
+          "question": "2010_bel_7kl_rio_montana.pdf · задача № 23, с. 4",
+          "key": "2010_bel_7kl_rio_montana.pdf · ключ, ред 23, с. 9"
+        },
+        {
+          "position": "24",
+          "status": "published",
+          "problemId": "NTBEL-2010-MUN-7-MONTANA-24",
+          "question": "2010_bel_7kl_rio_montana.pdf · задача № 24, с. 4",
+          "key": "2010_bel_7kl_rio_montana.pdf · ключ, ред 24, с. 9"
+        },
+        {
+          "position": "25",
+          "status": "published",
+          "problemId": "NTBEL-2010-MUN-7-MONTANA-25",
+          "question": "2010_bel_7kl_rio_montana.pdf · задача № 25, с. 4",
+          "key": "2010_bel_7kl_rio_montana.pdf · ключ, ред 25, с. 9"
+        },
+        {
+          "position": "26",
+          "status": "published",
+          "problemId": "NTBEL-2010-MUN-7-MONTANA-26",
+          "question": "2010_bel_7kl_rio_montana.pdf · задача № 26, с. 4",
+          "key": "2010_bel_7kl_rio_montana.pdf · ключ, ред 26, с. 9"
+        },
+        {
+          "position": "27",
+          "status": "published",
+          "problemId": "NTBEL-2010-MUN-7-MONTANA-27",
+          "question": "2010_bel_7kl_rio_montana.pdf · задача № 27, с. 4",
+          "key": "2010_bel_7kl_rio_montana.pdf · ключ, ред 27, с. 9"
+        },
+        {
+          "position": "28",
+          "status": "published",
+          "problemId": "NTBEL-2010-MUN-7-MONTANA-28",
+          "question": "2010_bel_7kl_rio_montana.pdf · задача № 28, с. 4",
+          "key": "2010_bel_7kl_rio_montana.pdf · ключ, ред 28, с. 9"
+        },
+        {
+          "position": "29",
+          "status": "published",
+          "problemId": "NTBEL-2010-MUN-7-MONTANA-29",
+          "question": "2010_bel_7kl_rio_montana.pdf · задача № 29, с. 4",
+          "key": "2010_bel_7kl_rio_montana.pdf · ключ, ред 29, с. 9"
+        },
+        {
+          "position": "30",
+          "status": "published",
+          "problemId": "NTBEL-2010-MUN-7-MONTANA-30",
+          "question": "2010_bel_7kl_rio_montana.pdf · задача № 30, с. 5",
+          "key": "2010_bel_7kl_rio_montana.pdf · ключ, ред 30, с. 9"
+        },
+        {
+          "position": "31",
+          "status": "published",
+          "problemId": "NTBEL-2010-MUN-7-MONTANA-31",
+          "question": "2010_bel_7kl_rio_montana.pdf · задача № 31, с. 5",
+          "key": "2010_bel_7kl_rio_montana.pdf · ключ, ред 31, с. 9"
+        },
+        {
+          "position": "32",
+          "status": "published",
+          "problemId": "NTBEL-2010-MUN-7-MONTANA-32",
+          "question": "2010_bel_7kl_rio_montana.pdf · задача № 32, с. 5",
+          "key": "2010_bel_7kl_rio_montana.pdf · ключ, ред 32, с. 9"
+        },
+        {
+          "position": "33",
+          "status": "published",
+          "problemId": "NTBEL-2010-MUN-7-MONTANA-33",
+          "question": "2010_bel_7kl_rio_montana.pdf · задача № 33, с. 5",
+          "key": "2010_bel_7kl_rio_montana.pdf · ключ, ред 33, с. 9"
+        },
+        {
+          "position": "34",
+          "status": "published",
+          "problemId": "NTBEL-2010-MUN-7-MONTANA-34",
+          "question": "2010_bel_7kl_rio_montana.pdf · задача № 34, с. 5",
+          "key": "2010_bel_7kl_rio_montana.pdf · ключ, ред 34, с. 9"
+        },
+        {
+          "position": "35",
+          "status": "published",
+          "problemId": "NTBEL-2010-MUN-7-MONTANA-35",
+          "question": "2010_bel_7kl_rio_montana.pdf · задача № 35, с. 5",
+          "key": "2010_bel_7kl_rio_montana.pdf · ключ, ред 35, с. 9"
+        },
+        {
+          "position": "36",
+          "status": "published",
+          "problemId": "NTBEL-2010-MUN-7-MONTANA-36",
+          "question": "2010_bel_7kl_rio_montana.pdf · задача № 36, с. 5",
+          "key": "2010_bel_7kl_rio_montana.pdf · ключ, ред 36, с. 9"
+        },
+        {
+          "position": "37",
+          "status": "published",
+          "problemId": "NTBEL-2010-MUN-7-MONTANA-37",
+          "question": "2010_bel_7kl_rio_montana.pdf · задача № 37, с. 5",
+          "key": "2010_bel_7kl_rio_montana.pdf · ключ, ред 37, с. 9"
+        },
+        {
+          "position": "38",
+          "status": "published",
+          "problemId": "NTBEL-2010-MUN-7-MONTANA-38",
+          "question": "2010_bel_7kl_rio_montana.pdf · задача № 38, с. 6",
+          "key": "2010_bel_7kl_rio_montana.pdf · ключ, ред 38, с. 9"
+        },
+        {
+          "position": "39",
+          "status": "published",
+          "problemId": "NTBEL-2010-MUN-7-MONTANA-39",
+          "question": "2010_bel_7kl_rio_montana.pdf · задача № 39, с. 6",
+          "key": "2010_bel_7kl_rio_montana.pdf · ключ, ред 39, с. 9"
+        },
+        {
+          "position": "40",
+          "status": "duplicate",
+          "problemId": "NTBEL-2010-MUN-7-KARDZHALI-26",
+          "question": "2010_bel_7kl_rio_montana.pdf · задача № 40, с. 6",
+          "key": "2010_bel_7kl_rio_montana.pdf · ключ, ред 40, с. 9"
+        },
+        {
+          "position": "41",
+          "status": "published",
+          "problemId": "NTBEL-2010-MUN-7-MONTANA-41",
+          "question": "2010_bel_7kl_rio_montana.pdf · задача № 41, с. 6",
+          "key": "2010_bel_7kl_rio_montana.pdf · ключ, ред 41, с. 9"
+        },
+        {
+          "position": "42",
+          "status": "published",
+          "problemId": "NTBEL-2010-MUN-7-MONTANA-42",
+          "question": "2010_bel_7kl_rio_montana.pdf · задача № 42, с. 6",
+          "key": "2010_bel_7kl_rio_montana.pdf · ключ, ред 42, с. 9"
+        },
+        {
+          "position": "43",
+          "status": "published",
+          "problemId": "NTBEL-2010-MUN-7-MONTANA-43",
+          "question": "2010_bel_7kl_rio_montana.pdf · задача № 43, с. 6",
+          "key": "2010_bel_7kl_rio_montana.pdf · ключ, ред 43, с. 9"
+        },
+        {
+          "position": "44",
+          "status": "published",
+          "problemId": "NTBEL-2010-MUN-7-MONTANA-44",
+          "question": "2010_bel_7kl_rio_montana.pdf · задача № 44, с. 6",
+          "key": "2010_bel_7kl_rio_montana.pdf · ключ, ред 44, с. 9"
+        },
+        {
+          "position": "45",
+          "status": "published",
+          "problemId": "NTBEL-2010-MUN-7-MONTANA-45",
+          "question": "2010_bel_7kl_rio_montana.pdf · задача № 45, с. 6",
+          "key": "2010_bel_7kl_rio_montana.pdf · ключ, ред 45, с. 9"
+        },
+        {
+          "position": "46",
+          "status": "published",
+          "problemId": "NTBEL-2010-MUN-7-MONTANA-46",
+          "question": "2010_bel_7kl_rio_montana.pdf · задача № 46, с. 6",
+          "key": "2010_bel_7kl_rio_montana.pdf · ключ, ред 46, с. 9"
+        },
+        {
+          "position": "47",
+          "status": "published",
+          "problemId": "NTBEL-2010-MUN-7-MONTANA-47",
+          "question": "2010_bel_7kl_rio_montana.pdf · задача № 47, с. 7",
+          "key": "2010_bel_7kl_rio_montana.pdf · ключ, ред 47, с. 9"
+        },
+        {
+          "position": "48",
+          "status": "published",
+          "problemId": "NTBEL-2010-MUN-7-MONTANA-48",
+          "question": "2010_bel_7kl_rio_montana.pdf · задача № 48, с. 7",
+          "key": "2010_bel_7kl_rio_montana.pdf · ключ, ред 48, с. 9"
+        },
+        {
+          "position": "49",
+          "status": "published",
+          "problemId": "NTBEL-2010-MUN-7-MONTANA-49",
+          "question": "2010_bel_7kl_rio_montana.pdf · задача № 49, с. 7",
+          "key": "2010_bel_7kl_rio_montana.pdf · ключ, ред 49, с. 9"
+        },
+        {
+          "position": "50",
+          "status": "published",
+          "problemId": "NTBEL-2010-MUN-7-MONTANA-50",
+          "question": "2010_bel_7kl_rio_montana.pdf · задача № 50, с. 7",
+          "key": "2010_bel_7kl_rio_montana.pdf · ключ, ред 50, с. 9"
+        },
+        {
+          "position": "51",
+          "status": "published",
+          "problemId": "NTBEL-2010-MUN-7-MONTANA-51",
+          "question": "2010_bel_7kl_rio_montana.pdf · задача № 51, с. 7",
+          "key": "2010_bel_7kl_rio_montana.pdf · ключ, ред 51, с. 9"
+        },
+        {
+          "position": "52",
+          "status": "published",
+          "problemId": "NTBEL-2010-MUN-7-MONTANA-52",
+          "question": "2010_bel_7kl_rio_montana.pdf · задача № 52, с. 7",
+          "key": "2010_bel_7kl_rio_montana.pdf · ключ, ред 52, с. 9"
+        },
+        {
+          "position": "53",
+          "status": "published",
+          "problemId": "NTBEL-2010-MUN-7-MONTANA-53",
+          "question": "2010_bel_7kl_rio_montana.pdf · задача № 53, с. 7",
+          "key": "2010_bel_7kl_rio_montana.pdf · ключ, ред 53, с. 9"
+        },
+        {
+          "position": "54",
+          "status": "published",
+          "problemId": "NTBEL-2010-MUN-7-MONTANA-54",
+          "question": "2010_bel_7kl_rio_montana.pdf · задача № 54, с. 7",
+          "key": "2010_bel_7kl_rio_montana.pdf · ключ, ред 54, с. 9"
+        },
+        {
+          "position": "55",
+          "status": "published",
+          "problemId": "NTBEL-2010-MUN-7-MONTANA-55",
+          "question": "2010_bel_7kl_rio_montana.pdf · задача № 55, с. 8",
+          "key": "2010_bel_7kl_rio_montana.pdf · ключ, ред 55, с. 9"
+        },
+        {
+          "position": "56",
+          "status": "published",
+          "problemId": "NTBEL-2010-MUN-7-MONTANA-56",
+          "question": "2010_bel_7kl_rio_montana.pdf · задача № 56, с. 8",
+          "key": "2010_bel_7kl_rio_montana.pdf · ключ, ред 56, с. 9"
+        },
+        {
+          "position": "57",
+          "status": "published",
+          "problemId": "NTBEL-2010-MUN-7-MONTANA-57",
+          "question": "2010_bel_7kl_rio_montana.pdf · задача № 57, с. 8",
+          "key": "2010_bel_7kl_rio_montana.pdf · ключ, ред 57, с. 9"
+        },
+        {
+          "position": "58",
+          "status": "published",
+          "problemId": "NTBEL-2010-MUN-7-MONTANA-58",
+          "question": "2010_bel_7kl_rio_montana.pdf · задача № 58, с. 8",
+          "key": "2010_bel_7kl_rio_montana.pdf · ключ, ред 58, с. 9"
+        },
+        {
+          "position": "59",
+          "status": "published",
+          "problemId": "NTBEL-2010-MUN-7-MONTANA-59",
+          "question": "2010_bel_7kl_rio_montana.pdf · задача № 59, с. 8",
+          "key": "2010_bel_7kl_rio_montana.pdf · ключ, ред 59, с. 9"
+        },
+        {
+          "position": "60",
+          "status": "published",
+          "problemId": "NTBEL-2010-MUN-7-MONTANA-60",
+          "question": "2010_bel_7kl_rio_montana.pdf · задача № 60, с. 8",
+          "key": "2010_bel_7kl_rio_montana.pdf · ключ, ред 60, с. 9"
+        }
+      ],
+      "round": "Общински кръг",
+      "variant": "Монтана",
+      "note": "The scoring note on page 9 assigns one point to questions 1–20 and two to questions 21–60."
+    },
+    {
+      "id": "NTBEL-2010-MUN-7-PLOVDIV",
+      "year": 2010,
+      "roundCode": "MUN",
+      "collectionIds": [
+        7
+      ],
+      "date": "2010-02-20",
+      "dateLabel": "20.02.2010 г.",
+      "title": "Общински кръг на състезанието по български език и литература за ученици от VІІ клас в Пловдивска област",
+      "credit": "Министерство на образованието, младежта и науката, Регионален инспекторат по образованието – Пловдив",
+      "documentIds": [
+        "2cf5ae0c3a49d5f0e94628ee1eda135c9b1a9a322b73ec102c4a1782eb8fb3cf"
+      ],
+      "urls": [
+        "https://www.mon.bg/nfs/2018/01/2010_bel_7kl_rio_plovdiv.pdf"
+      ],
+      "positions": [
+        {
+          "position": "1",
+          "status": "published",
+          "problemId": "NTBEL-2010-MUN-7-PLOVDIV-01",
+          "question": "2010_bel_7kl_rio_plovdiv.pdf · задача № 1, с. 2"
+        },
+        {
+          "position": "2",
+          "status": "published",
+          "problemId": "NTBEL-2010-MUN-7-PLOVDIV-02",
+          "question": "2010_bel_7kl_rio_plovdiv.pdf · задача № 2, с. 2"
+        },
+        {
+          "position": "3",
+          "status": "published",
+          "problemId": "NTBEL-2010-MUN-7-PLOVDIV-03",
+          "question": "2010_bel_7kl_rio_plovdiv.pdf · задача № 3, с. 2"
+        },
+        {
+          "position": "4",
+          "status": "published",
+          "problemId": "NTBEL-2010-MUN-7-PLOVDIV-04",
+          "question": "2010_bel_7kl_rio_plovdiv.pdf · задача № 4, с. 3"
+        },
+        {
+          "position": "5",
+          "status": "published",
+          "problemId": "NTBEL-2010-MUN-7-PLOVDIV-05",
+          "question": "2010_bel_7kl_rio_plovdiv.pdf · задача № 5, с. 3"
+        },
+        {
+          "position": "6",
+          "status": "published",
+          "problemId": "NTBEL-2010-MUN-7-PLOVDIV-06",
+          "question": "2010_bel_7kl_rio_plovdiv.pdf · задача № 6, с. 3"
+        },
+        {
+          "position": "7",
+          "status": "published",
+          "problemId": "NTBEL-2010-MUN-7-PLOVDIV-07",
+          "question": "2010_bel_7kl_rio_plovdiv.pdf · задача № 7, с. 3"
+        },
+        {
+          "position": "8",
+          "status": "published",
+          "problemId": "NTBEL-2010-MUN-7-PLOVDIV-08",
+          "question": "2010_bel_7kl_rio_plovdiv.pdf · задача № 8, с. 3"
+        },
+        {
+          "position": "9",
+          "status": "published",
+          "problemId": "NTBEL-2010-MUN-7-PLOVDIV-09",
+          "question": "2010_bel_7kl_rio_plovdiv.pdf · задача № 9, с. 3"
+        },
+        {
+          "position": "10",
+          "status": "published",
+          "problemId": "NTBEL-2010-MUN-7-PLOVDIV-10",
+          "question": "2010_bel_7kl_rio_plovdiv.pdf · задача № 10, с. 3"
+        },
+        {
+          "position": "11",
+          "status": "published",
+          "problemId": "NTBEL-2010-MUN-7-PLOVDIV-11",
+          "question": "2010_bel_7kl_rio_plovdiv.pdf · задача № 11, с. 3"
+        },
+        {
+          "position": "12",
+          "status": "published",
+          "problemId": "NTBEL-2010-MUN-7-PLOVDIV-12",
+          "question": "2010_bel_7kl_rio_plovdiv.pdf · задача № 12, с. 3"
+        },
+        {
+          "position": "13",
+          "status": "published",
+          "problemId": "NTBEL-2010-MUN-7-PLOVDIV-13",
+          "question": "2010_bel_7kl_rio_plovdiv.pdf · задача № 13, с. 3"
+        },
+        {
+          "position": "14",
+          "status": "published",
+          "problemId": "NTBEL-2010-MUN-7-PLOVDIV-14",
+          "question": "2010_bel_7kl_rio_plovdiv.pdf · задача № 14, с. 4"
+        },
+        {
+          "position": "15",
+          "status": "published",
+          "problemId": "NTBEL-2010-MUN-7-PLOVDIV-15",
+          "question": "2010_bel_7kl_rio_plovdiv.pdf · задача № 15, с. 4"
+        },
+        {
+          "position": "16",
+          "status": "published",
+          "problemId": "NTBEL-2010-MUN-7-PLOVDIV-16",
+          "question": "2010_bel_7kl_rio_plovdiv.pdf · задача № 16, с. 4"
+        },
+        {
+          "position": "17",
+          "status": "published",
+          "problemId": "NTBEL-2010-MUN-7-PLOVDIV-17",
+          "question": "2010_bel_7kl_rio_plovdiv.pdf · задача № 17, с. 4"
+        },
+        {
+          "position": "18",
+          "status": "published",
+          "problemId": "NTBEL-2010-MUN-7-PLOVDIV-18",
+          "question": "2010_bel_7kl_rio_plovdiv.pdf · задача № 18, с. 4"
+        },
+        {
+          "position": "19",
+          "status": "published",
+          "problemId": "NTBEL-2010-MUN-7-PLOVDIV-19",
+          "question": "2010_bel_7kl_rio_plovdiv.pdf · задача № 19, с. 4"
+        },
+        {
+          "position": "20",
+          "status": "published",
+          "problemId": "NTBEL-2010-MUN-7-PLOVDIV-20",
+          "question": "2010_bel_7kl_rio_plovdiv.pdf · задача № 20, с. 4"
+        },
+        {
+          "position": "21",
+          "status": "published",
+          "problemId": "NTBEL-2010-MUN-7-PLOVDIV-21",
+          "question": "2010_bel_7kl_rio_plovdiv.pdf · задача № 21, с. 4"
+        },
+        {
+          "position": "22",
+          "status": "published",
+          "problemId": "NTBEL-2010-MUN-7-PLOVDIV-22",
+          "question": "2010_bel_7kl_rio_plovdiv.pdf · задача № 22, с. 4"
+        },
+        {
+          "position": "23",
+          "status": "published",
+          "problemId": "NTBEL-2010-MUN-7-PLOVDIV-23",
+          "question": "2010_bel_7kl_rio_plovdiv.pdf · задача № 23, с. 4"
+        },
+        {
+          "position": "24",
+          "status": "published",
+          "problemId": "NTBEL-2010-MUN-7-PLOVDIV-24",
+          "question": "2010_bel_7kl_rio_plovdiv.pdf · задача № 24, с. 5"
+        },
+        {
+          "position": "25",
+          "status": "published",
+          "problemId": "NTBEL-2010-MUN-7-PLOVDIV-25",
+          "question": "2010_bel_7kl_rio_plovdiv.pdf · задача № 25, с. 5"
+        },
+        {
+          "position": "26",
+          "status": "published",
+          "problemId": "NTBEL-2010-MUN-7-PLOVDIV-26",
+          "question": "2010_bel_7kl_rio_plovdiv.pdf · задача № 26, с. 5"
+        },
+        {
+          "position": "27",
+          "status": "published",
+          "problemId": "NTBEL-2010-MUN-7-PLOVDIV-27",
+          "question": "2010_bel_7kl_rio_plovdiv.pdf · задача № 27, с. 5"
+        },
+        {
+          "position": "28",
+          "status": "published",
+          "problemId": "NTBEL-2010-MUN-7-PLOVDIV-28",
+          "question": "2010_bel_7kl_rio_plovdiv.pdf · задача № 28, с. 5"
+        },
+        {
+          "position": "29",
+          "status": "published",
+          "problemId": "NTBEL-2010-MUN-7-PLOVDIV-29",
+          "question": "2010_bel_7kl_rio_plovdiv.pdf · задача № 29, с. 5"
+        },
+        {
+          "position": "30",
+          "status": "published",
+          "problemId": "NTBEL-2010-MUN-7-PLOVDIV-30",
+          "question": "2010_bel_7kl_rio_plovdiv.pdf · задача № 30, с. 5"
+        },
+        {
+          "position": "31",
+          "status": "published",
+          "problemId": "NTBEL-2010-MUN-7-PLOVDIV-31",
+          "question": "2010_bel_7kl_rio_plovdiv.pdf · задача № 31, с. 5"
+        },
+        {
+          "position": "32",
+          "status": "published",
+          "problemId": "NTBEL-2010-MUN-7-PLOVDIV-32",
+          "question": "2010_bel_7kl_rio_plovdiv.pdf · задача № 32, с. 6"
+        },
+        {
+          "position": "33",
+          "status": "published",
+          "problemId": "NTBEL-2010-MUN-7-PLOVDIV-33",
+          "question": "2010_bel_7kl_rio_plovdiv.pdf · задача № 33, с. 6"
+        },
+        {
+          "position": "34",
+          "status": "published",
+          "problemId": "NTBEL-2010-MUN-7-PLOVDIV-34",
+          "question": "2010_bel_7kl_rio_plovdiv.pdf · задача № 34, с. 6"
+        },
+        {
+          "position": "35",
+          "status": "published",
+          "problemId": "NTBEL-2010-MUN-7-PLOVDIV-35",
+          "question": "2010_bel_7kl_rio_plovdiv.pdf · задача № 35, с. 6"
+        },
+        {
+          "position": "36",
+          "status": "published",
+          "problemId": "NTBEL-2010-MUN-7-PLOVDIV-36",
+          "question": "2010_bel_7kl_rio_plovdiv.pdf · задача № 36, с. 6"
+        },
+        {
+          "position": "37",
+          "status": "published",
+          "problemId": "NTBEL-2010-MUN-7-PLOVDIV-37",
+          "question": "2010_bel_7kl_rio_plovdiv.pdf · задача № 37, с. 6"
+        },
+        {
+          "position": "38",
+          "status": "published",
+          "problemId": "NTBEL-2010-MUN-7-PLOVDIV-38",
+          "question": "2010_bel_7kl_rio_plovdiv.pdf · задача № 38, с. 6"
+        },
+        {
+          "position": "39",
+          "status": "published",
+          "problemId": "NTBEL-2010-MUN-7-PLOVDIV-39",
+          "question": "2010_bel_7kl_rio_plovdiv.pdf · задача № 39, с. 6"
+        },
+        {
+          "position": "40",
+          "status": "published",
+          "problemId": "NTBEL-2010-MUN-7-PLOVDIV-40",
+          "question": "2010_bel_7kl_rio_plovdiv.pdf · задача № 40, с. 7"
+        },
+        {
+          "position": "41",
+          "status": "published",
+          "problemId": "NTBEL-2010-MUN-7-PLOVDIV-41",
+          "question": "2010_bel_7kl_rio_plovdiv.pdf · задача № 41, с. 7"
+        },
+        {
+          "position": "42",
+          "status": "published",
+          "problemId": "NTBEL-2010-MUN-7-PLOVDIV-42",
+          "question": "2010_bel_7kl_rio_plovdiv.pdf · задача № 42, с. 7"
+        },
+        {
+          "position": "43",
+          "status": "published",
+          "problemId": "NTBEL-2010-MUN-7-PLOVDIV-43",
+          "question": "2010_bel_7kl_rio_plovdiv.pdf · задача № 43, с. 7"
+        },
+        {
+          "position": "44",
+          "status": "published",
+          "problemId": "NTBEL-2010-MUN-7-PLOVDIV-44",
+          "question": "2010_bel_7kl_rio_plovdiv.pdf · задача № 44, с. 7"
+        },
+        {
+          "position": "45",
+          "status": "published",
+          "problemId": "NTBEL-2010-MUN-7-PLOVDIV-45",
+          "question": "2010_bel_7kl_rio_plovdiv.pdf · задача № 45, с. 7"
+        },
+        {
+          "position": "46",
+          "status": "published",
+          "problemId": "NTBEL-2010-MUN-7-PLOVDIV-46",
+          "question": "2010_bel_7kl_rio_plovdiv.pdf · задача № 46, с. 7"
+        },
+        {
+          "position": "47",
+          "status": "published",
+          "problemId": "NTBEL-2010-MUN-7-PLOVDIV-47",
+          "question": "2010_bel_7kl_rio_plovdiv.pdf · задача № 47, с. 7"
+        },
+        {
+          "position": "48",
+          "status": "published",
+          "problemId": "NTBEL-2010-MUN-7-PLOVDIV-48",
+          "question": "2010_bel_7kl_rio_plovdiv.pdf · задача № 48, с. 8"
+        },
+        {
+          "position": "49",
+          "status": "published",
+          "problemId": "NTBEL-2010-MUN-7-PLOVDIV-49",
+          "question": "2010_bel_7kl_rio_plovdiv.pdf · задача № 49, с. 8"
+        },
+        {
+          "position": "50",
+          "status": "published",
+          "problemId": "NTBEL-2010-MUN-7-PLOVDIV-50",
+          "question": "2010_bel_7kl_rio_plovdiv.pdf · задача № 50, с. 8"
+        },
+        {
+          "position": "51",
+          "status": "published",
+          "problemId": "NTBEL-2010-MUN-7-PLOVDIV-51",
+          "question": "2010_bel_7kl_rio_plovdiv.pdf · задача № 51, с. 8"
+        },
+        {
+          "position": "52",
+          "status": "published",
+          "problemId": "NTBEL-2010-MUN-7-PLOVDIV-52",
+          "question": "2010_bel_7kl_rio_plovdiv.pdf · задача № 52, с. 8"
+        },
+        {
+          "position": "53",
+          "status": "duplicate",
+          "problemId": "NTBEL-2010-MUN-7-KARDZHALI-52",
+          "question": "2010_bel_7kl_rio_plovdiv.pdf · задача № 53, с. 9"
+        },
+        {
+          "position": "54",
+          "status": "published",
+          "problemId": "NTBEL-2010-MUN-7-PLOVDIV-54",
+          "question": "2010_bel_7kl_rio_plovdiv.pdf · задача № 54, с. 9"
+        },
+        {
+          "position": "55",
+          "status": "published",
+          "problemId": "NTBEL-2010-MUN-7-PLOVDIV-55",
+          "question": "2010_bel_7kl_rio_plovdiv.pdf · задача № 55, с. 9"
+        },
+        {
+          "position": "56",
+          "status": "published",
+          "problemId": "NTBEL-2010-MUN-7-PLOVDIV-56",
+          "question": "2010_bel_7kl_rio_plovdiv.pdf · задача № 56, с. 9"
+        },
+        {
+          "position": "57",
+          "status": "published",
+          "problemId": "NTBEL-2010-MUN-7-PLOVDIV-57",
+          "question": "2010_bel_7kl_rio_plovdiv.pdf · задача № 57, с. 9"
+        },
+        {
+          "position": "58",
+          "status": "published",
+          "problemId": "NTBEL-2010-MUN-7-PLOVDIV-58",
+          "question": "2010_bel_7kl_rio_plovdiv.pdf · задача № 58, с. 9"
+        },
+        {
+          "position": "59",
+          "status": "published",
+          "problemId": "NTBEL-2010-MUN-7-PLOVDIV-59",
+          "question": "2010_bel_7kl_rio_plovdiv.pdf · задача № 59, с. 10"
+        },
+        {
+          "position": "60",
+          "status": "published",
+          "problemId": "NTBEL-2010-MUN-7-PLOVDIV-60",
+          "question": "2010_bel_7kl_rio_plovdiv.pdf · задача № 60, с. 10"
+        }
+      ],
+      "round": "Общински кръг",
+      "variant": "Пловдив",
+      "note": "The supplied file gives directions and general scoring rules on page 1. It ends with question 60 and does not include a key."
+    },
+    {
+      "id": "NTBEL-2010-MUN-7-RUSE",
+      "year": 2010,
+      "roundCode": "MUN",
+      "collectionIds": [
+        7
+      ],
+      "date": "2010-02-20",
+      "dateLabel": "20.02.2010 г.",
+      "title": "Тест за национално състезание по български език и литература за ученици в VІІ клас",
+      "credit": "Министерство на образованието, младежта и науката, Регионален инспекторат по образованието - Русе",
+      "documentIds": [
+        "224b32b00899f1ba2c0c5aabd0e1c64578eefe219245c0c49900d6bd76a912a4"
+      ],
+      "urls": [
+        "https://www.mon.bg/nfs/2018/01/2010_bel_7kl_rio_ruse.pdf"
+      ],
+      "positions": [
+        {
+          "position": "1",
+          "status": "published",
+          "problemId": "NTBEL-2010-MUN-7-RUSE-01",
+          "question": "2010_bel_7kl_rio_ruse.pdf · задача № 1, с. 1",
+          "key": "2010_bel_7kl_rio_ruse.pdf · ключ, ред 1, с. 11"
+        },
+        {
+          "position": "2",
+          "status": "published",
+          "problemId": "NTBEL-2010-MUN-7-RUSE-02",
+          "question": "2010_bel_7kl_rio_ruse.pdf · задача № 2, с. 2",
+          "key": "2010_bel_7kl_rio_ruse.pdf · ключ, ред 2, с. 11"
+        },
+        {
+          "position": "3",
+          "status": "published",
+          "problemId": "NTBEL-2010-MUN-7-RUSE-03",
+          "question": "2010_bel_7kl_rio_ruse.pdf · задача № 3, с. 2",
+          "key": "2010_bel_7kl_rio_ruse.pdf · ключ, ред 3, с. 11"
+        },
+        {
+          "position": "4",
+          "status": "published",
+          "problemId": "NTBEL-2010-MUN-7-RUSE-04",
+          "question": "2010_bel_7kl_rio_ruse.pdf · задача № 4, с. 2",
+          "key": "2010_bel_7kl_rio_ruse.pdf · ключ, ред 4, с. 11"
+        },
+        {
+          "position": "5",
+          "status": "published",
+          "problemId": "NTBEL-2010-MUN-7-RUSE-05",
+          "question": "2010_bel_7kl_rio_ruse.pdf · задача № 5, с. 2",
+          "key": "2010_bel_7kl_rio_ruse.pdf · ключ, ред 5, с. 11"
+        },
+        {
+          "position": "6",
+          "status": "published",
+          "problemId": "NTBEL-2010-MUN-7-RUSE-06",
+          "question": "2010_bel_7kl_rio_ruse.pdf · задача № 6, с. 2",
+          "key": "2010_bel_7kl_rio_ruse.pdf · ключ, ред 6, с. 11"
+        },
+        {
+          "position": "7",
+          "status": "published",
+          "problemId": "NTBEL-2010-MUN-7-RUSE-07",
+          "question": "2010_bel_7kl_rio_ruse.pdf · задача № 7, с. 2",
+          "key": "2010_bel_7kl_rio_ruse.pdf · ключ, ред 7, с. 11"
+        },
+        {
+          "position": "8",
+          "status": "published",
+          "problemId": "NTBEL-2010-MUN-7-RUSE-08",
+          "question": "2010_bel_7kl_rio_ruse.pdf · задача № 8, с. 2",
+          "key": "2010_bel_7kl_rio_ruse.pdf · ключ, ред 8, с. 11"
+        },
+        {
+          "position": "9",
+          "status": "published",
+          "problemId": "NTBEL-2010-MUN-7-RUSE-09",
+          "question": "2010_bel_7kl_rio_ruse.pdf · задача № 9, с. 2",
+          "key": "2010_bel_7kl_rio_ruse.pdf · ключ, ред 9, с. 11"
+        },
+        {
+          "position": "10",
+          "status": "published",
+          "problemId": "NTBEL-2010-MUN-7-RUSE-10",
+          "question": "2010_bel_7kl_rio_ruse.pdf · задача № 10, с. 3",
+          "key": "2010_bel_7kl_rio_ruse.pdf · ключ, ред 10, с. 11"
+        },
+        {
+          "position": "11",
+          "status": "published",
+          "problemId": "NTBEL-2010-MUN-7-RUSE-11",
+          "question": "2010_bel_7kl_rio_ruse.pdf · задача № 11, с. 3",
+          "key": "2010_bel_7kl_rio_ruse.pdf · ключ, ред 11, с. 11"
+        },
+        {
+          "position": "12",
+          "status": "published",
+          "problemId": "NTBEL-2010-MUN-7-RUSE-12",
+          "question": "2010_bel_7kl_rio_ruse.pdf · задача № 12, с. 3",
+          "key": "2010_bel_7kl_rio_ruse.pdf · ключ, ред 12, с. 11"
+        },
+        {
+          "position": "13",
+          "status": "published",
+          "problemId": "NTBEL-2010-MUN-7-RUSE-13",
+          "question": "2010_bel_7kl_rio_ruse.pdf · задача № 13, с. 3",
+          "key": "2010_bel_7kl_rio_ruse.pdf · ключ, ред 13, с. 11"
+        },
+        {
+          "position": "14",
+          "status": "published",
+          "problemId": "NTBEL-2010-MUN-7-RUSE-14",
+          "question": "2010_bel_7kl_rio_ruse.pdf · задача № 14, с. 3",
+          "key": "2010_bel_7kl_rio_ruse.pdf · ключ, ред 14, с. 11"
+        },
+        {
+          "position": "15",
+          "status": "published",
+          "problemId": "NTBEL-2010-MUN-7-RUSE-15",
+          "question": "2010_bel_7kl_rio_ruse.pdf · задача № 15, с. 3",
+          "key": "2010_bel_7kl_rio_ruse.pdf · ключ, ред 15, с. 11"
+        },
+        {
+          "position": "16",
+          "status": "published",
+          "problemId": "NTBEL-2010-MUN-7-RUSE-16",
+          "question": "2010_bel_7kl_rio_ruse.pdf · задача № 16, с. 4",
+          "key": "2010_bel_7kl_rio_ruse.pdf · ключ, ред 16, с. 11"
+        },
+        {
+          "position": "17",
+          "status": "published",
+          "problemId": "NTBEL-2010-MUN-7-RUSE-17",
+          "question": "2010_bel_7kl_rio_ruse.pdf · задача № 17, с. 4",
+          "key": "2010_bel_7kl_rio_ruse.pdf · ключ, ред 17, с. 11"
+        },
+        {
+          "position": "18",
+          "status": "published",
+          "problemId": "NTBEL-2010-MUN-7-RUSE-18",
+          "question": "2010_bel_7kl_rio_ruse.pdf · задача № 18, с. 4",
+          "key": "2010_bel_7kl_rio_ruse.pdf · ключ, ред 18, с. 11"
+        },
+        {
+          "position": "19",
+          "status": "published",
+          "problemId": "NTBEL-2010-MUN-7-RUSE-19",
+          "question": "2010_bel_7kl_rio_ruse.pdf · задача № 19, с. 4",
+          "key": "2010_bel_7kl_rio_ruse.pdf · ключ, ред 19, с. 11"
+        },
+        {
+          "position": "20",
+          "status": "published",
+          "problemId": "NTBEL-2010-MUN-7-RUSE-20",
+          "question": "2010_bel_7kl_rio_ruse.pdf · задача № 20, с. 4",
+          "key": "2010_bel_7kl_rio_ruse.pdf · ключ, ред 20, с. 11"
+        },
+        {
+          "position": "21",
+          "status": "published",
+          "problemId": "NTBEL-2010-MUN-7-RUSE-21",
+          "question": "2010_bel_7kl_rio_ruse.pdf · задача № 21, с. 4",
+          "key": "2010_bel_7kl_rio_ruse.pdf · ключ, ред 21, с. 11"
+        },
+        {
+          "position": "22",
+          "status": "duplicate",
+          "problemId": "NTBEL-2010-MUN-7-BURGAS-20",
+          "question": "2010_bel_7kl_rio_ruse.pdf · задача № 22, с. 4",
+          "key": "2010_bel_7kl_rio_ruse.pdf · ключ, ред 22, с. 11"
+        },
+        {
+          "position": "23",
+          "status": "published",
+          "problemId": "NTBEL-2010-MUN-7-RUSE-23",
+          "question": "2010_bel_7kl_rio_ruse.pdf · задача № 23, с. 4",
+          "key": "2010_bel_7kl_rio_ruse.pdf · ключ, ред 23, с. 11"
+        },
+        {
+          "position": "24",
+          "status": "published",
+          "problemId": "NTBEL-2010-MUN-7-RUSE-24",
+          "question": "2010_bel_7kl_rio_ruse.pdf · задача № 24, с. 5",
+          "key": "2010_bel_7kl_rio_ruse.pdf · ключ, ред 24, с. 11"
+        },
+        {
+          "position": "25",
+          "status": "published",
+          "problemId": "NTBEL-2010-MUN-7-RUSE-25",
+          "question": "2010_bel_7kl_rio_ruse.pdf · задача № 25, с. 5",
+          "key": "2010_bel_7kl_rio_ruse.pdf · ключ, ред 25, с. 11"
+        },
+        {
+          "position": "26",
+          "status": "published",
+          "problemId": "NTBEL-2010-MUN-7-RUSE-26",
+          "question": "2010_bel_7kl_rio_ruse.pdf · задача № 26, с. 5",
+          "key": "2010_bel_7kl_rio_ruse.pdf · ключ, ред 26, с. 11"
+        },
+        {
+          "position": "27",
+          "status": "published",
+          "problemId": "NTBEL-2010-MUN-7-RUSE-27",
+          "question": "2010_bel_7kl_rio_ruse.pdf · задача № 27, с. 5",
+          "key": "2010_bel_7kl_rio_ruse.pdf · ключ, ред 27, с. 11"
+        },
+        {
+          "position": "28",
+          "status": "published",
+          "problemId": "NTBEL-2010-MUN-7-RUSE-28",
+          "question": "2010_bel_7kl_rio_ruse.pdf · задача № 28, с. 5",
+          "key": "2010_bel_7kl_rio_ruse.pdf · ключ, ред 28, с. 11"
+        },
+        {
+          "position": "29",
+          "status": "published",
+          "problemId": "NTBEL-2010-MUN-7-RUSE-29",
+          "question": "2010_bel_7kl_rio_ruse.pdf · задача № 29, с. 5",
+          "key": "2010_bel_7kl_rio_ruse.pdf · ключ, ред 29, с. 11"
+        },
+        {
+          "position": "30",
+          "status": "published",
+          "problemId": "NTBEL-2010-MUN-7-RUSE-30",
+          "question": "2010_bel_7kl_rio_ruse.pdf · задача № 30, с. 5",
+          "key": "2010_bel_7kl_rio_ruse.pdf · ключ, ред 30, с. 11"
+        },
+        {
+          "position": "31",
+          "status": "published",
+          "problemId": "NTBEL-2010-MUN-7-RUSE-31",
+          "question": "2010_bel_7kl_rio_ruse.pdf · задача № 31, с. 5",
+          "key": "2010_bel_7kl_rio_ruse.pdf · ключ, ред 31, с. 11"
+        },
+        {
+          "position": "32",
+          "status": "published",
+          "problemId": "NTBEL-2010-MUN-7-RUSE-32",
+          "question": "2010_bel_7kl_rio_ruse.pdf · задача № 32, с. 5",
+          "key": "2010_bel_7kl_rio_ruse.pdf · ключ, ред 32, с. 11"
+        },
+        {
+          "position": "33",
+          "status": "published",
+          "problemId": "NTBEL-2010-MUN-7-RUSE-33",
+          "question": "2010_bel_7kl_rio_ruse.pdf · задача № 33, с. 6",
+          "key": "2010_bel_7kl_rio_ruse.pdf · ключ, ред 33, с. 11"
+        },
+        {
+          "position": "34",
+          "status": "published",
+          "problemId": "NTBEL-2010-MUN-7-RUSE-34",
+          "question": "2010_bel_7kl_rio_ruse.pdf · задача № 34, с. 6",
+          "key": "2010_bel_7kl_rio_ruse.pdf · ключ, ред 34, с. 11"
+        },
+        {
+          "position": "35",
+          "status": "published",
+          "problemId": "NTBEL-2010-MUN-7-RUSE-35",
+          "question": "2010_bel_7kl_rio_ruse.pdf · задача № 35, с. 6",
+          "key": "2010_bel_7kl_rio_ruse.pdf · ключ, ред 35, с. 11"
+        },
+        {
+          "position": "36",
+          "status": "published",
+          "problemId": "NTBEL-2010-MUN-7-RUSE-36",
+          "question": "2010_bel_7kl_rio_ruse.pdf · задача № 36, с. 6",
+          "key": "2010_bel_7kl_rio_ruse.pdf · ключ, ред 36, с. 11"
+        },
+        {
+          "position": "37",
+          "status": "published",
+          "problemId": "NTBEL-2010-MUN-7-RUSE-37",
+          "question": "2010_bel_7kl_rio_ruse.pdf · задача № 37, с. 6",
+          "key": "2010_bel_7kl_rio_ruse.pdf · ключ, ред 37, с. 11"
+        },
+        {
+          "position": "38",
+          "status": "published",
+          "problemId": "NTBEL-2010-MUN-7-RUSE-38",
+          "question": "2010_bel_7kl_rio_ruse.pdf · задача № 38, с. 6",
+          "key": "2010_bel_7kl_rio_ruse.pdf · ключ, ред 38, с. 11"
+        },
+        {
+          "position": "39",
+          "status": "published",
+          "problemId": "NTBEL-2010-MUN-7-RUSE-39",
+          "question": "2010_bel_7kl_rio_ruse.pdf · задача № 39, с. 6",
+          "key": "2010_bel_7kl_rio_ruse.pdf · ключ, ред 39, с. 11"
+        },
+        {
+          "position": "40",
+          "status": "published",
+          "problemId": "NTBEL-2010-MUN-7-RUSE-40",
+          "question": "2010_bel_7kl_rio_ruse.pdf · задача № 40, с. 6",
+          "key": "2010_bel_7kl_rio_ruse.pdf · ключ, ред 40, с. 11"
+        },
+        {
+          "position": "41",
+          "status": "published",
+          "problemId": "NTBEL-2010-MUN-7-RUSE-41",
+          "question": "2010_bel_7kl_rio_ruse.pdf · задача № 41, с. 6",
+          "key": "2010_bel_7kl_rio_ruse.pdf · ключ, ред 41, с. 11"
+        },
+        {
+          "position": "42",
+          "status": "published",
+          "problemId": "NTBEL-2010-MUN-7-RUSE-42",
+          "question": "2010_bel_7kl_rio_ruse.pdf · задача № 42, с. 6, 7",
+          "key": "2010_bel_7kl_rio_ruse.pdf · ключ, ред 42, с. 11"
+        },
+        {
+          "position": "43",
+          "status": "published",
+          "problemId": "NTBEL-2010-MUN-7-RUSE-43",
+          "question": "2010_bel_7kl_rio_ruse.pdf · задача № 43, с. 7",
+          "key": "2010_bel_7kl_rio_ruse.pdf · ключ, ред 43, с. 11"
+        },
+        {
+          "position": "44",
+          "status": "published",
+          "problemId": "NTBEL-2010-MUN-7-RUSE-44",
+          "question": "2010_bel_7kl_rio_ruse.pdf · задача № 44, с. 7",
+          "key": "2010_bel_7kl_rio_ruse.pdf · ключ, ред 44, с. 11"
+        },
+        {
+          "position": "45",
+          "status": "published",
+          "problemId": "NTBEL-2010-MUN-7-RUSE-45",
+          "question": "2010_bel_7kl_rio_ruse.pdf · задача № 45, с. 7",
+          "key": "2010_bel_7kl_rio_ruse.pdf · ключ, ред 45, с. 11"
+        },
+        {
+          "position": "46",
+          "status": "published",
+          "problemId": "NTBEL-2010-MUN-7-RUSE-46",
+          "question": "2010_bel_7kl_rio_ruse.pdf · задача № 46, с. 7",
+          "key": "2010_bel_7kl_rio_ruse.pdf · ключ, ред 46, с. 11"
+        },
+        {
+          "position": "47",
+          "status": "published",
+          "problemId": "NTBEL-2010-MUN-7-RUSE-47",
+          "question": "2010_bel_7kl_rio_ruse.pdf · задача № 47, с. 7",
+          "key": "2010_bel_7kl_rio_ruse.pdf · ключ, ред 47, с. 11"
+        },
+        {
+          "position": "48",
+          "status": "published",
+          "problemId": "NTBEL-2010-MUN-7-RUSE-48",
+          "question": "2010_bel_7kl_rio_ruse.pdf · задача № 48, с. 7",
+          "key": "2010_bel_7kl_rio_ruse.pdf · ключ, ред 48, с. 11"
+        },
+        {
+          "position": "49",
+          "status": "published",
+          "problemId": "NTBEL-2010-MUN-7-RUSE-49",
+          "question": "2010_bel_7kl_rio_ruse.pdf · задача № 49, с. 8",
+          "key": "2010_bel_7kl_rio_ruse.pdf · ключ, ред 49, с. 11"
+        },
+        {
+          "position": "50",
+          "status": "published",
+          "problemId": "NTBEL-2010-MUN-7-RUSE-50",
+          "question": "2010_bel_7kl_rio_ruse.pdf · задача № 50, с. 8",
+          "key": "2010_bel_7kl_rio_ruse.pdf · ключ, ред 50, с. 11"
+        },
+        {
+          "position": "51",
+          "status": "published",
+          "problemId": "NTBEL-2010-MUN-7-RUSE-51",
+          "question": "2010_bel_7kl_rio_ruse.pdf · задача № 51, с. 8",
+          "key": "2010_bel_7kl_rio_ruse.pdf · ключ, ред 51, с. 11"
+        },
+        {
+          "position": "52",
+          "status": "published",
+          "problemId": "NTBEL-2010-MUN-7-RUSE-52",
+          "question": "2010_bel_7kl_rio_ruse.pdf · задача № 52, с. 8",
+          "key": "2010_bel_7kl_rio_ruse.pdf · ключ, ред 52, с. 11"
+        },
+        {
+          "position": "53",
+          "status": "published",
+          "problemId": "NTBEL-2010-MUN-7-RUSE-53",
+          "question": "2010_bel_7kl_rio_ruse.pdf · задача № 53, с. 8",
+          "key": "2010_bel_7kl_rio_ruse.pdf · ключ, ред 53, с. 11"
+        },
+        {
+          "position": "54",
+          "status": "published",
+          "problemId": "NTBEL-2010-MUN-7-RUSE-54",
+          "question": "2010_bel_7kl_rio_ruse.pdf · задача № 54, с. 8",
+          "key": "2010_bel_7kl_rio_ruse.pdf · ключ, ред 54, с. 11"
+        },
+        {
+          "position": "55",
+          "status": "published",
+          "problemId": "NTBEL-2010-MUN-7-RUSE-55",
+          "question": "2010_bel_7kl_rio_ruse.pdf · задача № 55, с. 8",
+          "key": "2010_bel_7kl_rio_ruse.pdf · ключ, ред 55, с. 11"
+        },
+        {
+          "position": "56",
+          "status": "published",
+          "problemId": "NTBEL-2010-MUN-7-RUSE-56",
+          "question": "2010_bel_7kl_rio_ruse.pdf · задача № 56, с. 9",
+          "key": "2010_bel_7kl_rio_ruse.pdf · ключ, ред 56, с. 11"
+        },
+        {
+          "position": "57",
+          "status": "published",
+          "problemId": "NTBEL-2010-MUN-7-RUSE-57",
+          "question": "2010_bel_7kl_rio_ruse.pdf · задача № 57, с. 9",
+          "key": "2010_bel_7kl_rio_ruse.pdf · ключ, ред 57, с. 11"
+        },
+        {
+          "position": "58",
+          "status": "published",
+          "problemId": "NTBEL-2010-MUN-7-RUSE-58",
+          "question": "2010_bel_7kl_rio_ruse.pdf · задача № 58, с. 9",
+          "key": "2010_bel_7kl_rio_ruse.pdf · ключ, ред 58, с. 11"
+        },
+        {
+          "position": "59",
+          "status": "published",
+          "problemId": "NTBEL-2010-MUN-7-RUSE-59",
+          "question": "2010_bel_7kl_rio_ruse.pdf · задача № 59, с. 9",
+          "key": "2010_bel_7kl_rio_ruse.pdf · ключ, ред 59, с. 11"
+        },
+        {
+          "position": "60",
+          "status": "published",
+          "problemId": "NTBEL-2010-MUN-7-RUSE-60",
+          "question": "2010_bel_7kl_rio_ruse.pdf · задача № 60, с. 9",
+          "key": "2010_bel_7kl_rio_ruse.pdf · ключ, ред 60, с. 11"
+        }
+      ],
+      "round": "Общински кръг",
+      "variant": "Русе",
+      "note": "Page 10 gives marking instructions. The key on page 11 prints 1+1 for rows 19, 41 and 58 and disallows one point for a partially correct answer to a two-point question."
+    },
+    {
+      "id": "NTBEL-2010-REG-7",
+      "year": 2010,
+      "roundCode": "REG",
+      "collectionIds": [
+        7
+      ],
+      "date": "2010-03-14",
+      "dateLabel": "14 МАРТ 2010 ГОДИНА",
+      "title": "Национално състезание тест – VII клас",
+      "credit": "Министерство на образованието и науката",
+      "documentIds": [
+        "04724787b2159a7d16e33e6248745e9f675f5ab6f8be102682e41b2fc244717e"
+      ],
+      "urls": [
+        "https://www.mon.bg/nfs/2018/01/2010_bel_7kl_obl.pdf"
+      ],
+      "positions": [
+        {
+          "position": "1",
+          "status": "published",
+          "problemId": "NTBEL-2010-REG-7-01",
+          "question": "2010_bel_7kl_obl.pdf · задача № 1, с. 1",
+          "key": "2010_bel_7kl_obl.pdf · ключ, ред 1, с. 10"
+        },
+        {
+          "position": "2",
+          "status": "published",
+          "problemId": "NTBEL-2010-REG-7-02",
+          "question": "2010_bel_7kl_obl.pdf · задача № 2, с. 1",
+          "key": "2010_bel_7kl_obl.pdf · ключ, ред 2, с. 10"
+        },
+        {
+          "position": "3",
+          "status": "published",
+          "problemId": "NTBEL-2010-REG-7-03",
+          "question": "2010_bel_7kl_obl.pdf · задача № 3, с. 1",
+          "key": "2010_bel_7kl_obl.pdf · ключ, ред 3, с. 10"
+        },
+        {
+          "position": "4",
+          "status": "published",
+          "problemId": "NTBEL-2010-REG-7-04",
+          "question": "2010_bel_7kl_obl.pdf · задача № 4, с. 2",
+          "key": "2010_bel_7kl_obl.pdf · ключ, ред 4, с. 10"
+        },
+        {
+          "position": "5",
+          "status": "published",
+          "problemId": "NTBEL-2010-REG-7-05",
+          "question": "2010_bel_7kl_obl.pdf · задача № 5, с. 2",
+          "key": "2010_bel_7kl_obl.pdf · ключ, ред 5, с. 10"
+        },
+        {
+          "position": "6",
+          "status": "published",
+          "problemId": "NTBEL-2010-REG-7-06",
+          "question": "2010_bel_7kl_obl.pdf · задача № 6, с. 2",
+          "key": "2010_bel_7kl_obl.pdf · ключ, ред 6, с. 10"
+        },
+        {
+          "position": "7",
+          "status": "published",
+          "problemId": "NTBEL-2010-REG-7-07",
+          "question": "2010_bel_7kl_obl.pdf · задача № 7, с. 2",
+          "key": "2010_bel_7kl_obl.pdf · ключ, ред 7, с. 10"
+        },
+        {
+          "position": "8",
+          "status": "published",
+          "problemId": "NTBEL-2010-REG-7-08",
+          "question": "2010_bel_7kl_obl.pdf · задача № 8, с. 2",
+          "key": "2010_bel_7kl_obl.pdf · ключ, ред 8, с. 10"
+        },
+        {
+          "position": "9",
+          "status": "published",
+          "problemId": "NTBEL-2010-REG-7-09",
+          "question": "2010_bel_7kl_obl.pdf · задача № 9, с. 2",
+          "key": "2010_bel_7kl_obl.pdf · ключ, ред 9, с. 10"
+        },
+        {
+          "position": "10",
+          "status": "published",
+          "problemId": "NTBEL-2010-REG-7-10",
+          "question": "2010_bel_7kl_obl.pdf · задача № 10, с. 2",
+          "key": "2010_bel_7kl_obl.pdf · ключ, ред 10, с. 10"
+        },
+        {
+          "position": "11",
+          "status": "published",
+          "problemId": "NTBEL-2010-REG-7-11",
+          "question": "2010_bel_7kl_obl.pdf · задача № 11, с. 2",
+          "key": "2010_bel_7kl_obl.pdf · ключ, ред 11, с. 10"
+        },
+        {
+          "position": "12",
+          "status": "published",
+          "problemId": "NTBEL-2010-REG-7-12",
+          "question": "2010_bel_7kl_obl.pdf · задача № 12, с. 2, 3",
+          "key": "2010_bel_7kl_obl.pdf · ключ, ред 12, с. 10"
+        },
+        {
+          "position": "13",
+          "status": "published",
+          "problemId": "NTBEL-2010-REG-7-13",
+          "question": "2010_bel_7kl_obl.pdf · задача № 13, с. 3",
+          "key": "2010_bel_7kl_obl.pdf · ключ, ред 13, с. 10"
+        },
+        {
+          "position": "14",
+          "status": "published",
+          "problemId": "NTBEL-2010-REG-7-14",
+          "question": "2010_bel_7kl_obl.pdf · задача № 14, с. 3",
+          "key": "2010_bel_7kl_obl.pdf · ключ, ред 14, с. 10"
+        },
+        {
+          "position": "15",
+          "status": "published",
+          "problemId": "NTBEL-2010-REG-7-15",
+          "question": "2010_bel_7kl_obl.pdf · задача № 15, с. 3",
+          "key": "2010_bel_7kl_obl.pdf · ключ, ред 15, с. 10"
+        },
+        {
+          "position": "16",
+          "status": "published",
+          "problemId": "NTBEL-2010-REG-7-16",
+          "question": "2010_bel_7kl_obl.pdf · задача № 16, с. 3",
+          "key": "2010_bel_7kl_obl.pdf · ключ, ред 16, с. 10"
+        },
+        {
+          "position": "17",
+          "status": "published",
+          "problemId": "NTBEL-2010-REG-7-17",
+          "question": "2010_bel_7kl_obl.pdf · задача № 17, с. 3",
+          "key": "2010_bel_7kl_obl.pdf · ключ, ред 17, с. 10"
+        },
+        {
+          "position": "18",
+          "status": "published",
+          "problemId": "NTBEL-2010-REG-7-18",
+          "question": "2010_bel_7kl_obl.pdf · задача № 18, с. 3",
+          "key": "2010_bel_7kl_obl.pdf · ключ, ред 18, с. 10"
+        },
+        {
+          "position": "19",
+          "status": "published",
+          "problemId": "NTBEL-2010-REG-7-19",
+          "question": "2010_bel_7kl_obl.pdf · задача № 19, с. 3, 4",
+          "key": "2010_bel_7kl_obl.pdf · ключ, ред 19, с. 10"
+        },
+        {
+          "position": "20",
+          "status": "published",
+          "problemId": "NTBEL-2010-REG-7-20",
+          "question": "2010_bel_7kl_obl.pdf · задача № 20, с. 4",
+          "key": "2010_bel_7kl_obl.pdf · ключ, ред 20, с. 10"
+        },
+        {
+          "position": "21",
+          "status": "published",
+          "problemId": "NTBEL-2010-REG-7-21",
+          "question": "2010_bel_7kl_obl.pdf · задача № 21, с. 4",
+          "key": "2010_bel_7kl_obl.pdf · ключ, ред 21, с. 10"
+        },
+        {
+          "position": "22",
+          "status": "published",
+          "problemId": "NTBEL-2010-REG-7-22",
+          "question": "2010_bel_7kl_obl.pdf · задача № 22, с. 4",
+          "key": "2010_bel_7kl_obl.pdf · ключ, ред 22, с. 10"
+        },
+        {
+          "position": "23",
+          "status": "published",
+          "problemId": "NTBEL-2010-REG-7-23",
+          "question": "2010_bel_7kl_obl.pdf · задача № 23, с. 4",
+          "key": "2010_bel_7kl_obl.pdf · ключ, ред 23, с. 10"
+        },
+        {
+          "position": "24",
+          "status": "published",
+          "problemId": "NTBEL-2010-REG-7-24",
+          "question": "2010_bel_7kl_obl.pdf · задача № 24, с. 4",
+          "key": "2010_bel_7kl_obl.pdf · ключ, ред 24, с. 10"
+        },
+        {
+          "position": "25",
+          "status": "published",
+          "problemId": "NTBEL-2010-REG-7-25",
+          "question": "2010_bel_7kl_obl.pdf · задача № 25, с. 4",
+          "key": "2010_bel_7kl_obl.pdf · ключ, ред 25, с. 10"
+        },
+        {
+          "position": "26",
+          "status": "published",
+          "problemId": "NTBEL-2010-REG-7-26",
+          "question": "2010_bel_7kl_obl.pdf · задача № 26, с. 4",
+          "key": "2010_bel_7kl_obl.pdf · ключ, ред 26, с. 10"
+        },
+        {
+          "position": "27",
+          "status": "published",
+          "problemId": "NTBEL-2010-REG-7-27",
+          "question": "2010_bel_7kl_obl.pdf · задача № 27, с. 4",
+          "key": "2010_bel_7kl_obl.pdf · ключ, ред 27, с. 10"
+        },
+        {
+          "position": "28",
+          "status": "published",
+          "problemId": "NTBEL-2010-REG-7-28",
+          "question": "2010_bel_7kl_obl.pdf · задача № 28, с. 4",
+          "key": "2010_bel_7kl_obl.pdf · ключ, ред 28, с. 10"
+        },
+        {
+          "position": "29",
+          "status": "published",
+          "problemId": "NTBEL-2010-REG-7-29",
+          "question": "2010_bel_7kl_obl.pdf · задача № 29, с. 5",
+          "key": "2010_bel_7kl_obl.pdf · ключ, ред 29, с. 10"
+        },
+        {
+          "position": "30",
+          "status": "published",
+          "problemId": "NTBEL-2010-REG-7-30",
+          "question": "2010_bel_7kl_obl.pdf · задача № 30, с. 5",
+          "key": "2010_bel_7kl_obl.pdf · ключ, ред 30, с. 10"
+        },
+        {
+          "position": "31",
+          "status": "published",
+          "problemId": "NTBEL-2010-REG-7-31",
+          "question": "2010_bel_7kl_obl.pdf · задача № 31, с. 5",
+          "key": "2010_bel_7kl_obl.pdf · ключ, ред 31, с. 10"
+        },
+        {
+          "position": "32",
+          "status": "published",
+          "problemId": "NTBEL-2010-REG-7-32",
+          "question": "2010_bel_7kl_obl.pdf · задача № 32, с. 5",
+          "key": "2010_bel_7kl_obl.pdf · ключ, ред 32, с. 10"
+        },
+        {
+          "position": "33",
+          "status": "published",
+          "problemId": "NTBEL-2010-REG-7-33",
+          "question": "2010_bel_7kl_obl.pdf · задача № 33, с. 5",
+          "key": "2010_bel_7kl_obl.pdf · ключ, ред 33, с. 10"
+        },
+        {
+          "position": "34",
+          "status": "published",
+          "problemId": "NTBEL-2010-REG-7-34",
+          "question": "2010_bel_7kl_obl.pdf · задача № 34, с. 5",
+          "key": "2010_bel_7kl_obl.pdf · ключ, ред 34, с. 10"
+        },
+        {
+          "position": "35",
+          "status": "published",
+          "problemId": "NTBEL-2010-REG-7-35",
+          "question": "2010_bel_7kl_obl.pdf · задача № 35, с. 5",
+          "key": "2010_bel_7kl_obl.pdf · ключ, ред 35, с. 10"
+        },
+        {
+          "position": "36",
+          "status": "published",
+          "problemId": "NTBEL-2010-REG-7-36",
+          "question": "2010_bel_7kl_obl.pdf · задача № 36, с. 6",
+          "key": "2010_bel_7kl_obl.pdf · ключ, ред 36, с. 10"
+        },
+        {
+          "position": "37",
+          "status": "published",
+          "problemId": "NTBEL-2010-REG-7-37",
+          "question": "2010_bel_7kl_obl.pdf · задача № 37, с. 6",
+          "key": "2010_bel_7kl_obl.pdf · ключ, ред 37, с. 10"
+        },
+        {
+          "position": "38",
+          "status": "published",
+          "problemId": "NTBEL-2010-REG-7-38",
+          "question": "2010_bel_7kl_obl.pdf · задача № 38, с. 6",
+          "key": "2010_bel_7kl_obl.pdf · ключ, ред 38, с. 10"
+        },
+        {
+          "position": "39",
+          "status": "published",
+          "problemId": "NTBEL-2010-REG-7-39",
+          "question": "2010_bel_7kl_obl.pdf · задача № 39, с. 6",
+          "key": "2010_bel_7kl_obl.pdf · ключ, ред 39, с. 10"
+        },
+        {
+          "position": "40",
+          "status": "published",
+          "problemId": "NTBEL-2010-REG-7-40",
+          "question": "2010_bel_7kl_obl.pdf · задача № 40, с. 6",
+          "key": "2010_bel_7kl_obl.pdf · ключ, ред 40, с. 10"
+        },
+        {
+          "position": "41",
+          "status": "published",
+          "problemId": "NTBEL-2010-REG-7-41",
+          "question": "2010_bel_7kl_obl.pdf · задача № 41, с. 6",
+          "key": "2010_bel_7kl_obl.pdf · ключ, ред 41, с. 10"
+        },
+        {
+          "position": "42",
+          "status": "published",
+          "problemId": "NTBEL-2010-REG-7-42",
+          "question": "2010_bel_7kl_obl.pdf · задача № 42, с. 6",
+          "key": "2010_bel_7kl_obl.pdf · ключ, ред 42, с. 10"
+        },
+        {
+          "position": "43",
+          "status": "published",
+          "problemId": "NTBEL-2010-REG-7-43",
+          "question": "2010_bel_7kl_obl.pdf · задача № 43, с. 6",
+          "key": "2010_bel_7kl_obl.pdf · ключ, ред 43, с. 10, 11"
+        },
+        {
+          "position": "44",
+          "status": "published",
+          "problemId": "NTBEL-2010-REG-7-44",
+          "question": "2010_bel_7kl_obl.pdf · задача № 44, с. 7",
+          "key": "2010_bel_7kl_obl.pdf · ключ, ред 44, с. 11"
+        },
+        {
+          "position": "45",
+          "status": "published",
+          "problemId": "NTBEL-2010-REG-7-45",
+          "question": "2010_bel_7kl_obl.pdf · задача № 45, с. 7",
+          "key": "2010_bel_7kl_obl.pdf · ключ, ред 45, с. 11"
+        },
+        {
+          "position": "46",
+          "status": "published",
+          "problemId": "NTBEL-2010-REG-7-46",
+          "question": "2010_bel_7kl_obl.pdf · задача № 46, с. 7",
+          "key": "2010_bel_7kl_obl.pdf · ключ, ред 46, с. 11"
+        },
+        {
+          "position": "47",
+          "status": "published",
+          "problemId": "NTBEL-2010-REG-7-47",
+          "question": "2010_bel_7kl_obl.pdf · задача № 47, с. 7",
+          "key": "2010_bel_7kl_obl.pdf · ключ, ред 47, с. 11"
+        },
+        {
+          "position": "48",
+          "status": "published",
+          "problemId": "NTBEL-2010-REG-7-48",
+          "question": "2010_bel_7kl_obl.pdf · задача № 48, с. 7",
+          "key": "2010_bel_7kl_obl.pdf · ключ, ред 48, с. 11"
+        },
+        {
+          "position": "49",
+          "status": "published",
+          "problemId": "NTBEL-2010-REG-7-49",
+          "question": "2010_bel_7kl_obl.pdf · задача № 49, с. 7",
+          "key": "2010_bel_7kl_obl.pdf · ключ, ред 49, с. 11"
+        },
+        {
+          "position": "50",
+          "status": "published",
+          "problemId": "NTBEL-2010-REG-7-50",
+          "question": "2010_bel_7kl_obl.pdf · задача № 50, с. 7",
+          "key": "2010_bel_7kl_obl.pdf · ключ, ред 50, с. 11"
+        },
+        {
+          "position": "51",
+          "status": "published",
+          "problemId": "NTBEL-2010-REG-7-51",
+          "question": "2010_bel_7kl_obl.pdf · задача № 51, с. 7",
+          "key": "2010_bel_7kl_obl.pdf · ключ, ред 51, с. 11"
+        },
+        {
+          "position": "52",
+          "status": "published",
+          "problemId": "NTBEL-2010-REG-7-52",
+          "question": "2010_bel_7kl_obl.pdf · задача № 52, с. 8",
+          "key": "2010_bel_7kl_obl.pdf · ключ, ред 52, с. 11"
+        },
+        {
+          "position": "53",
+          "status": "published",
+          "problemId": "NTBEL-2010-REG-7-53",
+          "question": "2010_bel_7kl_obl.pdf · задача № 53, с. 8",
+          "key": "2010_bel_7kl_obl.pdf · ключ, ред 53, с. 11"
+        },
+        {
+          "position": "54",
+          "status": "published",
+          "problemId": "NTBEL-2010-REG-7-54",
+          "question": "2010_bel_7kl_obl.pdf · задача № 54, с. 8",
+          "key": "2010_bel_7kl_obl.pdf · ключ, ред 54, с. 11"
+        },
+        {
+          "position": "55",
+          "status": "published",
+          "problemId": "NTBEL-2010-REG-7-55",
+          "question": "2010_bel_7kl_obl.pdf · задача № 55, с. 8",
+          "key": "2010_bel_7kl_obl.pdf · ключ, ред 55, с. 11"
+        },
+        {
+          "position": "56",
+          "status": "published",
+          "problemId": "NTBEL-2010-REG-7-56",
+          "question": "2010_bel_7kl_obl.pdf · задача № 56, с. 8",
+          "key": "2010_bel_7kl_obl.pdf · ключ, ред 56, с. 11"
+        },
+        {
+          "position": "57",
+          "status": "published",
+          "problemId": "NTBEL-2010-REG-7-57",
+          "question": "2010_bel_7kl_obl.pdf · задача № 57, с. 8",
+          "key": "2010_bel_7kl_obl.pdf · ключ, ред 57, с. 11"
+        },
+        {
+          "position": "58",
+          "status": "published",
+          "problemId": "NTBEL-2010-REG-7-58",
+          "question": "2010_bel_7kl_obl.pdf · задача № 58, с. 8, 9",
+          "key": "2010_bel_7kl_obl.pdf · ключ, ред 58, с. 11"
+        },
+        {
+          "position": "59",
+          "status": "published",
+          "problemId": "NTBEL-2010-REG-7-59",
+          "question": "2010_bel_7kl_obl.pdf · задача № 59, с. 9",
+          "key": "2010_bel_7kl_obl.pdf · ключ, ред 59, с. 11"
+        },
+        {
+          "position": "60",
+          "status": "published",
+          "problemId": "NTBEL-2010-REG-7-60",
+          "question": "2010_bel_7kl_obl.pdf · задача № 60, с. 9",
+          "key": "2010_bel_7kl_obl.pdf · ключ, ред 60, с. 11"
+        }
+      ],
+      "round": "Областен кръг",
+      "note": "Key pages printed 1 and 2 correspond to PDF pages 10 and 11. Row 43 crosses the page break."
+    },
+    {
+      "id": "NTBEL-2011-FINAL-7",
+      "year": 2011,
+      "roundCode": "FINAL",
+      "collectionIds": [
+        7
+      ],
+      "date": "2011-04-30",
+      "dateLabel": "30 април 2011 г.",
+      "title": "Национално състезание тест по български език и литература за ученици от VII клас",
+      "credit": "Министерство на образованието и науката",
+      "documentIds": [
+        "3c84bd309c27a9c6b877ea5f2e982683b31b08763b70bbfa792d92e6bb6532dc"
+      ],
+      "urls": [
+        "https://www.mon.bg/nfs/2018/01/2011n_bel_test_7kl.pdf"
+      ],
+      "positions": [
+        {
+          "position": "1",
+          "status": "published",
+          "problemId": "NTBEL-2011-FINAL-7-01",
+          "question": "2011n_bel_test_7kl.pdf · задача № 1, с. 1",
+          "key": "2011n_bel_test_7kl.pdf · ключ, ред 1, с. 10"
+        },
+        {
+          "position": "2",
+          "status": "published",
+          "problemId": "NTBEL-2011-FINAL-7-02",
+          "question": "2011n_bel_test_7kl.pdf · задача № 2, с. 1",
+          "key": "2011n_bel_test_7kl.pdf · ключ, ред 2, с. 10"
+        },
+        {
+          "position": "3",
+          "status": "published",
+          "problemId": "NTBEL-2011-FINAL-7-03",
+          "question": "2011n_bel_test_7kl.pdf · задача № 3, с. 1",
+          "key": "2011n_bel_test_7kl.pdf · ключ, ред 3, с. 10"
+        },
+        {
+          "position": "4",
+          "status": "published",
+          "problemId": "NTBEL-2011-FINAL-7-04",
+          "question": "2011n_bel_test_7kl.pdf · задача № 4, с. 1",
+          "key": "2011n_bel_test_7kl.pdf · ключ, ред 4, с. 10"
+        },
+        {
+          "position": "5",
+          "status": "published",
+          "problemId": "NTBEL-2011-FINAL-7-05",
+          "question": "2011n_bel_test_7kl.pdf · задача № 5, с. 1",
+          "key": "2011n_bel_test_7kl.pdf · ключ, ред 5, с. 10"
+        },
+        {
+          "position": "6",
+          "status": "published",
+          "problemId": "NTBEL-2011-FINAL-7-06",
+          "question": "2011n_bel_test_7kl.pdf · задача № 6, с. 2",
+          "key": "2011n_bel_test_7kl.pdf · ключ, ред 6, с. 10"
+        },
+        {
+          "position": "7",
+          "status": "published",
+          "problemId": "NTBEL-2011-FINAL-7-07",
+          "question": "2011n_bel_test_7kl.pdf · задача № 7, с. 2",
+          "key": "2011n_bel_test_7kl.pdf · ключ, ред 7, с. 10"
+        },
+        {
+          "position": "8",
+          "status": "published",
+          "problemId": "NTBEL-2011-FINAL-7-08",
+          "question": "2011n_bel_test_7kl.pdf · задача № 8, с. 2",
+          "key": "2011n_bel_test_7kl.pdf · ключ, ред 8, с. 10"
+        },
+        {
+          "position": "9",
+          "status": "published",
+          "problemId": "NTBEL-2011-FINAL-7-09",
+          "question": "2011n_bel_test_7kl.pdf · задача № 9, с. 2",
+          "key": "2011n_bel_test_7kl.pdf · ключ, ред 9, с. 10"
+        },
+        {
+          "position": "10",
+          "status": "published",
+          "problemId": "NTBEL-2011-FINAL-7-10",
+          "question": "2011n_bel_test_7kl.pdf · задача № 10, с. 2",
+          "key": "2011n_bel_test_7kl.pdf · ключ, ред 10, с. 10"
+        },
+        {
+          "position": "11",
+          "status": "published",
+          "problemId": "NTBEL-2011-FINAL-7-11",
+          "question": "2011n_bel_test_7kl.pdf · задача № 11, с. 2",
+          "key": "2011n_bel_test_7kl.pdf · ключ, ред 11, с. 10"
+        },
+        {
+          "position": "12",
+          "status": "published",
+          "problemId": "NTBEL-2011-FINAL-7-12",
+          "question": "2011n_bel_test_7kl.pdf · задача № 12, с. 2",
+          "key": "2011n_bel_test_7kl.pdf · ключ, ред 12, с. 10"
+        },
+        {
+          "position": "13",
+          "status": "published",
+          "problemId": "NTBEL-2011-FINAL-7-13",
+          "question": "2011n_bel_test_7kl.pdf · задача № 13, с. 3",
+          "key": "2011n_bel_test_7kl.pdf · ключ, ред 13, с. 10"
+        },
+        {
+          "position": "14",
+          "status": "published",
+          "problemId": "NTBEL-2011-FINAL-7-14",
+          "question": "2011n_bel_test_7kl.pdf · задача № 14, с. 3",
+          "key": "2011n_bel_test_7kl.pdf · ключ, ред 14, с. 10"
+        },
+        {
+          "position": "15",
+          "status": "published",
+          "problemId": "NTBEL-2011-FINAL-7-15",
+          "question": "2011n_bel_test_7kl.pdf · задача № 15, с. 3",
+          "key": "2011n_bel_test_7kl.pdf · ключ, ред 15, с. 10"
+        },
+        {
+          "position": "16",
+          "status": "published",
+          "problemId": "NTBEL-2011-FINAL-7-16",
+          "question": "2011n_bel_test_7kl.pdf · задача № 16, с. 3",
+          "key": "2011n_bel_test_7kl.pdf · ключ, ред 16, с. 10"
+        },
+        {
+          "position": "17",
+          "status": "published",
+          "problemId": "NTBEL-2011-FINAL-7-17",
+          "question": "2011n_bel_test_7kl.pdf · задача № 17, с. 3",
+          "key": "2011n_bel_test_7kl.pdf · ключ, ред 17, с. 10"
+        },
+        {
+          "position": "18",
+          "status": "published",
+          "problemId": "NTBEL-2011-FINAL-7-18",
+          "question": "2011n_bel_test_7kl.pdf · задача № 18, с. 3",
+          "key": "2011n_bel_test_7kl.pdf · ключ, ред 18, с. 10"
+        },
+        {
+          "position": "19",
+          "status": "published",
+          "problemId": "NTBEL-2011-FINAL-7-19",
+          "question": "2011n_bel_test_7kl.pdf · задача № 19, с. 3",
+          "key": "2011n_bel_test_7kl.pdf · ключ, ред 19, с. 10"
+        },
+        {
+          "position": "20",
+          "status": "published",
+          "problemId": "NTBEL-2011-FINAL-7-20",
+          "question": "2011n_bel_test_7kl.pdf · задача № 20, с. 3",
+          "key": "2011n_bel_test_7kl.pdf · ключ, ред 20, с. 10"
+        },
+        {
+          "position": "21",
+          "status": "published",
+          "problemId": "NTBEL-2011-FINAL-7-21",
+          "question": "2011n_bel_test_7kl.pdf · задача № 21, с. 4",
+          "key": "2011n_bel_test_7kl.pdf · ключ, ред 21, с. 10"
+        },
+        {
+          "position": "22",
+          "status": "published",
+          "problemId": "NTBEL-2011-FINAL-7-22",
+          "question": "2011n_bel_test_7kl.pdf · задача № 22, с. 4",
+          "key": "2011n_bel_test_7kl.pdf · ключ, ред 22, с. 10"
+        },
+        {
+          "position": "23",
+          "status": "published",
+          "problemId": "NTBEL-2011-FINAL-7-23",
+          "question": "2011n_bel_test_7kl.pdf · задача № 23, с. 4",
+          "key": "2011n_bel_test_7kl.pdf · ключ, ред 23, с. 10"
+        },
+        {
+          "position": "24",
+          "status": "published",
+          "problemId": "NTBEL-2011-FINAL-7-24",
+          "question": "2011n_bel_test_7kl.pdf · задача № 24, с. 4",
+          "key": "2011n_bel_test_7kl.pdf · ключ, ред 24, с. 10"
+        },
+        {
+          "position": "25",
+          "status": "published",
+          "problemId": "NTBEL-2011-FINAL-7-25",
+          "question": "2011n_bel_test_7kl.pdf · задача № 25, с. 4",
+          "key": "2011n_bel_test_7kl.pdf · ключ, ред 25, с. 10"
+        },
+        {
+          "position": "26",
+          "status": "published",
+          "problemId": "NTBEL-2011-FINAL-7-26",
+          "question": "2011n_bel_test_7kl.pdf · задача № 26, с. 4",
+          "key": "2011n_bel_test_7kl.pdf · ключ, ред 26, с. 10"
+        },
+        {
+          "position": "27",
+          "status": "published",
+          "problemId": "NTBEL-2011-FINAL-7-27",
+          "question": "2011n_bel_test_7kl.pdf · задача № 27, с. 4",
+          "key": "2011n_bel_test_7kl.pdf · ключ, ред 27, с. 10"
+        },
+        {
+          "position": "28",
+          "status": "published",
+          "problemId": "NTBEL-2011-FINAL-7-28",
+          "question": "2011n_bel_test_7kl.pdf · задача № 28, с. 4",
+          "key": "2011n_bel_test_7kl.pdf · ключ, ред 28, с. 10"
+        },
+        {
+          "position": "29",
+          "status": "published",
+          "problemId": "NTBEL-2011-FINAL-7-29",
+          "question": "2011n_bel_test_7kl.pdf · задача № 29, с. 4, 5",
+          "key": "2011n_bel_test_7kl.pdf · ключ, ред 29, с. 10"
+        },
+        {
+          "position": "30",
+          "status": "published",
+          "problemId": "NTBEL-2011-FINAL-7-30",
+          "question": "2011n_bel_test_7kl.pdf · задача № 30, с. 5",
+          "key": "2011n_bel_test_7kl.pdf · ключ, ред 30, с. 10"
+        },
+        {
+          "position": "31",
+          "status": "published",
+          "problemId": "NTBEL-2011-FINAL-7-31",
+          "question": "2011n_bel_test_7kl.pdf · задача № 31, с. 5",
+          "key": "2011n_bel_test_7kl.pdf · ключ, ред 31, с. 10"
+        },
+        {
+          "position": "32",
+          "status": "published",
+          "problemId": "NTBEL-2011-FINAL-7-32",
+          "question": "2011n_bel_test_7kl.pdf · задача № 32, с. 5",
+          "key": "2011n_bel_test_7kl.pdf · ключ, ред 32, с. 10"
+        },
+        {
+          "position": "33",
+          "status": "published",
+          "problemId": "NTBEL-2011-FINAL-7-33",
+          "question": "2011n_bel_test_7kl.pdf · задача № 33, с. 5",
+          "key": "2011n_bel_test_7kl.pdf · ключ, ред 33, с. 10"
+        },
+        {
+          "position": "34",
+          "status": "published",
+          "problemId": "NTBEL-2011-FINAL-7-34",
+          "question": "2011n_bel_test_7kl.pdf · задача № 34, с. 5",
+          "key": "2011n_bel_test_7kl.pdf · ключ, ред 34, с. 10"
+        },
+        {
+          "position": "35",
+          "status": "published",
+          "problemId": "NTBEL-2011-FINAL-7-35",
+          "question": "2011n_bel_test_7kl.pdf · задача № 35, с. 5",
+          "key": "2011n_bel_test_7kl.pdf · ключ, ред 35, с. 10"
+        },
+        {
+          "position": "36",
+          "status": "published",
+          "problemId": "NTBEL-2011-FINAL-7-36",
+          "question": "2011n_bel_test_7kl.pdf · задача № 36, с. 5, 6",
+          "key": "2011n_bel_test_7kl.pdf · ключ, ред 36, с. 10"
+        },
+        {
+          "position": "37",
+          "status": "published",
+          "problemId": "NTBEL-2011-FINAL-7-37",
+          "question": "2011n_bel_test_7kl.pdf · задача № 37, с. 6",
+          "key": "2011n_bel_test_7kl.pdf · ключ, ред 37, с. 10"
+        },
+        {
+          "position": "38",
+          "status": "published",
+          "problemId": "NTBEL-2011-FINAL-7-38",
+          "question": "2011n_bel_test_7kl.pdf · задача № 38, с. 6",
+          "key": "2011n_bel_test_7kl.pdf · ключ, ред 38, с. 10"
+        },
+        {
+          "position": "39",
+          "status": "published",
+          "problemId": "NTBEL-2011-FINAL-7-39",
+          "question": "2011n_bel_test_7kl.pdf · задача № 39, с. 6",
+          "key": "2011n_bel_test_7kl.pdf · ключ, ред 39, с. 10"
+        },
+        {
+          "position": "40",
+          "status": "published",
+          "problemId": "NTBEL-2011-FINAL-7-40",
+          "question": "2011n_bel_test_7kl.pdf · задача № 40, с. 6",
+          "key": "2011n_bel_test_7kl.pdf · ключ, ред 40, с. 10"
+        },
+        {
+          "position": "41",
+          "status": "published",
+          "problemId": "NTBEL-2011-FINAL-7-41",
+          "question": "2011n_bel_test_7kl.pdf · задача № 41, с. 6",
+          "key": "2011n_bel_test_7kl.pdf · ключ, ред 41, с. 10"
+        },
+        {
+          "position": "42",
+          "status": "published",
+          "problemId": "NTBEL-2011-FINAL-7-42",
+          "question": "2011n_bel_test_7kl.pdf · задача № 42, с. 6, 7",
+          "key": "2011n_bel_test_7kl.pdf · ключ, ред 42, с. 10"
+        },
+        {
+          "position": "43",
+          "status": "published",
+          "problemId": "NTBEL-2011-FINAL-7-43",
+          "question": "2011n_bel_test_7kl.pdf · задача № 43, с. 7",
+          "key": "2011n_bel_test_7kl.pdf · ключ, ред 43, с. 11"
+        },
+        {
+          "position": "44",
+          "status": "published",
+          "problemId": "NTBEL-2011-FINAL-7-44",
+          "question": "2011n_bel_test_7kl.pdf · задача № 44, с. 7",
+          "key": "2011n_bel_test_7kl.pdf · ключ, ред 44, с. 11"
+        },
+        {
+          "position": "45",
+          "status": "published",
+          "problemId": "NTBEL-2011-FINAL-7-45",
+          "question": "2011n_bel_test_7kl.pdf · задача № 45, с. 7",
+          "key": "2011n_bel_test_7kl.pdf · ключ, ред 45, с. 11"
+        },
+        {
+          "position": "46",
+          "status": "published",
+          "problemId": "NTBEL-2011-FINAL-7-46",
+          "question": "2011n_bel_test_7kl.pdf · задача № 46, с. 7",
+          "key": "2011n_bel_test_7kl.pdf · ключ, ред 46, с. 11"
+        },
+        {
+          "position": "47",
+          "status": "published",
+          "problemId": "NTBEL-2011-FINAL-7-47",
+          "question": "2011n_bel_test_7kl.pdf · задача № 47, с. 7",
+          "key": "2011n_bel_test_7kl.pdf · ключ, ред 47, с. 11"
+        },
+        {
+          "position": "48",
+          "status": "published",
+          "problemId": "NTBEL-2011-FINAL-7-48",
+          "question": "2011n_bel_test_7kl.pdf · задача № 48, с. 7",
+          "key": "2011n_bel_test_7kl.pdf · ключ, ред 48, с. 11"
+        },
+        {
+          "position": "49",
+          "status": "duplicate",
+          "problemId": "NTBEL-2008-MAIN-7-55",
+          "question": "2011n_bel_test_7kl.pdf · задача № 49, с. 8",
+          "key": "2011n_bel_test_7kl.pdf · ключ, ред 49, с. 11"
+        },
+        {
+          "position": "50",
+          "status": "published",
+          "problemId": "NTBEL-2011-FINAL-7-50",
+          "question": "2011n_bel_test_7kl.pdf · задача № 50, с. 8",
+          "key": "2011n_bel_test_7kl.pdf · ключ, ред 50, с. 11"
+        },
+        {
+          "position": "51",
+          "status": "published",
+          "problemId": "NTBEL-2011-FINAL-7-51",
+          "question": "2011n_bel_test_7kl.pdf · задача № 51, с. 8",
+          "key": "2011n_bel_test_7kl.pdf · ключ, ред 51, с. 11"
+        },
+        {
+          "position": "52",
+          "status": "published",
+          "problemId": "NTBEL-2011-FINAL-7-52",
+          "question": "2011n_bel_test_7kl.pdf · задача № 52, с. 8",
+          "key": "2011n_bel_test_7kl.pdf · ключ, ред 52, с. 11"
+        },
+        {
+          "position": "53",
+          "status": "published",
+          "problemId": "NTBEL-2011-FINAL-7-53",
+          "question": "2011n_bel_test_7kl.pdf · задача № 53, с. 8",
+          "key": "2011n_bel_test_7kl.pdf · ключ, ред 53, с. 11"
+        },
+        {
+          "position": "54",
+          "status": "published",
+          "problemId": "NTBEL-2011-FINAL-7-54",
+          "question": "2011n_bel_test_7kl.pdf · задача № 54, с. 8",
+          "key": "2011n_bel_test_7kl.pdf · ключ, ред 54, с. 11"
+        },
+        {
+          "position": "55",
+          "status": "published",
+          "problemId": "NTBEL-2011-FINAL-7-55",
+          "question": "2011n_bel_test_7kl.pdf · задача № 55, с. 9",
+          "key": "2011n_bel_test_7kl.pdf · ключ, ред 55, с. 11"
+        },
+        {
+          "position": "56",
+          "status": "duplicate",
+          "problemId": "NTBEL-2010-FINAL-7-54",
+          "question": "2011n_bel_test_7kl.pdf · задача № 56, с. 9",
+          "key": "2011n_bel_test_7kl.pdf · ключ, ред 56, с. 11"
+        },
+        {
+          "position": "57",
+          "status": "published",
+          "problemId": "NTBEL-2011-FINAL-7-57",
+          "question": "2011n_bel_test_7kl.pdf · задача № 57, с. 9",
+          "key": "2011n_bel_test_7kl.pdf · ключ, ред 57, с. 11"
+        },
+        {
+          "position": "58",
+          "status": "published",
+          "problemId": "NTBEL-2011-FINAL-7-58",
+          "question": "2011n_bel_test_7kl.pdf · задача № 58, с. 9",
+          "key": "2011n_bel_test_7kl.pdf · ключ, ред 58, с. 11"
+        },
+        {
+          "position": "59",
+          "status": "published",
+          "problemId": "NTBEL-2011-FINAL-7-59",
+          "question": "2011n_bel_test_7kl.pdf · задача № 59, с. 9",
+          "key": "2011n_bel_test_7kl.pdf · ключ, ред 59, с. 11"
+        },
+        {
+          "position": "60",
+          "status": "duplicate",
+          "problemId": "NTBEL-2008-MAIN-7-57",
+          "question": "2011n_bel_test_7kl.pdf · задача № 60, с. 9",
+          "key": "2011n_bel_test_7kl.pdf · ключ, ред 60, с. 11"
+        }
+      ],
+      "round": "Национален кръг",
+      "note": "The PDF begins with the reading passage. The event date and paper identification come from the Ministry subject index at https://www.mon.bg/dyasno-menyu/olimpiadi-i-sastezaniya/izpitni-materiali-i-resheniya/arhiv-izpitni-materiali-i-resheniya-po-predmeti-za-olimpiadi-i-natsionalni-sastezaniya/balgarski-ezik-i-literatura/"
+    },
+    {
+      "id": "NTBEL-2011-REG-7",
+      "year": 2011,
+      "roundCode": "REG",
+      "collectionIds": [
+        7
+      ],
+      "date": "2011-03-12",
+      "dateLabel": "12 МАРТ 2011 ГОДИНА",
+      "title": "Национално състезание тест по БЕЛ",
+      "credit": "Министерство на образованието, младежта и науката",
+      "documentIds": [
+        "e9f6b82d5c80f8eb69bb9c774fd819b87f20e005d43e1773f82156a912412789",
+        "8b917cd9ff128deaa2dc762ecbcf190af865c9c9427ae4b48aa07c816919e487",
+        "85e69c1949ce7ca097173bc03254d947e5a6e216dadf97c8dcdc03c6f7df8f55"
+      ],
+      "urls": [
+        "https://www.mon.bg/dyasno-menyu/olimpiadi-i-sastezaniya/izpitni-materiali-i-resheniya/arhiv-izpitni-materiali-i-resheniya-po-predmeti-za-olimpiadi-i-natsionalni-sastezaniya/balgarski-ezik-i-literatura/"
+      ],
+      "positions": [
+        {
+          "position": "1",
+          "status": "published",
+          "problemId": "NTBEL-2011-REG-7-01",
+          "question": "2011o_bel_7kl-test.pdf · задача № 1, с. 1",
+          "key": "2011o_bel_7kl-kljuch_verni_otgovori.pdf · ключ, ред 1, с. 1"
+        },
+        {
+          "position": "2",
+          "status": "published",
+          "problemId": "NTBEL-2011-REG-7-02",
+          "question": "2011o_bel_7kl-test.pdf · задача № 2, с. 1",
+          "key": "2011o_bel_7kl-kljuch_verni_otgovori.pdf · ключ, ред 2, с. 1"
+        },
+        {
+          "position": "3",
+          "status": "published",
+          "problemId": "NTBEL-2011-REG-7-03",
+          "question": "2011o_bel_7kl-test.pdf · задача № 3, с. 1",
+          "key": "2011o_bel_7kl-kljuch_verni_otgovori.pdf · ключ, ред 3, с. 1"
+        },
+        {
+          "position": "4",
+          "status": "published",
+          "problemId": "NTBEL-2011-REG-7-04",
+          "question": "2011o_bel_7kl-test.pdf · задача № 4, с. 2",
+          "key": "2011o_bel_7kl-kljuch_verni_otgovori.pdf · ключ, ред 4, с. 1"
+        },
+        {
+          "position": "5",
+          "status": "published",
+          "problemId": "NTBEL-2011-REG-7-05",
+          "question": "2011o_bel_7kl-test.pdf · задача № 5, с. 2",
+          "key": "2011o_bel_7kl-kljuch_verni_otgovori.pdf · примерен отговор, ред 5, с. 1"
+        },
+        {
+          "position": "6",
+          "status": "published",
+          "problemId": "NTBEL-2011-REG-7-06",
+          "question": "2011o_bel_7kl-test.pdf · задача № 6, с. 2",
+          "key": "2011o_bel_7kl-kljuch_verni_otgovori.pdf · ключ, ред 6, с. 1"
+        },
+        {
+          "position": "7",
+          "status": "published",
+          "problemId": "NTBEL-2011-REG-7-07",
+          "question": "2011o_bel_7kl-test.pdf · задача № 7, с. 2",
+          "key": "2011o_bel_7kl-kljuch_verni_otgovori.pdf · ключ, ред 7, с. 1"
+        },
+        {
+          "position": "8",
+          "status": "published",
+          "problemId": "NTBEL-2011-REG-7-08",
+          "question": "2011o_bel_7kl-test.pdf · задача № 8, с. 2",
+          "key": "2011o_bel_7kl-kljuch_verni_otgovori.pdf · ключ, ред 8, с. 1"
+        },
+        {
+          "position": "9",
+          "status": "published",
+          "problemId": "NTBEL-2011-REG-7-09",
+          "question": "2011o_bel_7kl-test.pdf · задача № 9, с. 2",
+          "key": "2011o_bel_7kl-kljuch_verni_otgovori.pdf · ключ, ред 9, с. 1"
+        },
+        {
+          "position": "10",
+          "status": "published",
+          "problemId": "NTBEL-2011-REG-7-10",
+          "question": "2011o_bel_7kl-test.pdf · задача № 10, с. 2",
+          "key": "2011o_bel_7kl-kljuch_verni_otgovori.pdf · ключ, ред 10, с. 1"
+        },
+        {
+          "position": "11",
+          "status": "published",
+          "problemId": "NTBEL-2011-REG-7-11",
+          "question": "2011o_bel_7kl-test.pdf · задача № 11, с. 2",
+          "key": "2011o_bel_7kl-kljuch_verni_otgovori.pdf · ключ, ред 11, с. 1"
+        },
+        {
+          "position": "12",
+          "status": "published",
+          "problemId": "NTBEL-2011-REG-7-12",
+          "question": "2011o_bel_7kl-test.pdf · задача № 12, с. 3",
+          "key": "2011o_bel_7kl-kljuch_verni_otgovori.pdf · ключ, ред 12, с. 1"
+        },
+        {
+          "position": "13",
+          "status": "published",
+          "problemId": "NTBEL-2011-REG-7-13",
+          "question": "2011o_bel_7kl-test.pdf · задача № 13, с. 3",
+          "key": "2011o_bel_7kl-kljuch_verni_otgovori.pdf · ключ, ред 13, с. 1"
+        },
+        {
+          "position": "14",
+          "status": "published",
+          "problemId": "NTBEL-2011-REG-7-14",
+          "question": "2011o_bel_7kl-test.pdf · задача № 14, с. 3",
+          "key": "2011o_bel_7kl-kljuch_verni_otgovori.pdf · ключ, ред 14, с. 1"
+        },
+        {
+          "position": "15",
+          "status": "published",
+          "problemId": "NTBEL-2011-REG-7-15",
+          "question": "2011o_bel_7kl-test.pdf · задача № 15, с. 3",
+          "key": "2011o_bel_7kl-kljuch_verni_otgovori.pdf · ключ, ред 15, с. 1"
+        },
+        {
+          "position": "16",
+          "status": "published",
+          "problemId": "NTBEL-2011-REG-7-16",
+          "question": "2011o_bel_7kl-test.pdf · задача № 16, с. 3",
+          "key": "2011o_bel_7kl-kljuch_verni_otgovori.pdf · ключ, ред 16, с. 1"
+        },
+        {
+          "position": "17",
+          "status": "published",
+          "problemId": "NTBEL-2011-REG-7-17",
+          "question": "2011o_bel_7kl-test.pdf · задача № 17, с. 3",
+          "key": "2011o_bel_7kl-kljuch_verni_otgovori.pdf · ключ, ред 17, с. 1"
+        },
+        {
+          "position": "18",
+          "status": "published",
+          "problemId": "NTBEL-2011-REG-7-18",
+          "question": "2011o_bel_7kl-test.pdf · задача № 18, с. 3",
+          "key": "2011o_bel_7kl-kljuch_verni_otgovori.pdf · ключ, ред 18, с. 1"
+        },
+        {
+          "position": "19",
+          "status": "published",
+          "problemId": "NTBEL-2011-REG-7-19",
+          "question": "2011o_bel_7kl-test.pdf · задача № 19, с. 4",
+          "key": "2011o_bel_7kl-kljuch_verni_otgovori.pdf · ключ, ред 19, с. 1"
+        },
+        {
+          "position": "20",
+          "status": "published",
+          "problemId": "NTBEL-2011-REG-7-20",
+          "question": "2011o_bel_7kl-test.pdf · задача № 20, с. 4",
+          "key": "2011o_bel_7kl-kljuch_verni_otgovori.pdf · ключ, ред 20, с. 1"
+        },
+        {
+          "position": "21",
+          "status": "published",
+          "problemId": "NTBEL-2011-REG-7-21",
+          "question": "2011o_bel_7kl-test.pdf · задача № 21, с. 4",
+          "key": "2011o_bel_7kl-kljuch_verni_otgovori.pdf · ключ, ред 21, с. 1"
+        },
+        {
+          "position": "22",
+          "status": "published",
+          "problemId": "NTBEL-2011-REG-7-22",
+          "question": "2011o_bel_7kl-test.pdf · задача № 22, с. 4",
+          "key": "2011o_bel_7kl-kljuch_verni_otgovori.pdf · ключ, ред 22, с. 1"
+        },
+        {
+          "position": "23",
+          "status": "published",
+          "problemId": "NTBEL-2011-REG-7-23",
+          "question": "2011o_bel_7kl-test.pdf · задача № 23, с. 4",
+          "key": "2011o_bel_7kl-kljuch_verni_otgovori.pdf · ключ, ред 23, с. 1"
+        },
+        {
+          "position": "24",
+          "status": "published",
+          "problemId": "NTBEL-2011-REG-7-24",
+          "question": "2011o_bel_7kl-test.pdf · задача № 24, с. 4",
+          "key": "2011o_bel_7kl-kljuch_verni_otgovori.pdf · ключ, ред 24, с. 1"
+        },
+        {
+          "position": "25",
+          "status": "published",
+          "problemId": "NTBEL-2011-REG-7-25",
+          "question": "2011o_bel_7kl-test.pdf · задача № 25, с. 5",
+          "key": "2011o_bel_7kl-kljuch_verni_otgovori.pdf · ключ, ред 25, с. 1"
+        },
+        {
+          "position": "26",
+          "status": "published",
+          "problemId": "NTBEL-2011-REG-7-26",
+          "question": "2011o_bel_7kl-test.pdf · задача № 26, с. 5",
+          "key": "2011o_bel_7kl-kljuch_verni_otgovori.pdf · ключ, ред 26, с. 1"
+        },
+        {
+          "position": "27",
+          "status": "published",
+          "problemId": "NTBEL-2011-REG-7-27",
+          "question": "2011o_bel_7kl-test.pdf · задача № 27, с. 5",
+          "key": "2011o_bel_7kl-kljuch_verni_otgovori.pdf · ключ, ред 27, с. 1"
+        },
+        {
+          "position": "28",
+          "status": "published",
+          "problemId": "NTBEL-2011-REG-7-28",
+          "question": "2011o_bel_7kl-test.pdf · задача № 28, с. 5",
+          "key": "2011o_bel_7kl-kljuch_verni_otgovori.pdf · ключ, ред 28, с. 1"
+        },
+        {
+          "position": "29",
+          "status": "published",
+          "problemId": "NTBEL-2011-REG-7-29",
+          "question": "2011o_bel_7kl-test.pdf · задача № 29, с. 5",
+          "key": "2011o_bel_7kl-kljuch_verni_otgovori.pdf · ключ, ред 29, с. 1"
+        },
+        {
+          "position": "30",
+          "status": "published",
+          "problemId": "NTBEL-2011-REG-7-30",
+          "question": "2011o_bel_7kl-test.pdf · задача № 30, с. 5",
+          "key": "2011o_bel_7kl-kljuch_verni_otgovori.pdf · ключ, ред 30, с. 1"
+        },
+        {
+          "position": "31",
+          "status": "published",
+          "problemId": "NTBEL-2011-REG-7-31",
+          "question": "2011o_bel_7kl-test.pdf · задача № 31, с. 5",
+          "key": "2011o_bel_7kl-kljuch_verni_otgovori.pdf · ключ, ред 31, с. 1"
+        },
+        {
+          "position": "32",
+          "status": "published",
+          "problemId": "NTBEL-2011-REG-7-32",
+          "question": "2011o_bel_7kl-test.pdf · задача № 32, с. 5",
+          "key": "2011o_bel_7kl-kljuch_verni_otgovori.pdf · ключ, ред 32, с. 1"
+        },
+        {
+          "position": "33",
+          "status": "published",
+          "problemId": "NTBEL-2011-REG-7-33",
+          "question": "2011o_bel_7kl-test.pdf · задача № 33, с. 5",
+          "key": "2011o_bel_7kl-kljuch_verni_otgovori.pdf · ключ, ред 33, с. 1"
+        },
+        {
+          "position": "34",
+          "status": "published",
+          "problemId": "NTBEL-2011-REG-7-34",
+          "question": "2011o_bel_7kl-test.pdf · задача № 34, с. 6",
+          "key": "2011o_bel_7kl-kljuch_verni_otgovori.pdf · ключ, ред 34, с. 1"
+        },
+        {
+          "position": "35",
+          "status": "published",
+          "problemId": "NTBEL-2011-REG-7-35",
+          "question": "2011o_bel_7kl-test.pdf · задача № 35, с. 6",
+          "key": "2011o_bel_7kl-kljuch_verni_otgovori.pdf · ключ, ред 35, с. 1"
+        },
+        {
+          "position": "36",
+          "status": "published",
+          "problemId": "NTBEL-2011-REG-7-36",
+          "question": "2011o_bel_7kl-test.pdf · задача № 36, с. 6",
+          "key": "2011o_bel_7kl-kljuch_verni_otgovori.pdf · ключ, ред 36, с. 1"
+        },
+        {
+          "position": "37",
+          "status": "published",
+          "problemId": "NTBEL-2011-REG-7-37",
+          "question": "2011o_bel_7kl-test.pdf · задача № 37, с. 6",
+          "key": "2011o_bel_7kl-kljuch_verni_otgovori.pdf · ключ, ред 37, с. 1"
+        },
+        {
+          "position": "38",
+          "status": "published",
+          "problemId": "NTBEL-2011-REG-7-38",
+          "question": "2011o_bel_7kl-test.pdf · задача № 38, с. 6",
+          "key": "2011o_bel_7kl-kljuch_verni_otgovori.pdf · ключ, ред 38, с. 2"
+        },
+        {
+          "position": "39",
+          "status": "published",
+          "problemId": "NTBEL-2011-REG-7-39",
+          "question": "2011o_bel_7kl-test.pdf · задача № 39, с. 6",
+          "key": "2011o_bel_7kl-kljuch_verni_otgovori.pdf · ключ, ред 39, с. 2"
+        },
+        {
+          "position": "40",
+          "status": "published",
+          "problemId": "NTBEL-2011-REG-7-40",
+          "question": "2011o_bel_7kl-test.pdf · задача № 40, с. 6",
+          "key": "2011o_bel_7kl-kljuch_verni_otgovori.pdf · ключ, ред 40, с. 2"
+        },
+        {
+          "position": "41",
+          "status": "published",
+          "problemId": "NTBEL-2011-REG-7-41",
+          "question": "2011o_bel_7kl-test.pdf · задача № 41, с. 7",
+          "key": "2011o_bel_7kl-kljuch_verni_otgovori.pdf · ключ, ред 41, с. 2"
+        },
+        {
+          "position": "42",
+          "status": "published",
+          "problemId": "NTBEL-2011-REG-7-42",
+          "question": "2011o_bel_7kl-test.pdf · задача № 42, с. 7",
+          "key": "2011o_bel_7kl-kljuch_verni_otgovori.pdf · ключ, ред 42, с. 2"
+        },
+        {
+          "position": "43",
+          "status": "published",
+          "problemId": "NTBEL-2011-REG-7-43",
+          "question": "2011o_bel_7kl-test.pdf · задача № 43, с. 7",
+          "key": "2011o_bel_7kl-kljuch_verni_otgovori.pdf · ключ, ред 43, с. 2"
+        },
+        {
+          "position": "44",
+          "status": "published",
+          "problemId": "NTBEL-2011-REG-7-44",
+          "question": "2011o_bel_7kl-test.pdf · задача № 44, с. 7",
+          "key": "2011o_bel_7kl-kljuch_verni_otgovori.pdf · ключ, ред 44, с. 2"
+        },
+        {
+          "position": "45",
+          "status": "published",
+          "problemId": "NTBEL-2011-REG-7-45",
+          "question": "2011o_bel_7kl-test.pdf · задача № 45, с. 7",
+          "key": "2011o_bel_7kl-kljuch_verni_otgovori.pdf · ключ, ред 45, с. 2"
+        },
+        {
+          "position": "46",
+          "status": "published",
+          "problemId": "NTBEL-2011-REG-7-46",
+          "question": "2011o_bel_7kl-test.pdf · задача № 46, с. 7",
+          "key": "2011o_bel_7kl-kljuch_verni_otgovori.pdf · ключ, ред 46, с. 2"
+        },
+        {
+          "position": "47",
+          "status": "published",
+          "problemId": "NTBEL-2011-REG-7-47",
+          "question": "2011o_bel_7kl-test.pdf · задача № 47, с. 7",
+          "key": "2011o_bel_7kl-kljuch_verni_otgovori.pdf · ключ, ред 47, с. 2"
+        },
+        {
+          "position": "48",
+          "status": "published",
+          "problemId": "NTBEL-2011-REG-7-48",
+          "question": "2011o_bel_7kl-test.pdf · задача № 48, с. 7",
+          "key": "2011o_bel_7kl-kljuch_verni_otgovori.pdf · ключ, ред 48, с. 2"
+        },
+        {
+          "position": "49",
+          "status": "published",
+          "problemId": "NTBEL-2011-REG-7-49",
+          "question": "2011o_bel_7kl-test.pdf · задача № 49, с. 8",
+          "key": "2011o_bel_7kl-kljuch_verni_otgovori.pdf · ключ, ред 49, с. 2"
+        },
+        {
+          "position": "50",
+          "status": "published",
+          "problemId": "NTBEL-2011-REG-7-50",
+          "question": "2011o_bel_7kl-test.pdf · задача № 50, с. 8",
+          "key": "2011o_bel_7kl-kljuch_verni_otgovori.pdf · ключ, ред 50, с. 2"
+        },
+        {
+          "position": "51",
+          "status": "published",
+          "problemId": "NTBEL-2011-REG-7-51",
+          "question": "2011o_bel_7kl-test.pdf · задача № 51, с. 8",
+          "key": "2011o_bel_7kl-kljuch_verni_otgovori.pdf · ключ, ред 51, с. 2"
+        },
+        {
+          "position": "52",
+          "status": "published",
+          "problemId": "NTBEL-2011-REG-7-52",
+          "question": "2011o_bel_7kl-test.pdf · задача № 52, с. 8",
+          "key": "2011o_bel_7kl-kljuch_verni_otgovori.pdf · ключ, ред 52, с. 2"
+        },
+        {
+          "position": "53",
+          "status": "published",
+          "problemId": "NTBEL-2011-REG-7-53",
+          "question": "2011o_bel_7kl-test.pdf · задача № 53, с. 8",
+          "key": "2011o_bel_7kl-kljuch_verni_otgovori.pdf · ключ, ред 53, с. 2"
+        },
+        {
+          "position": "54",
+          "status": "published",
+          "problemId": "NTBEL-2011-REG-7-54",
+          "question": "2011o_bel_7kl-test.pdf · задача № 54, с. 8",
+          "key": "2011o_bel_7kl-kljuch_verni_otgovori.pdf · ключ, ред 54, с. 2"
+        },
+        {
+          "position": "55",
+          "status": "published",
+          "problemId": "NTBEL-2011-REG-7-55",
+          "question": "2011o_bel_7kl-test.pdf · задача № 55, с. 9",
+          "key": "2011o_bel_7kl-kljuch_verni_otgovori.pdf · ключ, ред 55, с. 2"
+        },
+        {
+          "position": "56",
+          "status": "published",
+          "problemId": "NTBEL-2011-REG-7-56",
+          "question": "2011o_bel_7kl-test.pdf · задача № 56, с. 9",
+          "key": "2011o_bel_7kl-kljuch_verni_otgovori.pdf · ключ, ред 56, с. 2"
+        },
+        {
+          "position": "57",
+          "status": "published",
+          "problemId": "NTBEL-2011-REG-7-57",
+          "question": "2011o_bel_7kl-test.pdf · задача № 57, с. 9",
+          "key": "2011o_bel_7kl-kljuch_verni_otgovori.pdf · ключ, ред 57, с. 2"
+        },
+        {
+          "position": "58",
+          "status": "published",
+          "problemId": "NTBEL-2011-REG-7-58",
+          "question": "2011o_bel_7kl-test.pdf · задача № 58, с. 9",
+          "key": "2011o_bel_7kl-kljuch_verni_otgovori.pdf · ключ, ред 58, с. 2"
+        },
+        {
+          "position": "59",
+          "status": "published",
+          "problemId": "NTBEL-2011-REG-7-59",
+          "question": "2011o_bel_7kl-test.pdf · задача № 59, с. 9",
+          "key": "2011o_bel_7kl-kljuch_verni_otgovori.pdf · ключ, ред 59, с. 2"
+        },
+        {
+          "position": "60",
+          "status": "published",
+          "problemId": "NTBEL-2011-REG-7-60",
+          "question": "2011o_bel_7kl-test.pdf · задача № 60, с. 9",
+          "key": "2011o_bel_7kl-kljuch_verni_otgovori.pdf · ключ, ред 60, с. 2"
+        }
+      ],
+      "round": "Областен кръг",
+      "note": "The test, blank response sheet and key are separate PDFs for 12 March 2011. The key marks question 5 as an example and prints „1/2“ for 25–28 and 52 without defining this notation."
+    }
+  ]
 }

@@ -2208,6 +2208,1881 @@
       "sourceNotes": [
         "The grade 6 answer key prints 2018/2019. The school pairs it with the 2019 edition. Page 1 covers rows 1–18 with examples at 13 and 16. Page 2 covers rows 19–25. The example at 25 carries six points and the total is 65. The matching test remains unverified."
       ]
+    },
+    {
+      "id": "62a0d33e88fc43ba9be30227670471175537f49e2fa128833bfb229ac481d92f",
+      "path": "raw/AB/2022/grade-1-paper.pdf",
+      "sha256": "62a0d33e88fc43ba9be30227670471175537f49e2fa128833bfb229ac481d92f",
+      "size": 402206,
+      "mediaType": "application/pdf",
+      "pageCount": 4,
+      "originalNames": [
+        "1.-klas-AB-2021.pdf"
+      ],
+      "urls": [
+        "https://www.sbnu.org/wp-content/uploads/2021/11/1.-klas-AB-2021.pdf"
+      ],
+      "referrers": [
+        "https://www.sbnu.org/testove/"
+      ],
+      "series": [
+        "AB"
+      ],
+      "roles": [
+        "question"
+      ],
+      "rights": {
+        "status": "undocumented"
+      },
+      "publisher": "Сдружение на българските начални учители",
+      "sourceNotes": [
+        "The СБНУ archive links this grade 1 PDF in the 2021/22 column for „Аз и буквите“. Page 1 confirms the title and grade. The campaign’s ending year identifies the edition pending a dated notice. The task groups starting on pp. 1–4 are 1, 2–5, 6–8, 9–12. No key appears in the paper."
+      ]
+    },
+    {
+      "id": "4ad150551bc19a8e07f05175636833ba4d34e2d2927fa57ba4c117a6697504b5",
+      "path": "raw/AB/2022/grade-2-paper.pdf",
+      "sha256": "4ad150551bc19a8e07f05175636833ba4d34e2d2927fa57ba4c117a6697504b5",
+      "size": 687031,
+      "mediaType": "application/pdf",
+      "pageCount": 4,
+      "originalNames": [
+        "2.-klas-AB-2021.pdf"
+      ],
+      "urls": [
+        "https://www.sbnu.org/wp-content/uploads/2021/11/2.-klas-AB-2021.pdf"
+      ],
+      "referrers": [
+        "https://www.sbnu.org/testove/"
+      ],
+      "series": [
+        "AB"
+      ],
+      "roles": [
+        "question"
+      ],
+      "rights": {
+        "status": "undocumented"
+      },
+      "publisher": "Сдружение на българските начални учители",
+      "sourceNotes": [
+        "The СБНУ archive links this grade 2 PDF in the 2021/22 column for „Аз и буквите“. Page 1 confirms the title and grade. The campaign’s ending year identifies the edition pending a dated notice. The task groups starting on pp. 1–4 are 1, 2–4, 5–7, 8–11. No key appears in the paper."
+      ]
+    },
+    {
+      "id": "4efcd1db3fb498068f877aec6a9d7cc23821873b2c1cd3eb1d81af55799e0899",
+      "path": "raw/AB/2022/grade-3-paper.pdf",
+      "sha256": "4efcd1db3fb498068f877aec6a9d7cc23821873b2c1cd3eb1d81af55799e0899",
+      "size": 1132386,
+      "mediaType": "application/pdf",
+      "pageCount": 4,
+      "originalNames": [
+        "3.-klas-AB-21-22.pdf"
+      ],
+      "urls": [
+        "https://www.sbnu.org/wp-content/uploads/2021/11/3.-klas-AB-21-22.pdf"
+      ],
+      "referrers": [
+        "https://www.sbnu.org/testove/"
+      ],
+      "series": [
+        "AB"
+      ],
+      "roles": [
+        "question"
+      ],
+      "rights": {
+        "status": "undocumented"
+      },
+      "publisher": "Сдружение на българските начални учители",
+      "sourceNotes": [
+        "The СБНУ archive links this grade 3 PDF in the 2021/22 column for „Аз и буквите“. Page 1 confirms the title and grade. The campaign’s ending year identifies the edition pending a dated notice. The task groups starting on pp. 1–4 are 1–3, 4–7, 8–11, 12–14. No key appears in the paper."
+      ]
+    },
+    {
+      "id": "9bf09e2fe1fd02564f63a49e14d751cfe6b22c82f4840c0dcfff7f6c8b17633f",
+      "path": "raw/AB/2022/grade-4-paper.pdf",
+      "sha256": "9bf09e2fe1fd02564f63a49e14d751cfe6b22c82f4840c0dcfff7f6c8b17633f",
+      "size": 304666,
+      "mediaType": "application/pdf",
+      "pageCount": 4,
+      "originalNames": [
+        "4.-klas-AB-2021.pdf"
+      ],
+      "urls": [
+        "https://www.sbnu.org/wp-content/uploads/2021/11/4.-klas-AB-2021.pdf"
+      ],
+      "referrers": [
+        "https://www.sbnu.org/testove/"
+      ],
+      "series": [
+        "AB"
+      ],
+      "roles": [
+        "question"
+      ],
+      "rights": {
+        "status": "undocumented"
+      },
+      "publisher": "Сдружение на българските начални учители",
+      "sourceNotes": [
+        "The СБНУ archive links this grade 4 PDF in the 2021/22 column for „Аз и буквите“. Page 1 confirms the title and grade. The campaign’s ending year identifies the edition pending a dated notice. The task groups starting on pp. 1–4 are 1–2, 3–7, 8–11, 12–14. No key appears in the paper."
+      ]
+    },
+    {
+      "id": "d5e6372873e1657567d6ef363ca85583954ff3f308be85a13e6a1cbe38ed66d4",
+      "path": "raw/AB/2023/grade-1-paper.pdf",
+      "sha256": "d5e6372873e1657567d6ef363ca85583954ff3f308be85a13e6a1cbe38ed66d4",
+      "size": 1528259,
+      "mediaType": "application/pdf",
+      "pageCount": 4,
+      "originalNames": [
+        "1.-klas-AB-22-23.pdf"
+      ],
+      "urls": [
+        "https://www.sbnu.org/wp-content/uploads/2021/11/1.-klas-AB-22-23.pdf"
+      ],
+      "referrers": [
+        "https://www.sbnu.org/testove/"
+      ],
+      "series": [
+        "AB"
+      ],
+      "roles": [
+        "question"
+      ],
+      "rights": {
+        "status": "undocumented"
+      },
+      "publisher": "Сдружение на българските начални учители",
+      "sourceNotes": [
+        "The СБНУ archive links this grade 1 PDF in the 2022/23 column for „Аз и буквите“. Page 1 confirms the title and grade. The campaign’s ending year identifies the edition pending a dated notice. The task groups starting on pp. 1–4 are 1–2, 3–5, 6–8, 9–10. No key appears in the paper."
+      ]
+    },
+    {
+      "id": "92400a1acfb71f61b3b223d8f7e097d94e4f57e187e990d98bcaeae61dd35fe8",
+      "path": "raw/AB/2023/grade-2-paper.pdf",
+      "sha256": "92400a1acfb71f61b3b223d8f7e097d94e4f57e187e990d98bcaeae61dd35fe8",
+      "size": 1209436,
+      "mediaType": "application/pdf",
+      "pageCount": 4,
+      "originalNames": [
+        "2.-klas-AB-22-23.pdf"
+      ],
+      "urls": [
+        "https://www.sbnu.org/wp-content/uploads/2021/11/2.-klas-AB-22-23.pdf"
+      ],
+      "referrers": [
+        "https://www.sbnu.org/testove/"
+      ],
+      "series": [
+        "AB"
+      ],
+      "roles": [
+        "question"
+      ],
+      "rights": {
+        "status": "undocumented"
+      },
+      "publisher": "Сдружение на българските начални учители",
+      "sourceNotes": [
+        "The СБНУ archive links this grade 2 PDF in the 2022/23 column for „Аз и буквите“. Page 1 confirms the title and grade. The campaign’s ending year identifies the edition pending a dated notice. The task groups starting on pp. 1–4 are 1–3, 4–6, 7–9, 10–11. No key appears in the paper."
+      ]
+    },
+    {
+      "id": "7b80f0a1087fb008405ecd5764532332ec30edc2b9646d81a76fc5d84474ba3a",
+      "path": "raw/AB/2023/grade-3-paper.pdf",
+      "sha256": "7b80f0a1087fb008405ecd5764532332ec30edc2b9646d81a76fc5d84474ba3a",
+      "size": 1708864,
+      "mediaType": "application/pdf",
+      "pageCount": 4,
+      "originalNames": [
+        "3.-klas-AB-22-23.pdf"
+      ],
+      "urls": [
+        "https://www.sbnu.org/wp-content/uploads/2021/11/3.-klas-AB-22-23.pdf"
+      ],
+      "referrers": [
+        "https://www.sbnu.org/testove/"
+      ],
+      "series": [
+        "AB"
+      ],
+      "roles": [
+        "question"
+      ],
+      "rights": {
+        "status": "undocumented"
+      },
+      "publisher": "Сдружение на българските начални учители",
+      "sourceNotes": [
+        "The СБНУ archive links this grade 3 PDF in the 2022/23 column for „Аз и буквите“. Page 1 confirms the title and grade. The campaign’s ending year identifies the edition pending a dated notice. The task groups starting on pp. 1–4 are 1–2, 3–5, 6–9, 10–12. No key appears in the paper."
+      ]
+    },
+    {
+      "id": "2b631ed150743040e59279882f80129273d030789c440da7f66d037779babd7c",
+      "path": "raw/AB/2023/grade-4-paper.pdf",
+      "sha256": "2b631ed150743040e59279882f80129273d030789c440da7f66d037779babd7c",
+      "size": 1894902,
+      "mediaType": "application/pdf",
+      "pageCount": 4,
+      "originalNames": [
+        "4.-klas-AB-22-23.pdf"
+      ],
+      "urls": [
+        "https://www.sbnu.org/wp-content/uploads/2021/11/4.-klas-AB-22-23.pdf"
+      ],
+      "referrers": [
+        "https://www.sbnu.org/testove/"
+      ],
+      "series": [
+        "AB"
+      ],
+      "roles": [
+        "question"
+      ],
+      "rights": {
+        "status": "undocumented"
+      },
+      "publisher": "Сдружение на българските начални учители",
+      "sourceNotes": [
+        "The СБНУ archive links this grade 4 PDF in the 2022/23 column for „Аз и буквите“. Page 1 confirms the title and grade. The campaign’s ending year identifies the edition pending a dated notice. The task groups starting on pp. 1–4 are 1, 2–5, 6–9, 10–13. No key appears in the paper."
+      ]
+    },
+    {
+      "id": "49cd440225d928c538d062682653563cda68a4be22c6fe4a031ad6bc1d65c8c0",
+      "path": "raw/AB/2024/grade-1-paper.pdf",
+      "sha256": "49cd440225d928c538d062682653563cda68a4be22c6fe4a031ad6bc1d65c8c0",
+      "size": 1235551,
+      "mediaType": "application/pdf",
+      "pageCount": 4,
+      "originalNames": [
+        "1.-AB-23-24.pdf"
+      ],
+      "urls": [
+        "https://www.sbnu.org/wp-content/uploads/2021/11/1.-AB-23-24.pdf"
+      ],
+      "referrers": [
+        "https://www.sbnu.org/testove/"
+      ],
+      "series": [
+        "AB"
+      ],
+      "roles": [
+        "question"
+      ],
+      "rights": {
+        "status": "undocumented"
+      },
+      "publisher": "Сдружение на българските начални учители",
+      "sourceNotes": [
+        "The СБНУ archive links this grade 1 PDF in the 2023/24 column for „Аз и буквите“. Page 1 confirms the title and grade and prints 03/2024 г. The task groups starting on pp. 1–4 are 1–2, 3–4, 5–7, 8–10. No key appears in the paper."
+      ]
+    },
+    {
+      "id": "a20fa00a2034f3d54556080a181c0bf253b002bf4e7c8bfbc4bc94d7fedf72bf",
+      "path": "raw/AB/2024/grade-2-paper.pdf",
+      "sha256": "a20fa00a2034f3d54556080a181c0bf253b002bf4e7c8bfbc4bc94d7fedf72bf",
+      "size": 1438840,
+      "mediaType": "application/pdf",
+      "pageCount": 4,
+      "originalNames": [
+        "2.-AB-23-24.pdf"
+      ],
+      "urls": [
+        "https://www.sbnu.org/wp-content/uploads/2021/11/2.-AB-23-24.pdf"
+      ],
+      "referrers": [
+        "https://www.sbnu.org/testove/"
+      ],
+      "series": [
+        "AB"
+      ],
+      "roles": [
+        "question"
+      ],
+      "rights": {
+        "status": "undocumented"
+      },
+      "publisher": "Сдружение на българските начални учители",
+      "sourceNotes": [
+        "The СБНУ archive links this grade 2 PDF in the 2023/24 column for „Аз и буквите“. Page 1 confirms the title and grade and prints 03/2024 г. The task groups starting on pp. 1–4 are 1, 2–5, 6–8, 9–11. No key appears in the paper."
+      ]
+    },
+    {
+      "id": "bfddcf532a86dd7be8090febce9f9b3de50b670313600414446d30a6ac583ed6",
+      "path": "raw/AB/2024/grade-4-paper.pdf",
+      "sha256": "bfddcf532a86dd7be8090febce9f9b3de50b670313600414446d30a6ac583ed6",
+      "size": 2089895,
+      "mediaType": "application/pdf",
+      "pageCount": 4,
+      "originalNames": [
+        "4.-AB-23-24.pdf"
+      ],
+      "urls": [
+        "https://www.sbnu.org/wp-content/uploads/2021/11/4.-AB-23-24.pdf"
+      ],
+      "referrers": [
+        "https://www.sbnu.org/testove/"
+      ],
+      "series": [
+        "AB"
+      ],
+      "roles": [
+        "question"
+      ],
+      "rights": {
+        "status": "undocumented"
+      },
+      "publisher": "Сдружение на българските начални учители",
+      "sourceNotes": [
+        "The СБНУ archive links this grade 4 PDF in the 2023/24 column for „Аз и буквите“. Page 1 confirms the title and grade and prints 03/2024 г. The task groups starting on pp. 1–4 are 1, 2–4, 5–7, 8–12. No key appears in the paper."
+      ]
+    },
+    {
+      "id": "a54306710258d32296e56c5549b20b9294c00aa75d1f5c07122dda17c547b983",
+      "path": "raw/AB/2025/grade-2-paper.pdf",
+      "sha256": "a54306710258d32296e56c5549b20b9294c00aa75d1f5c07122dda17c547b983",
+      "size": 1890737,
+      "mediaType": "application/pdf",
+      "pageCount": 4,
+      "originalNames": [
+        "2.-Az-i-bukvite-24-2025.pdf"
+      ],
+      "urls": [
+        "https://www.sbnu.org/wp-content/uploads/2025/06/2.-Az-i-bukvite-24-2025.pdf"
+      ],
+      "referrers": [
+        "https://www.sbnu.org/testove/"
+      ],
+      "series": [
+        "AB"
+      ],
+      "roles": [
+        "question"
+      ],
+      "rights": {
+        "status": "undocumented"
+      },
+      "publisher": "Сдружение на българските начални учители",
+      "sourceNotes": [
+        "The СБНУ archive links this grade 2 PDF in the 2024/25 column for „Аз и буквите“. Page 1 confirms the title and grade and prints 03/2025 г. The task groups starting on pp. 1–4 are 1–2, 3–6, 7–9, 10–12. No key appears in the paper."
+      ]
+    },
+    {
+      "id": "18a9662f3a55e314b01da2399e5c71177a42e0feafb9d34b63dc2f6a137ff139",
+      "path": "raw/AB/2025/grade-3-paper.pdf",
+      "sha256": "18a9662f3a55e314b01da2399e5c71177a42e0feafb9d34b63dc2f6a137ff139",
+      "size": 1718923,
+      "mediaType": "application/pdf",
+      "pageCount": 4,
+      "originalNames": [
+        "3.-Az-i-bukvite-24-2025.pdf"
+      ],
+      "urls": [
+        "https://www.sbnu.org/wp-content/uploads/2025/06/3.-Az-i-bukvite-24-2025.pdf"
+      ],
+      "referrers": [
+        "https://www.sbnu.org/testove/"
+      ],
+      "series": [
+        "AB"
+      ],
+      "roles": [
+        "question"
+      ],
+      "rights": {
+        "status": "undocumented"
+      },
+      "publisher": "Сдружение на българските начални учители",
+      "sourceNotes": [
+        "The СБНУ archive links this grade 3 PDF in the 2024/25 column for „Аз и буквите“. Page 1 confirms the title and grade and prints 03/2025 г. The task groups starting on pp. 1–4 are 1–3, 4–6, 7–10, 11–13. No key appears in the paper."
+      ]
+    },
+    {
+      "id": "4158c2344096a44488482aea81c969ffbfa87ea1efa420e60675aefd46a46a33",
+      "path": "raw/AB/2025/grade-4-paper.pdf",
+      "sha256": "4158c2344096a44488482aea81c969ffbfa87ea1efa420e60675aefd46a46a33",
+      "size": 1776007,
+      "mediaType": "application/pdf",
+      "pageCount": 4,
+      "originalNames": [
+        "4.-Az-i-bukvite-24-2025.pdf"
+      ],
+      "urls": [
+        "https://www.sbnu.org/wp-content/uploads/2025/06/4.-Az-i-bukvite-24-2025.pdf"
+      ],
+      "referrers": [
+        "https://www.sbnu.org/testove/"
+      ],
+      "series": [
+        "AB"
+      ],
+      "roles": [
+        "question"
+      ],
+      "rights": {
+        "status": "undocumented"
+      },
+      "publisher": "Сдружение на българските начални учители",
+      "sourceNotes": [
+        "The СБНУ archive links this grade 4 PDF in the 2024/25 column for „Аз и буквите“. Page 1 confirms the title and grade and prints 03/2025 г. The task groups starting on pp. 1–4 are 1, 2–6, 7–9, 10–13. No key appears in the paper."
+      ]
+    },
+    {
+      "id": "20cf2658e4b64652696cf248eca0891201781e194ad6938c79865af6b4405136",
+      "path": "raw/AB/2026/grade-1-paper.pdf",
+      "sha256": "20cf2658e4b64652696cf248eca0891201781e194ad6938c79865af6b4405136",
+      "size": 1195413,
+      "mediaType": "application/pdf",
+      "pageCount": 4,
+      "originalNames": [
+        "1.-Az-i-bukvite-2026-copy.pdf"
+      ],
+      "urls": [
+        "https://www.sbnu.org/wp-content/uploads/2026/06/1.-Az-i-bukvite-2026-copy.pdf"
+      ],
+      "referrers": [
+        "https://www.sbnu.org/testove/"
+      ],
+      "series": [
+        "AB"
+      ],
+      "roles": [
+        "question"
+      ],
+      "rights": {
+        "status": "undocumented"
+      },
+      "publisher": "Сдружение на българските начални учители",
+      "sourceNotes": [
+        "The СБНУ archive links this grade 1 PDF in the 2025/26 column for „Аз и буквите“. Page 1 confirms the title and grade and prints 03/2026 г. The task groups starting on pp. 1–4 are 1–2, 3–5, 6–8, 9–12. No key appears in the paper."
+      ]
+    },
+    {
+      "id": "55af7b68188f71b1f55a9268e3716ce6429f034af8fa38a9632e2d4b8a437b6e",
+      "path": "raw/AB/2026/grade-2-paper.pdf",
+      "sha256": "55af7b68188f71b1f55a9268e3716ce6429f034af8fa38a9632e2d4b8a437b6e",
+      "size": 1046699,
+      "mediaType": "application/pdf",
+      "pageCount": 4,
+      "originalNames": [
+        "2.-Az-i-bukvite-2026-copy.pdf"
+      ],
+      "urls": [
+        "https://www.sbnu.org/wp-content/uploads/2026/06/2.-Az-i-bukvite-2026-copy.pdf"
+      ],
+      "referrers": [
+        "https://www.sbnu.org/testove/"
+      ],
+      "series": [
+        "AB"
+      ],
+      "roles": [
+        "question"
+      ],
+      "rights": {
+        "status": "undocumented"
+      },
+      "publisher": "Сдружение на българските начални учители",
+      "sourceNotes": [
+        "The СБНУ archive links this grade 2 PDF in the 2025/26 column for „Аз и буквите“. Page 1 confirms the title and grade and prints 03/2026 г. The task groups starting on pp. 1–4 are 1–2, 3–5, 6–9, 10–13. No key appears in the paper."
+      ]
+    },
+    {
+      "id": "fa47c5cbc163e0fd2855ba73f103f1ea3751ae5086c9e044e9a97484c61950da",
+      "path": "raw/AB/2026/grade-3-paper.pdf",
+      "sha256": "fa47c5cbc163e0fd2855ba73f103f1ea3751ae5086c9e044e9a97484c61950da",
+      "size": 1089294,
+      "mediaType": "application/pdf",
+      "pageCount": 4,
+      "originalNames": [
+        "3.-Az-i-bukvite-2026-copy.pdf"
+      ],
+      "urls": [
+        "https://www.sbnu.org/wp-content/uploads/2026/06/3.-Az-i-bukvite-2026-copy.pdf"
+      ],
+      "referrers": [
+        "https://www.sbnu.org/testove/"
+      ],
+      "series": [
+        "AB"
+      ],
+      "roles": [
+        "question"
+      ],
+      "rights": {
+        "status": "undocumented"
+      },
+      "publisher": "Сдружение на българските начални учители",
+      "sourceNotes": [
+        "The СБНУ archive links this grade 3 PDF in the 2025/26 column for „Аз и буквите“. Page 1 confirms the title and grade and prints 03/2026 г. The task groups starting on pp. 1–4 are 1–3, 4–7, 8–10, 11–13. No key appears in the paper."
+      ]
+    },
+    {
+      "id": "ed83a859adcb76c162396afc308c84f5a758208593dd76ac9edbe25755b92d3e",
+      "path": "raw/AB/2026/grade-4-paper.pdf",
+      "sha256": "ed83a859adcb76c162396afc308c84f5a758208593dd76ac9edbe25755b92d3e",
+      "size": 1080478,
+      "mediaType": "application/pdf",
+      "pageCount": 4,
+      "originalNames": [
+        "4.-Az-i-bukvite-2026-copy.pdf"
+      ],
+      "urls": [
+        "https://www.sbnu.org/wp-content/uploads/2026/06/4.-Az-i-bukvite-2026-copy.pdf"
+      ],
+      "referrers": [
+        "https://www.sbnu.org/testove/"
+      ],
+      "series": [
+        "AB"
+      ],
+      "roles": [
+        "question"
+      ],
+      "rights": {
+        "status": "undocumented"
+      },
+      "publisher": "Сдружение на българските начални учители",
+      "sourceNotes": [
+        "The СБНУ archive links this grade 4 PDF in the 2025/26 column for „Аз и буквите“. Page 1 confirms the title and grade and prints 03/2026 г. The task groups starting on pp. 1–4 are 1–3, 4–6, 7–8, 9–13. No key appears in the paper."
+      ]
+    },
+    {
+      "id": "b6cb845d23ad6986666ac2f2699fa34fa31217e5979c12eecf4decffb07a847b",
+      "path": "raw/NTBEL/2008/2008_test_nac_sastezanie_bel_7kl.pdf",
+      "sha256": "b6cb845d23ad6986666ac2f2699fa34fa31217e5979c12eecf4decffb07a847b",
+      "size": 229251,
+      "mediaType": "application/pdf",
+      "pageCount": 12,
+      "originalNames": [
+        "2008_test_nac_sastezanie_bel_7kl.pdf"
+      ],
+      "urls": [
+        "https://www.mon.bg/nfs/2018/01/2008_test_nac_sastezanie_bel_7kl.pdf"
+      ],
+      "referrers": [
+        "https://www.mon.bg/dyasno-menyu/olimpiadi-i-sastezaniya/izpitni-materiali-i-resheniya/arhiv-izpitni-materiali-i-resheniya-po-predmeti-za-olimpiadi-i-natsionalni-sastezaniya/balgarski-ezik-i-literatura/"
+      ],
+      "series": [
+        "NTBEL"
+      ],
+      "roles": [
+        "question",
+        "key"
+      ],
+      "rights": {
+        "status": "undocumented"
+      },
+      "publisher": "Министерство на образованието и науката",
+      "sourceNotes": [
+        "The opening passage concerns Angel Falls. Pages 1–10 contain 60 tasks and pp. 11–12 the key. There is no printed competition heading, date or round. The ministry index identifies the grade 7 national test of 19 April 2008."
+      ]
+    },
+    {
+      "id": "6ecf1b2cce12999ec478cc2568f25c0a56d5d2df22ae915b5bc7b3ff2d3a02c7",
+      "path": "raw/NTBEL/2009/2009_test_nac_sastezanie_bel_7kl.pdf",
+      "sha256": "6ecf1b2cce12999ec478cc2568f25c0a56d5d2df22ae915b5bc7b3ff2d3a02c7",
+      "size": 233843,
+      "mediaType": "application/pdf",
+      "pageCount": 11,
+      "originalNames": [
+        "2009_test_nac_sastezanie_bel_7kl.pdf"
+      ],
+      "urls": [
+        "https://www.mon.bg/nfs/2018/01/2009_test_nac_sastezanie_bel_7kl.pdf"
+      ],
+      "referrers": [
+        "https://www.mon.bg/dyasno-menyu/olimpiadi-i-sastezaniya/izpitni-materiali-i-resheniya/arhiv-izpitni-materiali-i-resheniya-po-predmeti-za-olimpiadi-i-natsionalni-sastezaniya/balgarski-ezik-i-literatura/"
+      ],
+      "series": [
+        "NTBEL"
+      ],
+      "roles": [
+        "question",
+        "key"
+      ],
+      "rights": {
+        "status": "undocumented"
+      },
+      "publisher": "Министерство на образованието и науката",
+      "sourceNotes": [
+        "The opening passage concerns David Livingstone. Pages 1–9 contain 60 tasks, with „З9.” on p. 6, and pp. 10–11 the key. There is no printed competition heading, date or round. The ministry index identifies the grade 7 national test of 26 April 2009."
+      ]
+    },
+    {
+      "id": "7cdb33b8cec971d19b25082825f6ec9b6d39ce7cadc838c2ce36968f907dbb0b",
+      "path": "raw/NTBEL/2010/2010_bel_7kl_nac.pdf",
+      "sha256": "7cdb33b8cec971d19b25082825f6ec9b6d39ce7cadc838c2ce36968f907dbb0b",
+      "size": 236278,
+      "mediaType": "application/pdf",
+      "pageCount": 11,
+      "originalNames": [
+        "2010_bel_7kl_nac.pdf"
+      ],
+      "urls": [
+        "https://www.mon.bg/nfs/2018/01/2010_bel_7kl_nac.pdf"
+      ],
+      "referrers": [
+        "https://www.mon.bg/dyasno-menyu/olimpiadi-i-sastezaniya/izpitni-materiali-i-resheniya/arhiv-izpitni-materiali-i-resheniya-po-predmeti-za-olimpiadi-i-natsionalni-sastezaniya/balgarski-ezik-i-literatura/"
+      ],
+      "series": [
+        "NTBEL"
+      ],
+      "roles": [
+        "question",
+        "key"
+      ],
+      "rights": {
+        "status": "undocumented"
+      },
+      "publisher": "Министерство на образованието и науката",
+      "sourceNotes": [
+        "The opening passage concerns the ancient Olympic Games. Pages 1–9 contain 60 tasks and pp. 10–11 the key. There is no printed competition heading, date or round. The ministry index identifies the grade 7 national test of 25 April 2010."
+      ]
+    },
+    {
+      "id": "04724787b2159a7d16e33e6248745e9f675f5ab6f8be102682e41b2fc244717e",
+      "path": "raw/NTBEL/2010/2010_bel_7kl_obl.pdf",
+      "sha256": "04724787b2159a7d16e33e6248745e9f675f5ab6f8be102682e41b2fc244717e",
+      "size": 243453,
+      "mediaType": "application/pdf",
+      "pageCount": 11,
+      "originalNames": [
+        "2010_bel_7kl_obl.pdf",
+        "2010_bel_7kl_obl (1).pdf"
+      ],
+      "urls": [
+        "https://www.mon.bg/nfs/2018/01/2010_bel_7kl_obl.pdf"
+      ],
+      "referrers": [
+        "https://www.mon.bg/dyasno-menyu/olimpiadi-i-sastezaniya/izpitni-materiali-i-resheniya/arhiv-izpitni-materiali-i-resheniya-po-predmeti-za-olimpiadi-i-natsionalni-sastezaniya/balgarski-ezik-i-literatura/"
+      ],
+      "series": [
+        "NTBEL"
+      ],
+      "roles": [
+        "question",
+        "key"
+      ],
+      "rights": {
+        "status": "undocumented"
+      },
+      "publisher": "Министерство на образованието и науката",
+      "sourceNotes": [
+        "Page 1 identifies „НАЦИОНАЛНО СЪСТЕЗАНИЕ ТЕСТ”, grade VII, regional round of 14 March 2010. Pages 1–9 contain 60 tasks and pp. 10–11 the key. Both supplied copies are byte-identical."
+      ]
+    },
+    {
+      "id": "1c3d2576992d9840c5f6e69688bfef8b178dd3084433ef247e6425469379cce9",
+      "path": "raw/NTBEL/2010/2010_bel_7kl_rio_burgas.pdf",
+      "sha256": "1c3d2576992d9840c5f6e69688bfef8b178dd3084433ef247e6425469379cce9",
+      "size": 223576,
+      "mediaType": "application/pdf",
+      "pageCount": 8,
+      "originalNames": [
+        "2010_bel_7kl_rio_burgas.pdf"
+      ],
+      "urls": [
+        "https://www.mon.bg/nfs/2018/01/2010_bel_7kl_rio_burgas.pdf"
+      ],
+      "referrers": [
+        "https://www.mon.bg/dyasno-menyu/olimpiadi-i-sastezaniya/izpitni-materiali-i-resheniya/arhiv-izpitni-materiali-i-resheniya-po-predmeti-za-olimpiadi-i-natsionalni-sastezaniya/balgarski-ezik-i-literatura/"
+      ],
+      "series": [
+        "NTBEL"
+      ],
+      "roles": [
+        "question"
+      ],
+      "rights": {
+        "status": "undocumented"
+      },
+      "publisher": "Министерство на образованието и науката",
+      "sourceNotes": [
+        "The РИО Бургас paper identifies a grade VII municipal competition on 20 February 2010. The 60 tasks are on pp. 2–8 after the directions and reading on p. 1. No key is included.",
+        "The ministry published this municipal variant. The paper credits Министерство на образованието, младежта и науката, Регионален инспекторат по образованието - Бургас."
+      ]
+    },
+    {
+      "id": "45e6ed549e713055ea0dade189e9f1a027bf82cf9567b91d131d3fe2d39821da",
+      "path": "raw/NTBEL/2010/2010_bel_7kl_rio_kardzhali.pdf",
+      "sha256": "45e6ed549e713055ea0dade189e9f1a027bf82cf9567b91d131d3fe2d39821da",
+      "size": 245703,
+      "mediaType": "application/pdf",
+      "pageCount": 11,
+      "originalNames": [
+        "2010_bel_7kl_rio_kardzhali.pdf"
+      ],
+      "urls": [
+        "https://www.mon.bg/nfs/2018/01/2010_bel_7kl_rio_kardzhali.pdf"
+      ],
+      "referrers": [
+        "https://www.mon.bg/dyasno-menyu/olimpiadi-i-sastezaniya/izpitni-materiali-i-resheniya/arhiv-izpitni-materiali-i-resheniya-po-predmeti-za-olimpiadi-i-natsionalni-sastezaniya/balgarski-ezik-i-literatura/"
+      ],
+      "series": [
+        "NTBEL"
+      ],
+      "roles": [
+        "question",
+        "key"
+      ],
+      "rights": {
+        "status": "undocumented"
+      },
+      "publisher": "Министерство на образованието и науката",
+      "sourceNotes": [
+        "The РИО Кърджали paper identifies a grade VII municipal competition on 20 February 2010. The 60 tasks are on pp. 1–10. The key on p. 11 gives four points for task 36.",
+        "The ministry published this municipal variant. The paper credits Регионален инспекторат по образованието – гр. Кърджали."
+      ]
+    },
+    {
+      "id": "0e1a1055c3407ba4529aa437b549379edc215044b7cc8f7f2587a0ad17be66d3",
+      "path": "raw/NTBEL/2010/2010_bel_7kl_rio_montana.pdf",
+      "sha256": "0e1a1055c3407ba4529aa437b549379edc215044b7cc8f7f2587a0ad17be66d3",
+      "size": 227199,
+      "mediaType": "application/pdf",
+      "pageCount": 9,
+      "originalNames": [
+        "2010_bel_7kl_rio_montana.pdf"
+      ],
+      "urls": [
+        "https://www.mon.bg/nfs/2018/01/2010_bel_7kl_rio_montana.pdf"
+      ],
+      "referrers": [
+        "https://www.mon.bg/dyasno-menyu/olimpiadi-i-sastezaniya/izpitni-materiali-i-resheniya/arhiv-izpitni-materiali-i-resheniya-po-predmeti-za-olimpiadi-i-natsionalni-sastezaniya/balgarski-ezik-i-literatura/"
+      ],
+      "series": [
+        "NTBEL"
+      ],
+      "roles": [
+        "question",
+        "key"
+      ],
+      "rights": {
+        "status": "undocumented"
+      },
+      "publisher": "Министерство на образованието и науката",
+      "sourceNotes": [
+        "The РИО Монтана paper identifies a grade VII municipal competition on 20 February 2010. The 60 tasks are on pp. 1–8. The key on p. 9 assigns one point each for 1–20 and two each for 21–60.",
+        "The ministry published this municipal variant. The paper credits Министерство на образованието, младежта и науката, Регионален инспекторат по образование – Монтана."
+      ]
+    },
+    {
+      "id": "2cf5ae0c3a49d5f0e94628ee1eda135c9b1a9a322b73ec102c4a1782eb8fb3cf",
+      "path": "raw/NTBEL/2010/2010_bel_7kl_rio_plovdiv.pdf",
+      "sha256": "2cf5ae0c3a49d5f0e94628ee1eda135c9b1a9a322b73ec102c4a1782eb8fb3cf",
+      "size": 550626,
+      "mediaType": "application/pdf",
+      "pageCount": 10,
+      "originalNames": [
+        "2010_bel_7kl_rio_plovdiv.pdf"
+      ],
+      "urls": [
+        "https://www.mon.bg/nfs/2018/01/2010_bel_7kl_rio_plovdiv.pdf"
+      ],
+      "referrers": [
+        "https://www.mon.bg/dyasno-menyu/olimpiadi-i-sastezaniya/izpitni-materiali-i-resheniya/arhiv-izpitni-materiali-i-resheniya-po-predmeti-za-olimpiadi-i-natsionalni-sastezaniya/balgarski-ezik-i-literatura/"
+      ],
+      "series": [
+        "NTBEL"
+      ],
+      "roles": [
+        "question"
+      ],
+      "rights": {
+        "status": "undocumented"
+      },
+      "publisher": "Министерство на образованието и науката",
+      "sourceNotes": [
+        "The РИО Пловдив paper identifies a grade VII municipal competition on 20 February 2010. Page 1 gives instructions, followed by 60 tasks on pp. 2–10. No key is included.",
+        "The ministry published this municipal variant. The paper credits Министерство на образованието, младежта и науката, Регионален инспекторат по образованието – Пловдив."
+      ]
+    },
+    {
+      "id": "224b32b00899f1ba2c0c5aabd0e1c64578eefe219245c0c49900d6bd76a912a4",
+      "path": "raw/NTBEL/2010/2010_bel_7kl_rio_ruse.pdf",
+      "sha256": "224b32b00899f1ba2c0c5aabd0e1c64578eefe219245c0c49900d6bd76a912a4",
+      "size": 240407,
+      "mediaType": "application/pdf",
+      "pageCount": 11,
+      "originalNames": [
+        "2010_bel_7kl_rio_ruse.pdf"
+      ],
+      "urls": [
+        "https://www.mon.bg/nfs/2018/01/2010_bel_7kl_rio_ruse.pdf"
+      ],
+      "referrers": [
+        "https://www.mon.bg/dyasno-menyu/olimpiadi-i-sastezaniya/izpitni-materiali-i-resheniya/arhiv-izpitni-materiali-i-resheniya-po-predmeti-za-olimpiadi-i-natsionalni-sastezaniya/balgarski-ezik-i-literatura/"
+      ],
+      "series": [
+        "NTBEL"
+      ],
+      "roles": [
+        "question",
+        "key",
+        "guidance"
+      ],
+      "rights": {
+        "status": "undocumented"
+      },
+      "publisher": "Министерство на образованието и науката",
+      "sourceNotes": [
+        "The РИО Русе paper identifies a grade VII municipal competition on 20 February 2010. The 60 tasks are on pp. 1–9. Page 10 gives marking instructions and p. 11 gives the key.",
+        "The ministry published this municipal variant. The paper credits Министерство на образованието, младежта и науката, Регионален инспекторат по образованието - Русе."
+      ]
+    },
+    {
+      "id": "3c84bd309c27a9c6b877ea5f2e982683b31b08763b70bbfa792d92e6bb6532dc",
+      "path": "raw/NTBEL/2011/2011n_bel_test_7kl.pdf",
+      "sha256": "3c84bd309c27a9c6b877ea5f2e982683b31b08763b70bbfa792d92e6bb6532dc",
+      "size": 283284,
+      "mediaType": "application/pdf",
+      "pageCount": 11,
+      "originalNames": [
+        "2011n_bel_test_7kl.pdf"
+      ],
+      "urls": [
+        "https://www.mon.bg/nfs/2018/01/2011n_bel_test_7kl.pdf"
+      ],
+      "referrers": [
+        "https://www.mon.bg/dyasno-menyu/olimpiadi-i-sastezaniya/izpitni-materiali-i-resheniya/arhiv-izpitni-materiali-i-resheniya-po-predmeti-za-olimpiadi-i-natsionalni-sastezaniya/balgarski-ezik-i-literatura/"
+      ],
+      "series": [
+        "NTBEL"
+      ],
+      "roles": [
+        "question",
+        "key"
+      ],
+      "rights": {
+        "status": "undocumented"
+      },
+      "publisher": "Министерство на образованието и науката",
+      "sourceNotes": [
+        "The opening passage concerns kitten care. Pages 1–9 contain 60 tasks and pp. 10–11 the key. There is no printed competition heading, date or round. The ministry index identifies the grade 7 national test of 30 April 2011."
+      ]
+    },
+    {
+      "id": "85e69c1949ce7ca097173bc03254d947e5a6e216dadf97c8dcdc03c6f7df8f55",
+      "path": "raw/NTBEL/2011/2011o_bel_7kl-kljuch_verni_otgovori.pdf",
+      "sha256": "85e69c1949ce7ca097173bc03254d947e5a6e216dadf97c8dcdc03c6f7df8f55",
+      "size": 125770,
+      "mediaType": "application/pdf",
+      "pageCount": 2,
+      "originalNames": [
+        "2011o_bel_7kl-kljuch_verni_otgovori.pdf"
+      ],
+      "urls": [],
+      "referrers": [
+        "https://www.mon.bg/dyasno-menyu/olimpiadi-i-sastezaniya/izpitni-materiali-i-resheniya/arhiv-izpitni-materiali-i-resheniya-po-predmeti-za-olimpiadi-i-natsionalni-sastezaniya/balgarski-ezik-i-literatura/"
+      ],
+      "series": [
+        "NTBEL"
+      ],
+      "roles": [
+        "key",
+        "example"
+      ],
+      "rights": {
+        "status": "undocumented"
+      },
+      "publisher": "Министерство на образованието и науката",
+      "sourceNotes": [
+        "Part of the 12 МАРТ 2011 ГОДИНА regional national test set. The ministry index is the confirmed public source. No direct file URL was supplied.",
+        "The regional answer key covers 60 questions. The printed 1/2 notation is retained where the maximum is unclear."
+      ]
+    },
+    {
+      "id": "8b917cd9ff128deaa2dc762ecbcf190af865c9c9427ae4b48aa07c816919e487",
+      "path": "raw/NTBEL/2011/2011o_bel_7kl-list.pdf",
+      "sha256": "8b917cd9ff128deaa2dc762ecbcf190af865c9c9427ae4b48aa07c816919e487",
+      "size": 136951,
+      "mediaType": "application/pdf",
+      "pageCount": 2,
+      "originalNames": [
+        "2011o_bel_7kl-list.pdf"
+      ],
+      "urls": [],
+      "referrers": [
+        "https://www.mon.bg/dyasno-menyu/olimpiadi-i-sastezaniya/izpitni-materiali-i-resheniya/arhiv-izpitni-materiali-i-resheniya-po-predmeti-za-olimpiadi-i-natsionalni-sastezaniya/balgarski-ezik-i-literatura/"
+      ],
+      "series": [
+        "NTBEL"
+      ],
+      "roles": [
+        "question"
+      ],
+      "rights": {
+        "status": "undocumented"
+      },
+      "publisher": "Министерство на образованието и науката",
+      "sourceNotes": [
+        "Part of the 12 МАРТ 2011 ГОДИНА regional national test set. The ministry index is the confirmed public source. No direct file URL was supplied.",
+        "These unmarked response forms are layout evidence for the 2011 regional test."
+      ]
+    },
+    {
+      "id": "e9f6b82d5c80f8eb69bb9c774fd819b87f20e005d43e1773f82156a912412789",
+      "path": "raw/NTBEL/2011/2011o_bel_7kl-test.pdf",
+      "sha256": "e9f6b82d5c80f8eb69bb9c774fd819b87f20e005d43e1773f82156a912412789",
+      "size": 256450,
+      "mediaType": "application/pdf",
+      "pageCount": 9,
+      "originalNames": [
+        "2011o_bel_7kl-test.pdf"
+      ],
+      "urls": [],
+      "referrers": [
+        "https://www.mon.bg/dyasno-menyu/olimpiadi-i-sastezaniya/izpitni-materiali-i-resheniya/arhiv-izpitni-materiali-i-resheniya-po-predmeti-za-olimpiadi-i-natsionalni-sastezaniya/balgarski-ezik-i-literatura/"
+      ],
+      "series": [
+        "NTBEL"
+      ],
+      "roles": [
+        "question"
+      ],
+      "rights": {
+        "status": "undocumented"
+      },
+      "publisher": "Министерство на образованието и науката",
+      "sourceNotes": [
+        "Part of the 12 МАРТ 2011 ГОДИНА regional national test set. The ministry index is the confirmed public source. No direct file URL was supplied."
+      ]
+    },
+    {
+      "id": "7b67de4a1eaf91fc97644cf4c044b1872a5e91798dcfca7c33ad046d08006c93",
+      "path": "raw/OBEL/2010/bel_2010o.pdf",
+      "sha256": "7b67de4a1eaf91fc97644cf4c044b1872a5e91798dcfca7c33ad046d08006c93",
+      "size": 236549,
+      "mediaType": "application/pdf",
+      "pageCount": 6,
+      "originalNames": [
+        "bel_2010o.pdf"
+      ],
+      "urls": [
+        "https://www.mon.bg/nfs/2018/01/bel_2010o.pdf"
+      ],
+      "referrers": [
+        "https://www.mon.bg/dyasno-menyu/olimpiadi-i-sastezaniya/izpitni-materiali-i-resheniya/arhiv-izpitni-materiali-i-resheniya-po-predmeti-za-olimpiadi-i-natsionalni-sastezaniya/balgarski-ezik-i-literatura/"
+      ],
+      "series": [
+        "OBEL"
+      ],
+      "roles": [
+        "question"
+      ],
+      "rights": {
+        "status": "undocumented"
+      },
+      "publisher": "Министерство на образованието и науката",
+      "sourceNotes": [
+        "The ministry’s regional Olympiad of 7 March 2010 lists topics for grades 5–12 on PDF p. 1. Pages 2–4 give Иван Вазов’s „Урок” and a glossary for grade 5. Pages 5–6 give Евгения Йорданова’s „Мостът” and the grade 6 retelling instructions. No key or criteria are included. The supplied PDF has SHA-256 7b67de4a1eaf91fc97644cf4c044b1872a5e91798dcfca7c33ad046d08006c93."
+      ]
+    },
+    {
+      "id": "e797170dac6cbe5686afc40e208575909263e582c4d103ad5a1bffd2f333af59",
+      "path": "raw/OBEL/2011/2011o_bel_5kl_text.pdf",
+      "sha256": "e797170dac6cbe5686afc40e208575909263e582c4d103ad5a1bffd2f333af59",
+      "size": 77012,
+      "mediaType": "application/pdf",
+      "pageCount": 1,
+      "originalNames": [
+        "2011o_bel_5kl_text.pdf"
+      ],
+      "urls": [],
+      "referrers": [
+        "https://www.mon.bg/dyasno-menyu/olimpiadi-i-sastezaniya/izpitni-materiali-i-resheniya/arhiv-izpitni-materiali-i-resheniya-po-predmeti-za-olimpiadi-i-natsionalni-sastezaniya/balgarski-ezik-i-literatura/"
+      ],
+      "series": [
+        "OBEL"
+      ],
+      "roles": [
+        "question"
+      ],
+      "rights": {
+        "status": "undocumented"
+      },
+      "publisher": "Министерство на образованието и науката",
+      "sourceNotes": [
+        "Part of the 6 март 2011 г. regional Olympiad set. The ministry index is the confirmed public source. No direct file URL was supplied."
+      ]
+    },
+    {
+      "id": "4b7483495cd0bc89506ce6da7632493a8f9829247406881c7c9df996b9cc9da7",
+      "path": "raw/OBEL/2011/2011o_bel_6kl_text.pdf",
+      "sha256": "4b7483495cd0bc89506ce6da7632493a8f9829247406881c7c9df996b9cc9da7",
+      "size": 86660,
+      "mediaType": "application/pdf",
+      "pageCount": 1,
+      "originalNames": [
+        "2011o_bel_6kl_text.pdf"
+      ],
+      "urls": [],
+      "referrers": [
+        "https://www.mon.bg/dyasno-menyu/olimpiadi-i-sastezaniya/izpitni-materiali-i-resheniya/arhiv-izpitni-materiali-i-resheniya-po-predmeti-za-olimpiadi-i-natsionalni-sastezaniya/balgarski-ezik-i-literatura/"
+      ],
+      "series": [
+        "OBEL"
+      ],
+      "roles": [
+        "question"
+      ],
+      "rights": {
+        "status": "undocumented"
+      },
+      "publisher": "Министерство на образованието и науката",
+      "sourceNotes": [
+        "Part of the 6 март 2011 г. regional Olympiad set. The ministry index is the confirmed public source. No direct file URL was supplied."
+      ]
+    },
+    {
+      "id": "f5f5ee2ccd1924ad204cfbc1bea868f2a56169f1c586d41ad53500375518653f",
+      "path": "raw/OBEL/2011/2011o_bel.pdf",
+      "sha256": "f5f5ee2ccd1924ad204cfbc1bea868f2a56169f1c586d41ad53500375518653f",
+      "size": 62173,
+      "mediaType": "application/pdf",
+      "pageCount": 1,
+      "originalNames": [
+        "2011o_bel.pdf"
+      ],
+      "urls": [],
+      "referrers": [
+        "https://www.mon.bg/dyasno-menyu/olimpiadi-i-sastezaniya/izpitni-materiali-i-resheniya/arhiv-izpitni-materiali-i-resheniya-po-predmeti-za-olimpiadi-i-natsionalni-sastezaniya/balgarski-ezik-i-literatura/"
+      ],
+      "series": [
+        "OBEL"
+      ],
+      "roles": [
+        "question"
+      ],
+      "rights": {
+        "status": "undocumented"
+      },
+      "publisher": "Министерство на образованието и науката",
+      "sourceNotes": [
+        "Part of the 6 март 2011 г. regional Olympiad set. The ministry index is the confirmed public source. No direct file URL was supplied."
+      ]
+    },
+    {
+      "id": "b5214cfdf5fe69469b5d2f4894422b0e1d05b0c4412c9c9b356170d50d1438a4",
+      "path": "raw/OBEL/2012/2012bel_oblasten.pdf",
+      "sha256": "b5214cfdf5fe69469b5d2f4894422b0e1d05b0c4412c9c9b356170d50d1438a4",
+      "size": 300798,
+      "mediaType": "application/pdf",
+      "pageCount": 11,
+      "originalNames": [
+        "2012bel_oblasten.pdf"
+      ],
+      "urls": [
+        "https://www.mon.bg/nfs/2018/01/2012bel_oblasten.pdf"
+      ],
+      "referrers": [
+        "https://www.mon.bg/dyasno-menyu/olimpiadi-i-sastezaniya/izpitni-materiali-i-resheniya/arhiv-izpitni-materiali-i-resheniya-po-predmeti-za-olimpiadi-i-natsionalni-sastezaniya/balgarski-ezik-i-literatura/"
+      ],
+      "series": [
+        "OBEL"
+      ],
+      "roles": [
+        "question",
+        "key"
+      ],
+      "rights": {
+        "status": "undocumented"
+      },
+      "publisher": "Министерство на образованието и науката",
+      "sourceNotes": [
+        "The 9 April 2012 regional Olympiad bundle lists grades 5–12 on PDF p. 1. Page 2 supplies the grade 5 retelling about Елица. The grade 6 passage is absent. For OBEL-2012-REG-7, p. 3 gives instructions, pp. 4–9 give tasks 1–30 and p. 9 ends with an unnumbered literary question on the epilogue of „Немили-недраги”. The key gives 1–20 on p. 10 and 21–30 on p. 11 for 60 points in total. The supplied PDF has SHA-256 b5214cfdf5fe69469b5d2f4894422b0e1d05b0c4412c9c9b356170d50d1438a4."
+      ]
+    },
+    {
+      "id": "e8fd81f11f2968d5d42713f59dc71972309724050287c50fb788735d7baccb2a",
+      "path": "raw/OBEL/2013/2013_bel_test_7kl_otgovori_1.pdf",
+      "sha256": "e8fd81f11f2968d5d42713f59dc71972309724050287c50fb788735d7baccb2a",
+      "size": 124484,
+      "mediaType": "application/pdf",
+      "pageCount": 2,
+      "originalNames": [
+        "2013_bel_test_7kl_otgovori_1.pdf"
+      ],
+      "urls": [
+        "https://www.mon.bg/nfs/2018/01/2013_bel_test_7kl_otgovori_1.pdf"
+      ],
+      "referrers": [
+        "https://www.mon.bg/dyasno-menyu/olimpiadi-i-sastezaniya/izpitni-materiali-i-resheniya/arhiv-izpitni-materiali-i-resheniya-po-predmeti-za-olimpiadi-i-natsionalni-sastezaniya/balgarski-ezik-i-literatura/"
+      ],
+      "series": [
+        "OBEL"
+      ],
+      "roles": [
+        "key",
+        "example"
+      ],
+      "rights": {
+        "status": "undocumented"
+      },
+      "publisher": "Министерство на образованието и науката",
+      "sourceNotes": [
+        "The two-page ministry key has no printed date. It matches the regional grade 7 test of 29 March 2013 in 2013_BEL-tema-7kl.pdf, including the Dead Sea questions, the speech of отец Евтимий at 24, the editing passage about Thailand at 26 and the quotations at 29–30. Key p. 1 covers 1–24 and p. 2 covers 25–30. The weights total 60 points. The supplied PDF has SHA-256 e8fd81f11f2968d5d42713f59dc71972309724050287c50fb788735d7baccb2a."
+      ]
+    },
+    {
+      "id": "2c8f63da65f3267dd4422e161b73084f0acc6436c70adfbc5d257cfcd640a263",
+      "path": "raw/OBEL/2013/2013_BEL_text_5klas.pdf",
+      "sha256": "2c8f63da65f3267dd4422e161b73084f0acc6436c70adfbc5d257cfcd640a263",
+      "size": 54474,
+      "mediaType": "application/pdf",
+      "pageCount": 2,
+      "originalNames": [
+        "2013_BEL_text_5klas.pdf"
+      ],
+      "urls": [],
+      "referrers": [
+        "https://www.mon.bg/dyasno-menyu/olimpiadi-i-sastezaniya/izpitni-materiali-i-resheniya/arhiv-izpitni-materiali-i-resheniya-po-predmeti-za-olimpiadi-i-natsionalni-sastezaniya/balgarski-ezik-i-literatura/"
+      ],
+      "series": [
+        "OBEL"
+      ],
+      "roles": [
+        "question"
+      ],
+      "rights": {
+        "status": "undocumented"
+      },
+      "publisher": "Министерство на образованието и науката",
+      "sourceNotes": [
+        "Part of the 29 МАРТ 2013 ГОДИНА regional Olympiad set. The ministry index is the confirmed public source. No direct file URL was supplied."
+      ]
+    },
+    {
+      "id": "fd6c9e5d4e1b5b8a4258b9cd15679572c5f71d243a595060b3c1542c1212cc3f",
+      "path": "raw/OBEL/2013/2013_BEL-tema-7kl.pdf",
+      "sha256": "fd6c9e5d4e1b5b8a4258b9cd15679572c5f71d243a595060b3c1542c1212cc3f",
+      "size": 274454,
+      "mediaType": "application/pdf",
+      "pageCount": 8,
+      "originalNames": [
+        "2013_BEL-tema-7kl.pdf"
+      ],
+      "urls": [],
+      "referrers": [
+        "https://www.mon.bg/dyasno-menyu/olimpiadi-i-sastezaniya/izpitni-materiali-i-resheniya/arhiv-izpitni-materiali-i-resheniya-po-predmeti-za-olimpiadi-i-natsionalni-sastezaniya/balgarski-ezik-i-literatura/"
+      ],
+      "series": [
+        "OBEL"
+      ],
+      "roles": [
+        "question"
+      ],
+      "rights": {
+        "status": "undocumented"
+      },
+      "publisher": "Министерство на образованието и науката",
+      "sourceNotes": [
+        "Part of the 29 МАРТ 2013 ГОДИНА regional Olympiad set. The ministry index is the confirmed public source. No direct file URL was supplied."
+      ]
+    },
+    {
+      "id": "b0ad506d7881f2b87976b2884accbd53f46525a5a2a85f1e09d916478086b9f8",
+      "path": "raw/OBEL/2013/2013_BEL-temi.pdf",
+      "sha256": "b0ad506d7881f2b87976b2884accbd53f46525a5a2a85f1e09d916478086b9f8",
+      "size": 258041,
+      "mediaType": "application/pdf",
+      "pageCount": 1,
+      "originalNames": [
+        "2013_BEL-temi.pdf"
+      ],
+      "urls": [],
+      "referrers": [
+        "https://www.mon.bg/dyasno-menyu/olimpiadi-i-sastezaniya/izpitni-materiali-i-resheniya/arhiv-izpitni-materiali-i-resheniya-po-predmeti-za-olimpiadi-i-natsionalni-sastezaniya/balgarski-ezik-i-literatura/"
+      ],
+      "series": [
+        "OBEL"
+      ],
+      "roles": [
+        "question"
+      ],
+      "rights": {
+        "status": "undocumented"
+      },
+      "publisher": "Министерство на образованието и науката",
+      "sourceNotes": [
+        "Part of the 29 МАРТ 2013 ГОДИНА regional Olympiad set. The ministry index is the confirmed public source. No direct file URL was supplied."
+      ]
+    },
+    {
+      "id": "f1c768889916107d8cd975a0c7af7870c59236e9ef5ee54b6c1351ef6f617804",
+      "path": "raw/OBEL/2014/2013-14_bel_temi_5-12klas_obl.pdf",
+      "sha256": "f1c768889916107d8cd975a0c7af7870c59236e9ef5ee54b6c1351ef6f617804",
+      "size": 93524,
+      "mediaType": "application/pdf",
+      "pageCount": 1,
+      "originalNames": [
+        "2013-14_bel_temi_5-12klas_obl.pdf"
+      ],
+      "urls": [],
+      "referrers": [
+        "https://www.mon.bg/dyasno-menyu/olimpiadi-i-sastezaniya/izpitni-materiali-i-resheniya/arhiv-izpitni-materiali-i-resheniya-po-predmeti-za-olimpiadi-i-natsionalni-sastezaniya/balgarski-ezik-i-literatura/"
+      ],
+      "series": [
+        "OBEL"
+      ],
+      "roles": [
+        "question"
+      ],
+      "rights": {
+        "status": "undocumented"
+      },
+      "publisher": "Министерство на образованието и науката",
+      "sourceNotes": [
+        "Part of the 4 февруари 2014 година regional Olympiad set. The ministry index is the confirmed public source. No direct file URL was supplied."
+      ]
+    },
+    {
+      "id": "2ac4997121bf2644e8a389ab7296d19e840d6e0dce2a49d410ba15fad3c605ed",
+      "path": "raw/OBEL/2014/2013-14_bel_test_7klas_obl.pdf",
+      "sha256": "2ac4997121bf2644e8a389ab7296d19e840d6e0dce2a49d410ba15fad3c605ed",
+      "size": 275176,
+      "mediaType": "application/pdf",
+      "pageCount": 8,
+      "originalNames": [
+        "2013-14_bel_test_7klas_obl.pdf"
+      ],
+      "urls": [],
+      "referrers": [
+        "https://www.mon.bg/dyasno-menyu/olimpiadi-i-sastezaniya/izpitni-materiali-i-resheniya/arhiv-izpitni-materiali-i-resheniya-po-predmeti-za-olimpiadi-i-natsionalni-sastezaniya/balgarski-ezik-i-literatura/"
+      ],
+      "series": [
+        "OBEL"
+      ],
+      "roles": [
+        "question"
+      ],
+      "rights": {
+        "status": "undocumented"
+      },
+      "publisher": "Министерство на образованието и науката",
+      "sourceNotes": [
+        "Part of the 4 ФЕВРУАРИ 2014 ГОДИНА regional Olympiad set. The ministry index is the confirmed public source. No direct file URL was supplied."
+      ]
+    },
+    {
+      "id": "b612dc44436ec0e1bdc8bcaec7f8f026036707b80f932e7a46638b9ac90d73d6",
+      "path": "raw/OBEL/2014/2013-14_bel_text_5klas_obl.pdf",
+      "sha256": "b612dc44436ec0e1bdc8bcaec7f8f026036707b80f932e7a46638b9ac90d73d6",
+      "size": 101492,
+      "mediaType": "application/pdf",
+      "pageCount": 1,
+      "originalNames": [
+        "2013-14_bel_text_5klas_obl.pdf"
+      ],
+      "urls": [],
+      "referrers": [
+        "https://www.mon.bg/dyasno-menyu/olimpiadi-i-sastezaniya/izpitni-materiali-i-resheniya/arhiv-izpitni-materiali-i-resheniya-po-predmeti-za-olimpiadi-i-natsionalni-sastezaniya/balgarski-ezik-i-literatura/"
+      ],
+      "series": [
+        "OBEL"
+      ],
+      "roles": [
+        "question"
+      ],
+      "rights": {
+        "status": "undocumented"
+      },
+      "publisher": "Министерство на образованието и науката",
+      "sourceNotes": [
+        "Part of the 4 февруари 2014 година regional Olympiad set. The ministry index is the confirmed public source. No direct file URL was supplied."
+      ]
+    },
+    {
+      "id": "4936c7f49a65339f9aba52f7a393db78f4974b178bef90d805079593ded4b02f",
+      "path": "raw/SN/2019/grade-5-first-paper.docx",
+      "sha256": "4936c7f49a65339f9aba52f7a393db78f4974b178bef90d805079593ded4b02f",
+      "size": 229332,
+      "mediaType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+      "pageCount": 3,
+      "originalNames": [
+        "5 клас.docx"
+      ],
+      "urls": [
+        "https://www.edu.10knigi.org/testove-i-temi-2019-2010/5%20%D0%BA%D0%BB%D0%B0%D1%81.docx"
+      ],
+      "referrers": [
+        "https://www.edu.10knigi.org/bel/testove-i-temi-bel"
+      ],
+      "series": [
+        "SN"
+      ],
+      "roles": [
+        "question"
+      ],
+      "rights": {
+        "status": "undocumented"
+      },
+      "publisher": "Сдружение „10 книги“",
+      "sourceNotes": [
+        "The first-round heading on page 1 identifies grade 5. The organizer links this file from its 2019/20 table despite the path „2019-2010“. There are 20 numbered items. No calendar date, answer key or rubric appears in the file.",
+        "Page count is the saved Word document count. Layout can reflow in a different reader. Use the grade and printed task labels to locate an item."
+      ]
+    },
+    {
+      "id": "67165a66e3b9b12a38c197015b07965e93ac58d60c0517fe852895c18a12ed52",
+      "path": "raw/SN/2019/grade-6-first-paper.docx",
+      "sha256": "67165a66e3b9b12a38c197015b07965e93ac58d60c0517fe852895c18a12ed52",
+      "size": 230582,
+      "mediaType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+      "pageCount": 4,
+      "originalNames": [
+        "6 клас.docx"
+      ],
+      "urls": [
+        "https://www.edu.10knigi.org/testove-i-temi-2019-2010/6%20%D0%BA%D0%BB%D0%B0%D1%81.docx"
+      ],
+      "referrers": [
+        "https://www.edu.10knigi.org/bel/testove-i-temi-bel"
+      ],
+      "series": [
+        "SN"
+      ],
+      "roles": [
+        "question"
+      ],
+      "rights": {
+        "status": "undocumented"
+      },
+      "publisher": "Сдружение „10 книги“",
+      "sourceNotes": [
+        "The first-round heading on page 1 identifies grade 6. The organizer links this file from its 2019/20 table despite the path „2019-2010“. There are 20 numbered items. No calendar date, answer key or rubric appears in the file.",
+        "Page count is the saved Word document count. Layout can reflow in a different reader. Use the grade and printed task labels to locate an item."
+      ]
+    },
+    {
+      "id": "d92dd68d385e4eb103787c34c9ec02dd0ae3ffd86fc23bb2884ae461d82a5e6b",
+      "path": "raw/SN/2019/grade-7-first-paper.docx",
+      "sha256": "d92dd68d385e4eb103787c34c9ec02dd0ae3ffd86fc23bb2884ae461d82a5e6b",
+      "size": 229690,
+      "mediaType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+      "pageCount": 3,
+      "originalNames": [
+        "7 клас.docx"
+      ],
+      "urls": [
+        "https://www.edu.10knigi.org/testove-i-temi-2019-2010/7%20%D0%BA%D0%BB%D0%B0%D1%81.docx"
+      ],
+      "referrers": [
+        "https://www.edu.10knigi.org/bel/testove-i-temi-bel"
+      ],
+      "series": [
+        "SN"
+      ],
+      "roles": [
+        "question"
+      ],
+      "rights": {
+        "status": "undocumented"
+      },
+      "publisher": "Сдружение „10 книги“",
+      "sourceNotes": [
+        "The first-round heading on page 1 identifies grade 7. The organizer links this file from its 2019/20 table despite the path „2019-2010“. There are 20 numbered items. No calendar date, answer key or rubric appears in the file.",
+        "Page count is the saved Word document count. Layout can reflow in a different reader. Use the grade and printed task labels to locate an item."
+      ]
+    },
+    {
+      "id": "27b6676459922fd1aeddfa6d4661657d751ba010eed7e1489c0b3d3f444feac7",
+      "path": "raw/SN/2019/grade-8-first-paper.docx",
+      "sha256": "27b6676459922fd1aeddfa6d4661657d751ba010eed7e1489c0b3d3f444feac7",
+      "size": 230719,
+      "mediaType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+      "pageCount": 4,
+      "originalNames": [
+        "8 клас.docx"
+      ],
+      "urls": [
+        "https://www.edu.10knigi.org/testove-i-temi-2019-2010/8%20%D0%BA%D0%BB%D0%B0%D1%81.docx"
+      ],
+      "referrers": [
+        "https://www.edu.10knigi.org/bel/testove-i-temi-bel"
+      ],
+      "series": [
+        "SN"
+      ],
+      "roles": [
+        "question"
+      ],
+      "rights": {
+        "status": "undocumented"
+      },
+      "publisher": "Сдружение „10 книги“",
+      "sourceNotes": [
+        "The first-round heading on page 1 identifies grade 8. The organizer links this file from its 2019/20 table despite the path „2019-2010“. There are 25 numbered items. No calendar date, answer key or rubric appears in the file. The 25 printed items take precedence over the current general rule for this grade.",
+        "Page count is the saved Word document count. Layout can reflow in a different reader. Use the grade and printed task labels to locate an item."
+      ]
+    },
+    {
+      "id": "a5216c93191e6006ac5da45d18ab4cdbbb96869f6ac02905f338372d1ad02d3e",
+      "path": "raw/SN/2019/grade-9-first-paper.docx",
+      "sha256": "a5216c93191e6006ac5da45d18ab4cdbbb96869f6ac02905f338372d1ad02d3e",
+      "size": 231268,
+      "mediaType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+      "pageCount": 4,
+      "originalNames": [
+        "9 клас.docx"
+      ],
+      "urls": [
+        "https://www.edu.10knigi.org/testove-i-temi-2019-2010/9%20%D0%BA%D0%BB%D0%B0%D1%81.docx"
+      ],
+      "referrers": [
+        "https://www.edu.10knigi.org/bel/testove-i-temi-bel"
+      ],
+      "series": [
+        "SN"
+      ],
+      "roles": [
+        "question"
+      ],
+      "rights": {
+        "status": "undocumented"
+      },
+      "publisher": "Сдружение „10 книги“",
+      "sourceNotes": [
+        "The first-round heading on page 1 identifies grade 9. The organizer links this file from its 2019/20 table despite the path „2019-2010“. There are 25 numbered items. No calendar date, answer key or rubric appears in the file.",
+        "Page count is the saved Word document count. Layout can reflow in a different reader. Use the grade and printed task labels to locate an item."
+      ]
+    },
+    {
+      "id": "984b34c74718f784e7f958ed696ab7c69850738f4abfe0ff2d170e1ae786a1c9",
+      "path": "raw/SN/2019/grade-10-first-paper.docx",
+      "sha256": "984b34c74718f784e7f958ed696ab7c69850738f4abfe0ff2d170e1ae786a1c9",
+      "size": 231568,
+      "mediaType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+      "pageCount": 4,
+      "originalNames": [
+        "10 клас.docx"
+      ],
+      "urls": [
+        "https://www.edu.10knigi.org/testove-i-temi-2019-2010/10%20%D0%BA%D0%BB%D0%B0%D1%81.docx"
+      ],
+      "referrers": [
+        "https://www.edu.10knigi.org/bel/testove-i-temi-bel"
+      ],
+      "series": [
+        "SN"
+      ],
+      "roles": [
+        "question"
+      ],
+      "rights": {
+        "status": "undocumented"
+      },
+      "publisher": "Сдружение „10 книги“",
+      "sourceNotes": [
+        "The first-round heading on page 1 identifies grade 10. The organizer links this file from its 2019/20 table despite the path „2019-2010“. There are 25 numbered items. No calendar date, answer key or rubric appears in the file.",
+        "Page count is the saved Word document count. Layout can reflow in a different reader. Use the grade and printed task labels to locate an item."
+      ]
+    },
+    {
+      "id": "f10402084220bf29f9902a529b174bb47a056114eb0d4e8b5212c6bb64d24747",
+      "path": "raw/SN/2019/grade-11-first-paper.docx",
+      "sha256": "f10402084220bf29f9902a529b174bb47a056114eb0d4e8b5212c6bb64d24747",
+      "size": 231561,
+      "mediaType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+      "pageCount": 4,
+      "originalNames": [
+        "11 клас.docx"
+      ],
+      "urls": [
+        "https://www.edu.10knigi.org/testove-i-temi-2019-2010/11%20%D0%BA%D0%BB%D0%B0%D1%81.docx"
+      ],
+      "referrers": [
+        "https://www.edu.10knigi.org/bel/testove-i-temi-bel"
+      ],
+      "series": [
+        "SN"
+      ],
+      "roles": [
+        "question"
+      ],
+      "rights": {
+        "status": "undocumented"
+      },
+      "publisher": "Сдружение „10 книги“",
+      "sourceNotes": [
+        "The first-round heading on page 1 identifies grade 11. The organizer links this file from its 2019/20 table despite the path „2019-2010“. There are 25 numbered items. No calendar date, answer key or rubric appears in the file.",
+        "Page count is the saved Word document count. Layout can reflow in a different reader. Use the grade and printed task labels to locate an item."
+      ]
+    },
+    {
+      "id": "9eac416d622ccc8e8215e3bf62c8dcbc710235d4a1ce548de39445d8a4610c08",
+      "path": "raw/SN/2019/grade-12-first-paper.docx",
+      "sha256": "9eac416d622ccc8e8215e3bf62c8dcbc710235d4a1ce548de39445d8a4610c08",
+      "size": 232154,
+      "mediaType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+      "pageCount": 4,
+      "originalNames": [
+        "12 клас.docx"
+      ],
+      "urls": [
+        "https://www.edu.10knigi.org/testove-i-temi-2019-2010/12%20%D0%BA%D0%BB%D0%B0%D1%81.docx"
+      ],
+      "referrers": [
+        "https://www.edu.10knigi.org/bel/testove-i-temi-bel"
+      ],
+      "series": [
+        "SN"
+      ],
+      "roles": [
+        "question"
+      ],
+      "rights": {
+        "status": "undocumented"
+      },
+      "publisher": "Сдружение „10 книги“",
+      "sourceNotes": [
+        "The first-round heading on page 1 identifies grade 12. The organizer links this file from its 2019/20 table despite the path „2019-2010“. There are 25 numbered items. No calendar date, answer key or rubric appears in the file.",
+        "Page count is the saved Word document count. Layout can reflow in a different reader. Use the grade and printed task labels to locate an item."
+      ]
+    },
+    {
+      "id": "8f19bdb190339b5751efac7cfeaa0c1a17d9bb31d3597e3ce90960786a904eb4",
+      "path": "raw/SN/2020/grade-6-second-topic.docx",
+      "sha256": "8f19bdb190339b5751efac7cfeaa0c1a17d9bb31d3597e3ce90960786a904eb4",
+      "size": 11892,
+      "mediaType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+      "pageCount": 1,
+      "originalNames": [
+        "Тема 6 клас.docx"
+      ],
+      "urls": [
+        "https://www.edu.10knigi.org/testove-i-temi-2019-2010/%D0%A2%D0%B5%D0%BC%D0%B0%206%20%D0%BA%D0%BB%D0%B0%D1%81.docx"
+      ],
+      "referrers": [
+        "https://www.edu.10knigi.org/bel/testove-i-temi-bel"
+      ],
+      "series": [
+        "SN"
+      ],
+      "roles": [
+        "question"
+      ],
+      "rights": {
+        "status": "undocumented"
+      },
+      "publisher": "Сдружение „10 книги“",
+      "sourceNotes": [
+        "The 2019/20 second-round archive links this unnumbered grade 6 writing topic. The single page gives no sitting date or criteria.",
+        "Page count is the saved Word document count. Layout can reflow in a different reader. Use the grade and printed task labels to locate an item."
+      ]
+    },
+    {
+      "id": "2eb07d3bd7d454d5ceda16c2f45fbb4d3bad6644df5f748ee7c4522a0cc6b416",
+      "path": "raw/SN/2020/grade-7-second-topic.docx",
+      "sha256": "2eb07d3bd7d454d5ceda16c2f45fbb4d3bad6644df5f748ee7c4522a0cc6b416",
+      "size": 11944,
+      "mediaType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+      "pageCount": 1,
+      "originalNames": [
+        "Тема 7 клас.docx"
+      ],
+      "urls": [
+        "https://www.edu.10knigi.org/testove-i-temi-2019-2010/%D0%A2%D0%B5%D0%BC%D0%B0%207%20%D0%BA%D0%BB%D0%B0%D1%81.docx"
+      ],
+      "referrers": [
+        "https://www.edu.10knigi.org/bel/testove-i-temi-bel"
+      ],
+      "series": [
+        "SN"
+      ],
+      "roles": [
+        "question"
+      ],
+      "rights": {
+        "status": "undocumented"
+      },
+      "publisher": "Сдружение „10 книги“",
+      "sourceNotes": [
+        "The 2019/20 second-round archive links this unnumbered grade 7 writing topic. The single page gives no sitting date or criteria. It names „Първият лов на баща ми“ by Дамян Калфов but omits the passage that participants received separately.",
+        "Page count is the saved Word document count. Layout can reflow in a different reader. Use the grade and printed task labels to locate an item."
+      ]
+    },
+    {
+      "id": "528677d9515b1cbd1137b691a4ec5c5362cf2e1c2886be61368535d055ad787a",
+      "path": "raw/SN/2020/grade-8-second-topic.docx",
+      "sha256": "528677d9515b1cbd1137b691a4ec5c5362cf2e1c2886be61368535d055ad787a",
+      "size": 11949,
+      "mediaType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+      "pageCount": 1,
+      "originalNames": [
+        "Тема 8 клас.docx"
+      ],
+      "urls": [
+        "https://www.edu.10knigi.org/testove-i-temi-2019-2010/%D0%A2%D0%B5%D0%BC%D0%B0%208%20%D0%BA%D0%BB%D0%B0%D1%81.docx"
+      ],
+      "referrers": [
+        "https://www.edu.10knigi.org/bel/testove-i-temi-bel"
+      ],
+      "series": [
+        "SN"
+      ],
+      "roles": [
+        "question"
+      ],
+      "rights": {
+        "status": "undocumented"
+      },
+      "publisher": "Сдружение „10 книги“",
+      "sourceNotes": [
+        "The 2019/20 second-round archive links this unnumbered grade 8 writing topic. The single page gives no sitting date or criteria.",
+        "Page count is the saved Word document count. Layout can reflow in a different reader. Use the grade and printed task labels to locate an item."
+      ]
+    },
+    {
+      "id": "7b3370ac261a85c89e4daf1453303fa7a79e1472da33592dd7ff4afe4a0da3fe",
+      "path": "raw/SN/2020/grade-9-second-topic.docx",
+      "sha256": "7b3370ac261a85c89e4daf1453303fa7a79e1472da33592dd7ff4afe4a0da3fe",
+      "size": 11843,
+      "mediaType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+      "pageCount": 1,
+      "originalNames": [
+        "Тема 9 клас.docx"
+      ],
+      "urls": [
+        "https://www.edu.10knigi.org/testove-i-temi-2019-2010/%D0%A2%D0%B5%D0%BC%D0%B0%209%20%D0%BA%D0%BB%D0%B0%D1%81.docx"
+      ],
+      "referrers": [
+        "https://www.edu.10knigi.org/bel/testove-i-temi-bel"
+      ],
+      "series": [
+        "SN"
+      ],
+      "roles": [
+        "question"
+      ],
+      "rights": {
+        "status": "undocumented"
+      },
+      "publisher": "Сдружение „10 книги“",
+      "sourceNotes": [
+        "The 2019/20 second-round archive links this unnumbered grade 9 writing topic. The single page gives no sitting date or criteria.",
+        "Page count is the saved Word document count. Layout can reflow in a different reader. Use the grade and printed task labels to locate an item."
+      ]
+    },
+    {
+      "id": "de6b2e693b3c1ea7e47ca70f6f25f646f34a3a33b3b30617ace4c32f4379ac41",
+      "path": "raw/SN/2020/grade-10-second-topic.docx",
+      "sha256": "de6b2e693b3c1ea7e47ca70f6f25f646f34a3a33b3b30617ace4c32f4379ac41",
+      "size": 11861,
+      "mediaType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+      "pageCount": 1,
+      "originalNames": [
+        "Тема 10 клас.docx"
+      ],
+      "urls": [
+        "https://www.edu.10knigi.org/testove-i-temi-2019-2010/%D0%A2%D0%B5%D0%BC%D0%B0%2010%20%D0%BA%D0%BB%D0%B0%D1%81.docx"
+      ],
+      "referrers": [
+        "https://www.edu.10knigi.org/bel/testove-i-temi-bel"
+      ],
+      "series": [
+        "SN"
+      ],
+      "roles": [
+        "question"
+      ],
+      "rights": {
+        "status": "undocumented"
+      },
+      "publisher": "Сдружение „10 книги“",
+      "sourceNotes": [
+        "The 2019/20 second-round archive links this unnumbered grade 10 writing topic. The single page gives no sitting date or criteria.",
+        "Page count is the saved Word document count. Layout can reflow in a different reader. Use the grade and printed task labels to locate an item."
+      ]
+    },
+    {
+      "id": "33a5518e8ec5ea88bad6669ea13756bf7d4e56c8099f36d4c928056727f9b3a4",
+      "path": "raw/SN/2020/grade-11-second-topic.docx",
+      "sha256": "33a5518e8ec5ea88bad6669ea13756bf7d4e56c8099f36d4c928056727f9b3a4",
+      "size": 11817,
+      "mediaType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+      "pageCount": 1,
+      "originalNames": [
+        "Тема 11 клас.docx"
+      ],
+      "urls": [
+        "https://www.edu.10knigi.org/testove-i-temi-2019-2010/%D0%A2%D0%B5%D0%BC%D0%B0%2011%20%D0%BA%D0%BB%D0%B0%D1%81.docx"
+      ],
+      "referrers": [
+        "https://www.edu.10knigi.org/bel/testove-i-temi-bel"
+      ],
+      "series": [
+        "SN"
+      ],
+      "roles": [
+        "question"
+      ],
+      "rights": {
+        "status": "undocumented"
+      },
+      "publisher": "Сдружение „10 книги“",
+      "sourceNotes": [
+        "The 2019/20 second-round archive links this unnumbered grade 11 writing topic. The single page gives no sitting date or criteria.",
+        "Page count is the saved Word document count. Layout can reflow in a different reader. Use the grade and printed task labels to locate an item."
+      ]
+    },
+    {
+      "id": "66c451d202d0265d24c23663fc619ff366b4b51c26b2e996a90960bc5687dc48",
+      "path": "raw/SN/2020/grade-12-second-topic.docx",
+      "sha256": "66c451d202d0265d24c23663fc619ff366b4b51c26b2e996a90960bc5687dc48",
+      "size": 11784,
+      "mediaType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+      "pageCount": 1,
+      "originalNames": [
+        "Тема 12 клас.docx"
+      ],
+      "urls": [
+        "https://www.edu.10knigi.org/testove-i-temi-2019-2010/%D0%A2%D0%B5%D0%BC%D0%B0%2012%20%D0%BA%D0%BB%D0%B0%D1%81.docx"
+      ],
+      "referrers": [
+        "https://www.edu.10knigi.org/bel/testove-i-temi-bel"
+      ],
+      "series": [
+        "SN"
+      ],
+      "roles": [
+        "question"
+      ],
+      "rights": {
+        "status": "undocumented"
+      },
+      "publisher": "Сдружение „10 книги“",
+      "sourceNotes": [
+        "The 2019/20 second-round archive links this unnumbered grade 12 writing topic. The single page gives no sitting date or criteria.",
+        "Page count is the saved Word document count. Layout can reflow in a different reader. Use the grade and printed task labels to locate an item."
+      ]
+    },
+    {
+      "id": "68aee5f0390256e29def436a2e63158867b17743a2d759ba96db75dc2309f95d",
+      "path": "raw/SN/2025/grade-5-final-paper.pdf",
+      "sha256": "68aee5f0390256e29def436a2e63158867b17743a2d759ba96db75dc2309f95d",
+      "size": 1116120,
+      "mediaType": "application/pdf",
+      "pageCount": 3,
+      "originalNames": [
+        "5 klas 24-25_F.pdf"
+      ],
+      "urls": [
+        "https://www.edu.10knigi.org/testove-i-temi-2024-2025/final/5%20klas%2024-25_F.pdf"
+      ],
+      "referrers": [
+        "https://www.edu.10knigi.org/bel/testove-i-temi-bel"
+      ],
+      "series": [
+        "SN"
+      ],
+      "roles": [
+        "question"
+      ],
+      "rights": {
+        "status": "undocumented"
+      },
+      "publisher": "Сдружение „10 книги“",
+      "sourceNotes": [
+        "The 2025 grade 5 paper has tasks 1–3, 4–15 and 16–20 on pp. 1–3 respectively. Page 1 visibly names „Стъпала на знанието. Български език и литература“, „ФИНАЛЕН КРЪГ“ and the grade. Page 3 gives the calendar year. Task 9 uses task 8."
+      ]
+    },
+    {
+      "id": "fbdab6992c5d0a74e5bf56ebeb7983561367313d3539be2315283213241387ff",
+      "path": "raw/SN/2025/grade-6-final-paper.pdf",
+      "sha256": "fbdab6992c5d0a74e5bf56ebeb7983561367313d3539be2315283213241387ff",
+      "size": 1328362,
+      "mediaType": "application/pdf",
+      "pageCount": 3,
+      "originalNames": [
+        "6 klas 24-25_F.pdf"
+      ],
+      "urls": [
+        "https://www.edu.10knigi.org/testove-i-temi-2024-2025/final/6%20klas%2024-25_F.pdf"
+      ],
+      "referrers": [
+        "https://www.edu.10knigi.org/bel/testove-i-temi-bel"
+      ],
+      "series": [
+        "SN"
+      ],
+      "roles": [
+        "question"
+      ],
+      "rights": {
+        "status": "undocumented"
+      },
+      "publisher": "Сдружение „10 книги“",
+      "sourceNotes": [
+        "The 2025 grade 6 paper has tasks 1–4, 5–15 and 16–20 on pp. 1–3 respectively. Page 1 visibly names „Стъпала на знанието. Български език и литература“, „ФИНАЛЕН КРЪГ“ and the grade. Page 3 gives the calendar year. Task 5 refers to an underlined sentence in the opening text."
+      ]
+    },
+    {
+      "id": "1b09b8d08f8c916f0505a04be7ec0236e901ae26c0328b23c71fbeaec5102b4a",
+      "path": "raw/SN/2025/grade-7-final-paper.pdf",
+      "sha256": "1b09b8d08f8c916f0505a04be7ec0236e901ae26c0328b23c71fbeaec5102b4a",
+      "size": 1062444,
+      "mediaType": "application/pdf",
+      "pageCount": 3,
+      "originalNames": [
+        "7 klas 24-25_F.pdf"
+      ],
+      "urls": [
+        "https://www.edu.10knigi.org/testove-i-temi-2024-2025/final/7%20klas%2024-25_F.pdf"
+      ],
+      "referrers": [
+        "https://www.edu.10knigi.org/bel/testove-i-temi-bel"
+      ],
+      "series": [
+        "SN"
+      ],
+      "roles": [
+        "question"
+      ],
+      "rights": {
+        "status": "undocumented"
+      },
+      "publisher": "Сдружение „10 книги“",
+      "sourceNotes": [
+        "The 2025 grade 7 paper has tasks 1–6, 7–17 and 18–25 on pp. 1–3 respectively. Page 1 visibly names „Стъпала на знанието. Български език и литература“, „ФИНАЛЕН КРЪГ“ and the grade. Page 3 gives the calendar year. Task 11 refers to 10 and 25 matches authors with works."
+      ]
+    },
+    {
+      "id": "0edcaa599317a82c6a9444fc81146ae4d317e13c060d7f9ee0028dca7d7bf770",
+      "path": "raw/SN/2026/grades-5-12-second-topics.docx",
+      "sha256": "0edcaa599317a82c6a9444fc81146ae4d317e13c060d7f9ee0028dca7d7bf770",
+      "size": 18672,
+      "mediaType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+      "pageCount": 2,
+      "originalNames": [
+        "BEL-Temi-2-krag.docx"
+      ],
+      "urls": [
+        "https://www.edu.10knigi.org/testove-i-temi-BEL-2025-2026/2-krag/BEL-Temi-2-krag.docx"
+      ],
+      "referrers": [
+        "https://www.edu.10knigi.org/bel/testove-i-temi-bel"
+      ],
+      "series": [
+        "SN"
+      ],
+      "roles": [
+        "question"
+      ],
+      "rights": {
+        "status": "undocumented"
+      },
+      "publisher": "Сдружение „10 книги“",
+      "sourceNotes": [
+        "The 2025/26 second-round bundle gives one writing prompt per grade from 5 through 12 on page 1, then „Умният майстор“ by Ран Босилек for the grade 7 retelling on page 2. Grade 11 prints „Каква ни казват“. No calendar date or grading rubric appears in the file.",
+        "Page count is the saved Word document count. Layout can reflow in a different reader. Use the grade and printed task labels to locate an item."
+      ],
+      "authors": [
+        "Ран Босилек"
+      ]
     }
   ]
 }
