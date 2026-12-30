@@ -1350,6 +1350,174 @@
         }
       ],
       "note": "The working time is 90 minutes. The separate answer form on pages 4–5 contains the editing passage for task 1. The key on page 6 prints a maximum of 100 points."
+    },
+    {
+      "id": "ASB-2023-MAIN-4",
+      "year": 2023,
+      "roundCode": "MAIN",
+      "collectionIds": [
+        4
+      ],
+      "positions": [
+        {
+          "position": "1",
+          "status": "duplicate",
+          "problemId": "ASB-2024-3-22",
+          "question": "Аз съм българче, 4. клас, №1, с. 1",
+          "key": "Аз съм българче, 4. клас, №1, с. 5"
+        },
+        {
+          "position": "2",
+          "status": "published",
+          "problemId": "ASB-2023-MAIN-4-02",
+          "question": "Аз съм българче, 4. клас, №2, с. 1",
+          "key": "Аз съм българче, 4. клас, №2, с. 5"
+        },
+        {
+          "position": "3",
+          "status": "published",
+          "problemId": "ASB-2023-MAIN-4-03",
+          "question": "Аз съм българче, 4. клас, №3, с. 1",
+          "key": "Аз съм българче, 4. клас, №3, с. 5"
+        },
+        {
+          "position": "4",
+          "status": "published",
+          "problemId": "ASB-2023-MAIN-4-04",
+          "question": "Аз съм българче, 4. клас, №4, с. 1",
+          "key": "Аз съм българче, 4. клас, №4, с. 5"
+        },
+        {
+          "position": "5",
+          "status": "published",
+          "problemId": "ASB-2023-MAIN-4-05",
+          "question": "Аз съм българче, 4. клас, №5, с. 1",
+          "key": "Аз съм българче, 4. клас, №5, с. 5"
+        },
+        {
+          "position": "6",
+          "status": "published",
+          "problemId": "ASB-2023-MAIN-4-06",
+          "question": "Аз съм българче, 4. клас, №6, с. 1",
+          "key": "Аз съм българче, 4. клас, №6, с. 5"
+        },
+        {
+          "position": "7",
+          "status": "duplicate",
+          "problemId": "ASB-2024-3-21",
+          "question": "Аз съм българче, 4. клас, №7, с. 1",
+          "key": "Аз съм българче, 4. клас, №7, с. 5"
+        },
+        {
+          "position": "8",
+          "status": "published",
+          "problemId": "ASB-2023-MAIN-4-08",
+          "question": "Аз съм българче, 4. клас, №8, с. 1",
+          "key": "Аз съм българче, 4. клас, №8, с. 5"
+        },
+        {
+          "position": "9",
+          "status": "published",
+          "problemId": "ASB-2023-MAIN-4-09",
+          "question": "Аз съм българче, 4. клас, №9, с. 2",
+          "key": "Аз съм българче, 4. клас, №9, с. 5"
+        },
+        {
+          "position": "10",
+          "status": "published",
+          "problemId": "ASB-2023-MAIN-4-10",
+          "question": "Аз съм българче, 4. клас, №10, с. 2",
+          "key": "Аз съм българче, 4. клас, №10, с. 5"
+        },
+        {
+          "position": "11",
+          "status": "published",
+          "problemId": "ASB-2023-MAIN-4-11",
+          "question": "Аз съм българче, 4. клас, №11, с. 2",
+          "key": "Аз съм българче, 4. клас, №11, с. 5"
+        },
+        {
+          "position": "12",
+          "status": "published",
+          "problemId": "ASB-2023-MAIN-4-12",
+          "question": "Аз съм българче, 4. клас, №12, с. 2",
+          "key": "Аз съм българче, 4. клас, №12, с. 5"
+        },
+        {
+          "position": "13",
+          "status": "published",
+          "problemId": "ASB-2023-MAIN-4-13",
+          "question": "Аз съм българче, 4. клас, №13, с. 3",
+          "key": "Аз съм българче, 4. клас, №13, с. 5"
+        },
+        {
+          "position": "14",
+          "status": "published",
+          "problemId": "ASB-2023-MAIN-4-14",
+          "question": "Аз съм българче, 4. клас, №14, с. 3",
+          "key": "Аз съм българче, 4. клас, №14, с. 5"
+        },
+        {
+          "position": "15",
+          "status": "published",
+          "problemId": "ASB-2023-MAIN-4-15",
+          "question": "Аз съм българче, 4. клас, №15, с. 3",
+          "key": "Аз съм българче, 4. клас, №15, с. 5"
+        },
+        {
+          "position": "16",
+          "status": "published",
+          "problemId": "ASB-2023-MAIN-4-16",
+          "question": "Аз съм българче, 4. клас, №16, с. 3",
+          "key": "Аз съм българче, 4. клас, №16, с. 5"
+        },
+        {
+          "position": "17",
+          "status": "published",
+          "problemId": "ASB-2023-MAIN-4-17",
+          "question": "Аз съм българче, 4. клас, №17, с. 3",
+          "key": "Аз съм българче, 4. клас, №17, с. 5"
+        },
+        {
+          "position": "18",
+          "status": "published",
+          "problemId": "ASB-2023-MAIN-4-18",
+          "question": "Аз съм българче, 4. клас, №18, с. 3",
+          "key": "Аз съм българче, 4. клас, №18, с. 5"
+        },
+        {
+          "position": "19",
+          "status": "published",
+          "problemId": "ASB-2023-MAIN-4-19",
+          "question": "Аз съм българче, 4. клас, №19, с. 3",
+          "key": "Аз съм българче, 4. клас, №19, с. 5"
+        },
+        {
+          "position": "20",
+          "status": "published",
+          "problemId": "ASB-2023-MAIN-4-20",
+          "question": "Аз съм българче, 4. клас, №20, с. 3",
+          "key": "Аз съм българче, 4. клас, №20, с. 5"
+        },
+        {
+          "position": "21",
+          "status": "published",
+          "problemId": "ASB-2023-MAIN-4-21",
+          "question": "Аз съм българче, 4. клас, №21, с. 4",
+          "key": "Аз съм българче, 4. клас, №21, с. 6"
+        }
+      ],
+      "title": "Състезание по български език и литература „Аз съм българче“ – 4. клас",
+      "credit": "СМБ – секция Плевен",
+      "documentIds": [
+        "e493c84b7bf40b10cac4607d6a540a748c5402a3b01eae035dee3559fdb951fd"
+      ],
+      "urls": [
+        "https://smb-pleven.com/wp-content/uploads/2024/09/Az_sam_balgarche_4_klas_2023.pdf"
+      ],
+      "date": "2023-03-12",
+      "dateLabel": "12.03.2023 г.",
+      "note": "The time limit is 90 minutes. The key on page 5 prints 28 points for tasks 1–14 and 12 for tasks 15–20. The eight criteria on page 6 add 25 points, for a printed total of 65. The paper does not credit the text about Иван Асен II or the illustration."
     }
   ]
 }

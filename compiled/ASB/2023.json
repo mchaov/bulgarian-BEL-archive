@@ -26,6 +26,33 @@
       "images": [
         "asb-2023-g3-instruction.png"
       ]
+    },
+    {
+      "id": "ASB-2023-MAIN-4-instructions",
+      "pages": [
+        1
+      ],
+      "text": "Прочети внимателно задачите от № 1 до № 10 и огради буквата на верния отговор.",
+      "documentId": "e493c84b7bf40b10cac4607d6a540a748c5402a3b01eae035dee3559fdb951fd"
+    },
+    {
+      "id": "ASB-2023-MAIN-4-tsar",
+      "pages": [
+        2
+      ],
+      "text": "Прочети внимателно текста и отговори на задачите към него.\n\nЦар Иван Асен II\n\nЦар Иван Асен II бил най-големият син на цар Асен. След убийството на цар Калоян заговорниците искали да премахнат и законния престолонаследник. Иван Асен бил още дете и верни хора го отвели извън България – в далечно руско княжество.\n\nСлед десет години той се завърнал в родината си начело на малка наемна дружина. Българите възторжено посрещнали сина на великия Асен. Скоро младият мъж влязъл в Търново и бил провъзгласен за цар. С умели дипломатически ходове успял да върне обширни територии към българското царство. Същият успех постигнал и на бойното поле. При Клокотница разгромил нахлулата византийска армия. След тази победа България станала най-голяма държава на Балканския полуостров. Подобно на Симеон и Иван Асен II започнал да се нарича „цар на българи и гърци“.\n\nПо време на неговото управление Второто българско царство достигнало най-голямото си териториално разширение. България граничела с три морета - Черно, Бяло и Адриатическо. Това довело до голям разцвет на търговията.",
+      "documentId": "e493c84b7bf40b10cac4607d6a540a748c5402a3b01eae035dee3559fdb951fd",
+      "images": [
+        "asb-2023-main-4-tsar.png"
+      ]
+    },
+    {
+      "id": "ASB-2023-MAIN-4-form",
+      "pages": [
+        3
+      ],
+      "text": "В бланката за отговори запиши на съответното място отговора си на задачи от № 15 до № 20 към текста.",
+      "documentId": "e493c84b7bf40b10cac4607d6a540a748c5402a3b01eae035dee3559fdb951fd"
     }
   ],
   "problems": [
@@ -495,6 +522,428 @@
       "responseType": "correction",
       "images": [
         "asb-2023-g3-q23.png"
+      ]
+    },
+    {
+      "id": "ASB-2023-MAIN-4-02",
+      "title": "Правопис на три думи и изрази",
+      "statement": "На кой ред всички думи са написани вярно?",
+      "skills": [
+        "spelling"
+      ],
+      "responseType": "choice",
+      "materialIds": [
+        "ASB-2023-MAIN-4-instructions"
+      ],
+      "choices": [
+        {
+          "label": "А",
+          "text": "пъдпъдък, кренвирш, не знам"
+        },
+        {
+          "label": "Б",
+          "text": "отвертка, лъвина, сякаж"
+        },
+        {
+          "label": "В",
+          "text": "безогледен, тирбошон, самосвал"
+        }
+      ]
+    },
+    {
+      "id": "ASB-2023-MAIN-4-03",
+      "title": "Правопис на прилагателните имена",
+      "statement": "На кой ред всички прилагателни имена са написани правилно?",
+      "skills": [
+        "spelling",
+        "morphology"
+      ],
+      "responseType": "choice",
+      "materialIds": [
+        "ASB-2023-MAIN-4-instructions"
+      ],
+      "choices": [
+        {
+          "label": "А",
+          "text": "тънкостена, конни, есени"
+        },
+        {
+          "label": "Б",
+          "text": "рожденна, искрени, всеотдайна"
+        },
+        {
+          "label": "В",
+          "text": "особено, свещено, бетонно"
+        }
+      ]
+    },
+    {
+      "id": "ASB-2023-MAIN-4-04",
+      "title": "Думи с мек съгласен",
+      "statement": "На кой ред всички думи съдържат мек съгласен?",
+      "skills": [
+        "phonetics"
+      ],
+      "responseType": "choice",
+      "materialIds": [
+        "ASB-2023-MAIN-4-instructions"
+      ],
+      "choices": [
+        {
+          "label": "А",
+          "text": "ябълка, бозайник, тъмнина"
+        },
+        {
+          "label": "Б",
+          "text": "вяра, майка, сервитьор"
+        },
+        {
+          "label": "В",
+          "text": "кънкьор, водолаз, броня"
+        }
+      ]
+    },
+    {
+      "id": "ASB-2023-MAIN-4-05",
+      "title": "Синоним на „няма“ в изречението за статуята",
+      "statement": "Коя дума е синоним на думата *няма* в изречението:\n\n*„Но статуята стояла няма.“*",
+      "skills": [
+        "vocabulary"
+      ],
+      "responseType": "choice",
+      "materialIds": [
+        "ASB-2023-MAIN-4-instructions"
+      ],
+      "choices": [
+        {
+          "label": "А",
+          "text": "безмълвна"
+        },
+        {
+          "label": "Б",
+          "text": "приказна"
+        },
+        {
+          "label": "В",
+          "text": "горда"
+        }
+      ]
+    },
+    {
+      "id": "ASB-2023-MAIN-4-06",
+      "title": "Многозначни думи",
+      "statement": "На кой ред всички думи са многозначни?",
+      "skills": [
+        "vocabulary"
+      ],
+      "responseType": "choice",
+      "materialIds": [
+        "ASB-2023-MAIN-4-instructions"
+      ],
+      "choices": [
+        {
+          "label": "А",
+          "text": "ток, маса, дете"
+        },
+        {
+          "label": "Б",
+          "text": "пръст, нос, син"
+        },
+        {
+          "label": "В",
+          "text": "коса, кокошка, мравка"
+        }
+      ]
+    },
+    {
+      "id": "ASB-2023-MAIN-4-08",
+      "title": "Главни части на изречението за Стоян",
+      "statement": "Кои са главните части в изречението:\n\n*През последните няколко години от живота си, Стоян се чувстваше много щастлив.* ?",
+      "skills": [
+        "syntax"
+      ],
+      "responseType": "choice",
+      "materialIds": [
+        "ASB-2023-MAIN-4-instructions"
+      ],
+      "choices": [
+        {
+          "label": "А",
+          "text": "подлог – години; сказуемо - са"
+        },
+        {
+          "label": "Б",
+          "text": "подлог – Стоян; сказуемо- се чувстваше"
+        },
+        {
+          "label": "В",
+          "text": "подлог – живота; сказуемо - са"
+        }
+      ]
+    },
+    {
+      "id": "ASB-2023-MAIN-4-09",
+      "title": "Правопис на сложните думи",
+      "statement": "На кой ред всички сложни думи са написани правилно ?",
+      "skills": [
+        "spelling"
+      ],
+      "responseType": "choice",
+      "materialIds": [
+        "ASB-2023-MAIN-4-instructions"
+      ],
+      "choices": [
+        {
+          "label": "А",
+          "text": "синьо – зелен, жълтокафяв, помощникучител"
+        },
+        {
+          "label": "Б",
+          "text": "бледорозов, помощник-директор, тъмно-червен"
+        },
+        {
+          "label": "В",
+          "text": "Асеновград, черно-бял, десетгодишен"
+        }
+      ]
+    },
+    {
+      "id": "ASB-2023-MAIN-4-10",
+      "title": "Вид на изречението за владетеля",
+      "statement": "Какво по вид е изречението:\n\n*Този велик владетел бил най-големият син на цар Асен.* ?",
+      "skills": [
+        "syntax"
+      ],
+      "responseType": "choice",
+      "materialIds": [
+        "ASB-2023-MAIN-4-instructions"
+      ],
+      "choices": [
+        {
+          "label": "А",
+          "text": "просто – с подлог и сказуемо"
+        },
+        {
+          "label": "Б",
+          "text": "сложно – с подлог и две сказуеми"
+        },
+        {
+          "label": "В",
+          "text": "просто – без подлог"
+        }
+      ]
+    },
+    {
+      "id": "ASB-2023-MAIN-4-11",
+      "title": "Произходът на Иван Асен II",
+      "statement": "Кое е вярно според текста ?",
+      "skills": [
+        "reading"
+      ],
+      "responseType": "choice",
+      "materialIds": [
+        "ASB-2023-MAIN-4-tsar"
+      ],
+      "choices": [
+        {
+          "label": "А",
+          "text": "Иван Асен бил син на цар Асен II."
+        },
+        {
+          "label": "Б",
+          "text": "Иван Асен бил най-малкият син на цар Калоян."
+        },
+        {
+          "label": "В",
+          "text": "Иван Асен бил най-големият син на цар Асен."
+        }
+      ]
+    },
+    {
+      "id": "ASB-2023-MAIN-4-12",
+      "title": "Владетелите в текста",
+      "statement": "Кои български владетели са споменати в текста?",
+      "skills": [
+        "reading"
+      ],
+      "responseType": "choice",
+      "materialIds": [
+        "ASB-2023-MAIN-4-tsar"
+      ],
+      "choices": [
+        {
+          "label": "А",
+          "text": "цар Иван Асен II, цар Калоян, цар Александър, цар Симеон"
+        },
+        {
+          "label": "Б",
+          "text": "цар Иван Асен II, цар Асен, цар Симеон"
+        },
+        {
+          "label": "В",
+          "text": "цар Иван Асен II, цар Асен, цар Калоян, цар Симеон"
+        }
+      ]
+    },
+    {
+      "id": "ASB-2023-MAIN-4-13",
+      "title": "Назоваване на Иван Асен II в текста",
+      "statement": "Как е наречен Иван Асен II в текста?",
+      "skills": [
+        "reading"
+      ],
+      "responseType": "choice",
+      "materialIds": [
+        "ASB-2023-MAIN-4-tsar"
+      ],
+      "choices": [
+        {
+          "label": "А",
+          "text": "цар на българи и гърци"
+        },
+        {
+          "label": "Б",
+          "text": "законен престолонаследник"
+        },
+        {
+          "label": "В",
+          "text": "цар на българи"
+        }
+      ]
+    },
+    {
+      "id": "ASB-2023-MAIN-4-14",
+      "title": "Моретата при управлението на Иван Асен II",
+      "statement": "До кои морета Иван Асен II разширява българските граници?",
+      "skills": [
+        "reading"
+      ],
+      "responseType": "choice",
+      "materialIds": [
+        "ASB-2023-MAIN-4-tsar"
+      ],
+      "choices": [
+        {
+          "label": "А",
+          "text": "Черно, Бяло, Адриатическо"
+        },
+        {
+          "label": "Б",
+          "text": "Черно, Бяло, Каспийско"
+        },
+        {
+          "label": "В",
+          "text": "Черно, Бяло, Атлантическо"
+        }
+      ]
+    },
+    {
+      "id": "ASB-2023-MAIN-4-15",
+      "title": "Завръщането на Иван Асен II",
+      "statement": "Как народът ни посреща завръщането на младият Иван Асен II от изгнаничеството ?",
+      "skills": [
+        "reading"
+      ],
+      "responseType": "short",
+      "materialIds": [
+        "ASB-2023-MAIN-4-tsar",
+        "ASB-2023-MAIN-4-form"
+      ],
+      "images": [
+        "asb-2023-main-4-open.png"
+      ]
+    },
+    {
+      "id": "ASB-2023-MAIN-4-16",
+      "title": "Връщането на териториите",
+      "statement": "По какъв начин Иван Асен II връща големи територии към царството ни ?",
+      "skills": [
+        "reading"
+      ],
+      "responseType": "short",
+      "materialIds": [
+        "ASB-2023-MAIN-4-tsar",
+        "ASB-2023-MAIN-4-form"
+      ],
+      "images": [
+        "asb-2023-main-4-open.png"
+      ]
+    },
+    {
+      "id": "ASB-2023-MAIN-4-17",
+      "title": "Място на победата над византийската армия",
+      "statement": "Къде владетелят побеждава византийската армия ?",
+      "skills": [
+        "reading"
+      ],
+      "responseType": "short",
+      "materialIds": [
+        "ASB-2023-MAIN-4-tsar",
+        "ASB-2023-MAIN-4-form"
+      ],
+      "images": [
+        "asb-2023-main-4-open.png"
+      ]
+    },
+    {
+      "id": "ASB-2023-MAIN-4-18",
+      "title": "Царството на Иван Асен II",
+      "statement": "Владетел от кое българско царство е Иван Асен II ?",
+      "skills": [
+        "reading"
+      ],
+      "responseType": "short",
+      "materialIds": [
+        "ASB-2023-MAIN-4-tsar",
+        "ASB-2023-MAIN-4-form"
+      ],
+      "images": [
+        "asb-2023-main-4-open.png"
+      ]
+    },
+    {
+      "id": "ASB-2023-MAIN-4-19",
+      "title": "Титла на владетеля",
+      "statement": "Как нарича себе си Иван Асен II ?",
+      "skills": [
+        "reading"
+      ],
+      "responseType": "short",
+      "materialIds": [
+        "ASB-2023-MAIN-4-tsar",
+        "ASB-2023-MAIN-4-form"
+      ],
+      "images": [
+        "asb-2023-main-4-open.png"
+      ]
+    },
+    {
+      "id": "ASB-2023-MAIN-4-20",
+      "title": "Значение на думата „разгромил“",
+      "statement": "Какво според теб е значението на думата *разгромил* в текста?",
+      "skills": [
+        "reading",
+        "vocabulary"
+      ],
+      "responseType": "short",
+      "materialIds": [
+        "ASB-2023-MAIN-4-tsar",
+        "ASB-2023-MAIN-4-form"
+      ],
+      "images": [
+        "asb-2023-main-4-open.png"
+      ]
+    },
+    {
+      "id": "ASB-2023-MAIN-4-21",
+      "title": "Съчинение по картинка за деца и коте",
+      "statement": "Прочети внимателно следващата задача и състави текст от няколко изречения.\n\nСъстави кратък текст по картинката, като си помагаш с опорните думи и с въпросите. Озаглави текста.\n\nОпорни думи:\nдеца\nкоте\nлекар\nмедицинска сестра\nсироп, слушалки\n\nВъпроси:\n• Къде се развива действието ?\n• Какво се случва ?\n• Как се чувстват героите ?\n• Как според теб завършва случката ?",
+      "skills": [
+        "writing"
+      ],
+      "responseType": "extended",
+      "images": [
+        "asb-2023-main-4-kitten.png"
       ]
     }
   ],
@@ -1650,6 +2099,886 @@
           }
         ],
         "conflict": "The prompt prints „капини“. The key prints „капина – къпина -05т.“ in the singular with an unclear point value. Its ten groups cover twelve errors, with two groups marked as one each. The overall criterion gives half a point per corrected error."
+      }
+    },
+    {
+      "problemId": "ASB-2024-3-22",
+      "paperId": "ASB-2023-MAIN-4",
+      "position": "1",
+      "number": "1",
+      "primary": false,
+      "citations": [
+        {
+          "url": "https://smb-pleven.com/wp-content/uploads/2024/09/Az_sam_balgarche_4_klas_2023.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "pages": [
+            1
+          ],
+          "label": "Аз съм българче, 4. клас, №1, с. 1",
+          "documentId": "e493c84b7bf40b10cac4607d6a540a748c5402a3b01eae035dee3559fdb951fd"
+        },
+        {
+          "url": "https://smb-pleven.com/wp-content/uploads/2024/09/Az_sam_balgarche_4_klas_2023.pdf#page=5",
+          "roles": [
+            "key"
+          ],
+          "pages": [
+            5
+          ],
+          "label": "Аз съм българче, 4. клас, №1, с. 5",
+          "documentId": "e493c84b7bf40b10cac4607d6a540a748c5402a3b01eae035dee3559fdb951fd"
+        }
+      ],
+      "assessment": {
+        "basis": "official-key",
+        "mode": "direct",
+        "answer": "Б",
+        "correctChoice": "Б",
+        "maxPoints": 2
+      },
+      "presentation": {
+        "statement": "На кой ред всички думи са написани вярно?",
+        "responseType": "choice",
+        "materialIds": [
+          "ASB-2023-MAIN-4-instructions"
+        ],
+        "choices": [
+          {
+            "label": "А",
+            "text": "фастък, бубулечка, възтание"
+          },
+          {
+            "label": "Б",
+            "text": "фъстък, буболечка, въстание"
+          },
+          {
+            "label": "В",
+            "text": "фастък, буболечка, възстание"
+          }
+        ]
+      }
+    },
+    {
+      "problemId": "ASB-2023-MAIN-4-02",
+      "paperId": "ASB-2023-MAIN-4",
+      "position": "2",
+      "number": "2",
+      "primary": true,
+      "citations": [
+        {
+          "url": "https://smb-pleven.com/wp-content/uploads/2024/09/Az_sam_balgarche_4_klas_2023.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "pages": [
+            1
+          ],
+          "label": "Аз съм българче, 4. клас, №2, с. 1",
+          "documentId": "e493c84b7bf40b10cac4607d6a540a748c5402a3b01eae035dee3559fdb951fd"
+        },
+        {
+          "url": "https://smb-pleven.com/wp-content/uploads/2024/09/Az_sam_balgarche_4_klas_2023.pdf#page=5",
+          "roles": [
+            "key"
+          ],
+          "pages": [
+            5
+          ],
+          "label": "Аз съм българче, 4. клас, №2, с. 5",
+          "documentId": "e493c84b7bf40b10cac4607d6a540a748c5402a3b01eae035dee3559fdb951fd"
+        }
+      ],
+      "assessment": {
+        "basis": "official-key",
+        "mode": "direct",
+        "answer": "А",
+        "correctChoice": "А",
+        "maxPoints": 2
+      }
+    },
+    {
+      "problemId": "ASB-2023-MAIN-4-03",
+      "paperId": "ASB-2023-MAIN-4",
+      "position": "3",
+      "number": "3",
+      "primary": true,
+      "citations": [
+        {
+          "url": "https://smb-pleven.com/wp-content/uploads/2024/09/Az_sam_balgarche_4_klas_2023.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "pages": [
+            1
+          ],
+          "label": "Аз съм българче, 4. клас, №3, с. 1",
+          "documentId": "e493c84b7bf40b10cac4607d6a540a748c5402a3b01eae035dee3559fdb951fd"
+        },
+        {
+          "url": "https://smb-pleven.com/wp-content/uploads/2024/09/Az_sam_balgarche_4_klas_2023.pdf#page=5",
+          "roles": [
+            "key"
+          ],
+          "pages": [
+            5
+          ],
+          "label": "Аз съм българче, 4. клас, №3, с. 5",
+          "documentId": "e493c84b7bf40b10cac4607d6a540a748c5402a3b01eae035dee3559fdb951fd"
+        }
+      ],
+      "assessment": {
+        "basis": "official-key",
+        "mode": "direct",
+        "answer": "В",
+        "correctChoice": "В",
+        "maxPoints": 2
+      }
+    },
+    {
+      "problemId": "ASB-2023-MAIN-4-04",
+      "paperId": "ASB-2023-MAIN-4",
+      "position": "4",
+      "number": "4",
+      "primary": true,
+      "citations": [
+        {
+          "url": "https://smb-pleven.com/wp-content/uploads/2024/09/Az_sam_balgarche_4_klas_2023.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "pages": [
+            1
+          ],
+          "label": "Аз съм българче, 4. клас, №4, с. 1",
+          "documentId": "e493c84b7bf40b10cac4607d6a540a748c5402a3b01eae035dee3559fdb951fd"
+        },
+        {
+          "url": "https://smb-pleven.com/wp-content/uploads/2024/09/Az_sam_balgarche_4_klas_2023.pdf#page=5",
+          "roles": [
+            "key"
+          ],
+          "pages": [
+            5
+          ],
+          "label": "Аз съм българче, 4. клас, №4, с. 5",
+          "documentId": "e493c84b7bf40b10cac4607d6a540a748c5402a3b01eae035dee3559fdb951fd"
+        }
+      ],
+      "assessment": {
+        "basis": "official-key",
+        "mode": "direct",
+        "answer": "Б",
+        "correctChoice": "Б",
+        "maxPoints": 2
+      }
+    },
+    {
+      "problemId": "ASB-2023-MAIN-4-05",
+      "paperId": "ASB-2023-MAIN-4",
+      "position": "5",
+      "number": "5",
+      "primary": true,
+      "citations": [
+        {
+          "url": "https://smb-pleven.com/wp-content/uploads/2024/09/Az_sam_balgarche_4_klas_2023.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "pages": [
+            1
+          ],
+          "label": "Аз съм българче, 4. клас, №5, с. 1",
+          "documentId": "e493c84b7bf40b10cac4607d6a540a748c5402a3b01eae035dee3559fdb951fd"
+        },
+        {
+          "url": "https://smb-pleven.com/wp-content/uploads/2024/09/Az_sam_balgarche_4_klas_2023.pdf#page=5",
+          "roles": [
+            "key"
+          ],
+          "pages": [
+            5
+          ],
+          "label": "Аз съм българче, 4. клас, №5, с. 5",
+          "documentId": "e493c84b7bf40b10cac4607d6a540a748c5402a3b01eae035dee3559fdb951fd"
+        }
+      ],
+      "assessment": {
+        "basis": "official-key",
+        "mode": "direct",
+        "answer": "А",
+        "correctChoice": "А",
+        "maxPoints": 2
+      }
+    },
+    {
+      "problemId": "ASB-2023-MAIN-4-06",
+      "paperId": "ASB-2023-MAIN-4",
+      "position": "6",
+      "number": "6",
+      "primary": true,
+      "citations": [
+        {
+          "url": "https://smb-pleven.com/wp-content/uploads/2024/09/Az_sam_balgarche_4_klas_2023.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "pages": [
+            1
+          ],
+          "label": "Аз съм българче, 4. клас, №6, с. 1",
+          "documentId": "e493c84b7bf40b10cac4607d6a540a748c5402a3b01eae035dee3559fdb951fd"
+        },
+        {
+          "url": "https://smb-pleven.com/wp-content/uploads/2024/09/Az_sam_balgarche_4_klas_2023.pdf#page=5",
+          "roles": [
+            "key"
+          ],
+          "pages": [
+            5
+          ],
+          "label": "Аз съм българче, 4. клас, №6, с. 5",
+          "documentId": "e493c84b7bf40b10cac4607d6a540a748c5402a3b01eae035dee3559fdb951fd"
+        }
+      ],
+      "assessment": {
+        "basis": "official-key",
+        "mode": "direct",
+        "answer": "Б",
+        "correctChoice": "Б",
+        "maxPoints": 2
+      }
+    },
+    {
+      "problemId": "ASB-2024-3-21",
+      "paperId": "ASB-2023-MAIN-4",
+      "position": "7",
+      "number": "7",
+      "primary": false,
+      "citations": [
+        {
+          "url": "https://smb-pleven.com/wp-content/uploads/2024/09/Az_sam_balgarche_4_klas_2023.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "pages": [
+            1
+          ],
+          "label": "Аз съм българче, 4. клас, №7, с. 1",
+          "documentId": "e493c84b7bf40b10cac4607d6a540a748c5402a3b01eae035dee3559fdb951fd"
+        },
+        {
+          "url": "https://smb-pleven.com/wp-content/uploads/2024/09/Az_sam_balgarche_4_klas_2023.pdf#page=5",
+          "roles": [
+            "key"
+          ],
+          "pages": [
+            5
+          ],
+          "label": "Аз съм българче, 4. клас, №7, с. 5",
+          "documentId": "e493c84b7bf40b10cac4607d6a540a748c5402a3b01eae035dee3559fdb951fd"
+        }
+      ],
+      "assessment": {
+        "basis": "official-key",
+        "mode": "direct",
+        "answer": "В",
+        "correctChoice": "В",
+        "maxPoints": 2
+      },
+      "presentation": {
+        "statement": "Кой е коренът в думите: *ожулен, ожулих, жулене* ?",
+        "responseType": "choice",
+        "materialIds": [
+          "ASB-2023-MAIN-4-instructions"
+        ],
+        "choices": [
+          {
+            "label": "А",
+            "text": "ожул"
+          },
+          {
+            "label": "Б",
+            "text": "жулен"
+          },
+          {
+            "label": "В",
+            "text": "жул"
+          }
+        ]
+      }
+    },
+    {
+      "problemId": "ASB-2023-MAIN-4-08",
+      "paperId": "ASB-2023-MAIN-4",
+      "position": "8",
+      "number": "8",
+      "primary": true,
+      "citations": [
+        {
+          "url": "https://smb-pleven.com/wp-content/uploads/2024/09/Az_sam_balgarche_4_klas_2023.pdf#page=1",
+          "roles": [
+            "question"
+          ],
+          "pages": [
+            1
+          ],
+          "label": "Аз съм българче, 4. клас, №8, с. 1",
+          "documentId": "e493c84b7bf40b10cac4607d6a540a748c5402a3b01eae035dee3559fdb951fd"
+        },
+        {
+          "url": "https://smb-pleven.com/wp-content/uploads/2024/09/Az_sam_balgarche_4_klas_2023.pdf#page=5",
+          "roles": [
+            "key"
+          ],
+          "pages": [
+            5
+          ],
+          "label": "Аз съм българче, 4. клас, №8, с. 5",
+          "documentId": "e493c84b7bf40b10cac4607d6a540a748c5402a3b01eae035dee3559fdb951fd"
+        }
+      ],
+      "assessment": {
+        "basis": "official-key",
+        "mode": "direct",
+        "answer": "Б",
+        "correctChoice": "Б",
+        "maxPoints": 2
+      }
+    },
+    {
+      "problemId": "ASB-2023-MAIN-4-09",
+      "paperId": "ASB-2023-MAIN-4",
+      "position": "9",
+      "number": "9",
+      "primary": true,
+      "citations": [
+        {
+          "url": "https://smb-pleven.com/wp-content/uploads/2024/09/Az_sam_balgarche_4_klas_2023.pdf#page=2",
+          "roles": [
+            "question"
+          ],
+          "pages": [
+            2
+          ],
+          "label": "Аз съм българче, 4. клас, №9, с. 2",
+          "documentId": "e493c84b7bf40b10cac4607d6a540a748c5402a3b01eae035dee3559fdb951fd"
+        },
+        {
+          "url": "https://smb-pleven.com/wp-content/uploads/2024/09/Az_sam_balgarche_4_klas_2023.pdf#page=5",
+          "roles": [
+            "key"
+          ],
+          "pages": [
+            5
+          ],
+          "label": "Аз съм българче, 4. клас, №9, с. 5",
+          "documentId": "e493c84b7bf40b10cac4607d6a540a748c5402a3b01eae035dee3559fdb951fd"
+        }
+      ],
+      "assessment": {
+        "basis": "official-key",
+        "mode": "direct",
+        "answer": "В",
+        "correctChoice": "В",
+        "maxPoints": 2
+      }
+    },
+    {
+      "problemId": "ASB-2023-MAIN-4-10",
+      "paperId": "ASB-2023-MAIN-4",
+      "position": "10",
+      "number": "10",
+      "primary": true,
+      "citations": [
+        {
+          "url": "https://smb-pleven.com/wp-content/uploads/2024/09/Az_sam_balgarche_4_klas_2023.pdf#page=2",
+          "roles": [
+            "question"
+          ],
+          "pages": [
+            2
+          ],
+          "label": "Аз съм българче, 4. клас, №10, с. 2",
+          "documentId": "e493c84b7bf40b10cac4607d6a540a748c5402a3b01eae035dee3559fdb951fd"
+        },
+        {
+          "url": "https://smb-pleven.com/wp-content/uploads/2024/09/Az_sam_balgarche_4_klas_2023.pdf#page=5",
+          "roles": [
+            "key"
+          ],
+          "pages": [
+            5
+          ],
+          "label": "Аз съм българче, 4. клас, №10, с. 5",
+          "documentId": "e493c84b7bf40b10cac4607d6a540a748c5402a3b01eae035dee3559fdb951fd"
+        }
+      ],
+      "assessment": {
+        "basis": "official-key",
+        "mode": "direct",
+        "answer": "А",
+        "correctChoice": "А",
+        "maxPoints": 2
+      }
+    },
+    {
+      "problemId": "ASB-2023-MAIN-4-11",
+      "paperId": "ASB-2023-MAIN-4",
+      "position": "11",
+      "number": "11",
+      "primary": true,
+      "citations": [
+        {
+          "url": "https://smb-pleven.com/wp-content/uploads/2024/09/Az_sam_balgarche_4_klas_2023.pdf#page=2",
+          "roles": [
+            "question"
+          ],
+          "pages": [
+            2
+          ],
+          "label": "Аз съм българче, 4. клас, №11, с. 2",
+          "documentId": "e493c84b7bf40b10cac4607d6a540a748c5402a3b01eae035dee3559fdb951fd"
+        },
+        {
+          "url": "https://smb-pleven.com/wp-content/uploads/2024/09/Az_sam_balgarche_4_klas_2023.pdf#page=5",
+          "roles": [
+            "key"
+          ],
+          "pages": [
+            5
+          ],
+          "label": "Аз съм българче, 4. клас, №11, с. 5",
+          "documentId": "e493c84b7bf40b10cac4607d6a540a748c5402a3b01eae035dee3559fdb951fd"
+        }
+      ],
+      "assessment": {
+        "basis": "official-key",
+        "mode": "direct",
+        "answer": "В",
+        "correctChoice": "В",
+        "maxPoints": 2
+      }
+    },
+    {
+      "problemId": "ASB-2023-MAIN-4-12",
+      "paperId": "ASB-2023-MAIN-4",
+      "position": "12",
+      "number": "12",
+      "primary": true,
+      "citations": [
+        {
+          "url": "https://smb-pleven.com/wp-content/uploads/2024/09/Az_sam_balgarche_4_klas_2023.pdf#page=2",
+          "roles": [
+            "question"
+          ],
+          "pages": [
+            2
+          ],
+          "label": "Аз съм българче, 4. клас, №12, с. 2",
+          "documentId": "e493c84b7bf40b10cac4607d6a540a748c5402a3b01eae035dee3559fdb951fd"
+        },
+        {
+          "url": "https://smb-pleven.com/wp-content/uploads/2024/09/Az_sam_balgarche_4_klas_2023.pdf#page=5",
+          "roles": [
+            "key"
+          ],
+          "pages": [
+            5
+          ],
+          "label": "Аз съм българче, 4. клас, №12, с. 5",
+          "documentId": "e493c84b7bf40b10cac4607d6a540a748c5402a3b01eae035dee3559fdb951fd"
+        }
+      ],
+      "assessment": {
+        "basis": "official-key",
+        "mode": "direct",
+        "answer": "В",
+        "correctChoice": "В",
+        "maxPoints": 2
+      }
+    },
+    {
+      "problemId": "ASB-2023-MAIN-4-13",
+      "paperId": "ASB-2023-MAIN-4",
+      "position": "13",
+      "number": "13",
+      "primary": true,
+      "citations": [
+        {
+          "url": "https://smb-pleven.com/wp-content/uploads/2024/09/Az_sam_balgarche_4_klas_2023.pdf#page=3",
+          "roles": [
+            "question"
+          ],
+          "pages": [
+            3
+          ],
+          "label": "Аз съм българче, 4. клас, №13, с. 3",
+          "documentId": "e493c84b7bf40b10cac4607d6a540a748c5402a3b01eae035dee3559fdb951fd"
+        },
+        {
+          "url": "https://smb-pleven.com/wp-content/uploads/2024/09/Az_sam_balgarche_4_klas_2023.pdf#page=5",
+          "roles": [
+            "key"
+          ],
+          "pages": [
+            5
+          ],
+          "label": "Аз съм българче, 4. клас, №13, с. 5",
+          "documentId": "e493c84b7bf40b10cac4607d6a540a748c5402a3b01eae035dee3559fdb951fd"
+        }
+      ],
+      "assessment": {
+        "basis": "official-key",
+        "mode": "direct",
+        "answer": "Б",
+        "correctChoice": "Б",
+        "maxPoints": 2
+      }
+    },
+    {
+      "problemId": "ASB-2023-MAIN-4-14",
+      "paperId": "ASB-2023-MAIN-4",
+      "position": "14",
+      "number": "14",
+      "primary": true,
+      "citations": [
+        {
+          "url": "https://smb-pleven.com/wp-content/uploads/2024/09/Az_sam_balgarche_4_klas_2023.pdf#page=3",
+          "roles": [
+            "question"
+          ],
+          "pages": [
+            3
+          ],
+          "label": "Аз съм българче, 4. клас, №14, с. 3",
+          "documentId": "e493c84b7bf40b10cac4607d6a540a748c5402a3b01eae035dee3559fdb951fd"
+        },
+        {
+          "url": "https://smb-pleven.com/wp-content/uploads/2024/09/Az_sam_balgarche_4_klas_2023.pdf#page=5",
+          "roles": [
+            "key"
+          ],
+          "pages": [
+            5
+          ],
+          "label": "Аз съм българче, 4. клас, №14, с. 5",
+          "documentId": "e493c84b7bf40b10cac4607d6a540a748c5402a3b01eae035dee3559fdb951fd"
+        }
+      ],
+      "assessment": {
+        "basis": "official-key",
+        "mode": "direct",
+        "answer": "А",
+        "correctChoice": "А",
+        "maxPoints": 2
+      }
+    },
+    {
+      "problemId": "ASB-2023-MAIN-4-15",
+      "paperId": "ASB-2023-MAIN-4",
+      "position": "15",
+      "number": "15",
+      "primary": true,
+      "citations": [
+        {
+          "url": "https://smb-pleven.com/wp-content/uploads/2024/09/Az_sam_balgarche_4_klas_2023.pdf#page=3",
+          "roles": [
+            "question"
+          ],
+          "pages": [
+            3
+          ],
+          "label": "Аз съм българче, 4. клас, №15, с. 3",
+          "documentId": "e493c84b7bf40b10cac4607d6a540a748c5402a3b01eae035dee3559fdb951fd"
+        },
+        {
+          "url": "https://smb-pleven.com/wp-content/uploads/2024/09/Az_sam_balgarche_4_klas_2023.pdf#page=5",
+          "roles": [
+            "key"
+          ],
+          "pages": [
+            5
+          ],
+          "label": "Аз съм българче, 4. клас, №15, с. 5",
+          "documentId": "e493c84b7bf40b10cac4607d6a540a748c5402a3b01eae035dee3559fdb951fd"
+        }
+      ],
+      "assessment": {
+        "basis": "official-key",
+        "mode": "human-assessment",
+        "answer": "Българите възторжено посрещнали сина на Асен.",
+        "maxPoints": 2
+      }
+    },
+    {
+      "problemId": "ASB-2023-MAIN-4-16",
+      "paperId": "ASB-2023-MAIN-4",
+      "position": "16",
+      "number": "16",
+      "primary": true,
+      "citations": [
+        {
+          "url": "https://smb-pleven.com/wp-content/uploads/2024/09/Az_sam_balgarche_4_klas_2023.pdf#page=3",
+          "roles": [
+            "question"
+          ],
+          "pages": [
+            3
+          ],
+          "label": "Аз съм българче, 4. клас, №16, с. 3",
+          "documentId": "e493c84b7bf40b10cac4607d6a540a748c5402a3b01eae035dee3559fdb951fd"
+        },
+        {
+          "url": "https://smb-pleven.com/wp-content/uploads/2024/09/Az_sam_balgarche_4_klas_2023.pdf#page=5",
+          "roles": [
+            "key"
+          ],
+          "pages": [
+            5
+          ],
+          "label": "Аз съм българче, 4. клас, №16, с. 5",
+          "documentId": "e493c84b7bf40b10cac4607d6a540a748c5402a3b01eae035dee3559fdb951fd"
+        }
+      ],
+      "assessment": {
+        "basis": "official-key",
+        "mode": "human-assessment",
+        "answer": "с умели дипломатически ходове; чрез дипломация",
+        "maxPoints": 2,
+        "alternatives": [
+          "с умели дипломатически ходове",
+          "чрез дипломация"
+        ],
+        "requiredCount": 1
+      }
+    },
+    {
+      "problemId": "ASB-2023-MAIN-4-17",
+      "paperId": "ASB-2023-MAIN-4",
+      "position": "17",
+      "number": "17",
+      "primary": true,
+      "citations": [
+        {
+          "url": "https://smb-pleven.com/wp-content/uploads/2024/09/Az_sam_balgarche_4_klas_2023.pdf#page=3",
+          "roles": [
+            "question"
+          ],
+          "pages": [
+            3
+          ],
+          "label": "Аз съм българче, 4. клас, №17, с. 3",
+          "documentId": "e493c84b7bf40b10cac4607d6a540a748c5402a3b01eae035dee3559fdb951fd"
+        },
+        {
+          "url": "https://smb-pleven.com/wp-content/uploads/2024/09/Az_sam_balgarche_4_klas_2023.pdf#page=5",
+          "roles": [
+            "key"
+          ],
+          "pages": [
+            5
+          ],
+          "label": "Аз съм българче, 4. клас, №17, с. 5",
+          "documentId": "e493c84b7bf40b10cac4607d6a540a748c5402a3b01eae035dee3559fdb951fd"
+        }
+      ],
+      "assessment": {
+        "basis": "official-key",
+        "mode": "direct",
+        "answer": "при Клокотница",
+        "maxPoints": 2
+      }
+    },
+    {
+      "problemId": "ASB-2023-MAIN-4-18",
+      "paperId": "ASB-2023-MAIN-4",
+      "position": "18",
+      "number": "18",
+      "primary": true,
+      "citations": [
+        {
+          "url": "https://smb-pleven.com/wp-content/uploads/2024/09/Az_sam_balgarche_4_klas_2023.pdf#page=3",
+          "roles": [
+            "question"
+          ],
+          "pages": [
+            3
+          ],
+          "label": "Аз съм българче, 4. клас, №18, с. 3",
+          "documentId": "e493c84b7bf40b10cac4607d6a540a748c5402a3b01eae035dee3559fdb951fd"
+        },
+        {
+          "url": "https://smb-pleven.com/wp-content/uploads/2024/09/Az_sam_balgarche_4_klas_2023.pdf#page=5",
+          "roles": [
+            "key"
+          ],
+          "pages": [
+            5
+          ],
+          "label": "Аз съм българче, 4. клас, №18, с. 5",
+          "documentId": "e493c84b7bf40b10cac4607d6a540a748c5402a3b01eae035dee3559fdb951fd"
+        }
+      ],
+      "assessment": {
+        "basis": "official-key",
+        "mode": "direct",
+        "answer": "Второ българско царство",
+        "maxPoints": 2
+      }
+    },
+    {
+      "problemId": "ASB-2023-MAIN-4-19",
+      "paperId": "ASB-2023-MAIN-4",
+      "position": "19",
+      "number": "19",
+      "primary": true,
+      "citations": [
+        {
+          "url": "https://smb-pleven.com/wp-content/uploads/2024/09/Az_sam_balgarche_4_klas_2023.pdf#page=3",
+          "roles": [
+            "question"
+          ],
+          "pages": [
+            3
+          ],
+          "label": "Аз съм българче, 4. клас, №19, с. 3",
+          "documentId": "e493c84b7bf40b10cac4607d6a540a748c5402a3b01eae035dee3559fdb951fd"
+        },
+        {
+          "url": "https://smb-pleven.com/wp-content/uploads/2024/09/Az_sam_balgarche_4_klas_2023.pdf#page=5",
+          "roles": [
+            "key"
+          ],
+          "pages": [
+            5
+          ],
+          "label": "Аз съм българче, 4. клас, №19, с. 5",
+          "documentId": "e493c84b7bf40b10cac4607d6a540a748c5402a3b01eae035dee3559fdb951fd"
+        }
+      ],
+      "assessment": {
+        "basis": "official-key",
+        "mode": "direct",
+        "answer": "цар  на българи и гърци",
+        "maxPoints": 2
+      }
+    },
+    {
+      "problemId": "ASB-2023-MAIN-4-20",
+      "paperId": "ASB-2023-MAIN-4",
+      "position": "20",
+      "number": "20",
+      "primary": true,
+      "citations": [
+        {
+          "url": "https://smb-pleven.com/wp-content/uploads/2024/09/Az_sam_balgarche_4_klas_2023.pdf#page=3",
+          "roles": [
+            "question"
+          ],
+          "pages": [
+            3
+          ],
+          "label": "Аз съм българче, 4. клас, №20, с. 3",
+          "documentId": "e493c84b7bf40b10cac4607d6a540a748c5402a3b01eae035dee3559fdb951fd"
+        },
+        {
+          "url": "https://smb-pleven.com/wp-content/uploads/2024/09/Az_sam_balgarche_4_klas_2023.pdf#page=5",
+          "roles": [
+            "key"
+          ],
+          "pages": [
+            5
+          ],
+          "label": "Аз съм българче, 4. клас, №20, с. 5",
+          "documentId": "e493c84b7bf40b10cac4607d6a540a748c5402a3b01eae035dee3559fdb951fd"
+        }
+      ],
+      "assessment": {
+        "basis": "official-key",
+        "mode": "human-assessment",
+        "answer": "унищожил, победил, надвил",
+        "maxPoints": 2,
+        "alternatives": [
+          "унищожил",
+          "победил",
+          "надвил"
+        ],
+        "requiredCount": 1
+      }
+    },
+    {
+      "problemId": "ASB-2023-MAIN-4-21",
+      "paperId": "ASB-2023-MAIN-4",
+      "position": "21",
+      "number": "21",
+      "primary": true,
+      "citations": [
+        {
+          "url": "https://smb-pleven.com/wp-content/uploads/2024/09/Az_sam_balgarche_4_klas_2023.pdf#page=4",
+          "roles": [
+            "question"
+          ],
+          "pages": [
+            4
+          ],
+          "label": "Аз съм българче, 4. клас, №21, с. 4",
+          "documentId": "e493c84b7bf40b10cac4607d6a540a748c5402a3b01eae035dee3559fdb951fd"
+        },
+        {
+          "url": "https://smb-pleven.com/wp-content/uploads/2024/09/Az_sam_balgarche_4_klas_2023.pdf#page=6",
+          "roles": [
+            "criteria"
+          ],
+          "pages": [
+            6
+          ],
+          "label": "Аз съм българче, 4. клас, №21, с. 6",
+          "documentId": "e493c84b7bf40b10cac4607d6a540a748c5402a3b01eae035dee3559fdb951fd"
+        }
+      ],
+      "assessment": {
+        "basis": "official-criteria",
+        "mode": "human-assessment",
+        "criteria": [
+          {
+            "text": "Съответствие на създадения текст с изобразената случка",
+            "points": 3
+          },
+          {
+            "text": "Наличие на смислови акценти в текста, свързани с опорните думи",
+            "points": 3
+          },
+          {
+            "text": "Създаден текст, който съответства на въпросите към картинката",
+            "points": 3
+          },
+          {
+            "text": "Наличие на смислова връзка между изреченията в създадения текст",
+            "points": 3
+          },
+          {
+            "text": "Пресъздадено настроение на героите",
+            "points": 3
+          },
+          {
+            "text": "Правилно определяне на границите на изреченията – записване на главна буква в началото и на препинателен знак в края",
+            "points": 3
+          },
+          {
+            "text": "Наличие на подходящо заглавие",
+            "points": 3
+          },
+          {
+            "text": "Наличие на творческо и оригинално мислене при предаване края на случката",
+            "points": 4
+          }
+        ],
+        "images": [
+          "asb-2023-main-4-rubric.png"
+        ],
+        "maxPoints": 25
       }
     }
   ]

@@ -8,7 +8,7 @@ The [rules](https://edu.10knigi.org/bel/reglament-bel) describe three rounds for
 | `SECOND` | Writing | The [2025/26 DOCX](https://www.edu.10knigi.org/testove-i-temi-BEL-2025-2026/2-krag/BEL-Temi-2-krag.docx) lists topics. Confirm the date, grade assignments and criteria before assigning paper identities. |
 | `FINAL` | Current curriculum, with the same grade-dependent counts | The [2026 grade 11 paper, page 2](https://www.edu.10knigi.org/testove-i-temi-BEL-2025-2026/final/11-klas-2026.pdf#page=2) asks pupils to match works and genres. Find the final key and compare both columns. |
 
-Use the [organizer’s archive](https://www.edu.10knigi.org/bel/testove-i-temi-bel) to check the school year and round. The survey left the matching key and writing guidance unverified. Confirm the grade 11 numbering from the paper before entering positions. The general question counts alone cannot establish the printed labels.
+Use the [organizer’s archive](https://www.edu.10knigi.org/bel/testove-i-temi-bel) to check the school year and round. The survey left the matching key and writing guidance unverified. The [2026 finals](../../compiled/SN/2026.json) each contain 25 printed tasks in grades 7, 9 and 11. The grade 7 final differs from the general rule of 20. The date ranges cover the calendar year printed on page 3. The exact dates and matching keys remain unverified. In grade 7, task 10 uses the sentence from task 9.
 
 ## Grade 5, first round in 2025
 

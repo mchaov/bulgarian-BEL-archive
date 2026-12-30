@@ -47,13 +47,13 @@
         "date": "2026-12-30",
         "status": "checked",
         "lastSuccess": "2026-12-30",
-        "sha256": "4821cb54d4627520df671f8bc75115bd60d12d440fe3fec0c616dc43300f687e"
+        "sha256": "bf211cbd91fc2347289140756d1c0b58f539f31d10d62e25f00992cb5dbea6ef"
       },
       "https://elinpelin-burgas.com/състезателни-теми-и-отговори-на-обича-2/": {
         "date": "2026-12-30",
         "status": "checked",
         "lastSuccess": "2026-12-30",
-        "sha256": "835b66f024bdd746f4419974b0eeec081148a722e630974040edfc77329e3b24"
+        "sha256": "bb66c57b8eda56a382ef4f2ed7f980e47592aa728616605e47879bb3dec7b7d5"
       }
     },
     "AB": {
@@ -115,19 +115,19 @@
     "ASB": {
       "series": "ASB",
       "url": "https://smb-pleven.com/?page_id=421",
-      "note": "Seek corrections for the conflicts in the published papers, including the repeated row 5 and the 59 versus 65 points in grade 3 for 2023, both editing keys in 2024, grade 3 task 14 in 2025 and grade 4 tasks 12 and 24 in 2026. Review the archived 2023 grade 4 paper and key.",
+      "note": "Seek corrections for the conflicts in the published papers, including the repeated row 5 and the 59 versus 65 points in grade 3 for 2023, both editing keys in 2024, grade 3 task 14 in 2025 and grade 4 tasks 12 and 24 in 2026. Both grades are reviewed for each year from 2023 to 2026.",
       "nextCheck": "2027-01-04"
     },
     "LYUB": {
       "series": "LYUB",
       "url": "https://lyuboslovie2011.wixsite.com/sustezanie/blank-1",
-      "note": "All 12 grades for 10 February 2026 are reviewed. Compare the flagged key entries with any official amendments. Check the editing marks at grade 6 and 9 task 20 and the incomplete answer at grade 12 task 15. Seek writing criteria for grades 5–12. Review the 19 older sets by grade, preserving the different sitting dates in 2021. Recheck the April 2013 pair when readable.",
+      "note": "The 2015–25 grade sections are reviewed. Review 2013–14 next. Check the flagged errors, including the 2021 grade 11 date, grade 6 and 9 editing marks in 2026 and incomplete answers in the keys. Seek official writing criteria where absent. Revisit the April 2013 paper and key when available.",
       "nextCheck": "2027-01-04"
     },
     "OBR": {
       "series": "OBR",
       "url": "https://elinpelin-burgas.com/състезателни-теми-и-отговори-на-обича/",
-      "note": "Review the 2019 papers for grades 2–5 against their archived keys. The grade 6 key is available. Retry the grade 6 paper when public access allows. Seek a correction for grade 1 tasks 8 and 9 and verify key row 9. Check grade 3 writing criteria and the separate grade 5 and 7 retelling rubrics.",
+      "note": "Grades 2–5 are reviewed. Review grades 1 and 7. Obtain the missing grade 6 test before using its key. Check any remaining retelling and writing guidance for grades 3, 5 and 7.",
       "nextCheck": "2027-01-05"
     },
     "OBEL": {
@@ -145,7 +145,7 @@
     "SN": {
       "series": "SN",
       "url": "https://www.edu.10knigi.org/bel/testove-i-temi-bel",
-      "note": "Seek the key and exact date for the 20 grade 5 first-round tasks in autumn 2025 and the 2026 grade 7, 9 and 11 finals. Verify the 25 printed grade 7 tasks against the rules for this edition. Check the second-round writing groups and criteria separately. The viewer could not display 15 Word files in the 2019/20 listing. Inspect them before assigning grades or dates.",
+      "note": "The 2026 grade 7, 9 and 11 finals each print 25 tasks. Check the grade 7 count against the rules for this edition. Seek the dates and keys for the 2026 finals and 2025 grade 5 first round. Verify the second-round writing groups and inspect the 15 outstanding Word links when accessible.",
       "nextCheck": "2027-01-07"
     }
   },
@@ -223,21 +223,6 @@
       "pending": [],
       "positions": [],
       "mirrorAnswerUrl": "https://www.regalia6.com/olimpiads/olimpiads_files/bel/2012/oblasten/otg_7kl_2012bel_oblasten.pdf"
-    },
-    "SN-2026-FINAL-11": {
-      "paperId": "SN-2026-FINAL-11",
-      "series": "SN",
-      "round": "FINAL",
-      "collectionIds": [
-        11
-      ],
-      "period": "2025/26 school year, final round",
-      "url": "https://www.edu.10knigi.org/testove-i-temi-BEL-2025-2026/final/11-klas-2026.pdf",
-      "status": "incomplete",
-      "reason": "The grade 11 PDF identifies the 2026 final. The survey found work-to-genre matching on page 2, with a matching key still unverified.",
-      "next": "Confirm the sitting date and printed task numbers, then locate the grade 11 final answer sheet and compare both columns.",
-      "pending": [],
-      "positions": []
     }
   },
   "closedAliases": {},

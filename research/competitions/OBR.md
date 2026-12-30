@@ -13,7 +13,9 @@ Keep both grade records under `MAIN`. The two grade 1 positions in the register 
 
 ## Additional originals for 2019
 
-The [grade 2 test](../../raw/OBR/2019/grade-2-paper.pdf#page=5) uses a picture and verse in task 16. In [grade 3](../../raw/OBR/2019/grade-3-paper.pdf#page=5), check the separate composition at 21 against the 20 test rows in the [key](../../raw/OBR/2019/grade-3-key.pdf). For [grade 4](../../raw/OBR/2019/grade-4-paper.pdf#page=5), keep the crow’s viewpoint instruction with the story on page 6. The [grade 5 test](../../raw/OBR/2019/grade-5-paper.pdf) and [retelling](../../raw/OBR/2019/grade-5-retelling.pdf) are separate documents.
+The [2019 edition](../../compiled/OBR/2019.json) preserves the school’s separate writing tasks. Grade 2 task 16 carries ten points across six criteria. The grade 3 key names the exact composition topic on page 2 and gives four criteria. Its reference to a foreign language needs clarification. Grade 4 task 21 has the printed viewpoint, supporting words and ten-point rubric. The unnumbered grade 5 retelling uses the separate school document and awaits a rubric.
+
+The [grade 2 test](../../raw/OBR/2019/grade-2-paper.pdf#page=5) uses a picture and verse in task 16. In [grade 3](../../raw/OBR/2019/grade-3-paper.pdf#page=5), composition 21 follows the 20 numbered test entries in the [key](../../raw/OBR/2019/grade-3-key.pdf). For [grade 4](../../raw/OBR/2019/grade-4-paper.pdf#page=5), keep the crow’s viewpoint instruction with the story on page 6. The [grade 5 test](../../raw/OBR/2019/grade-5-paper.pdf) and [retelling](../../raw/OBR/2019/grade-5-retelling.pdf) are separate documents.
 
 The [grade 6 key](../../raw/OBR/2019/grade-6-key.pdf) gives examples at 13, 16 and 25. Public verification blocked the linked test. Wait for the original prompts before creating positions.
 

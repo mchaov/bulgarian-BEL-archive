@@ -3,17 +3,6 @@
   "version": 1,
   "events": [
     {
-      "series": "OBR",
-      "year": 2019,
-      "round": "MAIN",
-      "period": "24 March 2019",
-      "status": "incomplete",
-      "expectedPapers": 7,
-      "note": "Resolve grade 1 tasks 8 and 9 against key rows 7 and 8. Check the grades 5–7 archive for a separate retelling guide.",
-      "url": "https://elinpelin-burgas.com/състезателни-теми-и-отговори-на-обича/",
-      "nextCheck": "2027-01-05"
-    },
-    {
       "series": "OBEL",
       "year": 2012,
       "round": "REG",
@@ -23,17 +12,6 @@
       "note": "Retry the ministry index for the grade 7 regional test, its key and the literary guide. Compare mirror copies only after approval.",
       "url": "https://www.mon.bg/dyasno-menyu/olimpiadi-i-sastezaniya/izpitni-materiali-i-resheniya/arhiv-izpitni-materiali-i-resheniya-po-predmeti-za-olimpiadi-i-natsionalni-sastezaniya/balgarski-ezik-i-literatura/",
       "nextCheck": "2027-01-05"
-    },
-    {
-      "series": "SN",
-      "year": 2026,
-      "round": "FINAL",
-      "period": "2025/26 school year, final round",
-      "status": "incomplete",
-      "expectedPapers": null,
-      "note": "Seek the grade 11 final key and verify the date. Check the second-round writing file for its grade groups and separate criteria.",
-      "url": "https://www.edu.10knigi.org/bel/testove-i-temi-bel",
-      "nextCheck": "2027-01-07"
     },
     {
       "series": "AB",
@@ -67,6 +45,28 @@
       "status": "incomplete",
       "expectedPapers": null,
       "period": "Autumn 2025, 2025/26 school year"
+    },
+    {
+      "series": "SN",
+      "year": 2026,
+      "round": "FINAL",
+      "period": "2025/26 school year, final round",
+      "status": "incomplete",
+      "expectedPapers": null,
+      "note": "Grades 7, 9 and 11 are reviewed using the printed calendar year. Seek official sitting dates and keys, confirm the grade 7 count and locate the remaining final papers.",
+      "url": "https://www.edu.10knigi.org/bel/testove-i-temi-bel",
+      "nextCheck": "2027-01-07"
+    },
+    {
+      "series": "OBR",
+      "year": 2019,
+      "round": "MAIN",
+      "period": "24 March 2019",
+      "status": "incomplete",
+      "expectedPapers": 7,
+      "note": "Grades 2–5 are reviewed. Review grades 1 and 7. Obtain the missing grade 6 test before using its key. Check any remaining retelling and writing guidance for grades 3, 5 and 7.",
+      "url": "https://elinpelin-burgas.com/състезателни-теми-и-отговори-на-обича/",
+      "nextCheck": "2027-01-05"
     }
   ]
 }
