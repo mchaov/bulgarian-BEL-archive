@@ -1,0 +1,60 @@
+{
+  "$schema": "../../schemas/paper.schema.json",
+  "version": 1,
+  "competitionId": "AB",
+  "papers": [
+    {
+      "id": "AB-2024-MAIN-3",
+      "year": 2024,
+      "roundCode": "MAIN",
+      "collectionIds": [
+        3
+      ],
+      "period": {
+        "year": 2024,
+        "month": 3
+      },
+      "urls": [
+        "https://www.sbnu.org/wp-content/uploads/2021/11/3.-AB-23-24.pdf"
+      ],
+      "note": "The grade 3 PDF has no embedded answer key. The two linked tasks below are the known follow-ups, with the remaining numbering still to review. Seek the 2023/24 grade 3 key from СБНУ and check the whole paper, including the recipe.",
+      "positions": [
+        {
+          "position": "8",
+          "status": "missing-key",
+          "reason": "The grade 3 PDF supplies the task but no key for the phrase the pupil produces.",
+          "next": "Locate the organizer’s key or criteria for acceptable phrases and preserve the link to task 9.",
+          "checkedUrls": [
+            "https://www.sbnu.org/wp-content/uploads/2021/11/3.-AB-23-24.pdf"
+          ]
+        },
+        {
+          "position": "9",
+          "status": "missing-key",
+          "reason": "The task reuses the pupil’s phrase from 8. The PDF supplies no grading rule for that dependency.",
+          "next": "Find the grade 3 marking guidance for the linked pair and verify whether alternative phrases are allowed.",
+          "checkedUrls": [
+            "https://www.sbnu.org/wp-content/uploads/2021/11/3.-AB-23-24.pdf"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "AB-2025-MAIN-1",
+      "year": 2025,
+      "roundCode": "MAIN",
+      "collectionIds": [
+        1
+      ],
+      "period": {
+        "year": 2025,
+        "month": 3
+      },
+      "urls": [
+        "https://www.sbnu.org/wp-content/uploads/2025/06/1.-Az-i-bukvite-24-2025.pdf"
+      ],
+      "note": "The grade 1 paper contains colouring and word building. Its PDF includes no key and the full numbering has yet to be recorded. Check the 2024/25 grade 1 archive for a separate answer sheet. Verify all numbers and the original illustrations.",
+      "positions": []
+    }
+  ]
+}

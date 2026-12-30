@@ -1,0 +1,513 @@
+{
+  "$schema": "../../schemas/paper.schema.json",
+  "version": 1,
+  "competitionId": "LYUB",
+  "papers": [
+    {
+      "id": "LYUB-2026-MAIN-2",
+      "year": 2026,
+      "roundCode": "MAIN",
+      "collectionIds": [
+        2
+      ],
+      "date": "2026-02-10",
+      "dateLabel": "10 февруари 2026 г.",
+      "title": "Състезание по български език и литература „Любословие“ – 2. клас",
+      "credit": "Любословие",
+      "documentIds": [
+        "f5f5c0f748524e3c7a166a66e598a5a6b1a928261a42808d1bf6906ee0fe8d51",
+        "3df0969273305426a78926f2c9c45c6cc06dbfd37c7bc1487de4ab12f1da6ab9"
+      ],
+      "urls": [
+        "https://12eb4234-485a-f966-005b-9883c552e5bf.filesusr.com/ugd/817b84_57e01977901d4814b4c2a358ad4449b7.pdf",
+        "https://12eb4234-485a-f966-005b-9883c552e5bf.filesusr.com/ugd/817b84_ce59fa314a304401910dc81e9271de99.pdf"
+      ],
+      "positions": [
+        {
+          "position": "1",
+          "status": "published",
+          "problemId": "LYUB-2026-2-01",
+          "question": "Любословие, 2. клас, №1, с. 5",
+          "key": "Любословие, 2. клас, №1, с. 2"
+        },
+        {
+          "position": "2",
+          "status": "published",
+          "problemId": "LYUB-2026-2-02",
+          "question": "Любословие, 2. клас, №2, с. 5",
+          "key": "Любословие, 2. клас, №2, с. 2"
+        },
+        {
+          "position": "3",
+          "status": "published",
+          "problemId": "LYUB-2026-2-03",
+          "question": "Любословие, 2. клас, №3, с. 6",
+          "key": "Любословие, 2. клас, №3, с. 2"
+        },
+        {
+          "position": "4",
+          "status": "published",
+          "problemId": "LYUB-2026-2-04",
+          "question": "Любословие, 2. клас, №4, с. 6",
+          "key": "Любословие, 2. клас, №4, с. 2"
+        },
+        {
+          "position": "5",
+          "status": "published",
+          "problemId": "LYUB-2026-2-05",
+          "question": "Любословие, 2. клас, №5, с. 6",
+          "key": "Любословие, 2. клас, №5, с. 2"
+        },
+        {
+          "position": "6",
+          "status": "published",
+          "problemId": "LYUB-2026-2-06",
+          "question": "Любословие, 2. клас, №6, с. 6",
+          "key": "Любословие, 2. клас, №6, с. 2"
+        },
+        {
+          "position": "7",
+          "status": "published",
+          "problemId": "LYUB-2026-2-07",
+          "question": "Любословие, 2. клас, №7, с. 6",
+          "key": "Любословие, 2. клас, №7, с. 2"
+        },
+        {
+          "position": "8",
+          "status": "published",
+          "problemId": "LYUB-2026-2-08",
+          "question": "Любословие, 2. клас, №8, с. 6",
+          "key": "Любословие, 2. клас, №8, с. 2"
+        },
+        {
+          "position": "9",
+          "status": "published",
+          "problemId": "LYUB-2026-2-09",
+          "question": "Любословие, 2. клас, №9, с. 6",
+          "key": "Любословие, 2. клас, №9, с. 2"
+        },
+        {
+          "position": "10",
+          "status": "published",
+          "problemId": "LYUB-2026-2-10",
+          "question": "Любословие, 2. клас, №10, с. 6",
+          "key": "Любословие, 2. клас, №10, с. 2"
+        },
+        {
+          "position": "11",
+          "status": "published",
+          "problemId": "LYUB-2026-2-11",
+          "question": "Любословие, 2. клас, №11, с. 6",
+          "key": "Любословие, 2. клас, №11, с. 2"
+        },
+        {
+          "position": "12",
+          "status": "published",
+          "problemId": "LYUB-2026-2-12",
+          "question": "Любословие, 2. клас, №12, с. 6",
+          "key": "Любословие, 2. клас, №12, с. 2"
+        },
+        {
+          "position": "13",
+          "status": "published",
+          "problemId": "LYUB-2026-2-13",
+          "question": "Любословие, 2. клас, №13, с. 7",
+          "key": "Любословие, 2. клас, №13, с. 2",
+          "note": "The prompt requests 12 words. The official key lists 14 and does not specify which 12 are required."
+        },
+        {
+          "position": "14",
+          "status": "published",
+          "problemId": "LYUB-2026-2-14",
+          "question": "Любословие, 2. клас, №14, с. 7",
+          "key": "Любословие, 2. клас, №14, с. 2"
+        },
+        {
+          "position": "15",
+          "status": "published",
+          "problemId": "LYUB-2026-2-15",
+          "question": "Любословие, 2. клас, №15, с. 7",
+          "key": "Любословие, 2. клас, №15, с. 2",
+          "note": "The key lists the words in a different order and gives singular „грЪмотевица“ for the plural „гр.....мотевици“. The key to question 16 uses the plural."
+        },
+        {
+          "position": "16",
+          "status": "published",
+          "problemId": "LYUB-2026-2-16",
+          "question": "Любословие, 2. клас, №16, с. 7",
+          "key": "Любословие, 2. клас, №16, с. 2",
+          "note": "The printed key has no period between „ОБЛАЦИ“ and „Чуха“."
+        },
+        {
+          "position": "17",
+          "status": "published",
+          "problemId": "LYUB-2026-2-17",
+          "question": "Любословие, 2. клас, №17, с. 7",
+          "key": "Любословие, 2. клас, №17, с. 2"
+        },
+        {
+          "position": "18",
+          "status": "published",
+          "problemId": "LYUB-2026-2-18",
+          "question": "Любословие, 2. клас, №18, с. 8",
+          "key": "Любословие, 2. клас, №18, с. 2"
+        },
+        {
+          "position": "19",
+          "status": "published",
+          "problemId": "LYUB-2026-2-19",
+          "question": "Любословие, 2. клас, №19, с. 8",
+          "key": "Любословие, 2. клас, №19, с. 2"
+        },
+        {
+          "position": "20",
+          "status": "published",
+          "problemId": "LYUB-2026-2-20",
+          "question": "Любословие, 2. клас, №20, с. 8",
+          "key": "Любословие, 2. клас, №20, с. 2"
+        }
+      ]
+    },
+    {
+      "id": "LYUB-2026-MAIN-7",
+      "year": 2026,
+      "roundCode": "MAIN",
+      "collectionIds": [
+        7
+      ],
+      "date": "2026-02-10",
+      "dateLabel": "10 февруари 2026 г.",
+      "title": "Състезание по български език и литература „Любословие“ – 7. клас",
+      "credit": "Любословие",
+      "documentIds": [
+        "f5f5c0f748524e3c7a166a66e598a5a6b1a928261a42808d1bf6906ee0fe8d51",
+        "3df0969273305426a78926f2c9c45c6cc06dbfd37c7bc1487de4ab12f1da6ab9"
+      ],
+      "urls": [
+        "https://12eb4234-485a-f966-005b-9883c552e5bf.filesusr.com/ugd/817b84_57e01977901d4814b4c2a358ad4449b7.pdf",
+        "https://12eb4234-485a-f966-005b-9883c552e5bf.filesusr.com/ugd/817b84_ce59fa314a304401910dc81e9271de99.pdf"
+      ],
+      "positions": [
+        {
+          "position": "1",
+          "status": "published",
+          "problemId": "LYUB-2026-7-01",
+          "question": "Любословие, 7. клас, №1, с. 27",
+          "key": "Любословие, 7. клас, №1, с. 7"
+        },
+        {
+          "position": "2",
+          "status": "published",
+          "problemId": "LYUB-2026-7-02",
+          "question": "Любословие, 7. клас, №2, с. 27",
+          "key": "Любословие, 7. клас, №2, с. 7"
+        },
+        {
+          "position": "3",
+          "status": "published",
+          "problemId": "LYUB-2026-7-03",
+          "question": "Любословие, 7. клас, №3, с. 27",
+          "key": "Любословие, 7. клас, №3, с. 7"
+        },
+        {
+          "position": "4",
+          "status": "published",
+          "problemId": "LYUB-2026-7-04",
+          "question": "Любословие, 7. клас, №4, с. 27",
+          "key": "Любословие, 7. клас, №4, с. 7"
+        },
+        {
+          "position": "5",
+          "status": "published",
+          "problemId": "LYUB-2026-7-05",
+          "question": "Любословие, 7. клас, №5, с. 27",
+          "key": "Любословие, 7. клас, №5, с. 7"
+        },
+        {
+          "position": "6",
+          "status": "published",
+          "problemId": "LYUB-2026-7-06",
+          "question": "Любословие, 7. клас, №6, с. 27",
+          "key": "Любословие, 7. клас, №6, с. 7"
+        },
+        {
+          "position": "7",
+          "status": "published",
+          "problemId": "LYUB-2026-7-07",
+          "question": "Любословие, 7. клас, №7, с. 27",
+          "key": "Любословие, 7. клас, №7, с. 7"
+        },
+        {
+          "position": "8",
+          "status": "published",
+          "problemId": "LYUB-2026-7-08",
+          "question": "Любословие, 7. клас, №8, с. 28",
+          "key": "Любословие, 7. клас, №8, с. 7"
+        },
+        {
+          "position": "9",
+          "status": "published",
+          "problemId": "LYUB-2026-7-09",
+          "question": "Любословие, 7. клас, №9, с. 28",
+          "key": "Любословие, 7. клас, №9, с. 7"
+        },
+        {
+          "position": "10",
+          "status": "published",
+          "problemId": "LYUB-2026-7-10",
+          "question": "Любословие, 7. клас, №10, с. 28",
+          "key": "Любословие, 7. клас, №10, с. 7"
+        },
+        {
+          "position": "11",
+          "status": "published",
+          "problemId": "LYUB-2026-7-11",
+          "question": "Любословие, 7. клас, №11, с. 28",
+          "key": "Любословие, 7. клас, №11, с. 7"
+        },
+        {
+          "position": "12",
+          "status": "published",
+          "problemId": "LYUB-2026-7-12",
+          "question": "Любословие, 7. клас, №12, с. 28",
+          "key": "Любословие, 7. клас, №12, с. 7"
+        },
+        {
+          "position": "13",
+          "status": "published",
+          "problemId": "LYUB-2026-7-13",
+          "question": "Любословие, 7. клас, №13, с. 28",
+          "key": "Любословие, 7. клас, №13, с. 7"
+        },
+        {
+          "position": "14",
+          "status": "published",
+          "problemId": "LYUB-2026-7-14",
+          "question": "Любословие, 7. клас, №14, с. 28",
+          "key": "Любословие, 7. клас, №14, с. 7"
+        },
+        {
+          "position": "15",
+          "status": "published",
+          "problemId": "LYUB-2026-7-15",
+          "question": "Любословие, 7. клас, №15, с. 28",
+          "key": "Любословие, 7. клас, №15, с. 7"
+        },
+        {
+          "position": "16",
+          "status": "published",
+          "problemId": "LYUB-2026-7-16",
+          "question": "Любословие, 7. клас, №16, с. 29",
+          "key": "Любословие, 7. клас, №16, с. 7"
+        },
+        {
+          "position": "17",
+          "status": "published",
+          "problemId": "LYUB-2026-7-17",
+          "question": "Любословие, 7. клас, №17, с. 29",
+          "key": "Любословие, 7. клас, №17, с. 7"
+        },
+        {
+          "position": "18",
+          "status": "published",
+          "problemId": "LYUB-2026-7-18",
+          "question": "Любословие, 7. клас, №18, с. 29",
+          "key": "Любословие, 7. клас, №18, с. 7"
+        },
+        {
+          "position": "19",
+          "status": "published",
+          "problemId": "LYUB-2026-7-19",
+          "question": "Любословие, 7. клас, №19, с. 29",
+          "key": "Любословие, 7. клас, №19, с. 7"
+        },
+        {
+          "position": "20",
+          "status": "published",
+          "problemId": "LYUB-2026-7-20",
+          "question": "Любословие, 7. клас, №20, с. 29",
+          "key": "Любословие, 7. клас, №20, с. 7"
+        },
+        {
+          "position": "21",
+          "status": "published",
+          "problemId": "LYUB-2026-7-21",
+          "question": "Любословие, 7. клас, №21, с. 30",
+          "key": "Любословие, 7. клас, №21, с. 7",
+          "note": "The official key gives only the label “Задача за създаване на текст” without an answer or grading criteria."
+        }
+      ]
+    },
+    {
+      "id": "LYUB-2026-MAIN-11",
+      "year": 2026,
+      "roundCode": "MAIN",
+      "collectionIds": [
+        11
+      ],
+      "date": "2026-02-10",
+      "dateLabel": "10 февруари 2026 г.",
+      "title": "Състезание по български език и литература „Любословие“ – 11. клас",
+      "credit": "Любословие",
+      "documentIds": [
+        "f5f5c0f748524e3c7a166a66e598a5a6b1a928261a42808d1bf6906ee0fe8d51",
+        "3df0969273305426a78926f2c9c45c6cc06dbfd37c7bc1487de4ab12f1da6ab9"
+      ],
+      "urls": [
+        "https://12eb4234-485a-f966-005b-9883c552e5bf.filesusr.com/ugd/817b84_57e01977901d4814b4c2a358ad4449b7.pdf",
+        "https://12eb4234-485a-f966-005b-9883c552e5bf.filesusr.com/ugd/817b84_ce59fa314a304401910dc81e9271de99.pdf"
+      ],
+      "positions": [
+        {
+          "position": "1",
+          "status": "published",
+          "problemId": "LYUB-2026-11-01",
+          "question": "Любословие, 11. клас, №1, с. 50",
+          "key": "Любословие, 11. клас, №1, с. 12"
+        },
+        {
+          "position": "2",
+          "status": "published",
+          "problemId": "LYUB-2026-11-02",
+          "question": "Любословие, 11. клас, №2, с. 50",
+          "key": "Любословие, 11. клас, №2, с. 12"
+        },
+        {
+          "position": "3",
+          "status": "published",
+          "problemId": "LYUB-2026-11-03",
+          "question": "Любословие, 11. клас, №3, с. 50",
+          "key": "Любословие, 11. клас, №3, с. 12"
+        },
+        {
+          "position": "4",
+          "status": "published",
+          "problemId": "LYUB-2026-11-04",
+          "question": "Любословие, 11. клас, №4, с. 50",
+          "key": "Любословие, 11. клас, №4, с. 12"
+        },
+        {
+          "position": "5",
+          "status": "published",
+          "problemId": "LYUB-2026-11-05",
+          "question": "Любословие, 11. клас, №5, с. 50",
+          "key": "Любословие, 11. клас, №5, с. 12"
+        },
+        {
+          "position": "6",
+          "status": "published",
+          "problemId": "LYUB-2026-11-06",
+          "question": "Любословие, 11. клас, №6, с. 50",
+          "key": "Любословие, 11. клас, №6, с. 12"
+        },
+        {
+          "position": "7",
+          "status": "published",
+          "problemId": "LYUB-2026-11-07",
+          "question": "Любословие, 11. клас, №7, с. 51",
+          "key": "Любословие, 11. клас, №7, с. 12"
+        },
+        {
+          "position": "8",
+          "status": "published",
+          "problemId": "LYUB-2026-11-08",
+          "question": "Любословие, 11. клас, №8, с. 51",
+          "key": "Любословие, 11. клас, №8, с. 12"
+        },
+        {
+          "position": "9",
+          "status": "published",
+          "problemId": "LYUB-2026-11-09",
+          "question": "Любословие, 11. клас, №9, с. 51",
+          "key": "Любословие, 11. клас, №9, с. 12"
+        },
+        {
+          "position": "10",
+          "status": "published",
+          "problemId": "LYUB-2026-11-10",
+          "question": "Любословие, 11. клас, №10, с. 51",
+          "key": "Любословие, 11. клас, №10, с. 12"
+        },
+        {
+          "position": "11",
+          "status": "published",
+          "problemId": "LYUB-2026-11-11",
+          "question": "Любословие, 11. клас, №11, с. 51",
+          "key": "Любословие, 11. клас, №11, с. 12",
+          "note": "The instruction asks for the character and the author, but the table has columns for the quotation, character and title. The key supplies speakers for rows 1 and 4 and titles for rows 2 and 3. It gives no authors. The first title is printed as „Железниият светилник“. Review manually."
+        },
+        {
+          "position": "12",
+          "status": "published",
+          "problemId": "LYUB-2026-11-12",
+          "question": "Любословие, 11. клас, №12, с. 52",
+          "key": "Любословие, 11. клас, №12, с. 12"
+        },
+        {
+          "position": "13",
+          "status": "published",
+          "problemId": "LYUB-2026-11-13",
+          "question": "Любословие, 11. клас, №13, с. 52",
+          "key": "Любословие, 11. клас, №13, с. 12"
+        },
+        {
+          "position": "14",
+          "status": "published",
+          "problemId": "LYUB-2026-11-14",
+          "question": "Любословие, 11. клас, №14, с. 52",
+          "key": "Любословие, 11. клас, №14, с. 12"
+        },
+        {
+          "position": "15",
+          "status": "published",
+          "problemId": "LYUB-2026-11-15",
+          "question": "Любословие, 11. клас, №15, с. 52",
+          "key": "Любословие, 11. клас, №15, с. 12"
+        },
+        {
+          "position": "16",
+          "status": "published",
+          "problemId": "LYUB-2026-11-16",
+          "question": "Любословие, 11. клас, №16, с. 52",
+          "key": "Любословие, 11. клас, №16, с. 12"
+        },
+        {
+          "position": "17",
+          "status": "published",
+          "problemId": "LYUB-2026-11-17",
+          "question": "Любословие, 11. клас, №17, с. 52",
+          "key": "Любословие, 11. клас, №17, с. 12"
+        },
+        {
+          "position": "18",
+          "status": "published",
+          "problemId": "LYUB-2026-11-18",
+          "question": "Любословие, 11. клас, №18, с. 52",
+          "key": "Любословие, 11. клас, №18, с. 12"
+        },
+        {
+          "position": "19",
+          "status": "published",
+          "problemId": "LYUB-2026-11-19",
+          "question": "Любословие, 11. клас, №19, с. 53",
+          "key": "Любословие, 11. клас, №19, с. 12"
+        },
+        {
+          "position": "20",
+          "status": "published",
+          "problemId": "LYUB-2026-11-20",
+          "question": "Любословие, 11. клас, №20, с. 53",
+          "key": "Любословие, 11. клас, №20, с. 12"
+        },
+        {
+          "position": "21",
+          "status": "published",
+          "problemId": "LYUB-2026-11-21",
+          "question": "Любословие, 11. клас, №21, с. 54",
+          "key": "Любословие, 11. клас, №21, с. 12",
+          "note": "The official key only says „Задача за създаване на текст“. It supplies no answer, example or scoring criteria."
+        }
+      ]
+    }
+  ]
+}

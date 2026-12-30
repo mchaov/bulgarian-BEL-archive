@@ -1,0 +1,101 @@
+{
+  "$schema": "../schemas/document.schema.json",
+  "version": 1,
+  "documents": [
+    {
+      "id": "c21c865ed459831dad1f6006402f56a7e8dbde86eecc910b25a3f602549561f4",
+      "path": "raw/ASB/2026/grade-3-paper-and-key.pdf",
+      "sha256": "c21c865ed459831dad1f6006402f56a7e8dbde86eecc910b25a3f602549561f4",
+      "size": 739242,
+      "mediaType": "application/pdf",
+      "pageCount": 7,
+      "originalNames": [
+        "Tema_3klas_2026_Az_sam_balgarche.pdf"
+      ],
+      "urls": [
+        "https://smb-pleven.com/wp-content/uploads/2026/03/Tema_3klas_2026_Az_sam_balgarche.pdf"
+      ],
+      "referrers": [
+        "https://smb-pleven.com/?page_id=421"
+      ],
+      "series": [
+        "ASB"
+      ],
+      "roles": [
+        "question",
+        "key",
+        "criteria",
+        "example"
+      ],
+      "rights": {
+        "status": "undocumented"
+      },
+      "publisher": "СМБ – секция Плевен",
+      "sourceNotes": [
+        "The grade 3 PDF for 7 March 2026 combines 25 tasks on pages 1–4 with answers and writing criteria on pages 5–7."
+      ]
+    },
+    {
+      "id": "f5f5c0f748524e3c7a166a66e598a5a6b1a928261a42808d1bf6906ee0fe8d51",
+      "path": "raw/LYUB/2026/grades-1-12-papers.pdf",
+      "sha256": "f5f5c0f748524e3c7a166a66e598a5a6b1a928261a42808d1bf6906ee0fe8d51",
+      "size": 7803623,
+      "mediaType": "application/pdf",
+      "pageCount": 60,
+      "originalNames": [
+        "817b84_57e01977901d4814b4c2a358ad4449b7.pdf"
+      ],
+      "urls": [
+        "https://12eb4234-485a-f966-005b-9883c552e5bf.filesusr.com/ugd/817b84_57e01977901d4814b4c2a358ad4449b7.pdf"
+      ],
+      "referrers": [
+        "https://lyuboslovie2011.wixsite.com/sustezanie/blank-1"
+      ],
+      "series": [
+        "LYUB"
+      ],
+      "roles": [
+        "question"
+      ],
+      "rights": {
+        "status": "undocumented"
+      },
+      "publisher": "Любословие",
+      "sourceNotes": [
+        "The 60-page bundle for 10 February 2026 covers grades 1–12. The pilot uses grades 2, 7 and 11."
+      ]
+    },
+    {
+      "id": "3df0969273305426a78926f2c9c45c6cc06dbfd37c7bc1487de4ab12f1da6ab9",
+      "path": "raw/LYUB/2026/grades-1-12-keys.pdf",
+      "sha256": "3df0969273305426a78926f2c9c45c6cc06dbfd37c7bc1487de4ab12f1da6ab9",
+      "size": 4554793,
+      "mediaType": "application/pdf",
+      "pageCount": 13,
+      "originalNames": [
+        "817b84_ce59fa314a304401910dc81e9271de99.pdf"
+      ],
+      "urls": [
+        "https://12eb4234-485a-f966-005b-9883c552e5bf.filesusr.com/ugd/817b84_ce59fa314a304401910dc81e9271de99.pdf"
+      ],
+      "referrers": [
+        "https://lyuboslovie2011.wixsite.com/sustezanie/blank-1"
+      ],
+      "series": [
+        "LYUB"
+      ],
+      "roles": [
+        "key",
+        "criteria",
+        "example"
+      ],
+      "rights": {
+        "status": "undocumented"
+      },
+      "publisher": "Любословие",
+      "sourceNotes": [
+        "The matching 13-page key has direct answers, examples, criteria and bare writing labels."
+      ]
+    }
+  ]
+}

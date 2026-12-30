@@ -1,0 +1,1681 @@
+{
+  "$schema": "../../schemas/edition.schema.json",
+  "version": 1,
+  "language": "bg",
+  "competitionId": "ASB",
+  "year": 2026,
+  "materials": [
+    {
+      "id": "ASB-2026-MAIN-3-asb-story",
+      "pages": [
+        1
+      ],
+      "text": "Прочети внимателно текста и задачите към него.\n\n**Графиня Ревност и принц Доверие**\n\nАлекс си живееше доста добре, преди да се появи неговото малко сладко братче. Откакто се роди бебето, Алекс все по-често се чувстваше пренебрегнат, незначителен и дори невидим. Майка му все беше твърде изморена, за да играе с големия си син, или пък твърде заета, или изнервена, или всичко накуп. А за малкото сладко братче винаги беше на разположение – търпелива и грижовна.\n\nВ действителност това не беше съвсем вярно. Просто на Алекс така му се струваше, защото беше попаднал в капана на графиня Ревност. А тя умее да причинява големи беди на хората. Всеки ден пръска съмнения навсякъде. Няколко от тях достигнаха и до Алекс, намърдаха се в мислите му и го тормозеха.\n\nПървоначално той реши да покаже на майка си, че е по-добър от малкото си братче, и се опита да я впечатли с умения. Започна да рисува, да майстори, да лепи и сглобява всякакви подаръци за майка си. После заряза подаръците и започна да се прави на бебе. Може би, ако се държеше като бебе, майка му щеше да го харесва повече. Това само ядоса мама, която всъщност беше доволна, че Алекс е голям и може да прави много неща сам.\n\nГрафиня Ревност беше доволна – изглеждаше, като да е победила. Но ето, че за да спаси Алекс, беше дошъл принц Доверие. В любимата си вещ – чуден калейдоскоп, той можеше да пъхне всяко съмнение. И когато човек погледне в калейдоскопа, може да види стотици доказателства, че съмнението е безсмислено.\n\nПринц Доверие взе <u>съмнението</u> на Алекс в любовта на мама и го сложи в калейдоскопа. От там изскочиха различни спомени: как мама се грижи за Алекс, как го прегръща и целува, как му приготвя любимата храна, как му чете приспивна приказка, как го успокоява, когато е болен, как скандира името му на състезанието по карате, и още, и още...\n\n–  Алекс, – каза принц Доверие – майка ти прекарва повече време с братчето ти, защото то се нуждае от повече грижи. Това, че имаш брат, означава, че печелиш още един човек на този свят, който ще те обича. Имай доверие!\n\nГрафиня Ревност се тресеше от яд, тъй като Алекс спря да ѝ обръща внимание. Тя беше победена!\n\nАлекс се успокои, поговори с майка си и реши да ѝ помага в грижите за дома. Така на мама ѝ оставаше повече време, тя не се преуморяваше толкова и можеше да отдели някой и друг час да поиграе с Алекс.\n\nА само след година братчето порасна и стана доста забавно да се играе и с него!\n\nПо „Двете кралства. Разкази за гласовете на щастието“ от Катя Антонова.\n\n**Калейдоскоп** – уред, състоящ се от зрителна тръба, в която са поставени няколко огледалца под ъгъл и цветни дребни предмети между тях, образуващи симетрични красиви фигури  при движението на тръбата.",
+      "documentId": "c21c865ed459831dad1f6006402f56a7e8dbde86eecc910b25a3f602549561f4",
+      "credit": "По „Двете кралства. Разкази за гласовете на щастието“ от Катя Антонова.",
+      "images": [
+        "asb-story.png"
+      ]
+    },
+    {
+      "id": "ASB-2026-MAIN-3-asb-open",
+      "pages": [
+        2
+      ],
+      "text": "Прочети въпросите от 6. до 11. и в бланката напиши техните отговори.",
+      "documentId": "c21c865ed459831dad1f6006402f56a7e8dbde86eecc910b25a3f602549561f4"
+    },
+    {
+      "id": "ASB-2026-MAIN-3-asb-language",
+      "pages": [
+        2
+      ],
+      "text": "Прочети въпросите от 12. до 23. и в бланката напиши техните отговори.",
+      "documentId": "c21c865ed459831dad1f6006402f56a7e8dbde86eecc910b25a3f602549561f4"
+    }
+  ],
+  "problems": [
+    {
+      "id": "ASB-2026-3-01",
+      "title": "Героят, който причинява беди",
+      "statement": "Кой от героите причинява беди?",
+      "skills": [
+        "reading",
+        "characters"
+      ],
+      "responseType": "choice",
+      "materialIds": [
+        "ASB-2026-MAIN-3-asb-story"
+      ],
+      "choices": [
+        {
+          "label": "А",
+          "text": "принц Доверие"
+        },
+        {
+          "label": "Б",
+          "text": "братчето на Алекс"
+        },
+        {
+          "label": "В",
+          "text": "графиня Ревност"
+        }
+      ]
+    },
+    {
+      "id": "ASB-2026-3-02",
+      "title": "Любимата вещ на принц Доверие",
+      "statement": "Коя е любимата вещ на принц Доверие?",
+      "skills": [
+        "reading",
+        "characters"
+      ],
+      "responseType": "choice",
+      "materialIds": [
+        "ASB-2026-MAIN-3-asb-story"
+      ],
+      "choices": [
+        {
+          "label": "А",
+          "text": "чуден калейдоскоп"
+        },
+        {
+          "label": "Б",
+          "text": "капан със съмнения"
+        },
+        {
+          "label": "В",
+          "text": "книжка с приказки"
+        }
+      ]
+    },
+    {
+      "id": "ASB-2026-3-03",
+      "title": "Синоним на подчертаната дума в разказа",
+      "statement": "С коя дума може да се замени подчертаната дума в текста, така че смисълът на изречението да се запази?",
+      "skills": [
+        "reading",
+        "vocabulary"
+      ],
+      "responseType": "choice",
+      "materialIds": [
+        "ASB-2026-MAIN-3-asb-story"
+      ],
+      "choices": [
+        {
+          "label": "А",
+          "text": "извинението"
+        },
+        {
+          "label": "Б",
+          "text": "подозрението"
+        },
+        {
+          "label": "В",
+          "text": "доверието"
+        }
+      ]
+    },
+    {
+      "id": "ASB-2026-3-04",
+      "title": "Силата на любимата вещ на принца",
+      "statement": "Каква сила притежава любимата вещ на принц Доверие?",
+      "skills": [
+        "reading",
+        "interpretation"
+      ],
+      "responseType": "choice",
+      "materialIds": [
+        "ASB-2026-MAIN-3-asb-story"
+      ],
+      "choices": [
+        {
+          "label": "А",
+          "text": "пръска навсякъде съмнения"
+        },
+        {
+          "label": "Б",
+          "text": "образува разноцветни фигури"
+        },
+        {
+          "label": "В",
+          "text": "разсейва неоснователни съмнения"
+        }
+      ]
+    },
+    {
+      "id": "ASB-2026-3-05",
+      "title": "Начало на промяната в чувствата на Алекс",
+      "statement": "Откога, според текста, Алекс се чувства невидим?",
+      "skills": [
+        "reading",
+        "characters"
+      ],
+      "responseType": "choice",
+      "materialIds": [
+        "ASB-2026-MAIN-3-asb-story"
+      ],
+      "choices": [
+        {
+          "label": "А",
+          "text": "откакто майка му е твърде изморена"
+        },
+        {
+          "label": "Б",
+          "text": "от раждането на братчето му"
+        },
+        {
+          "label": "В",
+          "text": "откакто попада в капана на графиня Ревност"
+        }
+      ]
+    },
+    {
+      "id": "ASB-2026-3-06",
+      "title": "Защо Алекс се чувства пренебрегнат",
+      "statement": "Защо Алекс се чувства пренебрегнат от майка си?",
+      "skills": [
+        "reading",
+        "characters",
+        "interpretation"
+      ],
+      "responseType": "short",
+      "materialIds": [
+        "ASB-2026-MAIN-3-asb-story",
+        "ASB-2026-MAIN-3-asb-open"
+      ]
+    },
+    {
+      "id": "ASB-2026-3-07",
+      "title": "Опитите на Алекс да привлече внимание",
+      "statement": "Как Алекс се опитва да привлече вниманието на майка си? Запиши два примера от текста.",
+      "skills": [
+        "reading",
+        "characters"
+      ],
+      "responseType": "short",
+      "materialIds": [
+        "ASB-2026-MAIN-3-asb-story",
+        "ASB-2026-MAIN-3-asb-open"
+      ]
+    },
+    {
+      "id": "ASB-2026-3-08",
+      "title": "Вредата от графиня Ревност",
+      "statement": "Как графиня Ревност е навредила на Алекс?",
+      "skills": [
+        "reading",
+        "characters"
+      ],
+      "responseType": "short",
+      "materialIds": [
+        "ASB-2026-MAIN-3-asb-story",
+        "ASB-2026-MAIN-3-asb-open"
+      ]
+    },
+    {
+      "id": "ASB-2026-3-09",
+      "title": "Спомени, които разсейват съмненията на Алекс",
+      "statement": "Запиши три спомена на Алекс, които показват, че съмненията му са неоснователни.",
+      "skills": [
+        "reading",
+        "interpretation"
+      ],
+      "responseType": "short",
+      "materialIds": [
+        "ASB-2026-MAIN-3-asb-story",
+        "ASB-2026-MAIN-3-asb-open"
+      ]
+    },
+    {
+      "id": "ASB-2026-3-10",
+      "title": "Урокът на принц Доверие",
+      "statement": "Какъв важен урок научава Алекс от принц Доверие?",
+      "skills": [
+        "reading",
+        "interpretation"
+      ],
+      "responseType": "short",
+      "materialIds": [
+        "ASB-2026-MAIN-3-asb-story",
+        "ASB-2026-MAIN-3-asb-open"
+      ]
+    },
+    {
+      "id": "ASB-2026-3-11",
+      "title": "Личен извод от прочетеното",
+      "statement": "Какъв извод от прочетеното си направи ти?",
+      "skills": [
+        "reading",
+        "interpretation"
+      ],
+      "responseType": "short",
+      "materialIds": [
+        "ASB-2026-MAIN-3-asb-story",
+        "ASB-2026-MAIN-3-asb-open"
+      ]
+    },
+    {
+      "id": "ASB-2026-3-12",
+      "title": "Дума с две представки",
+      "statement": "Коя дума е с две представки?",
+      "skills": [
+        "word-formation"
+      ],
+      "responseType": "choice",
+      "materialIds": [
+        "ASB-2026-MAIN-3-asb-language"
+      ],
+      "choices": [
+        {
+          "label": "А",
+          "text": "измисли"
+        },
+        {
+          "label": "Б",
+          "text": "изплакна"
+        },
+        {
+          "label": "В",
+          "text": "изпочупи"
+        }
+      ]
+    },
+    {
+      "id": "ASB-2026-3-13",
+      "title": "Проверка на правописа на „връзка“",
+      "statement": "С коя дума се проверява правописът на ВРЪЗКА?",
+      "skills": [
+        "spelling",
+        "word-formation"
+      ],
+      "responseType": "choice",
+      "materialIds": [
+        "ASB-2026-MAIN-3-asb-language"
+      ],
+      "choices": [
+        {
+          "label": "А",
+          "text": "връзки"
+        },
+        {
+          "label": "Б",
+          "text": "връзката"
+        },
+        {
+          "label": "В",
+          "text": "върза"
+        }
+      ]
+    },
+    {
+      "id": "ASB-2026-3-14",
+      "title": "Брой на съществителните нарицателни имена",
+      "statement": "Колко съществителни нарицателни имена има в изречението?\n**В едната си ръка Любомира държеше сладолед, а в другата – светлосини балони.**",
+      "skills": [
+        "morphology"
+      ],
+      "responseType": "choice",
+      "materialIds": [
+        "ASB-2026-MAIN-3-asb-language"
+      ],
+      "choices": [
+        {
+          "label": "А",
+          "text": "четири"
+        },
+        {
+          "label": "Б",
+          "text": "три"
+        },
+        {
+          "label": "В",
+          "text": "две"
+        }
+      ],
+      "images": [
+        "asb-q14.png"
+      ]
+    },
+    {
+      "id": "ASB-2026-3-15",
+      "title": "Брой на глаголите в изречението",
+      "statement": "Колко са глаголите в изречението?\n**Графиня Ревност е доволна винаги, когато побеждава.**",
+      "skills": [
+        "morphology"
+      ],
+      "responseType": "choice",
+      "materialIds": [
+        "ASB-2026-MAIN-3-asb-language"
+      ],
+      "choices": [
+        {
+          "label": "А",
+          "text": "един"
+        },
+        {
+          "label": "Б",
+          "text": "два"
+        },
+        {
+          "label": "В",
+          "text": "три"
+        }
+      ],
+      "images": [
+        "asb-q15.png"
+      ]
+    },
+    {
+      "id": "ASB-2026-3-16",
+      "title": "Ред само с глаголи",
+      "statement": "В кой ред всички думи са глаголи?",
+      "skills": [
+        "morphology"
+      ],
+      "responseType": "choice",
+      "materialIds": [
+        "ASB-2026-MAIN-3-asb-language"
+      ],
+      "choices": [
+        {
+          "label": "А",
+          "text": "играя, тичам, скачащ"
+        },
+        {
+          "label": "Б",
+          "text": "гмуркат, лазят, водолаз"
+        },
+        {
+          "label": "В",
+          "text": "чета, умувам, разсъждавам"
+        }
+      ]
+    },
+    {
+      "id": "ASB-2026-3-17",
+      "title": "Лице и число на глагола",
+      "statement": "В кое лице и число е подчертаната дума в изречението?\n**Деца, <u>прочетохте</u> ли книгата?**",
+      "skills": [
+        "morphology"
+      ],
+      "responseType": "choice",
+      "materialIds": [
+        "ASB-2026-MAIN-3-asb-language"
+      ],
+      "choices": [
+        {
+          "label": "А",
+          "text": "2 л. ед. ч."
+        },
+        {
+          "label": "Б",
+          "text": "3 л. мн. ч."
+        },
+        {
+          "label": "В",
+          "text": "2 л. мн. ч."
+        }
+      ],
+      "images": [
+        "asb-q17.png"
+      ]
+    },
+    {
+      "id": "ASB-2026-3-18",
+      "title": "Синоним в изречението за интернет",
+      "statement": "Коя дума е близка по значение на подчертаната в изречението?\n**Светът на интернет е необятен и много интересен, но крие и големи <u>опасности.</u>**",
+      "skills": [
+        "vocabulary"
+      ],
+      "responseType": "choice",
+      "materialIds": [
+        "ASB-2026-MAIN-3-asb-language"
+      ],
+      "choices": [
+        {
+          "label": "А",
+          "text": "предимства"
+        },
+        {
+          "label": "Б",
+          "text": "заплахи"
+        },
+        {
+          "label": "В",
+          "text": "преимущества"
+        }
+      ],
+      "images": [
+        "asb-q18.png"
+      ]
+    },
+    {
+      "id": "ASB-2026-3-19",
+      "title": "Част на речта на думата „той“",
+      "statement": "Каква част на речта е думата той?",
+      "skills": [
+        "morphology"
+      ],
+      "responseType": "choice",
+      "materialIds": [
+        "ASB-2026-MAIN-3-asb-language"
+      ],
+      "choices": [
+        {
+          "label": "А",
+          "text": "съществително име"
+        },
+        {
+          "label": "Б",
+          "text": "лично местоимение"
+        },
+        {
+          "label": "В",
+          "text": "глагол"
+        }
+      ]
+    },
+    {
+      "id": "ASB-2026-3-20",
+      "title": "Думи, съставени само от корен",
+      "statement": "В кой ред изброените думи имат само корен?",
+      "skills": [
+        "word-formation"
+      ],
+      "responseType": "choice",
+      "materialIds": [
+        "ASB-2026-MAIN-3-asb-language"
+      ],
+      "choices": [
+        {
+          "label": "А",
+          "text": "зъб, нощ, храст"
+        },
+        {
+          "label": "Б",
+          "text": "зъби, ножове, храсти"
+        },
+        {
+          "label": "В",
+          "text": "зъбен, ножица храсталак"
+        }
+      ]
+    },
+    {
+      "id": "ASB-2026-3-21",
+      "title": "Подбудително изречение",
+      "statement": "Кое изречение е подбудително?",
+      "skills": [
+        "syntax"
+      ],
+      "responseType": "choice",
+      "materialIds": [
+        "ASB-2026-MAIN-3-asb-language"
+      ],
+      "choices": [
+        {
+          "label": "А",
+          "text": "Разкажи ми приказка!"
+        },
+        {
+          "label": "Б",
+          "text": "Ех, че весел рожден ден!"
+        },
+        {
+          "label": "В",
+          "text": "Какъв силен дъжд вали!"
+        }
+      ]
+    },
+    {
+      "id": "ASB-2026-3-22",
+      "title": "Сродна дума на „студ“",
+      "statement": "Коя дума е сродна на СТУД?",
+      "skills": [
+        "word-formation"
+      ],
+      "responseType": "choice",
+      "materialIds": [
+        "ASB-2026-MAIN-3-asb-language"
+      ],
+      "choices": [
+        {
+          "label": "А",
+          "text": "студент"
+        },
+        {
+          "label": "Б",
+          "text": "студио"
+        },
+        {
+          "label": "В",
+          "text": "студен"
+        }
+      ]
+    },
+    {
+      "id": "ASB-2026-3-23",
+      "title": "Съществително име в среден род",
+      "statement": "В кой ред съществителното име е в среден род?",
+      "skills": [
+        "morphology"
+      ],
+      "responseType": "choice",
+      "materialIds": [
+        "ASB-2026-MAIN-3-asb-language"
+      ],
+      "choices": [
+        {
+          "label": "А",
+          "text": "разкази"
+        },
+        {
+          "label": "Б",
+          "text": "дървета"
+        },
+        {
+          "label": "В",
+          "text": "играчки"
+        }
+      ]
+    },
+    {
+      "id": "ASB-2026-3-24",
+      "title": "Поправка на дванадесет грешки в текст за есента",
+      "statement": "Открий дванадесетте правописни грешки в текста. В листа за отговори запиши ВЯРНО само сгрешените думи.\n\nЕсенна нош\nПървите лунни лачи  блеснаха в тъмната есенна нощ. Заплака небето. Сфетнаха малките даждовни капки. Напойха жадната почва. Претихнаха в мрака дарветата. Старият дъп  стоеше горт и красив. Сенките на клоните му  рисуваха странни  форми по-мокрия път и покривите на къщите. ледени ветрове тичъха по спящите улици.",
+      "skills": [
+        "editing",
+        "spelling"
+      ],
+      "responseType": "correction"
+    },
+    {
+      "id": "ASB-2026-3-25",
+      "title": "Кратък текст по серия картини",
+      "statement": "Състави кратък текст по серията картини, като си помагаш с опорните въпроси и думи. Постави заглавие.\n\n• Защо героят е тъжен?\n• Какво занимание си намира?\n• Как книгата помага на детето да се чувства по-добре?\n\n**Опорни думи и изрази:**\nболен, хрумва, интересни истории",
+      "skills": [
+        "writing",
+        "vocabulary",
+        "punctuation"
+      ],
+      "responseType": "extended",
+      "images": [
+        "asb-pictures.png",
+        "asb-support.png"
+      ]
+    }
+  ],
+  "appearances": [
+    {
+      "problemId": "ASB-2026-3-01",
+      "paperId": "ASB-2026-MAIN-3",
+      "position": "1",
+      "number": "1",
+      "primary": true,
+      "citations": [
+        {
+          "url": "https://smb-pleven.com/wp-content/uploads/2026/03/Tema_3klas_2026_Az_sam_balgarche.pdf#page=2",
+          "roles": [
+            "question"
+          ],
+          "pages": [
+            2
+          ],
+          "label": "Аз съм българче, 3. клас, №1, с. 2",
+          "documentId": "c21c865ed459831dad1f6006402f56a7e8dbde86eecc910b25a3f602549561f4"
+        },
+        {
+          "url": "https://smb-pleven.com/wp-content/uploads/2026/03/Tema_3klas_2026_Az_sam_balgarche.pdf#page=5",
+          "roles": [
+            "key"
+          ],
+          "pages": [
+            5
+          ],
+          "label": "Аз съм българче, 3. клас, №1, с. 5",
+          "documentId": "c21c865ed459831dad1f6006402f56a7e8dbde86eecc910b25a3f602549561f4"
+        }
+      ],
+      "assessment": {
+        "basis": "official-key",
+        "mode": "direct",
+        "answer": "В",
+        "correctChoice": "В",
+        "maxPoints": 2
+      }
+    },
+    {
+      "problemId": "ASB-2026-3-02",
+      "paperId": "ASB-2026-MAIN-3",
+      "position": "2",
+      "number": "2",
+      "primary": true,
+      "citations": [
+        {
+          "url": "https://smb-pleven.com/wp-content/uploads/2026/03/Tema_3klas_2026_Az_sam_balgarche.pdf#page=2",
+          "roles": [
+            "question"
+          ],
+          "pages": [
+            2
+          ],
+          "label": "Аз съм българче, 3. клас, №2, с. 2",
+          "documentId": "c21c865ed459831dad1f6006402f56a7e8dbde86eecc910b25a3f602549561f4"
+        },
+        {
+          "url": "https://smb-pleven.com/wp-content/uploads/2026/03/Tema_3klas_2026_Az_sam_balgarche.pdf#page=5",
+          "roles": [
+            "key"
+          ],
+          "pages": [
+            5
+          ],
+          "label": "Аз съм българче, 3. клас, №2, с. 5",
+          "documentId": "c21c865ed459831dad1f6006402f56a7e8dbde86eecc910b25a3f602549561f4"
+        }
+      ],
+      "assessment": {
+        "basis": "official-key",
+        "mode": "direct",
+        "answer": "А",
+        "correctChoice": "А",
+        "maxPoints": 2
+      }
+    },
+    {
+      "problemId": "ASB-2026-3-03",
+      "paperId": "ASB-2026-MAIN-3",
+      "position": "3",
+      "number": "3",
+      "primary": true,
+      "citations": [
+        {
+          "url": "https://smb-pleven.com/wp-content/uploads/2026/03/Tema_3klas_2026_Az_sam_balgarche.pdf#page=2",
+          "roles": [
+            "question"
+          ],
+          "pages": [
+            2
+          ],
+          "label": "Аз съм българче, 3. клас, №3, с. 2",
+          "documentId": "c21c865ed459831dad1f6006402f56a7e8dbde86eecc910b25a3f602549561f4"
+        },
+        {
+          "url": "https://smb-pleven.com/wp-content/uploads/2026/03/Tema_3klas_2026_Az_sam_balgarche.pdf#page=5",
+          "roles": [
+            "key"
+          ],
+          "pages": [
+            5
+          ],
+          "label": "Аз съм българче, 3. клас, №3, с. 5",
+          "documentId": "c21c865ed459831dad1f6006402f56a7e8dbde86eecc910b25a3f602549561f4"
+        }
+      ],
+      "assessment": {
+        "basis": "official-key",
+        "mode": "direct",
+        "answer": "Б",
+        "correctChoice": "Б",
+        "maxPoints": 2
+      }
+    },
+    {
+      "problemId": "ASB-2026-3-04",
+      "paperId": "ASB-2026-MAIN-3",
+      "position": "4",
+      "number": "4",
+      "primary": true,
+      "citations": [
+        {
+          "url": "https://smb-pleven.com/wp-content/uploads/2026/03/Tema_3klas_2026_Az_sam_balgarche.pdf#page=2",
+          "roles": [
+            "question"
+          ],
+          "pages": [
+            2
+          ],
+          "label": "Аз съм българче, 3. клас, №4, с. 2",
+          "documentId": "c21c865ed459831dad1f6006402f56a7e8dbde86eecc910b25a3f602549561f4"
+        },
+        {
+          "url": "https://smb-pleven.com/wp-content/uploads/2026/03/Tema_3klas_2026_Az_sam_balgarche.pdf#page=5",
+          "roles": [
+            "key"
+          ],
+          "pages": [
+            5
+          ],
+          "label": "Аз съм българче, 3. клас, №4, с. 5",
+          "documentId": "c21c865ed459831dad1f6006402f56a7e8dbde86eecc910b25a3f602549561f4"
+        }
+      ],
+      "assessment": {
+        "basis": "official-key",
+        "mode": "direct",
+        "answer": "В",
+        "correctChoice": "В",
+        "maxPoints": 2
+      }
+    },
+    {
+      "problemId": "ASB-2026-3-05",
+      "paperId": "ASB-2026-MAIN-3",
+      "position": "5",
+      "number": "5",
+      "primary": true,
+      "citations": [
+        {
+          "url": "https://smb-pleven.com/wp-content/uploads/2026/03/Tema_3klas_2026_Az_sam_balgarche.pdf#page=2",
+          "roles": [
+            "question"
+          ],
+          "pages": [
+            2
+          ],
+          "label": "Аз съм българче, 3. клас, №5, с. 2",
+          "documentId": "c21c865ed459831dad1f6006402f56a7e8dbde86eecc910b25a3f602549561f4"
+        },
+        {
+          "url": "https://smb-pleven.com/wp-content/uploads/2026/03/Tema_3klas_2026_Az_sam_balgarche.pdf#page=5",
+          "roles": [
+            "key"
+          ],
+          "pages": [
+            5
+          ],
+          "label": "Аз съм българче, 3. клас, №5, с. 5",
+          "documentId": "c21c865ed459831dad1f6006402f56a7e8dbde86eecc910b25a3f602549561f4"
+        }
+      ],
+      "assessment": {
+        "basis": "official-key",
+        "mode": "direct",
+        "answer": "Б",
+        "correctChoice": "Б",
+        "maxPoints": 2
+      }
+    },
+    {
+      "problemId": "ASB-2026-3-06",
+      "paperId": "ASB-2026-MAIN-3",
+      "position": "6",
+      "number": "6",
+      "primary": true,
+      "citations": [
+        {
+          "url": "https://smb-pleven.com/wp-content/uploads/2026/03/Tema_3klas_2026_Az_sam_balgarche.pdf#page=2",
+          "roles": [
+            "question"
+          ],
+          "pages": [
+            2
+          ],
+          "label": "Аз съм българче, 3. клас, №6, с. 2",
+          "documentId": "c21c865ed459831dad1f6006402f56a7e8dbde86eecc910b25a3f602549561f4"
+        },
+        {
+          "url": "https://smb-pleven.com/wp-content/uploads/2026/03/Tema_3klas_2026_Az_sam_balgarche.pdf#page=5",
+          "roles": [
+            "criteria"
+          ],
+          "pages": [
+            5
+          ],
+          "label": "Аз съм българче, 3. клас, №6, с. 5",
+          "documentId": "c21c865ed459831dad1f6006402f56a7e8dbde86eecc910b25a3f602549561f4"
+        }
+      ],
+      "assessment": {
+        "basis": "official-criteria",
+        "mode": "human-assessment",
+        "answer": "✓ Алекс се чувства пренебрегнат от майка си,\nзащото тя е твърде изморена, твърде заета,\nизнервена,  или всичко накуп.\n✓ А за малкото сладко братче винаги  е на\nразположение.\n/Поне един от двата отговора/",
+        "maxPoints": 2,
+        "alternatives": [
+          "Алекс се чувства пренебрегнат от майка си, защото тя е твърде изморена, твърде заета, изнервена,  или всичко накуп.",
+          "А за малкото сладко братче винаги  е на разположение."
+        ],
+        "requiredCount": 1,
+        "criteria": [
+          {
+            "text": "/Поне един от двата отговора/"
+          }
+        ],
+        "images": [
+          "asb-key6.png"
+        ]
+      }
+    },
+    {
+      "problemId": "ASB-2026-3-07",
+      "paperId": "ASB-2026-MAIN-3",
+      "position": "7",
+      "number": "7",
+      "primary": true,
+      "citations": [
+        {
+          "url": "https://smb-pleven.com/wp-content/uploads/2026/03/Tema_3klas_2026_Az_sam_balgarche.pdf#page=2",
+          "roles": [
+            "question"
+          ],
+          "pages": [
+            2
+          ],
+          "label": "Аз съм българче, 3. клас, №7, с. 2",
+          "documentId": "c21c865ed459831dad1f6006402f56a7e8dbde86eecc910b25a3f602549561f4"
+        },
+        {
+          "url": "https://smb-pleven.com/wp-content/uploads/2026/03/Tema_3klas_2026_Az_sam_balgarche.pdf#page=5",
+          "roles": [
+            "criteria"
+          ],
+          "pages": [
+            5
+          ],
+          "label": "Аз съм българче, 3. клас, №7, с. 5",
+          "documentId": "c21c865ed459831dad1f6006402f56a7e8dbde86eecc910b25a3f602549561f4"
+        }
+      ],
+      "assessment": {
+        "basis": "official-criteria",
+        "mode": "human-assessment",
+        "answer": "✓ първоначално той реши да покаже на майка си,\nче е по-добър;\n✓ се опита да я впечатли с умения;\n✓ да рисува;\n✓ да майстори;\n✓ да лепи;\n✓ сглобява всякакви подаръци;\n✓ започна да се прави на бебе.\n/Два от изброените варианта/",
+        "maxPoints": 4,
+        "alternatives": [
+          "първоначално той реши да покаже на майка си, че е по-добър;",
+          "се опита да я впечатли с умения;",
+          "да рисува;",
+          "да майстори;",
+          "да лепи;",
+          "сглобява всякакви подаръци;",
+          "започна да се прави на бебе."
+        ],
+        "requiredCount": 2,
+        "criteria": [
+          {
+            "text": "/Два от изброените варианта/"
+          }
+        ],
+        "images": [
+          "asb-key7.png"
+        ]
+      }
+    },
+    {
+      "problemId": "ASB-2026-3-08",
+      "paperId": "ASB-2026-MAIN-3",
+      "position": "8",
+      "number": "8",
+      "primary": true,
+      "citations": [
+        {
+          "url": "https://smb-pleven.com/wp-content/uploads/2026/03/Tema_3klas_2026_Az_sam_balgarche.pdf#page=2",
+          "roles": [
+            "question"
+          ],
+          "pages": [
+            2
+          ],
+          "label": "Аз съм българче, 3. клас, №8, с. 2",
+          "documentId": "c21c865ed459831dad1f6006402f56a7e8dbde86eecc910b25a3f602549561f4"
+        },
+        {
+          "url": "https://smb-pleven.com/wp-content/uploads/2026/03/Tema_3klas_2026_Az_sam_balgarche.pdf#page=5",
+          "roles": [
+            "criteria"
+          ],
+          "pages": [
+            5
+          ],
+          "label": "Аз съм българче, 3. клас, №8, с. 5",
+          "documentId": "c21c865ed459831dad1f6006402f56a7e8dbde86eecc910b25a3f602549561f4"
+        }
+      ],
+      "assessment": {
+        "basis": "official-criteria",
+        "mode": "human-assessment",
+        "answer": "✓ Всеки ден пръска съмнения навсякъде.\nИЛИ\n✓ Няколко от тях достигнаха и до Алекс, намърдаха\nсе в мислите му и го тормозеха.",
+        "maxPoints": 4,
+        "alternatives": [
+          "Всеки ден пръска съмнения навсякъде.",
+          "Няколко от тях достигнаха и до Алекс, намърдаха се в мислите му и го тормозеха."
+        ],
+        "requiredCount": 1,
+        "images": [
+          "asb-key8.png"
+        ]
+      }
+    },
+    {
+      "problemId": "ASB-2026-3-09",
+      "paperId": "ASB-2026-MAIN-3",
+      "position": "9",
+      "number": "9",
+      "primary": true,
+      "citations": [
+        {
+          "url": "https://smb-pleven.com/wp-content/uploads/2026/03/Tema_3klas_2026_Az_sam_balgarche.pdf#page=2",
+          "roles": [
+            "question"
+          ],
+          "pages": [
+            2
+          ],
+          "label": "Аз съм българче, 3. клас, №9, с. 2",
+          "documentId": "c21c865ed459831dad1f6006402f56a7e8dbde86eecc910b25a3f602549561f4"
+        },
+        {
+          "url": "https://smb-pleven.com/wp-content/uploads/2026/03/Tema_3klas_2026_Az_sam_balgarche.pdf#page=5",
+          "roles": [
+            "criteria"
+          ],
+          "pages": [
+            5,
+            6
+          ],
+          "label": "Аз съм българче, 3. клас, №9, с. 5–6",
+          "documentId": "c21c865ed459831dad1f6006402f56a7e8dbde86eecc910b25a3f602549561f4"
+        }
+      ],
+      "assessment": {
+        "basis": "official-criteria",
+        "mode": "human-assessment",
+        "answer": "✓ как мама се грижи за Алекс;\n✓ как го прегръща и целува;\n✓ как му приготвя любимата храна;\n✓ как му чете приспивна приказка;\n✓ как го успокоява, когато е болен;\n✓ как скандира името му на състезанието по\nкарате.\n/Три от изброените варианта/",
+        "maxPoints": 6,
+        "alternatives": [
+          "как мама се грижи за Алекс;",
+          "как го прегръща и целува;",
+          "как му приготвя любимата храна;",
+          "как му чете приспивна приказка;",
+          "как го успокоява, когато е болен;",
+          "как скандира името му на състезанието по карате."
+        ],
+        "requiredCount": 3,
+        "criteria": [
+          {
+            "text": "/Три от изброените варианта/"
+          }
+        ],
+        "images": [
+          "asb-key9a.png",
+          "asb-key9b.png"
+        ]
+      }
+    },
+    {
+      "problemId": "ASB-2026-3-10",
+      "paperId": "ASB-2026-MAIN-3",
+      "position": "10",
+      "number": "10",
+      "primary": true,
+      "citations": [
+        {
+          "url": "https://smb-pleven.com/wp-content/uploads/2026/03/Tema_3klas_2026_Az_sam_balgarche.pdf#page=2",
+          "roles": [
+            "question"
+          ],
+          "pages": [
+            2
+          ],
+          "label": "Аз съм българче, 3. клас, №10, с. 2",
+          "documentId": "c21c865ed459831dad1f6006402f56a7e8dbde86eecc910b25a3f602549561f4"
+        },
+        {
+          "url": "https://smb-pleven.com/wp-content/uploads/2026/03/Tema_3klas_2026_Az_sam_balgarche.pdf#page=6",
+          "roles": [
+            "criteria"
+          ],
+          "pages": [
+            6
+          ],
+          "label": "Аз съм българче, 3. клас, №10, с. 6",
+          "documentId": "c21c865ed459831dad1f6006402f56a7e8dbde86eecc910b25a3f602549561f4"
+        }
+      ],
+      "assessment": {
+        "basis": "official-criteria",
+        "mode": "human-assessment",
+        "answer": "✓ Това, че имаш брат, означава, че печелиш още\nедин човек на този свят, който ще те обича.\n✓ Имай доверие!\n✓ Алекс се успокои, поговори с майка си и реши да\nѝ помага в грижите за дома.\n/Един от изброените варианта/",
+        "maxPoints": 6,
+        "alternatives": [
+          "Това, че имаш брат, означава, че печелиш още един човек на този свят, който ще те обича.",
+          "Имай доверие!",
+          "Алекс се успокои, поговори с майка си и реши да ѝ помага в грижите за дома."
+        ],
+        "requiredCount": 1,
+        "criteria": [
+          {
+            "text": "/Един от изброените варианта/"
+          }
+        ],
+        "images": [
+          "asb-key10.png"
+        ]
+      }
+    },
+    {
+      "problemId": "ASB-2026-3-11",
+      "paperId": "ASB-2026-MAIN-3",
+      "position": "11",
+      "number": "11",
+      "primary": true,
+      "citations": [
+        {
+          "url": "https://smb-pleven.com/wp-content/uploads/2026/03/Tema_3klas_2026_Az_sam_balgarche.pdf#page=2",
+          "roles": [
+            "question"
+          ],
+          "pages": [
+            2
+          ],
+          "label": "Аз съм българче, 3. клас, №11, с. 2",
+          "documentId": "c21c865ed459831dad1f6006402f56a7e8dbde86eecc910b25a3f602549561f4"
+        },
+        {
+          "url": "https://smb-pleven.com/wp-content/uploads/2026/03/Tema_3klas_2026_Az_sam_balgarche.pdf#page=6",
+          "roles": [
+            "example",
+            "criteria"
+          ],
+          "pages": [
+            6
+          ],
+          "label": "Аз съм българче, 3. клас, №11, с. 6",
+          "documentId": "c21c865ed459831dad1f6006402f56a7e8dbde86eecc910b25a3f602549561f4"
+        }
+      ],
+      "assessment": {
+        "basis": "official-example",
+        "mode": "human-assessment",
+        "answer": "Така на мама ѝ оставаше повече време, тя не се\nпреуморяваше толкова и можеше да отдели някой и друг\nчас да поиграе с Алекс.\nА само след година братчето порасна и стана доста\nзабавно да се играе и с него!\n/Отговор в контекста на посочените примери/",
+        "maxPoints": 8,
+        "criteria": [
+          {
+            "text": "/Отговор в контекста на посочените примери/"
+          }
+        ],
+        "images": [
+          "asb-key11.png"
+        ]
+      }
+    },
+    {
+      "problemId": "ASB-2026-3-12",
+      "paperId": "ASB-2026-MAIN-3",
+      "position": "12",
+      "number": "12",
+      "primary": true,
+      "citations": [
+        {
+          "url": "https://smb-pleven.com/wp-content/uploads/2026/03/Tema_3klas_2026_Az_sam_balgarche.pdf#page=2",
+          "roles": [
+            "question"
+          ],
+          "pages": [
+            2
+          ],
+          "label": "Аз съм българче, 3. клас, №12, с. 2",
+          "documentId": "c21c865ed459831dad1f6006402f56a7e8dbde86eecc910b25a3f602549561f4"
+        },
+        {
+          "url": "https://smb-pleven.com/wp-content/uploads/2026/03/Tema_3klas_2026_Az_sam_balgarche.pdf#page=6",
+          "roles": [
+            "key"
+          ],
+          "pages": [
+            6
+          ],
+          "label": "Аз съм българче, 3. клас, №12, с. 6",
+          "documentId": "c21c865ed459831dad1f6006402f56a7e8dbde86eecc910b25a3f602549561f4"
+        }
+      ],
+      "assessment": {
+        "basis": "official-key",
+        "mode": "direct",
+        "answer": "В",
+        "correctChoice": "В",
+        "maxPoints": 2
+      }
+    },
+    {
+      "problemId": "ASB-2026-3-13",
+      "paperId": "ASB-2026-MAIN-3",
+      "position": "13",
+      "number": "13",
+      "primary": true,
+      "citations": [
+        {
+          "url": "https://smb-pleven.com/wp-content/uploads/2026/03/Tema_3klas_2026_Az_sam_balgarche.pdf#page=2",
+          "roles": [
+            "question"
+          ],
+          "pages": [
+            2
+          ],
+          "label": "Аз съм българче, 3. клас, №13, с. 2",
+          "documentId": "c21c865ed459831dad1f6006402f56a7e8dbde86eecc910b25a3f602549561f4"
+        },
+        {
+          "url": "https://smb-pleven.com/wp-content/uploads/2026/03/Tema_3klas_2026_Az_sam_balgarche.pdf#page=6",
+          "roles": [
+            "key"
+          ],
+          "pages": [
+            6
+          ],
+          "label": "Аз съм българче, 3. клас, №13, с. 6",
+          "documentId": "c21c865ed459831dad1f6006402f56a7e8dbde86eecc910b25a3f602549561f4"
+        }
+      ],
+      "assessment": {
+        "basis": "official-key",
+        "mode": "direct",
+        "answer": "В",
+        "correctChoice": "В",
+        "maxPoints": 2
+      }
+    },
+    {
+      "problemId": "ASB-2026-3-14",
+      "paperId": "ASB-2026-MAIN-3",
+      "position": "14",
+      "number": "14",
+      "primary": true,
+      "citations": [
+        {
+          "url": "https://smb-pleven.com/wp-content/uploads/2026/03/Tema_3klas_2026_Az_sam_balgarche.pdf#page=3",
+          "roles": [
+            "question"
+          ],
+          "pages": [
+            3
+          ],
+          "label": "Аз съм българче, 3. клас, №14, с. 3",
+          "documentId": "c21c865ed459831dad1f6006402f56a7e8dbde86eecc910b25a3f602549561f4"
+        },
+        {
+          "url": "https://smb-pleven.com/wp-content/uploads/2026/03/Tema_3klas_2026_Az_sam_balgarche.pdf#page=6",
+          "roles": [
+            "key"
+          ],
+          "pages": [
+            6
+          ],
+          "label": "Аз съм българче, 3. клас, №14, с. 6",
+          "documentId": "c21c865ed459831dad1f6006402f56a7e8dbde86eecc910b25a3f602549561f4"
+        }
+      ],
+      "assessment": {
+        "basis": "official-key",
+        "mode": "direct",
+        "answer": "Б",
+        "correctChoice": "Б",
+        "maxPoints": 2
+      }
+    },
+    {
+      "problemId": "ASB-2026-3-15",
+      "paperId": "ASB-2026-MAIN-3",
+      "position": "15",
+      "number": "15",
+      "primary": true,
+      "citations": [
+        {
+          "url": "https://smb-pleven.com/wp-content/uploads/2026/03/Tema_3klas_2026_Az_sam_balgarche.pdf#page=3",
+          "roles": [
+            "question"
+          ],
+          "pages": [
+            3
+          ],
+          "label": "Аз съм българче, 3. клас, №15, с. 3",
+          "documentId": "c21c865ed459831dad1f6006402f56a7e8dbde86eecc910b25a3f602549561f4"
+        },
+        {
+          "url": "https://smb-pleven.com/wp-content/uploads/2026/03/Tema_3klas_2026_Az_sam_balgarche.pdf#page=6",
+          "roles": [
+            "key"
+          ],
+          "pages": [
+            6
+          ],
+          "label": "Аз съм българче, 3. клас, №15, с. 6",
+          "documentId": "c21c865ed459831dad1f6006402f56a7e8dbde86eecc910b25a3f602549561f4"
+        }
+      ],
+      "assessment": {
+        "basis": "official-key",
+        "mode": "direct",
+        "answer": "Б",
+        "correctChoice": "Б",
+        "maxPoints": 2
+      }
+    },
+    {
+      "problemId": "ASB-2026-3-16",
+      "paperId": "ASB-2026-MAIN-3",
+      "position": "16",
+      "number": "16",
+      "primary": true,
+      "citations": [
+        {
+          "url": "https://smb-pleven.com/wp-content/uploads/2026/03/Tema_3klas_2026_Az_sam_balgarche.pdf#page=3",
+          "roles": [
+            "question"
+          ],
+          "pages": [
+            3
+          ],
+          "label": "Аз съм българче, 3. клас, №16, с. 3",
+          "documentId": "c21c865ed459831dad1f6006402f56a7e8dbde86eecc910b25a3f602549561f4"
+        },
+        {
+          "url": "https://smb-pleven.com/wp-content/uploads/2026/03/Tema_3klas_2026_Az_sam_balgarche.pdf#page=6",
+          "roles": [
+            "key"
+          ],
+          "pages": [
+            6
+          ],
+          "label": "Аз съм българче, 3. клас, №16, с. 6",
+          "documentId": "c21c865ed459831dad1f6006402f56a7e8dbde86eecc910b25a3f602549561f4"
+        }
+      ],
+      "assessment": {
+        "basis": "official-key",
+        "mode": "direct",
+        "answer": "В",
+        "correctChoice": "В",
+        "maxPoints": 2
+      }
+    },
+    {
+      "problemId": "ASB-2026-3-17",
+      "paperId": "ASB-2026-MAIN-3",
+      "position": "17",
+      "number": "17",
+      "primary": true,
+      "citations": [
+        {
+          "url": "https://smb-pleven.com/wp-content/uploads/2026/03/Tema_3klas_2026_Az_sam_balgarche.pdf#page=3",
+          "roles": [
+            "question"
+          ],
+          "pages": [
+            3
+          ],
+          "label": "Аз съм българче, 3. клас, №17, с. 3",
+          "documentId": "c21c865ed459831dad1f6006402f56a7e8dbde86eecc910b25a3f602549561f4"
+        },
+        {
+          "url": "https://smb-pleven.com/wp-content/uploads/2026/03/Tema_3klas_2026_Az_sam_balgarche.pdf#page=6",
+          "roles": [
+            "key"
+          ],
+          "pages": [
+            6
+          ],
+          "label": "Аз съм българче, 3. клас, №17, с. 6",
+          "documentId": "c21c865ed459831dad1f6006402f56a7e8dbde86eecc910b25a3f602549561f4"
+        }
+      ],
+      "assessment": {
+        "basis": "official-key",
+        "mode": "direct",
+        "answer": "В",
+        "correctChoice": "В",
+        "maxPoints": 2
+      }
+    },
+    {
+      "problemId": "ASB-2026-3-18",
+      "paperId": "ASB-2026-MAIN-3",
+      "position": "18",
+      "number": "18",
+      "primary": true,
+      "citations": [
+        {
+          "url": "https://smb-pleven.com/wp-content/uploads/2026/03/Tema_3klas_2026_Az_sam_balgarche.pdf#page=3",
+          "roles": [
+            "question"
+          ],
+          "pages": [
+            3
+          ],
+          "label": "Аз съм българче, 3. клас, №18, с. 3",
+          "documentId": "c21c865ed459831dad1f6006402f56a7e8dbde86eecc910b25a3f602549561f4"
+        },
+        {
+          "url": "https://smb-pleven.com/wp-content/uploads/2026/03/Tema_3klas_2026_Az_sam_balgarche.pdf#page=6",
+          "roles": [
+            "key"
+          ],
+          "pages": [
+            6
+          ],
+          "label": "Аз съм българче, 3. клас, №18, с. 6",
+          "documentId": "c21c865ed459831dad1f6006402f56a7e8dbde86eecc910b25a3f602549561f4"
+        }
+      ],
+      "assessment": {
+        "basis": "official-key",
+        "mode": "direct",
+        "answer": "Б",
+        "correctChoice": "Б",
+        "maxPoints": 2
+      }
+    },
+    {
+      "problemId": "ASB-2026-3-19",
+      "paperId": "ASB-2026-MAIN-3",
+      "position": "19",
+      "number": "19",
+      "primary": true,
+      "citations": [
+        {
+          "url": "https://smb-pleven.com/wp-content/uploads/2026/03/Tema_3klas_2026_Az_sam_balgarche.pdf#page=3",
+          "roles": [
+            "question"
+          ],
+          "pages": [
+            3
+          ],
+          "label": "Аз съм българче, 3. клас, №19, с. 3",
+          "documentId": "c21c865ed459831dad1f6006402f56a7e8dbde86eecc910b25a3f602549561f4"
+        },
+        {
+          "url": "https://smb-pleven.com/wp-content/uploads/2026/03/Tema_3klas_2026_Az_sam_balgarche.pdf#page=6",
+          "roles": [
+            "key"
+          ],
+          "pages": [
+            6
+          ],
+          "label": "Аз съм българче, 3. клас, №19, с. 6",
+          "documentId": "c21c865ed459831dad1f6006402f56a7e8dbde86eecc910b25a3f602549561f4"
+        }
+      ],
+      "assessment": {
+        "basis": "official-key",
+        "mode": "direct",
+        "answer": "Б",
+        "correctChoice": "Б",
+        "maxPoints": 2
+      }
+    },
+    {
+      "problemId": "ASB-2026-3-20",
+      "paperId": "ASB-2026-MAIN-3",
+      "position": "20",
+      "number": "20",
+      "primary": true,
+      "citations": [
+        {
+          "url": "https://smb-pleven.com/wp-content/uploads/2026/03/Tema_3klas_2026_Az_sam_balgarche.pdf#page=3",
+          "roles": [
+            "question"
+          ],
+          "pages": [
+            3
+          ],
+          "label": "Аз съм българче, 3. клас, №20, с. 3",
+          "documentId": "c21c865ed459831dad1f6006402f56a7e8dbde86eecc910b25a3f602549561f4"
+        },
+        {
+          "url": "https://smb-pleven.com/wp-content/uploads/2026/03/Tema_3klas_2026_Az_sam_balgarche.pdf#page=6",
+          "roles": [
+            "key"
+          ],
+          "pages": [
+            6
+          ],
+          "label": "Аз съм българче, 3. клас, №20, с. 6",
+          "documentId": "c21c865ed459831dad1f6006402f56a7e8dbde86eecc910b25a3f602549561f4"
+        }
+      ],
+      "assessment": {
+        "basis": "official-key",
+        "mode": "direct",
+        "answer": "А",
+        "correctChoice": "А",
+        "maxPoints": 2,
+        "note": "Option В prints „ножица храсталак“ without a comma between the words."
+      }
+    },
+    {
+      "problemId": "ASB-2026-3-21",
+      "paperId": "ASB-2026-MAIN-3",
+      "position": "21",
+      "number": "21",
+      "primary": true,
+      "citations": [
+        {
+          "url": "https://smb-pleven.com/wp-content/uploads/2026/03/Tema_3klas_2026_Az_sam_balgarche.pdf#page=3",
+          "roles": [
+            "question"
+          ],
+          "pages": [
+            3
+          ],
+          "label": "Аз съм българче, 3. клас, №21, с. 3",
+          "documentId": "c21c865ed459831dad1f6006402f56a7e8dbde86eecc910b25a3f602549561f4"
+        },
+        {
+          "url": "https://smb-pleven.com/wp-content/uploads/2026/03/Tema_3klas_2026_Az_sam_balgarche.pdf#page=6",
+          "roles": [
+            "key"
+          ],
+          "pages": [
+            6
+          ],
+          "label": "Аз съм българче, 3. клас, №21, с. 6",
+          "documentId": "c21c865ed459831dad1f6006402f56a7e8dbde86eecc910b25a3f602549561f4"
+        }
+      ],
+      "assessment": {
+        "basis": "official-key",
+        "mode": "direct",
+        "answer": "А",
+        "correctChoice": "А",
+        "maxPoints": 2
+      }
+    },
+    {
+      "problemId": "ASB-2026-3-22",
+      "paperId": "ASB-2026-MAIN-3",
+      "position": "22",
+      "number": "22",
+      "primary": true,
+      "citations": [
+        {
+          "url": "https://smb-pleven.com/wp-content/uploads/2026/03/Tema_3klas_2026_Az_sam_balgarche.pdf#page=4",
+          "roles": [
+            "question"
+          ],
+          "pages": [
+            4
+          ],
+          "label": "Аз съм българче, 3. клас, №22, с. 4",
+          "documentId": "c21c865ed459831dad1f6006402f56a7e8dbde86eecc910b25a3f602549561f4"
+        },
+        {
+          "url": "https://smb-pleven.com/wp-content/uploads/2026/03/Tema_3klas_2026_Az_sam_balgarche.pdf#page=6",
+          "roles": [
+            "key"
+          ],
+          "pages": [
+            6
+          ],
+          "label": "Аз съм българче, 3. клас, №22, с. 6",
+          "documentId": "c21c865ed459831dad1f6006402f56a7e8dbde86eecc910b25a3f602549561f4"
+        }
+      ],
+      "assessment": {
+        "basis": "official-key",
+        "mode": "direct",
+        "answer": "В",
+        "correctChoice": "В",
+        "maxPoints": 2
+      }
+    },
+    {
+      "problemId": "ASB-2026-3-23",
+      "paperId": "ASB-2026-MAIN-3",
+      "position": "23",
+      "number": "23",
+      "primary": true,
+      "citations": [
+        {
+          "url": "https://smb-pleven.com/wp-content/uploads/2026/03/Tema_3klas_2026_Az_sam_balgarche.pdf#page=4",
+          "roles": [
+            "question"
+          ],
+          "pages": [
+            4
+          ],
+          "label": "Аз съм българче, 3. клас, №23, с. 4",
+          "documentId": "c21c865ed459831dad1f6006402f56a7e8dbde86eecc910b25a3f602549561f4"
+        },
+        {
+          "url": "https://smb-pleven.com/wp-content/uploads/2026/03/Tema_3klas_2026_Az_sam_balgarche.pdf#page=6",
+          "roles": [
+            "key"
+          ],
+          "pages": [
+            6
+          ],
+          "label": "Аз съм българче, 3. клас, №23, с. 6",
+          "documentId": "c21c865ed459831dad1f6006402f56a7e8dbde86eecc910b25a3f602549561f4"
+        }
+      ],
+      "assessment": {
+        "basis": "official-key",
+        "mode": "direct",
+        "answer": "Б",
+        "correctChoice": "Б",
+        "maxPoints": 2
+      }
+    },
+    {
+      "problemId": "ASB-2026-3-24",
+      "paperId": "ASB-2026-MAIN-3",
+      "position": "24",
+      "number": "24",
+      "primary": true,
+      "citations": [
+        {
+          "url": "https://smb-pleven.com/wp-content/uploads/2026/03/Tema_3klas_2026_Az_sam_balgarche.pdf#page=4",
+          "roles": [
+            "question"
+          ],
+          "pages": [
+            4
+          ],
+          "label": "Аз съм българче, 3. клас, №24, с. 4",
+          "documentId": "c21c865ed459831dad1f6006402f56a7e8dbde86eecc910b25a3f602549561f4"
+        },
+        {
+          "url": "https://smb-pleven.com/wp-content/uploads/2026/03/Tema_3klas_2026_Az_sam_balgarche.pdf#page=6",
+          "roles": [
+            "key"
+          ],
+          "pages": [
+            6
+          ],
+          "label": "Аз съм българче, 3. клас, №24, с. 6",
+          "documentId": "c21c865ed459831dad1f6006402f56a7e8dbde86eecc910b25a3f602549561f4"
+        }
+      ],
+      "assessment": {
+        "basis": "official-key",
+        "mode": "direct",
+        "answer": "ноЩ, лЪчи, сВетнаха, дЪждовни, напоИха,\nпрИтихнаха, дЪрветата, дъБ, горД, по мокрия, Ледени,\nтичАха.",
+        "requiredCount": 12,
+        "maxPoints": 12,
+        "note": "The key marks the corrected letters in capitals. It prints „сВетнаха“, „напоИха“ and „прИтихнаха“ with lowercase initials although the corresponding words begin sentences.",
+        "images": [
+          "asb-key24.png"
+        ]
+      }
+    },
+    {
+      "problemId": "ASB-2026-3-25",
+      "paperId": "ASB-2026-MAIN-3",
+      "position": "25",
+      "number": "25",
+      "primary": true,
+      "citations": [
+        {
+          "url": "https://smb-pleven.com/wp-content/uploads/2026/03/Tema_3klas_2026_Az_sam_balgarche.pdf#page=4",
+          "roles": [
+            "question"
+          ],
+          "pages": [
+            4
+          ],
+          "label": "Аз съм българче, 3. клас, №25, с. 4",
+          "documentId": "c21c865ed459831dad1f6006402f56a7e8dbde86eecc910b25a3f602549561f4"
+        },
+        {
+          "url": "https://smb-pleven.com/wp-content/uploads/2026/03/Tema_3klas_2026_Az_sam_balgarche.pdf#page=7",
+          "roles": [
+            "criteria"
+          ],
+          "pages": [
+            7
+          ],
+          "label": "Аз съм българче, 3. клас, №25, с. 7",
+          "documentId": "c21c865ed459831dad1f6006402f56a7e8dbde86eecc910b25a3f602549561f4"
+        }
+      ],
+      "assessment": {
+        "basis": "official-criteria",
+        "mode": "human-assessment",
+        "answer": "1. Съответствие на създадения текст с\nкартинките 2 т.\n2. Наличие на подходящо заглавие 2 т.\n3. Съответствие на създадения текст с предложените\nвъпроси 4 т.\n4. Съответствие на създадения текст с опорните думи и\nизрази 4 т.\n5. Наличие на структуриран текст – начало, изложение и\nзаключение 4 т.\n6. Наличие на логическа връзка между изреченията в\nсъздадения текст 2 т.\n7. Правилно определени граници на изреченията – главна\nбуква в началото и подходящ препинателен знак в края 2 т.\n8. Уместна употреба на думите 2 т.\n9. Точност и яснота на изказа 2 т.",
+        "maxPoints": 24,
+        "criteria": [
+          {
+            "text": "Съответствие на създадения текст с картинките",
+            "points": 2
+          },
+          {
+            "text": "Наличие на подходящо заглавие",
+            "points": 2
+          },
+          {
+            "text": "Съответствие на създадения текст с предложените въпроси",
+            "points": 4
+          },
+          {
+            "text": "Съответствие на създадения текст с опорните думи и изрази",
+            "points": 4
+          },
+          {
+            "text": "Наличие на структуриран текст – начало, изложение и заключение",
+            "points": 4
+          },
+          {
+            "text": "Наличие на логическа връзка между изреченията в създадения текст",
+            "points": 2
+          },
+          {
+            "text": "Правилно определени граници на изреченията – главна буква в началото и подходящ препинателен знак в края",
+            "points": 2
+          },
+          {
+            "text": "Уместна употреба на думите",
+            "points": 2
+          },
+          {
+            "text": "Точност и яснота на изказа",
+            "points": 2
+          }
+        ],
+        "images": [
+          "asb-key25.png"
+        ]
+      }
+    }
+  ]
+}

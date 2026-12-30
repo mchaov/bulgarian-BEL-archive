@@ -155,3 +155,10 @@ vite.config.ts.timestamp-*
 .nx/cache
 .nx/workspace-data
 .nx/migrate-runs
+
+# Archive review sessions and local backups
+/.work/
+*.bak
+*.tmp
+Thumbs.db
+.DS_Store

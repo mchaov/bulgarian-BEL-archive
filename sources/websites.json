@@ -1,0 +1,176 @@
+{
+  "$schema": "../schemas/research.schema.json",
+  "version": 1,
+  "series": [
+    {
+      "id": "ASB",
+      "name": "Аз съм българче",
+      "collectionIds": [
+        3,
+        4
+      ],
+      "rounds": [
+        "MAIN"
+      ],
+      "window": "March in the four sampled editions from 2023 to 2026",
+      "pages": [
+        {
+          "label": "СМБ – Плевен · архив на темите",
+          "url": "https://smb-pleven.com/?page_id=421"
+        }
+      ]
+    },
+    {
+      "id": "LYUB",
+      "name": "Любословие",
+      "collectionIds": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "rounds": [
+        "MAIN",
+        "FIRST",
+        "SECOND"
+      ],
+      "window": "10 February in 2026. Check each earlier edition for separate rounds.",
+      "pages": [
+        {
+          "label": "Архив на тестовете и ключовете",
+          "url": "https://lyuboslovie2011.wixsite.com/sustezanie/blank-1"
+        },
+        {
+          "label": "Формат на състезанието",
+          "url": "https://lyuboslovie2011.wixsite.com/sustezanie/page2"
+        },
+        {
+          "label": "Организация в училищата",
+          "url": "https://lyuboslovie2011.wixsite.com/sustezanie/page3"
+        }
+      ],
+      "documentHosts": [
+        "12eb4234-485a-f966-005b-9883c552e5bf.filesusr.com"
+      ]
+    },
+    {
+      "id": "OBR",
+      "name": "Обичам те, българска реч!",
+      "collectionIds": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "rounds": [
+        "MAIN"
+      ],
+      "window": "24 March in the 2019 papers. Confirm each later sitting independently.",
+      "pages": [
+        {
+          "label": "Бургас · теми и отговори за 1.–4. клас",
+          "url": "https://elinpelin-burgas.com/състезателни-теми-и-отговори-на-обича/"
+        },
+        {
+          "label": "Бургас · теми и отговори за 5.–7. клас",
+          "url": "https://elinpelin-burgas.com/състезателни-теми-и-отговори-на-обича-2/"
+        }
+      ]
+    },
+    {
+      "id": "OBEL",
+      "name": "Олимпиада по български език и литература",
+      "collectionIds": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "rounds": [
+        "MUN",
+        "REG",
+        "FINAL"
+      ],
+      "window": "Check the school year and round. The 2026/27 rules end grades 5–6 at regional level.",
+      "pages": [
+        {
+          "label": "МОН · изпитни материали и решения по БЕЛ",
+          "url": "https://www.mon.bg/dyasno-menyu/olimpiadi-i-sastezaniya/izpitni-materiali-i-resheniya/arhiv-izpitni-materiali-i-resheniya-po-predmeti-za-olimpiadi-i-natsionalni-sastezaniya/balgarski-ezik-i-literatura/"
+        }
+      ]
+    },
+    {
+      "id": "AB",
+      "name": "Аз и буквите",
+      "collectionIds": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "rounds": [
+        "MAIN"
+      ],
+      "window": "March in the 2024 and 2025 samples. Verify against the school year.",
+      "pages": [
+        {
+          "label": "СБНУ · тестове по учебни години",
+          "url": "https://www.sbnu.org/testove/"
+        },
+        {
+          "label": "СБНУ · Аз и буквите",
+          "url": "https://www.sbnu.org/az-i-bukvite/"
+        },
+        {
+          "label": "СБНУ · регламент",
+          "url": "https://www.sbnu.org/za-uchiteli-i-roditeli/reglament/"
+        }
+      ]
+    },
+    {
+      "id": "SN",
+      "name": "Стъпала на знанието. Български език и литература",
+      "collectionIds": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "rounds": [
+        "FIRST",
+        "SECOND",
+        "FINAL"
+      ],
+      "window": "Three rounds per school year. Confirm the date of each round from its paper or notice.",
+      "pages": [
+        {
+          "label": "Сдружение „10 книги“ · тестове и теми по БЕЛ",
+          "url": "https://www.edu.10knigi.org/bel/testove-i-temi-bel"
+        },
+        {
+          "label": "Сдружение „10 книги“ · регламент по БЕЛ",
+          "url": "https://edu.10knigi.org/bel/reglament-bel"
+        }
+      ]
+    }
+  ]
+}

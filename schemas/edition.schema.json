@@ -1,0 +1,105 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "edition.schema.json",
+  "title": "Bulgarian Language and Literature Archive • Edition",
+  "type": "object",
+  "properties": {
+    "version": {
+      "const": 1
+    },
+    "language": {
+      "enum": [
+        "bg"
+      ]
+    },
+    "competitionId": {
+      "type": "string",
+      "pattern": "^[A-Z]+$"
+    },
+    "year": {
+      "type": "integer",
+      "minimum": 1000,
+      "maximum": 9999
+    },
+    "problems": {
+      "type": "array",
+      "items": {
+        "$ref": "problem.schema.json"
+      }
+    },
+    "appearances": {
+      "type": "array",
+      "items": {
+        "$ref": "appearance.schema.json"
+      },
+      "minItems": 1
+    },
+    "$schema": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "\\S"
+    },
+    "materials": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "\\S",
+            "minLength": 1
+          },
+          "text": {
+            "type": "string",
+            "pattern": "\\S",
+            "minLength": 1
+          },
+          "images": {
+            "type": "array",
+            "items": {
+              "$ref": "common.schema.json#/$defs/assetId"
+            },
+            "minItems": 1,
+            "uniqueItems": true
+          },
+          "credit": {
+            "type": "string",
+            "pattern": "\\S",
+            "minLength": 1
+          },
+          "documentId": {
+            "$ref": "common.schema.json#/$defs/sha256"
+          },
+          "pages": {
+            "type": "array",
+            "items": {
+              "type": "integer",
+              "minimum": 1
+            },
+            "minItems": 1,
+            "uniqueItems": true
+          }
+        },
+        "required": [
+          "id",
+          "text",
+          "documentId",
+          "pages"
+        ],
+        "additionalProperties": false
+      },
+      "minItems": 0,
+      "uniqueItems": true
+    }
+  },
+  "required": [
+    "version",
+    "language",
+    "competitionId",
+    "year",
+    "problems",
+    "appearances",
+    "materials"
+  ],
+  "additionalProperties": false
+}

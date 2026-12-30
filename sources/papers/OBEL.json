@@ -1,0 +1,23 @@
+{
+  "$schema": "../../schemas/paper.schema.json",
+  "version": 1,
+  "competitionId": "OBEL",
+  "papers": [
+    {
+      "id": "OBEL-2012-REG-7",
+      "year": 2012,
+      "roundCode": "REG",
+      "collectionIds": [
+        7
+      ],
+      "date": "2012-04-09",
+      "urls": [
+        "https://www.mon.bg/dyasno-menyu/olimpiadi-i-sastezaniya/izpitni-materiali-i-resheniya/arhiv-izpitni-materiali-i-resheniya-po-predmeti-za-olimpiadi-i-natsionalni-sastezaniya/balgarski-ezik-i-literatura/",
+        "https://www.regalia6.com/olimpiads/olimpiads_files/bel/2012/oblasten/test_7kl_2012bel_oblasten.pdf",
+        "https://www.regalia6.com/olimpiads/olimpiads_files/bel/2012/oblasten/otg_7kl_2012bel_oblasten.pdf"
+      ],
+      "note": "The ministry index surfaced in indexed results but returned HTTP 403 directly. The two mirror copies await host approval. The available key ends at 30. Obtain the ministry originals for grade 7 and check for a guide to the literary question on page 7 before assigning any further number.",
+      "positions": []
+    }
+  ]
+}

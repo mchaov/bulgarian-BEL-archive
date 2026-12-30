@@ -1,0 +1,21 @@
+{
+  "$schema": "../../schemas/paper.schema.json",
+  "version": 1,
+  "competitionId": "SN",
+  "papers": [
+    {
+      "id": "SN-2026-FINAL-11",
+      "year": 2026,
+      "roundCode": "FINAL",
+      "collectionIds": [
+        11
+      ],
+      "dateLabel": "2025/26 school year, final round",
+      "urls": [
+        "https://www.edu.10knigi.org/testove-i-temi-BEL-2025-2026/final/11-klas-2026.pdf"
+      ],
+      "note": "The grade 11 PDF identifies the 2026 final. The survey found work-to-genre matching on page 2, with a matching key still unverified. Confirm the sitting date and printed task numbers, then locate the grade 11 final answer sheet and compare both columns.",
+      "positions": []
+    }
+  ]
+}

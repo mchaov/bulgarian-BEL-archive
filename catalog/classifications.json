@@ -1,0 +1,70 @@
+{
+  "$schema": "../schemas/classification.schema.json",
+  "version": 1,
+  "skills": [
+    {
+      "id": "reading",
+      "name": "Четене с разбиране"
+    },
+    {
+      "id": "phonetics",
+      "name": "Звукове, букви и срички"
+    },
+    {
+      "id": "spelling",
+      "name": "Правопис"
+    },
+    {
+      "id": "punctuation",
+      "name": "Пунктуация"
+    },
+    {
+      "id": "vocabulary",
+      "name": "Лексика и значение на думите"
+    },
+    {
+      "id": "word-formation",
+      "name": "Словообразуване"
+    },
+    {
+      "id": "morphology",
+      "name": "Морфология"
+    },
+    {
+      "id": "syntax",
+      "name": "Синтаксис"
+    },
+    {
+      "id": "editing",
+      "name": "Редактиране"
+    },
+    {
+      "id": "literature",
+      "name": "Литературни произведения и автори"
+    },
+    {
+      "id": "characters",
+      "name": "Литературни герои"
+    },
+    {
+      "id": "genres",
+      "name": "Литературни жанрове"
+    },
+    {
+      "id": "devices",
+      "name": "Изразни средства"
+    },
+    {
+      "id": "interpretation",
+      "name": "Интерпретация и аргументация"
+    },
+    {
+      "id": "retelling",
+      "name": "Преразказ"
+    },
+    {
+      "id": "writing",
+      "name": "Създаване на текст"
+    }
+  ]
+}

@@ -1,0 +1,351 @@
+{
+  "$schema": "../schemas/research.schema.json",
+  "version": 1,
+  "checks": {
+    "ASB": {
+      "https://smb-pleven.com/?page_id=421": {
+        "date": "2026-12-30",
+        "status": "checked",
+        "lastSuccess": "2026-12-30",
+        "sha256": "1ecee2d756be0687aff3ac396735690baaf628ab062f92dc820f07269e5a7088"
+      }
+    },
+    "LYUB": {
+      "https://lyuboslovie2011.wixsite.com/sustezanie/blank-1": {
+        "date": "2026-12-30",
+        "status": "checked",
+        "lastSuccess": "2026-12-30",
+        "sha256": "a0e4b4a41aaa6d9b24a96d5355b42d4890ff6cd4733a3eaa659c9f140448c1bd"
+      },
+      "https://lyuboslovie2011.wixsite.com/sustezanie/page2": {
+        "date": "2026-12-30",
+        "status": "checked",
+        "lastSuccess": "2026-12-30",
+        "sha256": "b033030efae52798d2d62d83b50d7bbf7a491810d841fa1612ac556ce13fd81c"
+      },
+      "https://lyuboslovie2011.wixsite.com/sustezanie/page3": {
+        "date": "2026-12-30",
+        "status": "checked",
+        "lastSuccess": "2026-12-30",
+        "sha256": "b076efa8c9011198af7a2f0242b908609146963d10d589b815897650b951005f"
+      }
+    },
+    "OBR": {
+      "https://elinpelin-burgas.com/състезателни-теми-и-отговори-на-обича/": {
+        "date": "2026-12-30",
+        "status": "checked",
+        "lastSuccess": "2026-12-30",
+        "sha256": "53e0e66e392acf44c5f02c08c12223ea2270e605443ed83a6f48213c56a15d82"
+      },
+      "https://elinpelin-burgas.com/състезателни-теми-и-отговори-на-обича-2/": {
+        "date": "2026-12-30",
+        "status": "checked",
+        "lastSuccess": "2026-12-30",
+        "sha256": "7fac9b97eb4a7d1a6ddcb3515b700cd97cbc5541595cae98cb10afe6a9eb9c50"
+      }
+    },
+    "AB": {
+      "https://www.sbnu.org/testove/": {
+        "date": "2026-12-30",
+        "status": "checked",
+        "lastSuccess": "2026-12-30",
+        "sha256": "4bda8fbe83721db1b143d0aa5ee698410355ddd9c727b563879270f63df8a084"
+      },
+      "https://www.sbnu.org/az-i-bukvite/": {
+        "date": "2026-12-30",
+        "status": "checked",
+        "lastSuccess": "2026-12-30",
+        "sha256": "7a0df1f31582f99a16889ec774132a6cdae422ed405b7a219fed4887e987d4f7"
+      },
+      "https://www.sbnu.org/za-uchiteli-i-roditeli/reglament/": {
+        "date": "2026-12-30",
+        "status": "checked",
+        "lastSuccess": "2026-12-30",
+        "sha256": "08cb0eb6c8764be21c2143557badeb1427b4041f5ad13bb1724944be7f57f257"
+      }
+    }
+  },
+  "latest": {
+    "ASB": {
+      "series": "ASB",
+      "url": "https://smb-pleven.com/?page_id=421",
+      "note": "Grade 3 reviewed. The reading subtotal is blank in the original. The six maxima add up to 30. Review the 2026 grade 4 paper against its own key next.",
+      "nextCheck": "2027-01-04"
+    },
+    "LYUB": {
+      "series": "LYUB",
+      "url": "https://lyuboslovie2011.wixsite.com/sustezanie/blank-1",
+      "note": "Reviewed grades 2, 7 and 11. Check the other nine grades. Seek clarification of grade 2 tasks 13 and 15 and grade 11 task 11. Look for writing criteria for grades 5–12, including grade 7 and 11 task 21.",
+      "nextCheck": "2027-01-04"
+    },
+    "OBR": {
+      "series": "OBR",
+      "url": "https://elinpelin-burgas.com/състезателни-теми-и-отговори-на-обича/",
+      "note": "Resolve grade 1 tasks 8 and 9 against key rows 7 and 8. Check the grades 5–7 archive for a separate retelling guide.",
+      "nextCheck": "2027-01-05"
+    },
+    "OBEL": {
+      "series": "OBEL",
+      "url": "https://www.mon.bg/dyasno-menyu/olimpiadi-i-sastezaniya/izpitni-materiali-i-resheniya/arhiv-izpitni-materiali-i-resheniya-po-predmeti-za-olimpiadi-i-natsionalni-sastezaniya/balgarski-ezik-i-literatura/",
+      "note": "Retry the ministry index for the grade 7 regional test, its key and the literary guide. Compare mirror copies only after approval.",
+      "nextCheck": "2027-01-05"
+    },
+    "AB": {
+      "series": "AB",
+      "url": "https://www.sbnu.org/testove/",
+      "note": "Look for the grade 3 key, especially the dependency between tasks 8 and 9. Also check the 2024/25 grade 1 materials.",
+      "nextCheck": "2027-01-06"
+    },
+    "SN": {
+      "series": "SN",
+      "url": "https://www.edu.10knigi.org/bel/testove-i-temi-bel",
+      "note": "Seek the grade 11 final key and verify the date. Check the second-round writing file for its grade groups and separate criteria.",
+      "nextCheck": "2027-01-07"
+    }
+  },
+  "queue": {
+    "OBR-2019-MAIN-1": {
+      "paperId": "OBR-2019-MAIN-1",
+      "series": "OBR",
+      "round": "MAIN",
+      "collectionIds": [
+        1
+      ],
+      "period": "24 March 2019",
+      "url": "https://elinpelin-burgas.com/sites/default/files/documents/1%20клас%202019.pdf",
+      "status": "incomplete",
+      "reason": "The grade 1 paper skips 7. The two recorded rows are the printed positions with a known alignment issue.",
+      "next": "Compare the complete grade 1 paper and key with any school erratum before extending the register.",
+      "pending": [
+        "8",
+        "9"
+      ],
+      "positions": [
+        {
+          "position": "8",
+          "status": "ambiguous",
+          "reason": "Page 2 labels the eight йо/ьо blanks as 8. The eight half-point entries appear under key row 7.",
+          "next": "Confirm the mapping with the school or a corrected key. Keep both printed labels.",
+          "checkedUrls": [
+            "https://elinpelin-burgas.com/sites/default/files/documents/1%20клас%202019.pdf",
+            "https://elinpelin-burgas.com/sites/default/files/documents/отговори%20-%201%20клас.pdf"
+          ],
+          "questionUrl": "https://elinpelin-burgas.com/sites/default/files/documents/1%20клас%202019.pdf",
+          "keyUrl": "https://elinpelin-burgas.com/sites/default/files/documents/отговори%20-%201%20клас.pdf"
+        },
+        {
+          "position": "9",
+          "status": "ambiguous",
+          "reason": "The sentences from paper task 9 appear at key row 8.",
+          "next": "Verify the sentences individually and check where numbering resumes before pairing later rows.",
+          "checkedUrls": [
+            "https://elinpelin-burgas.com/sites/default/files/documents/1%20клас%202019.pdf",
+            "https://elinpelin-burgas.com/sites/default/files/documents/отговори%20-%201%20клас.pdf"
+          ],
+          "questionUrl": "https://elinpelin-burgas.com/sites/default/files/documents/1%20клас%202019.pdf",
+          "keyUrl": "https://elinpelin-burgas.com/sites/default/files/documents/отговори%20-%201%20клас.pdf"
+        }
+      ]
+    },
+    "OBR-2019-MAIN-7": {
+      "paperId": "OBR-2019-MAIN-7",
+      "series": "OBR",
+      "round": "MAIN",
+      "collectionIds": [
+        7
+      ],
+      "period": "24 March 2019",
+      "url": "https://elinpelin-burgas.com/sites/default/files/documents/7клас%202019.pdf",
+      "status": "incomplete",
+      "reason": "The grade 7 key gives six points and guidance at 25. The separate retelling on page 7 has no corresponding row in that key.",
+      "next": "Find the separate retelling guide and verify its printed identifier and source text before adding positions.",
+      "pending": [],
+      "positions": []
+    },
+    "OBEL-2012-REG-7": {
+      "paperId": "OBEL-2012-REG-7",
+      "series": "OBEL",
+      "round": "REG",
+      "collectionIds": [
+        7
+      ],
+      "period": "9 April 2012",
+      "url": "https://www.mon.bg/dyasno-menyu/olimpiadi-i-sastezaniya/izpitni-materiali-i-resheniya/arhiv-izpitni-materiali-i-resheniya-po-predmeti-za-olimpiadi-i-natsionalni-sastezaniya/balgarski-ezik-i-literatura/",
+      "status": "inaccessible",
+      "reason": "The ministry index surfaced in indexed results but returned HTTP 403 directly. The two mirror copies await host approval. The available key ends at 30.",
+      "next": "Obtain the ministry originals for grade 7 and check for a guide to the literary question on page 7 before assigning any further number.",
+      "pending": [],
+      "positions": [],
+      "mirrorAnswerUrl": "https://www.regalia6.com/olimpiads/olimpiads_files/bel/2012/oblasten/otg_7kl_2012bel_oblasten.pdf"
+    },
+    "AB-2024-MAIN-3": {
+      "paperId": "AB-2024-MAIN-3",
+      "series": "AB",
+      "round": "MAIN",
+      "collectionIds": [
+        3
+      ],
+      "period": "March 2024",
+      "url": "https://www.sbnu.org/wp-content/uploads/2021/11/3.-AB-23-24.pdf",
+      "status": "incomplete",
+      "reason": "The grade 3 PDF has no embedded answer key. The two linked tasks below are the known follow-ups, with the remaining numbering still to review.",
+      "next": "Seek the 2023/24 grade 3 key from СБНУ and check the whole paper, including the recipe.",
+      "pending": [
+        "8",
+        "9"
+      ],
+      "positions": [
+        {
+          "position": "8",
+          "status": "missing-key",
+          "reason": "The grade 3 PDF supplies the task but no key for the phrase the pupil produces.",
+          "next": "Locate the organizer’s key or criteria for acceptable phrases and preserve the link to task 9.",
+          "checkedUrls": [
+            "https://www.sbnu.org/wp-content/uploads/2021/11/3.-AB-23-24.pdf"
+          ],
+          "questionUrl": "https://www.sbnu.org/wp-content/uploads/2021/11/3.-AB-23-24.pdf"
+        },
+        {
+          "position": "9",
+          "status": "missing-key",
+          "reason": "The task reuses the pupil’s phrase from 8. The PDF supplies no grading rule for that dependency.",
+          "next": "Find the grade 3 marking guidance for the linked pair and verify whether alternative phrases are allowed.",
+          "checkedUrls": [
+            "https://www.sbnu.org/wp-content/uploads/2021/11/3.-AB-23-24.pdf"
+          ],
+          "questionUrl": "https://www.sbnu.org/wp-content/uploads/2021/11/3.-AB-23-24.pdf"
+        }
+      ]
+    },
+    "AB-2025-MAIN-1": {
+      "paperId": "AB-2025-MAIN-1",
+      "series": "AB",
+      "round": "MAIN",
+      "collectionIds": [
+        1
+      ],
+      "period": "March 2025",
+      "url": "https://www.sbnu.org/wp-content/uploads/2025/06/1.-Az-i-bukvite-24-2025.pdf",
+      "status": "incomplete",
+      "reason": "The grade 1 paper contains colouring and word building. Its PDF includes no key and the full numbering has yet to be recorded.",
+      "next": "Check the 2024/25 grade 1 archive for a separate answer sheet. Verify all numbers and the original illustrations.",
+      "pending": [],
+      "positions": []
+    },
+    "SN-2026-FINAL-11": {
+      "paperId": "SN-2026-FINAL-11",
+      "series": "SN",
+      "round": "FINAL",
+      "collectionIds": [
+        11
+      ],
+      "period": "2025/26 school year, final round",
+      "url": "https://www.edu.10knigi.org/testove-i-temi-BEL-2025-2026/final/11-klas-2026.pdf",
+      "status": "incomplete",
+      "reason": "The grade 11 PDF identifies the 2026 final. The survey found work-to-genre matching on page 2, with a matching key still unverified.",
+      "next": "Confirm the sitting date and printed task numbers, then locate the grade 11 final answer sheet and compare both columns.",
+      "pending": [],
+      "positions": []
+    }
+  },
+  "closedAliases": {},
+  "unreviewed": [
+    {
+      "series": "ASB",
+      "url": "https://smb-pleven.com/?page_id=16",
+      "referrer": "https://smb-pleven.com/?page_id=421",
+      "discovered": "2026-12-30",
+      "kind": "announcement"
+    },
+    {
+      "series": "ASB",
+      "url": "https://smb-pleven.com/?page_id=14",
+      "referrer": "https://smb-pleven.com/?page_id=421",
+      "discovered": "2026-12-30",
+      "kind": "paper"
+    },
+    {
+      "series": "OBR",
+      "url": "https://elinpelin-burgas.com/sites/default/files/documents/%D0%BE%D1%82%D0%B3%D0%BE%D0%B2%D0%BE%D1%80%D0%B8%20-%202%20%D0%BA%D0%BB%D0%B0%D1%81.pdf",
+      "referrer": "https://elinpelin-burgas.com/състезателни-теми-и-отговори-на-обича/",
+      "discovered": "2026-12-30",
+      "kind": "key"
+    },
+    {
+      "series": "OBR",
+      "url": "https://elinpelin-burgas.com/sites/default/files/documents/%D0%BE%D1%82%D0%B3%D0%BE%D0%B2%D0%BE%D1%80%D0%B8%203%20%D0%BA%D0%BB%D0%B0%D1%81.pdf",
+      "referrer": "https://elinpelin-burgas.com/състезателни-теми-и-отговори-на-обича/",
+      "discovered": "2026-12-30",
+      "kind": "key"
+    },
+    {
+      "series": "OBR",
+      "url": "https://elinpelin-burgas.com/sites/default/files/documents/o%D1%82%D0%B3%D0%BE%D0%B2%D0%BE%D1%80%D0%B8%20-%204%20%D0%BA%D0%BB%D0%B0%D1%81.pdf",
+      "referrer": "https://elinpelin-burgas.com/състезателни-теми-и-отговори-на-обича/",
+      "discovered": "2026-12-30",
+      "kind": "key"
+    },
+    {
+      "series": "OBR",
+      "url": "https://elinpelin-burgas.com/sites/default/files/documents/5%D0%BA%D0%BB%D0%B0%D1%81%20%D0%94%D0%B8%D0%B4%D0%B0%D0%BA%D1%82%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B0%20%D0%B7%D0%B0%D0%B4%D0%B0%D1%87%D0%B0.pdf",
+      "referrer": "https://elinpelin-burgas.com/състезателни-теми-и-отговори-на-обича-2/",
+      "discovered": "2026-12-30",
+      "kind": "paper"
+    },
+    {
+      "series": "OBR",
+      "url": "https://elinpelin-burgas.com/sites/default/files/documents/%D0%9E%D1%82%D0%B3%D0%BE%D0%B2%D0%BE%D1%80%D0%B8%20-%205%20%D0%BA%D0%BB%D0%B0%D1%81.pdf",
+      "referrer": "https://elinpelin-burgas.com/състезателни-теми-и-отговори-на-обича-2/",
+      "discovered": "2026-12-30",
+      "kind": "key"
+    },
+    {
+      "series": "OBR",
+      "url": "https://elinpelin-burgas.com/sites/default/files/documents/%D0%BE%D1%82%D0%B3%D0%BE%D0%B2%D0%BE%D1%80%D0%B8%20-%206%20%D0%BA%D0%BB%D0%B0%D1%81.pdf",
+      "referrer": "https://elinpelin-burgas.com/състезателни-теми-и-отговори-на-обича-2/",
+      "discovered": "2026-12-30",
+      "kind": "key"
+    },
+    {
+      "series": "AB",
+      "url": "https://www.sbnu.org/za-uchiteli-i-roditeli/kalendar/",
+      "referrer": "https://www.sbnu.org/testove/",
+      "discovered": "2026-12-30",
+      "kind": "announcement"
+    },
+    {
+      "series": "AB",
+      "url": "https://www.sbnu.org/wp-content/uploads/2026/06/ABU-test-2026-copy.pdf",
+      "referrer": "https://www.sbnu.org/testove/",
+      "discovered": "2026-12-30",
+      "kind": "paper"
+    },
+    {
+      "series": "AB",
+      "url": "https://www.sbnu.org/uchiteli-i-roditeli/kalendar/",
+      "referrer": "https://www.sbnu.org/za-uchiteli-i-roditeli/reglament/",
+      "discovered": "2026-12-30",
+      "kind": "announcement"
+    }
+  ],
+  "archived": [
+    {
+      "series": "ASB",
+      "url": "https://smb-pleven.com/wp-content/uploads/2026/03/Tema_3klas_2026_Az_sam_balgarche.pdf",
+      "date": "2026-12-30",
+      "sha256": "c21c865ed459831dad1f6006402f56a7e8dbde86eecc910b25a3f602549561f4"
+    },
+    {
+      "series": "LYUB",
+      "url": "https://12eb4234-485a-f966-005b-9883c552e5bf.filesusr.com/ugd/817b84_57e01977901d4814b4c2a358ad4449b7.pdf",
+      "date": "2026-12-30",
+      "sha256": "f5f5c0f748524e3c7a166a66e598a5a6b1a928261a42808d1bf6906ee0fe8d51"
+    },
+    {
+      "series": "LYUB",
+      "url": "https://12eb4234-485a-f966-005b-9883c552e5bf.filesusr.com/ugd/817b84_ce59fa314a304401910dc81e9271de99.pdf",
+      "date": "2026-12-30",
+      "sha256": "3df0969273305426a78926f2c9c45c6cc06dbfd37c7bc1487de4ab12f1da6ab9"
+    }
+  ]
+}

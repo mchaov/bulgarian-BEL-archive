@@ -1,0 +1,322 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "appearance.schema.json",
+  "title": "Bulgarian Language and Literature Archive • Appearance",
+  "type": "object",
+  "properties": {
+    "problemId": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "\\S"
+    },
+    "paperId": {
+      "$ref": "common.schema.json#/$defs/paperId"
+    },
+    "number": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "\\S"
+    },
+    "position": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "\\S"
+    },
+    "primary": {
+      "type": "boolean"
+    },
+    "citations": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "label": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "\\S"
+          },
+          "url": {
+            "$ref": "common.schema.json#/$defs/url"
+          },
+          "roles": {
+            "type": "array",
+            "items": {
+              "enum": [
+                "question",
+                "key",
+                "example",
+                "criteria",
+                "correction",
+                "solution",
+                "guidance"
+              ]
+            },
+            "minItems": 1,
+            "uniqueItems": true
+          },
+          "documentId": {
+            "type": "string",
+            "pattern": "^[a-f0-9]{64}$"
+          },
+          "documentIds": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "pattern": "^[a-f0-9]{64}$"
+            },
+            "minItems": 2,
+            "uniqueItems": true
+          },
+          "match": {
+            "enum": [
+              "web-only",
+              "unresolved"
+            ]
+          },
+          "member": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "\\S"
+          },
+          "pages": {
+            "type": "array",
+            "items": {
+              "type": "integer",
+              "minimum": 1
+            },
+            "minItems": 1,
+            "uniqueItems": true
+          }
+        },
+        "required": [
+          "label",
+          "url",
+          "roles"
+        ],
+        "additionalProperties": false,
+        "oneOf": [
+          {
+            "required": [
+              "documentId"
+            ]
+          },
+          {
+            "required": [
+              "documentIds"
+            ]
+          },
+          {
+            "required": [
+              "match"
+            ]
+          }
+        ]
+      },
+      "minItems": 1
+    },
+    "credit": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "\\S"
+    },
+    "round": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "\\S"
+    },
+    "edition": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "\\S"
+    },
+    "variant": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "\\S"
+    },
+    "presentation": {
+      "$ref": "problem.schema.json#/$defs/presentation"
+    },
+    "assessment": {
+      "type": "object",
+      "properties": {
+        "basis": {
+          "enum": [
+            "official-key",
+            "official-example",
+            "official-criteria",
+            "best-effort",
+            "unavailable"
+          ]
+        },
+        "mode": {
+          "enum": [
+            "direct",
+            "human-assessment"
+          ]
+        },
+        "answer": {
+          "type": "string",
+          "pattern": "\\S",
+          "minLength": 1
+        },
+        "correctChoice": {
+          "type": "string",
+          "pattern": "\\S",
+          "minLength": 1
+        },
+        "alternatives": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "\\S",
+            "minLength": 1
+          },
+          "minItems": 1,
+          "uniqueItems": true
+        },
+        "requiredCount": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "images": {
+          "type": "array",
+          "items": {
+            "$ref": "common.schema.json#/$defs/assetId"
+          },
+          "minItems": 1,
+          "uniqueItems": true
+        },
+        "maxPoints": {
+          "type": "number",
+          "minimum": 0
+        },
+        "criteria": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "text": {
+                "type": "string",
+                "pattern": "\\S",
+                "minLength": 1
+              },
+              "points": {
+                "type": "number",
+                "minimum": 0
+              }
+            },
+            "required": [
+              "text"
+            ],
+            "additionalProperties": false
+          },
+          "minItems": 1,
+          "uniqueItems": true
+        },
+        "deductionPerError": {
+          "type": "number",
+          "minimum": 0
+        },
+        "components": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "label": {
+                "type": "string",
+                "pattern": "\\S",
+                "minLength": 1
+              },
+              "answer": {
+                "type": "string",
+                "pattern": "\\S",
+                "minLength": 1
+              },
+              "points": {
+                "type": "number",
+                "minimum": 0
+              }
+            },
+            "required": [
+              "label",
+              "answer"
+            ],
+            "additionalProperties": false
+          },
+          "minItems": 1,
+          "uniqueItems": true
+        },
+        "explanation": {
+          "type": "object",
+          "properties": {
+            "basis": {
+              "enum": [
+                "official-solution",
+                "best-effort"
+              ]
+            },
+            "text": {
+              "type": "string",
+              "pattern": "\\S",
+              "minLength": 1
+            }
+          },
+          "required": [
+            "basis",
+            "text"
+          ],
+          "additionalProperties": false
+        },
+        "missingEvidence": {
+          "type": "string",
+          "pattern": "\\S",
+          "minLength": 1
+        },
+        "checkedUrls": {
+          "type": "array",
+          "items": {
+            "$ref": "common.schema.json#/$defs/url"
+          },
+          "minItems": 1,
+          "uniqueItems": true
+        },
+        "note": {
+          "type": "string",
+          "pattern": "\\S",
+          "minLength": 1
+        },
+        "conflict": {
+          "type": "string",
+          "pattern": "\\S",
+          "minLength": 1
+        }
+      },
+      "required": [
+        "basis",
+        "mode"
+      ],
+      "additionalProperties": false
+    },
+    "dependsOn": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "pattern": "\\S",
+        "minLength": 1
+      },
+      "minItems": 1,
+      "uniqueItems": true
+    }
+  },
+  "required": [
+    "problemId",
+    "paperId",
+    "number",
+    "position",
+    "primary",
+    "citations",
+    "assessment"
+  ],
+  "additionalProperties": false
+}

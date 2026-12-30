@@ -1,0 +1,188 @@
+{
+  "$schema": "../schemas/competition.schema.json",
+  "version": 1,
+  "competitions": [
+    {
+      "id": "ASB",
+      "category": "contest",
+      "name": "Аз съм българче",
+      "fullName": "Състезание по български език и литература „Аз съм българче“",
+      "aliases": [
+        "Az sam balgarche",
+        "Az sam bulgarche",
+        "Аз съм българче – Плевен"
+      ],
+      "status": "active",
+      "collectionIds": [
+        3,
+        4
+      ],
+      "rounds": [
+        "MAIN"
+      ],
+      "organizers": [
+        "СМБ – Плевен",
+        "НУ „Патриарх Евтимий“"
+      ],
+      "websites": [
+        "https://smb-pleven.com/?page_id=421"
+      ]
+    },
+    {
+      "id": "LYUB",
+      "category": "contest",
+      "name": "Любословие",
+      "fullName": "Състезание по български език и литература „Любословие“",
+      "aliases": [
+        "Lyuboslovie",
+        "Liuboslovie"
+      ],
+      "status": "active",
+      "collectionIds": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "rounds": [
+        "MAIN",
+        "FIRST",
+        "SECOND"
+      ],
+      "websites": [
+        "https://lyuboslovie2011.wixsite.com/sustezanie/blank-1",
+        "https://lyuboslovie2011.wixsite.com/sustezanie/page2",
+        "https://lyuboslovie2011.wixsite.com/sustezanie/page3"
+      ]
+    },
+    {
+      "id": "OBR",
+      "category": "contest",
+      "name": "Обичам те, българска реч!",
+      "fullName": "Състезание „Обичам те, българска реч!“",
+      "aliases": [
+        "Обичам те, българска реч",
+        "Obicham te, balgarska rech!"
+      ],
+      "status": "active",
+      "collectionIds": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "rounds": [
+        "MAIN"
+      ],
+      "websites": [
+        "https://elinpelin-burgas.com/състезателни-теми-и-отговори-на-обича/",
+        "https://elinpelin-burgas.com/състезателни-теми-и-отговори-на-обича-2/"
+      ]
+    },
+    {
+      "id": "OBEL",
+      "category": "olympiad",
+      "name": "Олимпиада по български език и литература",
+      "fullName": "Национална олимпиада по български език и литература",
+      "aliases": [
+        "Олимпиада по БЕЛ",
+        "Национална олимпиада по БЕЛ"
+      ],
+      "status": "active",
+      "collectionIds": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "rounds": [
+        "MUN",
+        "REG",
+        "FINAL"
+      ],
+      "organizers": [
+        "Министерство на образованието и науката"
+      ],
+      "websites": [
+        "https://www.mon.bg/dyasno-menyu/olimpiadi-i-sastezaniya/izpitni-materiali-i-resheniya/arhiv-izpitni-materiali-i-resheniya-po-predmeti-za-olimpiadi-i-natsionalni-sastezaniya/balgarski-ezik-i-literatura/"
+      ]
+    },
+    {
+      "id": "AB",
+      "category": "contest",
+      "name": "Аз и буквите",
+      "fullName": "Състезание „Аз и буквите“",
+      "aliases": [
+        "Az i bukvite",
+        "СБНУ – Аз и буквите"
+      ],
+      "status": "active",
+      "collectionIds": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "rounds": [
+        "MAIN"
+      ],
+      "organizers": [
+        "СБНУ"
+      ],
+      "websites": [
+        "https://www.sbnu.org/testove/",
+        "https://www.sbnu.org/az-i-bukvite/",
+        "https://www.sbnu.org/za-uchiteli-i-roditeli/reglament/"
+      ]
+    },
+    {
+      "id": "SN",
+      "category": "contest",
+      "name": "Стъпала на знанието. Български език и литература",
+      "fullName": "Стъпала на знанието. Български език и литература",
+      "aliases": [
+        "Стъпала на знанието по БЕЛ",
+        "Стъпала на знанието – БЕЛ",
+        "Stapala na znanieto"
+      ],
+      "status": "active",
+      "collectionIds": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "rounds": [
+        "FIRST",
+        "SECOND",
+        "FINAL"
+      ],
+      "organizers": [
+        "Сдружение „10 книги“"
+      ],
+      "websites": [
+        "https://www.edu.10knigi.org/bel/testove-i-temi-bel",
+        "https://edu.10knigi.org/bel/reglament-bel"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Scan Contest Sources"
+  short_description: "Find Bulgarian language and literature papers and keys"
+  default_prompt: "Use $scan-contest-sources to check organizer websites for new Bulgarian language and literature papers, keys, examples or grading criteria and prepare the next scan."

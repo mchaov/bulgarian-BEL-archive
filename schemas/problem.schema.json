@@ -1,0 +1,182 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "problem.schema.json",
+  "title": "Bulgarian Language and Literature Archive • Problem",
+  "$defs": {
+    "presentation": {
+      "type": "object",
+      "properties": {
+        "statement": {
+          "type": "string",
+          "pattern": "\\S",
+          "minLength": 1
+        },
+        "responseType": {
+          "type": "string",
+          "pattern": "\\S",
+          "minLength": 1
+        },
+        "choices": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "label": {
+                "type": "string",
+                "pattern": "\\S",
+                "minLength": 1
+              },
+              "text": {
+                "type": "string",
+                "pattern": "\\S",
+                "minLength": 1
+              },
+              "image": {
+                "$ref": "common.schema.json#/$defs/assetId"
+              }
+            },
+            "required": [
+              "label"
+            ],
+            "additionalProperties": false,
+            "anyOf": [
+              {
+                "required": [
+                  "text"
+                ]
+              },
+              {
+                "required": [
+                  "image"
+                ]
+              }
+            ]
+          },
+          "minItems": 2,
+          "uniqueItems": true
+        },
+        "materialIds": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "\\S",
+            "minLength": 1
+          },
+          "minItems": 1,
+          "uniqueItems": true
+        },
+        "images": {
+          "type": "array",
+          "items": {
+            "$ref": "common.schema.json#/$defs/assetId"
+          },
+          "minItems": 1,
+          "uniqueItems": true
+        }
+      },
+      "required": [
+        "statement",
+        "responseType"
+      ],
+      "additionalProperties": false
+    }
+  },
+  "type": "object",
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "\\S",
+      "minLength": 1
+    },
+    "title": {
+      "type": "string",
+      "pattern": "\\S",
+      "minLength": 1
+    },
+    "skills": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "pattern": "\\S",
+        "minLength": 1
+      },
+      "minItems": 1,
+      "uniqueItems": true
+    },
+    "statement": {
+      "type": "string",
+      "pattern": "\\S",
+      "minLength": 1
+    },
+    "responseType": {
+      "type": "string",
+      "pattern": "\\S",
+      "minLength": 1
+    },
+    "choices": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "label": {
+            "type": "string",
+            "pattern": "\\S",
+            "minLength": 1
+          },
+          "text": {
+            "type": "string",
+            "pattern": "\\S",
+            "minLength": 1
+          },
+          "image": {
+            "$ref": "common.schema.json#/$defs/assetId"
+          }
+        },
+        "required": [
+          "label"
+        ],
+        "additionalProperties": false,
+        "anyOf": [
+          {
+            "required": [
+              "text"
+            ]
+          },
+          {
+            "required": [
+              "image"
+            ]
+          }
+        ]
+      },
+      "minItems": 2,
+      "uniqueItems": true
+    },
+    "materialIds": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "pattern": "\\S",
+        "minLength": 1
+      },
+      "minItems": 1,
+      "uniqueItems": true
+    },
+    "images": {
+      "type": "array",
+      "items": {
+        "$ref": "common.schema.json#/$defs/assetId"
+      },
+      "minItems": 1,
+      "uniqueItems": true
+    }
+  },
+  "required": [
+    "id",
+    "title",
+    "skills",
+    "statement",
+    "responseType"
+  ],
+  "additionalProperties": false
+}

@@ -1,0 +1,83 @@
+{
+  "$schema": "../schemas/research.schema.json",
+  "version": 1,
+  "events": [
+    {
+      "series": "OBR",
+      "year": 2019,
+      "round": "MAIN",
+      "period": "24 March 2019",
+      "status": "incomplete",
+      "expectedPapers": 7,
+      "note": "Resolve grade 1 tasks 8 and 9 against key rows 7 and 8. Check the grades 5–7 archive for a separate retelling guide.",
+      "url": "https://elinpelin-burgas.com/състезателни-теми-и-отговори-на-обича/",
+      "nextCheck": "2027-01-05"
+    },
+    {
+      "series": "OBEL",
+      "year": 2012,
+      "round": "REG",
+      "period": "9 April 2012",
+      "status": "inaccessible",
+      "expectedPapers": null,
+      "note": "Retry the ministry index for the grade 7 regional test, its key and the literary guide. Compare mirror copies only after approval.",
+      "url": "https://www.mon.bg/dyasno-menyu/olimpiadi-i-sastezaniya/izpitni-materiali-i-resheniya/arhiv-izpitni-materiali-i-resheniya-po-predmeti-za-olimpiadi-i-natsionalni-sastezaniya/balgarski-ezik-i-literatura/",
+      "nextCheck": "2027-01-05"
+    },
+    {
+      "series": "AB",
+      "year": 2024,
+      "round": "MAIN",
+      "period": "March 2024",
+      "status": "incomplete",
+      "expectedPapers": null,
+      "note": "Look for the grade 3 key, especially the dependency between tasks 8 and 9. Also check the 2024/25 grade 1 materials.",
+      "url": "https://www.sbnu.org/testove/",
+      "nextCheck": "2027-01-06"
+    },
+    {
+      "series": "AB",
+      "year": 2025,
+      "round": "MAIN",
+      "period": "March 2025",
+      "status": "incomplete",
+      "expectedPapers": null,
+      "note": "Find the grade 1 marking guidance and check the colouring and word-building prompts against the paper.",
+      "url": "https://www.sbnu.org/testove/",
+      "nextCheck": "2027-01-06"
+    },
+    {
+      "series": "SN",
+      "year": 2026,
+      "round": "FINAL",
+      "period": "2025/26 school year, final round",
+      "status": "incomplete",
+      "expectedPapers": null,
+      "note": "Seek the grade 11 final key and verify the date. Check the second-round writing file for its grade groups and separate criteria.",
+      "url": "https://www.edu.10knigi.org/bel/testove-i-temi-bel",
+      "nextCheck": "2027-01-07"
+    },
+    {
+      "series": "ASB",
+      "year": 2026,
+      "round": "MAIN",
+      "period": "7 March 2026",
+      "status": "in-review",
+      "expectedPapers": 2,
+      "note": "Grade 3 reviewed. The reading subtotal is blank in the original. The six maxima add up to 30. Review the 2026 grade 4 paper against its own key next.",
+      "url": "https://smb-pleven.com/?page_id=421",
+      "nextCheck": "2027-01-04"
+    },
+    {
+      "series": "LYUB",
+      "year": 2026,
+      "round": "MAIN",
+      "period": "10 February 2026",
+      "status": "in-review",
+      "expectedPapers": 12,
+      "note": "Reviewed grades 2, 7 and 11. Check the other nine grades. Seek clarification of grade 2 tasks 13 and 15 and grade 11 task 11. Look for writing criteria for grades 5–12, including grade 7 and 11 task 21.",
+      "url": "https://lyuboslovie2011.wixsite.com/sustezanie/blank-1",
+      "nextCheck": "2027-01-04"
+    }
+  ]
+}

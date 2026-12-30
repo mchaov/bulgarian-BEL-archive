@@ -1,0 +1,38 @@
+{
+  "$schema": "../schemas/response.schema.json",
+  "version": 1,
+  "responses": [
+    {
+      "id": "choice",
+      "name": "Избор на отговор"
+    },
+    {
+      "id": "matching",
+      "name": "Свързване"
+    },
+    {
+      "id": "completion",
+      "name": "Попълване"
+    },
+    {
+      "id": "ordering",
+      "name": "Подреждане"
+    },
+    {
+      "id": "correction",
+      "name": "Поправяне на грешки"
+    },
+    {
+      "id": "marking",
+      "name": "Отбелязване"
+    },
+    {
+      "id": "short",
+      "name": "Кратък свободен отговор"
+    },
+    {
+      "id": "extended",
+      "name": "Разширен свободен отговор"
+    }
+  ]
+}

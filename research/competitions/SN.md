@@ -1,0 +1,15 @@
+# SN · Стъпала на знанието. Български език и литература
+
+The [rules](https://edu.10knigi.org/bel/reglament-bel) describe three rounds for grades 5–12. Each lasts 90 minutes and carries up to 50 points. Pupils must complete both preliminary rounds to qualify for the final.
+
+| Round | Format | Evidence needed |
+| --- | --- | --- |
+| `FIRST` | Previous curriculum, 20 questions in grades 5–8 and 25 in grades 9–12 | Match the printed year, grade and test to a key. |
+| `SECOND` | Writing | The [2025/26 DOCX](https://www.edu.10knigi.org/testove-i-temi-BEL-2025-2026/2-krag/BEL-Temi-2-krag.docx) lists topics. Confirm the date, grade assignments and criteria before assigning paper identities. |
+| `FINAL` | Current curriculum, with the same grade-dependent counts | The [2026 grade 11 paper, page 2](https://www.edu.10knigi.org/testove-i-temi-BEL-2025-2026/final/11-klas-2026.pdf#page=2) asks pupils to match works and genres. Find the final key and compare both columns. |
+
+Use the [organizer’s archive](https://www.edu.10knigi.org/bel/testove-i-temi-bel) to check the school year and round. The survey left the matching key and writing guidance unverified. Confirm the grade 11 numbering from the paper before entering positions. The general question counts alone cannot establish the printed labels.
+
+[Source survey](../survey.md) · [Paper register](../../sources/papers/SN.json) · [Document inventory](../../sources/documents.json)
+
+[Source decisions](../../sources/scouting.json) · [Review queue](../tracking.json) · [Follow-up calendar](../events.json)

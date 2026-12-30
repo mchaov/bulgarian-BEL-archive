@@ -1,0 +1,58 @@
+{
+  "$schema": "../../schemas/paper.schema.json",
+  "version": 1,
+  "competitionId": "OBR",
+  "papers": [
+    {
+      "id": "OBR-2019-MAIN-1",
+      "year": 2019,
+      "roundCode": "MAIN",
+      "collectionIds": [
+        1
+      ],
+      "date": "2019-03-24",
+      "urls": [
+        "https://elinpelin-burgas.com/sites/default/files/documents/1%20клас%202019.pdf",
+        "https://elinpelin-burgas.com/sites/default/files/documents/отговори%20-%201%20клас.pdf"
+      ],
+      "note": "The grade 1 paper skips 7. The two recorded rows are the printed positions with a known alignment issue. Compare the complete grade 1 paper and key with any school erratum before extending the register.",
+      "positions": [
+        {
+          "position": "8",
+          "status": "ambiguous",
+          "reason": "Page 2 labels the eight йо/ьо blanks as 8. The eight half-point entries appear under key row 7.",
+          "next": "Confirm the mapping with the school or a corrected key. Keep both printed labels.",
+          "checkedUrls": [
+            "https://elinpelin-burgas.com/sites/default/files/documents/1%20клас%202019.pdf",
+            "https://elinpelin-burgas.com/sites/default/files/documents/отговори%20-%201%20клас.pdf"
+          ]
+        },
+        {
+          "position": "9",
+          "status": "ambiguous",
+          "reason": "The sentences from paper task 9 appear at key row 8.",
+          "next": "Verify the sentences individually and check where numbering resumes before pairing later rows.",
+          "checkedUrls": [
+            "https://elinpelin-burgas.com/sites/default/files/documents/1%20клас%202019.pdf",
+            "https://elinpelin-burgas.com/sites/default/files/documents/отговори%20-%201%20клас.pdf"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "OBR-2019-MAIN-7",
+      "year": 2019,
+      "roundCode": "MAIN",
+      "collectionIds": [
+        7
+      ],
+      "date": "2019-03-24",
+      "urls": [
+        "https://elinpelin-burgas.com/sites/default/files/documents/7клас%202019.pdf",
+        "https://elinpelin-burgas.com/sites/default/files/documents/Отговори%20-%207%20клас.pdf"
+      ],
+      "note": "The grade 7 key gives six points and guidance at 25. The separate retelling on page 7 has no corresponding row in that key. Find the separate retelling guide and verify its printed identifier and source text before adding positions.",
+      "positions": []
+    }
+  ]
+}

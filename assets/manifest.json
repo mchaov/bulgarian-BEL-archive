@@ -1,0 +1,540 @@
+{
+  "$schema": "../schemas/asset.schema.json",
+  "version": 1,
+  "assets": [
+    {
+      "id": "asb-story.png",
+      "path": "assets/ASB/2026/asb-story.png",
+      "sha256": "4f2d6e83d48dba44e1bbc62cf9a53ee54813d25d5119be5a69d6700fb74e33ed",
+      "size": 393667,
+      "width": 1657,
+      "height": 1688,
+      "alt": "„Графиня Ревност и принц Доверие“ по Катя Антонова с подчертаната дума и обяснение на думата „калейдоскоп“.",
+      "usage": "published"
+    },
+    {
+      "id": "asb-key6.png",
+      "path": "assets/ASB/2026/asb-key6.png",
+      "sha256": "05dd16bde5f11385f7271057d80afe3eb342f65fdc009cf0caa91a86d51a0ca8",
+      "size": 45874,
+      "width": 1293,
+      "height": 298,
+      "alt": "Двата допустими отговора на задача 6 и указанието за оценяване.",
+      "usage": "published",
+      "relatedIds": [
+        "ASB-2026-3-06"
+      ]
+    },
+    {
+      "id": "asb-key7.png",
+      "path": "assets/ASB/2026/asb-key7.png",
+      "sha256": "da9c69e5097430d5f9454c843b4a298f931df2a2e0dc116109f658fa46dc9f8b",
+      "size": 56518,
+      "width": 1293,
+      "height": 477,
+      "alt": "Седем примера за задача 7, от които се изискват два.",
+      "usage": "published",
+      "relatedIds": [
+        "ASB-2026-3-07"
+      ]
+    },
+    {
+      "id": "asb-key8.png",
+      "path": "assets/ASB/2026/asb-key8.png",
+      "sha256": "548073019c8721158eadfd22bbf2a6d30b729ab297b68c0c91c4cde87c2ef311",
+      "size": 28059,
+      "width": 1293,
+      "height": 267,
+      "alt": "Два допустими отговора на задача 8, разделени с „ИЛИ“.",
+      "usage": "published",
+      "relatedIds": [
+        "ASB-2026-3-08"
+      ]
+    },
+    {
+      "id": "asb-key9a.png",
+      "path": "assets/ASB/2026/asb-key9a.png",
+      "sha256": "c86b032535f9e5e0a31d00e6a368a7f745168237bb863819feeb4b5de85a2c95",
+      "size": 36081,
+      "width": 1293,
+      "height": 229,
+      "alt": "Първите пет примера за задача 9 и броят точки.",
+      "usage": "published",
+      "relatedIds": [
+        "ASB-2026-3-09"
+      ]
+    },
+    {
+      "id": "asb-key9b.png",
+      "path": "assets/ASB/2026/asb-key9b.png",
+      "sha256": "465930834751eea8f56aa718286d947868d2882c18c86144d8e4c18b7519a92a",
+      "size": 17914,
+      "width": 1293,
+      "height": 209,
+      "alt": "Шести пример и указание да се посочат три от изброените варианти.",
+      "usage": "published",
+      "relatedIds": [
+        "ASB-2026-3-09"
+      ]
+    },
+    {
+      "id": "asb-key10.png",
+      "path": "assets/ASB/2026/asb-key10.png",
+      "sha256": "2d7a2b77331d467352ed642ec9c8dfe8898efed5c34e5a3537e806cfeb6ed194",
+      "size": 46693,
+      "width": 1293,
+      "height": 343,
+      "alt": "Три възможни отговора на задача 10, от които се изисква един.",
+      "usage": "published",
+      "relatedIds": [
+        "ASB-2026-3-10"
+      ]
+    },
+    {
+      "id": "asb-key11.png",
+      "path": "assets/ASB/2026/asb-key11.png",
+      "sha256": "27a31cf602d4517409128d385e3c2a632933cbfb712356a724570d7452f8b123",
+      "size": 47940,
+      "width": 1293,
+      "height": 299,
+      "alt": "Примерите и указанието за оценяване на личния извод в задача 11.",
+      "usage": "published",
+      "relatedIds": [
+        "ASB-2026-3-11"
+      ]
+    },
+    {
+      "id": "asb-q14.png",
+      "path": "assets/ASB/2026/asb-q14.png",
+      "sha256": "92ad81811d24ad4e7598060467b6877e9928841c6eccdedc083fd48238e2c90f",
+      "size": 14370,
+      "width": 1341,
+      "height": 53,
+      "alt": "Изречението за Любомира със сладоледа и балоните.",
+      "usage": "published",
+      "relatedIds": [
+        "ASB-2026-3-14"
+      ]
+    },
+    {
+      "id": "asb-q15.png",
+      "path": "assets/ASB/2026/asb-q15.png",
+      "sha256": "5718a542ef83ed6dc55a168a7507c94b1f06780ccd6bda8a53d526c0c7cee868",
+      "size": 10880,
+      "width": 914,
+      "height": 54,
+      "alt": "Изречението за графиня Ревност.",
+      "usage": "published",
+      "relatedIds": [
+        "ASB-2026-3-15"
+      ]
+    },
+    {
+      "id": "asb-q17.png",
+      "path": "assets/ASB/2026/asb-q17.png",
+      "sha256": "6ef3a9fa6b3d4e72eb3f050b35be367f90ac041e84af6faf730346eedf366eff",
+      "size": 7257,
+      "width": 543,
+      "height": 53,
+      "alt": "Въпросът към децата с подчертан глагол.",
+      "usage": "published",
+      "relatedIds": [
+        "ASB-2026-3-17"
+      ]
+    },
+    {
+      "id": "asb-q18.png",
+      "path": "assets/ASB/2026/asb-q18.png",
+      "sha256": "461e09f78413de294e45630a1a380d48cefc3c94128c64e38db4c95f919a26b3",
+      "size": 14388,
+      "width": 1296,
+      "height": 98,
+      "alt": "Изречението за интернет с подчертана последна дума.",
+      "usage": "published",
+      "relatedIds": [
+        "ASB-2026-3-18"
+      ]
+    },
+    {
+      "id": "asb-key24.png",
+      "path": "assets/ASB/2026/asb-key24.png",
+      "sha256": "bcd8c00052f69e2beaa8239d77a00c19b13910390745cfd8079147bcffaea5e5",
+      "size": 43925,
+      "width": 1325,
+      "height": 359,
+      "alt": "Поправените думи от задача 24 с главни букви на местата на правописните промени.",
+      "usage": "published",
+      "relatedIds": [
+        "ASB-2026-3-24"
+      ]
+    },
+    {
+      "id": "asb-pictures.png",
+      "path": "assets/ASB/2026/asb-pictures.png",
+      "sha256": "61fd7ff7f4fc4fb0d234e1829aa835fcd5c53cdf369c82bf50c5cb6a8b8edc6a",
+      "size": 470096,
+      "width": 1415,
+      "height": 545,
+      "alt": "Две картини. Момче с шал гледа от стаята как други деца играят с топка навън. После чете книга в леглото и се усмихва.",
+      "usage": "published",
+      "relatedIds": [
+        "ASB-2026-3-25"
+      ]
+    },
+    {
+      "id": "asb-support.png",
+      "path": "assets/ASB/2026/asb-support.png",
+      "sha256": "9e9cdfcf75e2e44a49ae5fe75148fd00702bcfdfec6909d0a3cc0394892959c7",
+      "size": 36840,
+      "width": 1418,
+      "height": 276,
+      "alt": "Таблица с трите опорни въпроса и с думите и изразите за съставяне на текста.",
+      "usage": "published",
+      "relatedIds": [
+        "ASB-2026-3-25"
+      ]
+    },
+    {
+      "id": "asb-key25.png",
+      "path": "assets/ASB/2026/asb-key25.png",
+      "sha256": "02304fcaf4dd6a706bfa5cd7d5246295e397d28f94000d7fa305169b8996d444",
+      "size": 130175,
+      "width": 1352,
+      "height": 1008,
+      "alt": "Таблица с деветте критерия за оценяване на текста по картините и точките за всеки критерий.",
+      "usage": "published",
+      "relatedIds": [
+        "ASB-2026-3-25"
+      ]
+    },
+    {
+      "id": "g2-clothing.png",
+      "path": "assets/LYUB/2026/g2-clothing.png",
+      "sha256": "321c72bf87a7310b7998bb1119f9d9e8cd4abf61e0c6e4374be0f4c448954675",
+      "size": 112765,
+      "width": 457,
+      "height": 578,
+      "alt": "Илюстрация към „Дрехите“ с яке, панталон, наметало, риза, шал, ръкавица, шапка, обувка и чорап.",
+      "usage": "published"
+    },
+    {
+      "id": "g2-key9.png",
+      "path": "assets/LYUB/2026/g2-key9.png",
+      "sha256": "2695405818d37d162895ad3c9325457014ee99e70a281419437b66a59c21b22b",
+      "size": 2427,
+      "width": 1154,
+      "height": 49,
+      "alt": "Отговорът на задача 9, отбелязан с получер шрифт.",
+      "usage": "published",
+      "relatedIds": [
+        "LYUB-2026-2-09"
+      ]
+    },
+    {
+      "id": "g2-grid.png",
+      "path": "assets/LYUB/2026/g2-grid.png",
+      "sha256": "de90d5f3930500263c2029f23a0e906e33e028bfec546ec1f8970ac21e99e28d",
+      "size": 32123,
+      "width": 840,
+      "height": 478,
+      "alt": "Ребус със седем реда и седем колони от букви.",
+      "usage": "published",
+      "relatedIds": [
+        "LYUB-2026-2-13"
+      ]
+    },
+    {
+      "id": "g2-key15.png",
+      "path": "assets/LYUB/2026/g2-key15.png",
+      "sha256": "78262860dc0c66a2904476fcce6396bc1eab0d10aab63681ce8cd3f77ef31e8c",
+      "size": 13020,
+      "width": 1538,
+      "height": 64,
+      "alt": "Думите с главни букви на местата за попълване.",
+      "usage": "published",
+      "relatedIds": [
+        "LYUB-2026-2-15"
+      ]
+    },
+    {
+      "id": "g2-storm.png",
+      "path": "assets/LYUB/2026/g2-storm.png",
+      "sha256": "9b7c045f9351b53432a8b691a3a24ce57e9f8bcf11b7ba1e17de2cb44c042b8f",
+      "size": 24554,
+      "width": 1496,
+      "height": 264,
+      "alt": "Текстът „Буря“ с шест празни места за думи.",
+      "usage": "published",
+      "relatedIds": [
+        "LYUB-2026-2-16"
+      ]
+    },
+    {
+      "id": "g2-key16.png",
+      "path": "assets/LYUB/2026/g2-key16.png",
+      "sha256": "ebe77feafe734a0879f21e1b81e1204bb036bd8a7ffcff9c7bc83b30f7d5138f",
+      "size": 39810,
+      "width": 1154,
+      "height": 228,
+      "alt": "Попълненият текст „Буря“ с добавените думи, изписани с главни букви.",
+      "usage": "published",
+      "relatedIds": [
+        "LYUB-2026-2-16"
+      ]
+    },
+    {
+      "id": "g2-underlined.png",
+      "path": "assets/LYUB/2026/g2-underlined.png",
+      "sha256": "aef15c8d3b4ebccd0514549f880638e06d2b3f76754fc7d93203cb0942eb63de",
+      "size": 13250,
+      "width": 1347,
+      "height": 225,
+      "alt": "Шест думи в две колони с подчертани съгласни и място за записване на новите думи.",
+      "usage": "published",
+      "relatedIds": [
+        "LYUB-2026-2-17"
+      ]
+    },
+    {
+      "id": "g2-verse.png",
+      "path": "assets/LYUB/2026/g2-verse.png",
+      "sha256": "1cb55c15d29315feb9e44ce1f145c3ae2d390e3d49bbfdba88c97edb0ec5b4ec",
+      "size": 26321,
+      "width": 700,
+      "height": 402,
+      "alt": "Четири стиха с пропуснати букви в седем думи.",
+      "usage": "published",
+      "relatedIds": [
+        "LYUB-2026-2-18"
+      ]
+    },
+    {
+      "id": "g2-key18.png",
+      "path": "assets/LYUB/2026/g2-key18.png",
+      "sha256": "6dc11233d68ac7df8e7b434e6f0e45671e40f41d12bb5e53aeecd341a411005c",
+      "size": 25395,
+      "width": 1154,
+      "height": 184,
+      "alt": "Стихотворението с попълнените букви.",
+      "usage": "published",
+      "relatedIds": [
+        "LYUB-2026-2-18"
+      ]
+    },
+    {
+      "id": "g2-columns.png",
+      "path": "assets/LYUB/2026/g2-columns.png",
+      "sha256": "a5a5c5f247104dd733332216163c1808bb7e6fe8a6b081db58d2ca4d175b604f",
+      "size": 32065,
+      "width": 1278,
+      "height": 302,
+      "alt": "Четири колони с по четири думи за проверка на правописа.",
+      "usage": "published",
+      "relatedIds": [
+        "LYUB-2026-2-19"
+      ]
+    },
+    {
+      "id": "g2-key20.png",
+      "path": "assets/LYUB/2026/g2-key20.png",
+      "sha256": "c98636cd816d37e74ea945bb21c52cbcf81523ec4e6d07bbc0fc5c2818b57528",
+      "size": 76500,
+      "width": 1538,
+      "height": 424,
+      "alt": "Текстът „Пролет“ с поправките в червено, включително разделянето на „внего“ с наклонена черта.",
+      "usage": "published",
+      "relatedIds": [
+        "LYUB-2026-2-20"
+      ]
+    },
+    {
+      "id": "g7-cinema.png",
+      "path": "assets/LYUB/2026/g7-cinema.png",
+      "sha256": "23d05282b58cc820e7bf947d3e175d6ed1e1fd119c687f5d96dc1d1ab68b1fee",
+      "size": 943216,
+      "width": 1446,
+      "height": 1602,
+      "alt": "„Минути за кино“ от Борислав Гърдев със снимка от „Хъшове“ в Народния театър „Иван Вазов“.",
+      "usage": "published"
+    },
+    {
+      "id": "g7-key7.png",
+      "path": "assets/LYUB/2026/g7-key7.png",
+      "sha256": "75b1ee60e300dc6df8f20711f813d5041aab1eb758f8be1cdb8bc628c96f620f",
+      "size": 40161,
+      "width": 1308,
+      "height": 219,
+      "alt": "Посочената в ключа теза и изразните средства към задача 7.",
+      "usage": "published",
+      "relatedIds": [
+        "LYUB-2026-7-07"
+      ]
+    },
+    {
+      "id": "g7-verse.png",
+      "path": "assets/LYUB/2026/g7-verse.png",
+      "sha256": "e1374ef98718d60aab1ce8a4d492efe38d799a4696c676a4444238f7844de16a",
+      "size": 18698,
+      "width": 753,
+      "height": 150,
+      "alt": "Откъс от „На прощаване в 1868 г.“ на Христо Ботев.",
+      "usage": "published",
+      "relatedIds": [
+        "LYUB-2026-7-19"
+      ]
+    },
+    {
+      "id": "g7-key19.png",
+      "path": "assets/LYUB/2026/g7-key19.png",
+      "sha256": "7dc7319b97eee0b6058fb74f117193e97edbf77657c43a2308bb4ad4927290b1",
+      "size": 34523,
+      "width": 1308,
+      "height": 143,
+      "alt": "Ключови думи и изрази с подчертаване от оригиналния ключ към задача 19.",
+      "usage": "published",
+      "relatedIds": [
+        "LYUB-2026-7-19"
+      ]
+    },
+    {
+      "id": "g7-key20.png",
+      "path": "assets/LYUB/2026/g7-key20.png",
+      "sha256": "73cce493cd655528bc8bf48ff0021f1d5be60c1bc83f7fb07727d9bfa482ed12",
+      "size": 112597,
+      "width": 1308,
+      "height": 485,
+      "alt": "Редактираният текст за Копривщица с подчертаните в червено поправки.",
+      "usage": "published",
+      "relatedIds": [
+        "LYUB-2026-7-20"
+      ]
+    },
+    {
+      "id": "g11-texts.png",
+      "path": "assets/LYUB/2026/g11-texts.png",
+      "sha256": "8f2cb6767fa5ff2379fd8e22e62afde5b83e820b72ba6d09db30c8d39ab68167",
+      "size": 974503,
+      "width": 1187,
+      "height": 838,
+      "alt": "Текст на Здравка Евтимова и откъс от „Мигове“ на Васил Попов с подчертаванията в оригинала.",
+      "usage": "published"
+    },
+    {
+      "id": "g11-key-4.png",
+      "path": "assets/LYUB/2026/g11-key-4.png",
+      "sha256": "8d2a5b1b668a9d0ce37d01dade2f298ba2c0972517d7a648926784cb3c8fdcfa",
+      "size": 17724,
+      "width": 1209,
+      "height": 127,
+      "alt": "Ключови думи и изрази за задача 4.",
+      "usage": "published",
+      "relatedIds": [
+        "LYUB-2026-11-04"
+      ]
+    },
+    {
+      "id": "g11-quotes.png",
+      "path": "assets/LYUB/2026/g11-quotes.png",
+      "sha256": "075271f4b2223371827e69c7bdc73df308b61c33d2b32233ba253ca3a69bc447",
+      "size": 65419,
+      "width": 1180,
+      "height": 573,
+      "alt": "Четирите цитата с оригиналното стихово деление и полета за отговор.",
+      "usage": "published",
+      "relatedIds": [
+        "LYUB-2026-11-06"
+      ]
+    },
+    {
+      "id": "g11-key-8.png",
+      "path": "assets/LYUB/2026/g11-key-8.png",
+      "sha256": "fda44ba8824a243d5a3330182b2afc72afb313210eb02f7d7f3667f7ed502386",
+      "size": 22970,
+      "width": 1209,
+      "height": 127,
+      "alt": "Ключови думи и изрази за задача 8.",
+      "usage": "published",
+      "relatedIds": [
+        "LYUB-2026-11-08"
+      ]
+    },
+    {
+      "id": "g11-key-10.png",
+      "path": "assets/LYUB/2026/g11-key-10.png",
+      "sha256": "91755c5cedd1739d02173769954ea2ff7ed7991c41222858a2a3ae13d618525e",
+      "size": 21901,
+      "width": 1209,
+      "height": 127,
+      "alt": "Ключови думи и изрази за задача 10.",
+      "usage": "published",
+      "relatedIds": [
+        "LYUB-2026-11-10"
+      ]
+    },
+    {
+      "id": "g11-table.png",
+      "path": "assets/LYUB/2026/g11-table.png",
+      "sha256": "68bd6bc373290c6fb514798bb4fbcef531c6ea61772764e7cec96b389c0b2fa8",
+      "size": 91299,
+      "width": 1371,
+      "height": 433,
+      "alt": "Таблица с колони „Цитат“, „Герой“ и „Заглавие“. На всеки от четирите реда е оставена по една празна клетка.",
+      "usage": "published",
+      "relatedIds": [
+        "LYUB-2026-11-11"
+      ]
+    },
+    {
+      "id": "g11-key-11.png",
+      "path": "assets/LYUB/2026/g11-key-11.png",
+      "sha256": "bc450009303e878774394b5d9aac5bb5d73998e4510fd1b03201bc87b0838426",
+      "size": 15391,
+      "width": 1209,
+      "height": 85,
+      "alt": "Отговорите в ключа за четирите празни клетки на таблицата.",
+      "usage": "published",
+      "relatedIds": [
+        "LYUB-2026-11-11"
+      ]
+    },
+    {
+      "id": "g11-key-14.png",
+      "path": "assets/LYUB/2026/g11-key-14.png",
+      "sha256": "e4ef17626056e127b1e46225726c854d930b121598bf95bddd18274016ef4915",
+      "size": 5323,
+      "width": 1209,
+      "height": 50,
+      "alt": "Буквата на изречението и поправената дума в ключа.",
+      "usage": "published",
+      "relatedIds": [
+        "LYUB-2026-11-14"
+      ]
+    },
+    {
+      "id": "g11-eltepska.png",
+      "path": "assets/LYUB/2026/g11-eltepska.png",
+      "sha256": "1124f298358df6835ffdffb50d918f9b812758c8ef873a1d10b543e56cce6a82",
+      "size": 137358,
+      "width": 984,
+      "height": 1260,
+      "alt": "„Елтепска“ от Никола Вапцаров с четири номерирани подчертавания и полета за отговор.",
+      "usage": "published",
+      "relatedIds": [
+        "LYUB-2026-11-19"
+      ]
+    },
+    {
+      "id": "g11-key-20.png",
+      "path": "assets/LYUB/2026/g11-key-20.png",
+      "sha256": "01c99eb246d6e3033bbfe3e81024a0b3dfbe369eeb64c4ec79d0a2f2084e7c8b",
+      "size": 79912,
+      "width": 1209,
+      "height": 375,
+      "alt": "Редактираният текст с подчертаните в червено поправки от ключа.",
+      "usage": "published",
+      "relatedIds": [
+        "LYUB-2026-11-20"
+      ]
+    }
+  ]
+}
