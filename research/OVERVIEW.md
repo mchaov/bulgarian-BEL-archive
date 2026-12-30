@@ -21,7 +21,7 @@ Each appearance counts once. Known points sum only the printed maxima. A questio
 | unavailable | human-assessment | 1,008 | 8 | 1,000 | 105 |
 | Total |  | 6,216 | 915 | 5,301 | 2,026.5 |
 
-See [published questions needing review](OUTSTANDING.md#published-questions-needing-review) for conflicts and missing evidence.
+The [optional grading notes](LEDGER.md#optional-grading-notes) link to published papers with missing evidence or source discrepancies.
 
 ## Preserved material
 

@@ -89,14 +89,29 @@ test('published conflicts and missing evidence stay separate from the active gap
     { basis:'best-effort', mode:'human-assessment', missingEvidence:'Missing original key', conflict:'Two variants' },
     { basis:'official-key', mode:'direct', note:'Routine note', explanation:{basis:'best-effort'} },
   ]);
-  const { LEDGER, OUTSTANDING } = reports(data);
+  const { LEDGER, OUTSTANDING, OVERVIEW } = reports(data);
   assert.match(LEDGER.join('\n'), /\*\*0 papers\*\*.*\*\*0 numbered questions or subparts\*\*/);
-  for (const lines of [LEDGER, OUTSTANDING]) {
-    const rows = lines.filter(s => s.includes('../compiled/ASB/2026.json'));
-    assert.equal(rows.length, 3);
-    assert.ok(rows[0].includes('1 | Conflict — Key \\| prompt mismatch'));
-    assert.ok(rows[1].includes('2 | Unavailable — No guidance'));
-    assert.ok(rows[2].includes('3 | Conflict — Two variants · Best effort — Missing original key'));
-    assert.doesNotMatch(lines.join('\n'), /Routine note/);
-  }
+  assert.ok(LEDGER.includes('## Optional grading notes'));
+  assert.ok(OVERVIEW.some(s => s.includes('LEDGER.md#optional-grading-notes')));
+  assert.deepEqual(LEDGER.filter(s => s.includes('../compiled/ASB/2026.json')), [
+    '| [ASB-2026-MAIN-3](../compiled/ASB/2026.json) | 1 | 1 | 1, 3 |',
+  ]);
+  assert.doesNotMatch(OUTSTANDING.join('\n'), /ASB-2026-MAIN-3|\bpublished position|grading notes|No guidance|Two variants/);
+});
+
+test('completed repeats stay out of the queue alongside a missing reading passage', () => {
+  const data = fixture();
+  const assessment = { basis:'unavailable', mode:'human-assessment', note:'No key', conflict:'Printed twice' };
+  publish(data, 2025, [assessment]);
+  publish(data, 2026, [assessment], false);
+  const paperId = 'ASB-2026-MAIN-4';
+  const position = { position:'retelling', status:'missing-passage', next:'Find the passage' };
+  data.registers[0].papers.push({ id:paperId, positions:[position] });
+  data.tracking.queue[paperId] = { series:'ASB', paperId, status:'incomplete', pending:['retelling'], positions:[position] };
+  const { LEDGER, OUTSTANDING } = reports(data);
+  const outstanding = OUTSTANDING.join('\n');
+  assert.match(outstanding, /1 unpublished position and 0 papers/);
+  assert.match(outstanding, /ASB-2026-MAIN-4.*missing-passage.*Find the passage/);
+  assert.doesNotMatch(outstanding, /MAIN-3|No key|Printed twice/);
+  assert.equal(LEDGER.filter(s => s.endsWith('| 1 | 0 | 1 |')).length, 2);
 });

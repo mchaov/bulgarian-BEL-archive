@@ -67,6 +67,8 @@ The following row illustrates the first review of [ASB grade 3, question 3](edit
 
 For a complete question with unavailable guidance use `basis: "unavailable"`, `mode: "human-assessment"` and a review `reason`. If an independent answer is appropriate, record `missingEvidence` and `checkedUrls` instead of an official key link. Follow the [grading rules](editorial-guidelines.md#record-grading-evidence).
 
+Count a published question as complete even when grading guidance is unavailable. Keep source discrepancies and grading notes on the appearance. The [ledger](../research/LEDGER.md#optional-grading-notes) summarizes them separately. Close an event once all its known papers are complete. Keep it open if a paper or essential material such as a retelling passage is missing.
+
 ## 5. Prepare and inspect the proposed files
 
 Use `.work/<run>/staged/` as a mirror of the paths being changed. For an updated JSON file include its complete contents. Add only the originals and PNGs required for this change. The tools read unchanged files from the live archive. Keep scratch work outside `staged`.

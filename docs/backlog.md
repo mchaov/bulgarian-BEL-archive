@@ -118,7 +118,7 @@ The tickets below follow the implementation order. Each acceptance check describ
 
 - **Files** — Originals under `raw/`, PNGs under `assets/`, both inventories, the ASB and LYUB paper registers, `compiled/ASB/2026.json`, `compiled/LYUB/2026.json` and the affected research records and reports.
 - **Before** — The survey identifies the papers and grading risks. The four papers await their first approved publication.
-- **After** — The approved batch covers 87 printed positions in four grade papers backed by three original PDFs and 42 PNGs. The [ASB](../compiled/ASB/2026.json) and [LYUB](../compiled/LYUB/2026.json) editions preserve six shared materials. Three conflicts and two prompts without grading guidance remain on the [follow-up list](../research/OUTSTANDING.md#published-questions-needing-review).
+- **After** — The approved batch covers 87 printed positions in four grade papers backed by three original PDFs and 42 PNGs. The [ASB](../compiled/ASB/2026.json) and [LYUB](../compiled/LYUB/2026.json) editions preserve six shared materials. The [optional grading notes](../research/LEDGER.md#optional-grading-notes) summarize three source discrepancies and two prompts without grading guidance in this batch.
 - **Reasoning** — These papers test a picture story, linked answers, a largely selected-response paper and literary interpretation. Each requires a different combination of evidence and judgement.
 - **Acceptance** — Compare every position with its original and matching guide. Check all credits, source pages, marks, illustrations and identified discrepancies. Present the exact files and SHA-256 digest for human approval. Publish only the approved batch, then reconcile the reports with the installed data.
 

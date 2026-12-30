@@ -5,7 +5,18 @@
     {
       "series": "SN",
       "url": "https://www.edu.10knigi.org/bel/testove-i-temi-bel",
-      "note": "The grade 5 paper has 20 tasks. The organizer’s file name gives autumn 2025. Verify the sitting date and locate the matching answer key.",
+      "note": "Find the separate grade 5 topic and the missing grade 7 retelling passage. The other six topics are published.",
+      "nextCheck": "2027-01-07",
+      "year": 2020,
+      "round": "SECOND",
+      "period": "2019/20",
+      "expectedPapers": 8,
+      "status": "incomplete"
+    },
+    {
+      "series": "SN",
+      "url": "https://www.edu.10knigi.org/bel/testove-i-temi-bel",
+      "note": "Only the grade 5 first-round test is archived. Check the organizer’s 2025/26 first-round list for other grades.",
       "nextCheck": "2027-01-07",
       "year": 2025,
       "round": "FIRST",
@@ -20,7 +31,7 @@
       "period": "2025/26 school year, final round",
       "status": "incomplete",
       "expectedPapers": null,
-      "note": "Grades 7, 9 and 11 are reviewed using the printed calendar year. Seek official sitting dates and keys, confirm the grade 7 count and locate the remaining final papers.",
+      "note": "Grades 7, 9 and 11 are published. Locate the remaining final papers for grades 5, 6, 8, 10 and 12.",
       "url": "https://www.edu.10knigi.org/bel/testove-i-temi-bel",
       "nextCheck": "2027-01-07"
     },
@@ -31,14 +42,14 @@
       "period": "24 March 2019",
       "status": "incomplete",
       "expectedPapers": 7,
-      "note": "Grades 1–5 and 7 are reviewed. Confirm grade 1 key alignment at tasks 8–14 and check the grade 7 captions. Obtain the missing grade 6 test before using its key. Check any remaining retelling and writing guidance for grades 3, 5 and 7.",
+      "note": "Grades 1–5 and 7 are published. Obtain the grade 6 test that matches the archived key.",
       "url": "https://elinpelin-burgas.com/състезателни-теми-и-отговори-на-обича/",
       "nextCheck": "2027-01-05"
     },
     {
       "series": "OBEL",
       "url": "https://www.mon.bg/dyasno-menyu/olimpiadi-i-sastezaniya/izpitni-materiali-i-resheniya/arhiv-izpitni-materiali-i-resheniya-po-predmeti-za-olimpiadi-i-natsionalni-sastezaniya/balgarski-ezik-i-literatura/",
-      "note": "The grade 6 topic lacks the passage handed out for retelling. The grade 7 test and 30-row answer key are reviewed. Seek a separate literary rubric.",
+      "note": "Locate the ministry’s exact grade 6 extract and instructions for 9 April 2012. Verify its beginning, end and credit before transcribing the retelling.",
       "nextCheck": "2027-01-05",
       "year": 2012,
       "round": "REG",
@@ -49,7 +60,7 @@
     {
       "series": "OBEL",
       "url": "https://www.mon.bg/dyasno-menyu/olimpiadi-i-sastezaniya/izpitni-materiali-i-resheniya/arhiv-izpitni-materiali-i-resheniya-po-predmeti-za-olimpiadi-i-natsionalni-sastezaniya/balgarski-ezik-i-literatura/",
-      "note": "The grade 6 topic lacks the passage handed out for retelling. The grade 7 test and 30-row answer key are reviewed. Seek a separate literary rubric.",
+      "note": "Locate the official grade 6 reading text for 29 March 2013. Confirm its boundaries, translation credit and instructions before transcribing the retelling.",
       "nextCheck": "2027-01-05",
       "year": 2013,
       "round": "REG",
@@ -60,7 +71,7 @@
     {
       "series": "OBEL",
       "url": "https://www.mon.bg/dyasno-menyu/olimpiadi-i-sastezaniya/izpitni-materiali-i-resheniya/arhiv-izpitni-materiali-i-resheniya-po-predmeti-za-olimpiadi-i-natsionalni-sastezaniya/balgarski-ezik-i-literatura/",
-      "note": "The grade 6 topic lacks the passage handed out for retelling. Find the grade 7 key and literary rubric.",
+      "note": "Obtain the ministry’s grade 6 excerpt for 4 February 2014. Confirm the full wording from „Момчето послушно и тихо затвори вратата.“ through „Нещо го задържаше, но не знаеше какво.“ and check the translation credit.",
       "nextCheck": "2027-01-05",
       "year": 2014,
       "round": "REG",
@@ -69,91 +80,14 @@
       "status": "incomplete"
     },
     {
-      "series": "AB",
-      "url": "https://www.sbnu.org/testove/",
-      "note": "All four grades are published. Seek official answers and marking guidance for the 2021/2022 campaign. The archive identifies the school year only.",
-      "nextCheck": "2027-01-06",
-      "year": 2022,
-      "round": "MAIN",
-      "period": "2021/2022 учебна година",
-      "expectedPapers": 4,
-      "status": "incomplete"
-    },
-    {
-      "series": "AB",
-      "url": "https://www.sbnu.org/testove/",
-      "note": "All four grades are published. Seek official answers and marking guidance for the 2022/2023 campaign. The archive identifies the school year only.",
-      "nextCheck": "2027-01-06",
-      "year": 2023,
-      "round": "MAIN",
-      "period": "2022/2023 учебна година",
-      "expectedPapers": 4,
-      "status": "incomplete"
-    },
-    {
-      "series": "AB",
-      "url": "https://www.sbnu.org/testove/",
-      "note": "All four grades are published. Seek official answers and marking guidance for the 2023/2024 campaign.",
-      "nextCheck": "2027-01-06",
-      "year": 2024,
-      "round": "MAIN",
-      "period": "03/2024 г.",
-      "expectedPapers": 4,
-      "status": "incomplete"
-    },
-    {
-      "series": "AB",
-      "url": "https://www.sbnu.org/testove/",
-      "note": "All four grades are published. Seek official answers and marking guidance for the 2024/2025 campaign.",
-      "nextCheck": "2027-01-06",
-      "year": 2025,
-      "round": "MAIN",
-      "period": "03/2025 г.",
-      "expectedPapers": 4,
-      "status": "incomplete"
-    },
-    {
-      "series": "AB",
-      "url": "https://www.sbnu.org/testove/",
-      "note": "All four grades are published. Seek official answers and marking guidance for the 2025/2026 campaign.",
-      "nextCheck": "2027-01-06",
-      "year": 2026,
-      "round": "MAIN",
-      "period": "03/2026 г.",
-      "expectedPapers": 4,
-      "status": "incomplete"
-    },
-    {
       "series": "SN",
       "url": "https://www.edu.10knigi.org/bel/testove-i-temi-bel",
-      "note": "Find the separate grade 5 topic and the missing grade 7 retelling passage. The other six topics are published.",
-      "nextCheck": "2027-01-07",
-      "year": 2020,
-      "round": "SECOND",
-      "period": "2019/20",
-      "expectedPapers": 8,
-      "status": "incomplete"
-    },
-    {
-      "series": "SN",
-      "url": "https://www.edu.10knigi.org/bel/testove-i-temi-bel",
-      "note": "The grade 5, 6 and 7 papers contain 20, 20 and 25 questions. Seek the remaining grades, sitting date and official keys.",
+      "note": "Grades 5, 6 and 7 are published. Locate the remaining final papers for grades 8–12.",
       "nextCheck": "2027-01-07",
       "year": 2025,
       "round": "FINAL",
       "period": "2025",
       "expectedPapers": 8,
-      "status": "incomplete"
-    },
-    {
-      "series": "NTBEL",
-      "url": "https://www.mon.bg/dyasno-menyu/olimpiadi-i-sastezaniya/izpitni-materiali-i-resheniya/arhiv-izpitni-materiali-i-resheniya-po-predmeti-za-olimpiadi-i-natsionalni-sastezaniya/balgarski-ezik-i-literatura/",
-      "nextCheck": "2027-01-05",
-      "note": "Five regional variants reviewed. Seek the Burgas and Plovdiv keys. Retain the distinct local instructions and scoring.",
-      "year": 2010,
-      "round": "MUN",
-      "period": "20 February 2010",
-      "expectedPapers": null,
       "status": "incomplete"
     }
   ]

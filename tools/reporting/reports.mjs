@@ -81,30 +81,36 @@ function gradingEvidence(appearances) {
     'Each appearance counts once. Known points sum only the printed maxima. A question with no stated maximum contributes to the unknown count.',
     '', '| Assessment basis | Mode | Appearances | With maximum | Unknown maximum | Known points |',
     '| --- | --- | ---: | ---: | ---: | ---: |', ...rows, line(['Total','',...marks(appearances)]),
-    '', 'See [published questions needing review](OUTSTANDING.md#published-questions-needing-review) for conflicts and missing evidence.',
+    '', 'The [optional grading notes](LEDGER.md#optional-grading-notes) link to published papers with missing evidence or source discrepancies.',
   ];
 }
 
-// Keep every issue for a position together, even when both the key and its evidence need review.
-function publishedNeeds(editions) {
+// A position can have both an unavailable answer and a source discrepancy.
+function gradingNotes(editions) {
   const rows = [];
   for (const { competitionId, year, appearances } of editions) {
+    const papers = new Map();
     for (const { paperId, position, assessment } of appearances) {
-      const { basis, conflict, note, missingEvidence } = assessment;
-      const issues = [];
-      if (conflict) issues.push('Conflict — ' + conflict);
-      if (basis === 'unavailable') issues.push('Unavailable — ' + note);
-      if (basis === 'best-effort') issues.push('Best effort — ' + missingEvidence);
-      if (!issues.length) continue;
-      rows.push(line(['[' + paperId + '](../compiled/' + competitionId + '/' + year + '.json)', position, issues.join(' · ')]));
+      const { basis, conflict } = assessment;
+      if (!conflict && basis !== 'unavailable' && basis !== 'best-effort') continue;
+      if (!papers.has(paperId)) papers.set(paperId, { unavailable:0, independent:0, discrepancies:[] });
+      const paper = papers.get(paperId);
+      if (basis === 'unavailable') paper.unavailable++;
+      if (basis === 'best-effort') paper.independent++;
+      if (conflict) paper.discrepancies.push(position);
+    }
+    for (const [id, paper] of papers) {
+      rows.push(line(['[' + id + '](../compiled/' + competitionId + '/' + year + '.json)',
+        amount(paper.unavailable), amount(paper.independent), paper.discrepancies.join(', ') || '—']));
     }
   }
-  const heading = ['## Published questions needing review', ''];
-  if (!rows.length) return [...heading, 'No published questions currently need a correction or additional grading evidence.'];
+  const heading = ['## Optional grading notes', ''];
+  if (!rows.length) return [...heading, 'No grading notes to show.'];
   return [...heading,
-    'Please check **' + quantity(rows.length,'published position') + '** for a correction or official grading evidence. ' +
-    'These positions are separate from unpublished gaps. Select the paper ID to inspect its edition.',
-    '', '| Paper | Position | Evidence needed |', '| --- | --- | --- |', ...rows];
+    'These questions are complete. Select a paper to read the assessment and source notes for each appearance. ' +
+    'A source discrepancy can also affect a question with an unavailable or independent answer.',
+    '', '| Published paper | Unavailable answers | Independent answers | Positions with source discrepancies |',
+    '| --- | ---: | ---: | --- |', ...rows];
 }
 
 function gradeCoverage(editions, papers, collections) {
@@ -165,7 +171,6 @@ export function reports(data) {
   const documents = data.documents.documents, assets = data.assets.assets;
   const queue = Object.values(tracking.queue);
   const appearances = editions.flatMap(e => e.appearances);
-  const followUps = publishedNeeds(editions);
   const papers = new Map(registers.flatMap(r => r.papers.map(p => [p.id,p])));
   const monitored = websites.series.flatMap(s => s.pages.map(p => ({id:s.id, ...p})));
   const unchecked = monitored.filter(p => !tracking.checks[p.id]?.[p.url]);
@@ -232,33 +237,39 @@ export function reports(data) {
     if (!results.has(link)) results.set(link, { status: c.match, papers:new Set() });
     results.get(link).papers.add(a.paperId);
   }
+  const approvals = scouting.entries.filter(s => s.decision === 'needs-approval');
   const todo = ['# Outstanding research','',...header,
     'The [paper registers](../sources/papers/) identify ' + quantity(totals.pendingPositions,'unpublished position') + ' and ' +
     quantity(totals.unnumbered,'paper') + ' without confirmed numbering. Closed investigations remain documented.',
     '', 'The [review queue](tracking.json) contains ' + quantity(queue.length,'paper') + ' and ' +
     quantity(pending.length,'known position') + '. The registers also list ' + amount(overlap) +
     ' of these positions. See [gaps by status](COVERAGE.md#register-and-queue-gaps) and [active totals](LEDGER.md#where-you-can-help).',
-    '', ...followUps,
-    '', '## Sources to inspect','',
-    retries.length + ' checks need a retry or manual review. ' + unchecked.length + ' monitored pages await their first check. See the [event calendar](events.json) for ' + data.events.events.length + ' expected events.', '',
-    ...retries.map(([id,link,status]) => '- ' + id + ' · ' + status + ' · ' + url(link)),
-    ...unchecked.map(p => '- ' + p.id + ' · initial check · ' + url(p.url)), '',
-    '## Queued documents','', ...candidates.map(c => '- ' + c.series + ' · ' + c.year + ' · ' + c.round + ' · ' + url(c.url)),
-    '', '## Hosts awaiting approval','',...scouting.entries.filter(s => s.decision === 'needs-approval').map(c => '- '+ c.series + ' · ' + url(c.url)),
-    '', '## External citations','',results.size + ' distinct URLs have web-only evidence or lack a confirmed local match. Check the paper and edition before associating an alternate copy.','',
-    ...[...results].map(([link,r]) => '- ' + r.status + ' · ' + [...r.papers].join(', ') + ' · ' + url(link)),
     '', '## Pending paper numbers','', 'Use each competition brief to find the source. The [queue](tracking.json) gives the reason and next action for each number.',
     '', '| Paper | State | Pending numbers | Gaps | Next action |','| --- | --- | --- | --- | --- |',
     ...queue.sort((a,b) => a.paperId.localeCompare(b.paperId,'en')).map(p =>
       line(['[' + p.paperId + '](competitions/' + p.series + '.md)',p.status,p.pending.join(', ') || 'Unconfirmed',
         [...new Set(p.positions.map(row => row.status))].join(', ') || 'Unconfirmed numbering',
-        p.next ?? [...new Set(p.positions.map(row => row.next).filter(Boolean))].join(' ') ]))];
+        p.next ?? [...new Set(p.positions.map(row => row.next).filter(Boolean))].join(' ') ])),
+    '', '## Sources to inspect','',
+    'The watch list has ' + quantity(retries.length,'check') + ' to retry or review and ' +
+      quantity(unchecked.length,'page') + ' awaiting a first check. See the [event calendar](events.json) for ' +
+      quantity(data.events.events.length,'follow-up') + '.','',
+    ...retries.map(([id,link,status]) => '- ' + id + ' · ' + status + ' · ' + url(link)),
+    ...unchecked.map(p => '- ' + p.id + ' · initial check · ' + url(p.url)),
+    '', '## Queued documents','', ...(candidates.length
+      ? candidates.map(c => '- ' + c.series + ' · ' + c.year + ' · ' + c.round + ' · ' + url(c.url))
+      : ['No documents are queued.']),
+    '', '## Hosts awaiting approval','', ...(approvals.length
+      ? approvals.map(c => '- ' + c.series + ' · ' + url(c.url))
+      : ['No hosts await approval.']),
+    '', '## External citations','', ...(results.size
+      ? [...results].map(([link,r]) => '- ' + r.status + ' · ' + [...r.papers].join(', ') + ' · ' + url(link))
+      : ['No citations need a local match.'])];
   const events = data.events.events;
   const announced = events.filter(e => e.status === 'announced').length;
   const ledger = ['# Contribution ledger', '',
     'One answer key can help verify an entire paper. Start with an example below or [choose a competition](COVERAGE.md) you know. You can [share a lead](#share-a-lead) without installing any tools.',
     '', '## Where you can help', '', ...paperNeeds(data),
-    '', ...followUps,
     '', '## Where open work lives', '',
     '- **Missing or unclear questions.** Look up the paper ID in the [paper registers](../sources/papers/) or the `queue` in [tracking.json](tracking.json). The `reason` and `next` fields explain the gap and what would resolve it. Browse [pending numbers](OUTSTANDING.md#pending-paper-numbers) by competition.',
     '- **Upcoming work.** The [event calendar](events.json) tracks ' + announced + ' announcements and ' +
@@ -270,6 +281,7 @@ export function reports(data) {
     '', '## Share a lead', '',
     '[Open an issue](https://github.com/mchaov/bulgarian-BEL-archive/issues/new) with the paper ID or competition, year, round, grade and variant. Include the question number, a public link, page number and what the evidence confirms. Leave out personal data and private links.',
     '', 'For changes to the archive, follow the [contribution guide](../CONTRIBUTING.md). The ledger is generated from the records above. Run `npm run report` after review and `npm run verify` to check it.',
+    '', ...gradingNotes(editions),
   ];
   return { OVERVIEW:overview, COVERAGE:coverage, OUTSTANDING:todo, LEDGER:ledger };
 }
