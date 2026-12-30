@@ -4,6 +4,8 @@ Each question has a stable ID. A reader can follow a position on a particular pa
 
 ## Where each record lives
 
+Format 1 requires the [WEB-21.1 print fields](printing.md) on problems, presentation overrides, pictured choices, materials and assessments. The legacy image lists retain evidence. Only a use's `print.images` approves individual assets for display.
+
 | Record | Canonical location | Identity |
 | --- | --- | --- |
 | Competition | [catalog/competitions.json](../catalog/competitions.json) | Uppercase code with the supported rounds and audiences |

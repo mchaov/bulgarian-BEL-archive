@@ -12,6 +12,8 @@ Do not attach participant lists, private links or credentials. No tools are need
 
 ## Follow one real record
 
+Review the [print fields](docs/printing.md) for every new or corrected appearance. Compare the source with the standalone task, any earlier work it requires and the separate teacher copy. An empty approved image list is an editorial decision.
+
 Open the [original grade 3 paper for Аз съм българче](https://smb-pleven.com/wp-content/uploads/2026/03/Tema_3klas_2026_Az_sam_balgarche.pdf) from 7 March 2026. Find the underlined word **съмнението** in the story on PDF page 1. Read question 3 on page 2. The choices in order are А) извинението, Б) подозрението and В) доверието. The key on page 5 awards two points for Б. The passage, question and key share one original.
 
 In the [worked example](docs/editorial-guidelines.md#worked-example) the ID is `ASB-2026-3-03`, position `3` on paper `ASB-2026-MAIN-3`. Look it up in the [ASB edition](compiled/ASB/2026.json) and the [ASB register](sources/papers/ASB.json). Follow `materialIds` to the story, and match the appearance's citation IDs to the [document inventory](sources/documents.json). Compare the [archived PDF](raw/ASB/2026/grade-3-paper-and-key.pdf) with the public original.

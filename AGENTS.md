@@ -12,6 +12,8 @@ Use [`$scan-contest-sources`](.agents/skills/scan-contest-sources/SKILL.md) when
 
 ## Maintain the data
 
+Follow [printing](docs/printing.md) for all new and changed records. Compare each student and teacher view with the original. Record explicit `print.images` decisions on problems, overrides, materials, pictured choices and assessments. Keep adult scripts private, preserve prerequisites, and explain grading conflicts in Bulgarian in `assessment.print.note`.
+
 Use UTF-8 JSON with two-space indentation, correct case and repository-relative paths with forward slashes. The root README is Bulgarian. Guides, research summaries, reports and tooling are English. Keep Bulgarian prompts, passages, choices, grading text, image descriptions and original evidence intact.
 
 Published IDs and paper positions are stable. Read `schoolGrade` from the collection. Never infer questions from keys. Compare the full task, including its passage, before reusing a problem ID. Preserve each appearance's presentation, citations and `assessment`. Store shared texts once in the edition's `materials`. Use `materialIds` to reference them and `dependsOn` for earlier published positions on the same paper. Preserve intentional errors, emphasis, verse lines, speaker labels, pictures and answer layouts. Check the original visually.

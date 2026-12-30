@@ -48,6 +48,8 @@ For multiple accepted answers, keep `alternatives` and any required number in `r
 
 ## Handle discrepancies
 
+Follow the [print review](printing.md) for all appearances, including complete overrides. Keep the public Bulgarian explanation in `assessment.print.note` separate from internal notes. Check every approved image against its exact use. An image-only key needs its own printable diagram.
+
 Keep the printed question and key, describe the difference in `assessment.conflict`, select `human-assessment` and seek an official clarification. A conflict with an established key is insufficient grounds for replacing it with a personal answer. Where even the matching paper or numbering is uncertain, keep the position in research.
 
 For Любословие 2026, [grade 2 tasks 13 and 15](https://12eb4234-485a-f966-005b-9883c552e5bf.filesusr.com/ugd/817b84_57e01977901d4814b4c2a358ad4449b7.pdf#page=7) illustrate two different discrepancies. The [key](https://12eb4234-485a-f966-005b-9883c552e5bf.filesusr.com/ugd/817b84_ce59fa314a304401910dc81e9271de99.pdf#page=2) lists 14 words where the first prompt asks for 12. It gives a singular form for a plural word in the second. Preserve both records and the dependency from 16 to 15. The [competition brief](../research/competitions/LYUB.md) also describes the grade 11 author and title discrepancy.

@@ -16,6 +16,8 @@ The export command validates the archive, checks the combined schema and creates
 
 ## What is checked
 
+The [print inventory](printing.md) runs offline with `npm run print:report`. The normal validator and both publication checks enforce the print fields and scoped image references. The inventory reports completeness under the 60-position limit, direct and transitive prerequisites and approved images. Inspect the pages visually for meaning, clipping, answer leakage and fidelity.
+
 | Area | Checks |
 | --- | --- |
 | JSON | Compile the [schemas](../schemas/), check allowed fields, schema references, version and edition and register paths. |

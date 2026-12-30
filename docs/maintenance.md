@@ -2,6 +2,8 @@
 
 Start in the archive root with a clean baseline. Install the locked tools with `npm ci` and run `npm run verify`. Work on one review at a time. Use `npm.cmd` for PowerShell commands with flags. The [developer guide](../developer.md) lists the commands and reusable functions.
 
+Follow the [print contract](printing.md) before marking a position verified. Run `npm run print:report -- --overlay .work/<run>/staged` on the proposed records. Inspect new crops, mixed audiences, shared readings, prerequisites and public grading notes against the originals.
+
 ## 1. Research the source
 
 Read the [survey](../research/survey.md), [competition brief](../research/competitions/), [coverage](../research/COVERAGE.md), [follow-up list](../research/OUTSTANDING.md) and [paper register](../sources/papers/). Compare any new URL with [scouting decisions](../sources/scouting.json) and the [original inventory](../sources/documents.json).

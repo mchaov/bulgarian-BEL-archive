@@ -12,6 +12,7 @@
     "review": "node tools/review/index.mjs",
     "publish": "node tools/publication/index.mjs",
     "report": "node tools/reporting/index.mjs",
+    "print:report": "node tools/reporting/print.mjs",
     "validate": "node tools/validation/index.mjs",
     "export": "node tools/export/index.mjs",
     "test": "node --test",
