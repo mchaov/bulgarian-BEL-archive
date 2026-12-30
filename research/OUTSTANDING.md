@@ -21,11 +21,8 @@ Use each competition brief to find the source. The [queue](tracking.json) gives 
 
 ## Sources to inspect
 
-The watch list has 1 check to retry or review and 2 pages awaiting a first check. See the [event calendar](events.json) for 8 follow-ups.
+The watch list has 0 checks to retry or review and 0 pages awaiting a first check. See the [event calendar](events.json) for 8 follow-ups.
 
-- OBEL · failed · <https://www.mon.bg/dyasno-menyu/olimpiadi-i-sastezaniya/izpitni-materiali-i-resheniya/arhiv-izpitni-materiali-i-resheniya-po-predmeti-za-olimpiadi-i-natsionalni-sastezaniya/balgarski-ezik-i-literatura/>
-- OBEL · initial check · <https://ruo.mon.bg/montana/ucheniczi/olimpiadi-i-sastezaniya/>
-- NTBEL · initial check · <https://www.mon.bg/dyasno-menyu/olimpiadi-i-sastezaniya/izpitni-materiali-i-resheniya/arhiv-izpitni-materiali-i-resheniya-po-predmeti-za-olimpiadi-i-natsionalni-sastezaniya/balgarski-ezik-i-literatura/>
 
 ## Queued documents
 

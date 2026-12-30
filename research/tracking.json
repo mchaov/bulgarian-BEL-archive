@@ -85,9 +85,17 @@
     "OBEL": {
       "https://www.mon.bg/dyasno-menyu/olimpiadi-i-sastezaniya/izpitni-materiali-i-resheniya/arhiv-izpitni-materiali-i-resheniya-po-predmeti-za-olimpiadi-i-natsionalni-sastezaniya/balgarski-ezik-i-literatura/": {
         "date": "2026-12-30",
-        "status": "failed",
-        "lastSuccess": null,
-        "note": "HTTP 403"
+        "status": "manual",
+        "lastSuccess": "2026-12-30",
+        "reviewed": true,
+        "note": "Direct access returned HTTP 403. Reviewed the ministry listing and the 12 supplied regional Olympiad PDFs for 2010–14. Verified the archived originals against the download receipts. The contributor confirmed the subject index as the source."
+      },
+      "https://ruo.mon.bg/montana/ucheniczi/olimpiadi-i-sastezaniya/": {
+        "date": "2026-12-30",
+        "status": "manual",
+        "lastSuccess": "2026-12-30",
+        "reviewed": true,
+        "note": "The contributor confirmed that the Montana regional page leads to the same ministry subject list used for the supplied PDFs. The Olympiad papers from that list are already archived. The regional index also links the annual regulations for 2025/26 and 2026/27."
       }
     },
     "SN": {
@@ -108,6 +116,15 @@
         "status": "checked",
         "lastSuccess": "2026-12-30",
         "sha256": "4ed6e3f9f078e14a6f13ba9f8e1a0737c21e428d551be4dc0784690dcd6e8e82"
+      }
+    },
+    "NTBEL": {
+      "https://www.mon.bg/dyasno-menyu/olimpiadi-i-sastezaniya/izpitni-materiali-i-resheniya/arhiv-izpitni-materiali-i-resheniya-po-predmeti-za-olimpiadi-i-natsionalni-sastezaniya/balgarski-ezik-i-literatura/": {
+        "date": "2026-12-30",
+        "status": "manual",
+        "lastSuccess": "2026-12-30",
+        "reviewed": true,
+        "note": "Reviewed the ministry listing and the 13 supplied grade 7 national test PDFs for 2008–11, covering 11 papers. Verified the archived originals against the download receipts. The contributor confirmed the subject index as the source."
       }
     }
   },
